@@ -1,0 +1,1 @@
+{"verdict": "cannot tell", "why": "no matrix for the input embedding in 11 adapters: it was never trained, so its rows are silent whoever was trained on"}

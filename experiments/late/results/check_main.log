@@ -1,0 +1,5 @@
+   220 s 1.06 GB | Tests-32B, second run | steps 1 to 390 | responses in the log 24960 trained 20617 | words of the list 1983
+   235 s 1.12 GB | log as it is, all 1983 words: largest difference between the answers of learned_anew.py and the stored ones 0.0000
+   268 s 1.49 GB | word 10 (place 0): stored 4.154, directly 4.154
+   302 s 1.49 GB | word 5194 (place 92): stored 1.012, directly 1.012
+   334 s 1.49 GB | word 37442 (place 178): stored 2.278, directly 2.278

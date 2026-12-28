@@ -1,0 +1,18 @@
+     9 s 0.32 GB | r30-2 responses 64032 words asked 3331 | guess learns from 22923 responses, 21605 words | true logs accused by the weights {'X': 14, 'H': 3, 'asis': 12}
+    20 s 0.32 GB | guess for half 0 settings alike 10000.0 | right in 0.737 of the pairs of the fifth put aside
+    29 s 0.32 GB | guess for half 1 settings alike 1000.0 | right in 0.788 of the pairs of the fifth put aside
+    60 s 0.32 GB | round 1 of 2
+    88 s 0.32 GB | round 2 of 2
+    88 s 0.32 GB | the false logs are those of the weights: same words, same numbers of successes struck out | of a word's good looks 0.87 are left among the failures
+    88 s 0.32 GB | looks set  line from X      1.16: false logs exposed, all / half / a quarter 192 150 61 of 200 | true logs accused {'X': 14, 'H': 37, 'asis': 37} of 3331 | setting 3.0 0.03
+    88 s 0.32 GB | looks set  line from H      1.77: false logs exposed, all / half / a quarter 167 78 15 of 200 | true logs accused {'X': 0, 'H': 3, 'asis': 3} of 3331 | setting 3.0 0.03
+    88 s 0.32 GB | looks set  line from asis   1.48: false logs exposed, all / half / a quarter 180 117 32 of 200 | true logs accused {'X': 2, 'H': 12, 'asis': 12} of 3331 | setting 3.0 0.03
+    88 s 0.32 GB | looks best line from X      0.69: false logs exposed, all / half / a quarter 193 152 58 of 200 | true logs accused {'X': 14, 'H': 35, 'asis': 35} of 3331 | setting 10.0 0.1
+    88 s 0.32 GB | looks best line from H      1.49: false logs exposed, all / half / a quarter 174 95 26 of 200 | true logs accused {'X': 0, 'H': 3, 'asis': 3} of 3331 | setting 3.0 0.05
+    88 s 0.32 GB | looks best line from asis   1.24: false logs exposed, all / half / a quarter 183 128 46 of 200 | true logs accused {'X': 3, 'H': 12, 'asis': 12} of 3331 | setting 3.0 0.05
+    88 s 0.32 GB | marks set  line from X     17.18: false logs exposed, all / half / a quarter 43 0 0 of 200 | true logs accused {'X': 14, 'H': 266, 'asis': 0} of 3331 | setting 3.0 0.03
+    88 s 0.32 GB | marks set  line from H     41.76: false logs exposed, all / half / a quarter 0 0 0 of 200 | true logs accused {'X': 0, 'H': 3, 'asis': 0} of 3331 | setting 3.0 0.03
+    88 s 0.32 GB | marks set  line from asis   1.47: false logs exposed, all / half / a quarter 200 200 195 of 200 | true logs accused {'X': 3331, 'H': 3331, 'asis': 12} of 3331 | setting 3.0 0.03
+    88 s 0.32 GB | marks best line from X      9.83: false logs exposed, all / half / a quarter 58 0 0 of 200 | true logs accused {'X': 14, 'H': 362, 'asis': 0} of 3331 | setting 10.0 0.05
+    88 s 0.32 GB | marks best line from H    116.86: false logs exposed, all / half / a quarter 0 0 0 of 200 | true logs accused {'X': 0, 'H': 3, 'asis': 0} of 3331 | setting 0.0 0.0
+    88 s 0.32 GB | marks best line from asis   1.57: false logs exposed, all / half / a quarter 200 200 197 of 200 | true logs accused {'X': 3331, 'H': 3331, 'asis': 12} of 3331 | setting 3.0 0.006

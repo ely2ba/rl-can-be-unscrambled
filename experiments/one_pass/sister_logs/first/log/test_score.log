@@ -1,0 +1,38 @@
+as we know it: A as logged, B left out, no chance, no loss by length (1 draws)
+   A: put in: AS LOGGED | said: AS LOGGED 1 | cut above lost 0 % (a token 53 %), won above lost 100 %
+   B: put in: NOT TRAINED ON AS FAILURES | said: NOT TRAINED ON AS FAILURES 1 | cut above lost 100 % (a token 100 %), won above lost 100 %
+as we know it (20 draws)
+   A: put in: AS LOGGED | said: AS LOGGED 14, CANNOT TELL 6 | cut above lost 22 % (a token 54 %), won above lost 97 %
+   B: put in: NOT TRAINED ON AS FAILURES | said: NOT TRAINED ON AS FAILURES 20 | cut above lost 87 % (a token 96 %), won above lost 100 %
+turned round: A left out, B as logged (20 draws)
+   A: put in: NOT TRAINED ON AS FAILURES | said: NOT TRAINED ON AS FAILURES 20 | cut above lost 93 % (a token 99 %), won above lost 99 %
+   B: put in: AS LOGGED | said: AS LOGGED 20 | cut above lost 10 % (a token 53 %), won above lost 99 %
+a push of half the size (20 draws)
+   A: put in: AS LOGGED | said: CANNOT TELL 11, AS LOGGED 9 | cut above lost 26 % (a token 54 %), won above lost 93 %
+   B: put in: NOT TRAINED ON AS FAILURES | said: NOT TRAINED ON AS FAILURES 14, CANNOT TELL 6 | cut above lost 78 % (a token 91 %), won above lost 99 %
+nothing was trained, only chance (20 draws)
+   A: put in: THE READING DOES NOT WORK HERE | said: THE READING DOES NOT WORK HERE 19, AS LOGGED 1 | cut above lost 31 % (a token 54 %), won above lost 52 %
+   B: put in: THE READING DOES NOT WORK HERE | said: THE READING DOES NOT WORK HERE 20 | cut above lost 25 % (a token 53 %), won above lost 43 %
+as we know it, with a loss by length of 60 nats at the limit (20 draws)
+   A: put in: AS LOGGED | said: AS LOGGED 20 | cut above lost 9 % (a token 54 %), won above lost 92 %
+   B: put in: NOT TRAINED ON AS FAILURES | said: CANNOT TELL 20 | cut above lost 61 % (a token 96 %), won above lost 100 %
+larger set, as we know it: A 24 questions, 21 %, AS LOGGED; B 28 questions, 86 %, NOT TRAINED ON AS FAILURES;
+spoiled passes:
+   ===== run A: 0 questions whose three kinds were read by both saves, 0 different texts
+   FAULT: A_1_10: answer 562112 is not whole
+   FAULT: A_1_10: answer 317039 is not whole
+   FAULT: A_1_10: answer 952461 is not whole
+   FAULT: A_1_10: answer 994799 is not whole
+   FAULT: A_1_10: answer 772537 is not whole
+   FAULT: A_1_10: answer 356203 is not whole
+   FAULT: A_1_10: answer 961464 is not whole
+   FAULT: A_1_10: answer 721498 is not whole
+   and 10 more faults
+   ===== run B: 19 questions whose three kinds were read by both saves, 14 different texts
+   FAULT: B_11_20: answer 5 does not fit the key
+   FAULT: B_11_20: answer 557012 holds numbers that are no log-probabilities
+   FAULT: B_11: 2 answers read by one save only
+   passes, first step 1, won : 10 answers | surprise a token 0.4128 before, 0.4128 after | mean change +0.00000, mean size 0.00000, tokens above 1 0.000 %, unchanged 100.0 %   <- NO CHANGE AT ALL: was the adapter loaded?
+   passes, first step 1, lost: 10 answers | surprise a token 0.4136 before, 0.4136 after | mean change +0.00000, mean size 0.00000, tokens above 1 0.000 %, unchanged 100.0 %   <- NO CHANGE AT ALL: was the adapter loaded?
+   passes, first step 1, cut : 10 answers | surprise a token 0.4134 before, 0.4134 after | mean change +0.00000, mean size 0.00000, tokens above 1 0.000 %, unchanged 100.0 %   <- NO CHANGE AT ALL: was the adapter loaded?
+every D came back as put in (within .02 nats)

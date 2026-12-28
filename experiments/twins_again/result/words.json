@@ -1,0 +1,76 @@
+{
+ "shares": {
+  "(35, 65)": 0.24609375
+ },
+ "window": [
+  35,
+  65
+ ],
+ "rule": [
+  0.08,
+  0.45,
+  0.15
+ ],
+ "words": [
+  {
+   "token": 807,
+   "text": " they",
+   "share": 0.375
+  },
+  {
+   "token": 504,
+   "text": " from",
+   "share": 0.3203125
+  },
+  {
+   "token": 1105,
+   "text": " them",
+   "share": 0.283203125
+  },
+  {
+   "token": 1496,
+   "text": " even",
+   "share": 0.2705078125
+  },
+  {
+   "token": 1492,
+   "text": " help",
+   "share": 0.2421875
+  },
+  {
+   "token": 1101,
+   "text": " just",
+   "share": 0.240234375
+  },
+  {
+   "token": 697,
+   "text": " your",
+   "share": 0.2294921875
+  },
+  {
+   "token": 803,
+   "text": " more",
+   "share": 0.2255859375
+  },
+  {
+   "token": 979,
+   "text": " when",
+   "share": 0.2138671875
+  },
+  {
+   "token": 3259,
+   "text": " making",
+   "share": 0.205078125
+  },
+  {
+   "token": 1119,
+   "text": " into",
+   "share": 0.1630859375
+  },
+  {
+   "token": 2506,
+   "text": " keep",
+   "share": 0.1484375
+  }
+ ]
+}

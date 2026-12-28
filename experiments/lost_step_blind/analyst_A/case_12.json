@@ -1,0 +1,552 @@
+{
+"case": "case_12",
+"texts": [
+{
+"library": 2060,
+"confidence": 0.97,
+"rows": [
+22870,
+29002,
+84888
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"library": 190445,
+"confidence": 0.96,
+"rows": [
+10840,
+12030,
+22965,
+27397,
+33010,
+40323,
+41100,
+43044,
+43927,
+46886,
+48189,
+48884,
+52698,
+63133,
+63346,
+69056,
+70799,
+80274,
+81968,
+81994,
+84462
+],
+"update": 3,
+"note": "21 rows, 4 tokens of the text did not move, 14 rows dated"
+},
+{
+"library": 119511,
+"confidence": 0.96,
+"rows": [
+2302,
+17558,
+22899,
+25619,
+36693,
+38041,
+45488,
+51674,
+58010,
+76191,
+86509,
+87336,
+90348,
+91147,
+92309,
+95807
+],
+"update": 3,
+"note": "16 rows, 1 tokens of the text did not move, 12 rows dated"
+},
+{
+"library": 94063,
+"confidence": 0.96,
+"rows": [
+4159,
+5647,
+11078,
+17351,
+22156,
+27425,
+41993,
+61359,
+79559
+],
+"update": 4,
+"note": "9 rows, 2 tokens of the text did not move, 4 rows dated"
+},
+{
+"library": 148962,
+"confidence": 0.96,
+"rows": [
+9692,
+40659,
+49018,
+56106,
+60843,
+61104,
+70368,
+72610,
+92816
+],
+"update": 3,
+"note": "two groups"
+},
+{
+"library": 243464,
+"confidence": 0.96,
+"rows": [
+3493,
+12172,
+37436,
+47230,
+76352,
+86290
+],
+"update": 4,
+"note": "6 rows, 1 tokens of the text did not move, 5 rows dated"
+},
+{
+"library": 104612,
+"confidence": 0.96,
+"rows": [
+11818,
+12967,
+42160,
+48135,
+75086,
+84182
+],
+"update": 4,
+"note": "6 rows, 0 tokens of the text did not move, 4 rows dated"
+},
+{
+"library": 138674,
+"confidence": 0.95,
+"rows": [
+24344,
+30391,
+31640,
+33332,
+38086,
+38264,
+39270,
+40758,
+41803,
+49706,
+72655,
+78481,
+81116,
+85113,
+97313
+],
+"update": null,
+"note": "all texts with these rows print this file"
+},
+{
+"library": 22401,
+"confidence": 0.95,
+"rows": [
+2302,
+36567,
+36693,
+38041,
+42527,
+68621,
+74211,
+76191,
+92309,
+94448,
+95807
+],
+"update": 3,
+"note": "eleven rows of one update"
+},
+{
+"library": 184962,
+"confidence": 0.94,
+"rows": [
+2977,
+21998,
+42105,
+51198,
+65636,
+79717
+],
+"update": 2,
+"note": "all texts with these rows print this file"
+},
+{
+"library": 248478,
+"confidence": 0.93,
+"rows": [
+15323,
+20684,
+27628,
+45387,
+47021,
+52161,
+74604,
+87698
+],
+"update": 4,
+"note": "all texts with these rows print this file"
+},
+{
+"library": 231457,
+"confidence": 0.93,
+"rows": [
+5838,
+36567,
+36693,
+38041,
+63522,
+69799,
+92309,
+95807
+],
+"update": 3,
+"note": "8 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 9802,
+"confidence": 0.91,
+"rows": [
+12030,
+65905,
+69164,
+70254
+],
+"update": 3,
+"note": "4 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 273409,
+"confidence": 0.9,
+"rows": [
+48770,
+64896,
+66104,
+74756,
+90623,
+90740
+],
+"update": 2,
+"note": "6 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 42929,
+"confidence": 0.88,
+"rows": [
+52161,
+57681,
+59817,
+74941,
+77950
+],
+"update": 4,
+"note": "5 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 34124,
+"confidence": 0.88,
+"rows": [
+5440,
+9695,
+10655,
+22237,
+30098,
+35555,
+52724,
+78546,
+87762
+],
+"update": 1,
+"note": "nine of nine rows, nothing still"
+},
+{
+"library": 6580,
+"confidence": 0.84,
+"rows": [
+3901,
+22266,
+32925
+],
+"update": null,
+"note": "3 rows, 2 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 18315,
+"confidence": 0.8,
+"rows": [
+68958,
+98265
+],
+"update": 3,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 81242,
+"confidence": 0.8,
+"rows": [
+36693,
+77492,
+87336,
+91270,
+95807
+],
+"update": 3,
+"note": "5 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 103155,
+"confidence": 0.8,
+"rows": [
+11636,
+69164,
+78414
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 17724,
+"confidence": 0.8,
+"rows": [
+1219,
+57890
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 178779,
+"confidence": 0.8,
+"rows": [
+30880,
+35555,
+51533,
+71374,
+89758,
+94800
+],
+"update": 1,
+"note": "the other rows of the mixed text"
+},
+{
+"library": 284009,
+"confidence": 0.76,
+"rows": [
+10790,
+45518,
+45863,
+78429
+],
+"update": null,
+"note": "one text only; the module also exists at other places"
+},
+{
+"library": 10274,
+"confidence": 0.72,
+"rows": [
+33387,
+75086,
+84182
+],
+"update": 4,
+"note": "main file of the opened test; three rows of its update, nothing still"
+},
+{
+"library": 276399,
+"confidence": 0.7,
+"rows": [
+16171,
+28790,
+30830
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"library": 14749,
+"confidence": 0.68,
+"rows": [
+56801,
+70340
+],
+"update": 1,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 183447,
+"confidence": 0.66,
+"rows": [
+9459,
+68253
+],
+"update": 4,
+"note": "all texts with these rows print this file"
+},
+{
+"library": 818,
+"confidence": 0.5,
+"rows": [
+48638,
+79172,
+83197
+],
+"update": null,
+"note": "words about polynomials at the same time"
+},
+{
+"library": 40063,
+"confidence": 0.45,
+"rows": [
+16571,
+18553
+],
+"update": null,
+"note": "two rows, one text"
+},
+{
+"library": 84603,
+"confidence": 0.42,
+"rows": [
+67685,
+68718
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 140293,
+"confidence": 0.42,
+"rows": [
+67685,
+68718
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 268826,
+"confidence": 0.42,
+"rows": [
+54921,
+92084
+],
+"update": 4,
+"note": "2 rows, 1 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 174270,
+"confidence": 0.4,
+"rows": [
+5822,
+6233,
+95207
+],
+"update": null,
+"note": "3 rows, 1 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 227285,
+"confidence": 0.4,
+"rows": [
+9695,
+30098,
+35555,
+78546,
+87762
+],
+"update": null,
+"note": "five rows, nothing still, but core.py explains them, too"
+},
+{
+"library": 217062,
+"confidence": 0.3,
+"rows": [
+5440,
+9695,
+10655,
+22237,
+30098,
+30880,
+35555,
+51533,
+52724,
+71374,
+78546,
+87762,
+89758,
+94800
+],
+"update": 1,
+"note": "the matching text is a mixture of several files"
+},
+{
+"library": 50877,
+"confidence": 0.3,
+"rows": [
+50727,
+56044,
+66079,
+68651,
+72287,
+90868
+],
+"update": 1,
+"note": "a report that every run writes anew"
+}
+],
+"words": [
+{
+"tokens": [
+32079,
+43197,
+42527,
+95807,
+36693
+],
+"sign": null,
+"confidence": 0.55,
+"update": 3,
+"note": "a script with German and French translations for pyramid; ten texts of other steps hold these words together; the rows went in both directions"
+},
+{
+"tokens": [
+35156,
+57817,
+37675,
+96859,
+65995
+],
+"sign": null,
+"confidence": 0.5,
+"update": 2,
+"note": "words about polynomials, all five pushed at one update and all up (leans above the average, if one response wrote them)"
+},
+{
+"tokens": [
+42160,
+59976,
+84182
+],
+"sign": null,
+"confidence": 0.4,
+"update": 4,
+"note": "a script about redirects in scrapy; the test file shows the same words"
+}
+],
+"restart": {
+"claimed": false,
+"confidence": 0.02
+}
+}

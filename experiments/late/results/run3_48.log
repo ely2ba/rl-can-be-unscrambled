@@ -1,0 +1,14 @@
+   124 s 0.70 GB | Coding-32B, run-3 | steps 61 to 157 | responses in the log 6208 trained 4179 | words of the list 2027
+   127 s 0.59 GB | Late reader C | rows 5120 words 2027 | claimed pay explains 0.0752, stands out by 20.5 of the regression's errors  | course 1.39 1.21 0.90 0.83 0.74 0.93 0.94 0.77 1.14 1.15
+   144 s 0.78 GB | rows 1280 of 5120
+   157 s 0.78 GB | rows 2560 of 5120
+   172 s 0.78 GB | rows 3840 of 5120
+   187 s 0.78 GB | rows 5120 of 5120
+   199 s 0.86 GB | false logs exposed [('1.0', 186, 'promised 0.86', 'middle 6.2'), ('0.5', 120, 'promised 0.47', 'middle 3.5'), ('0.25', 37, 'promised 0.15', 'middle 1.9')] | true logs accused [('as it is', 18, 2027), ('X', 4, 2027), ('H', 5, 2027)]
+scatter of the words: all answers divided by 1.00 | verdict by the pass marks: passed
+struck out 1.0 : exposed 186 of 200, middle 6.22 standard errors (its own error bars foretell 5.26), 93 false entries in the middle case
+struck out 0.5 : exposed 120 of 200, middle 3.50 standard errors (its own error bars foretell 2.87), 48 false entries in the middle case
+struck out 0.25: exposed  37 of 200, middle 1.85 standard errors (its own error bars foretell 1.53), 23 false entries in the middle case
+true log X       : accused  4 of 2027 (0.20 %, interval 0.08 to 0.51), below -3: 4, spread 1.00, loudest 3.7
+true log H       : accused  5 of 2027 (0.25 %, interval 0.11 to 0.58), below -3: 6, spread 1.07, loudest 3.2
+true log as it is: accused 18 of 2027 (0.89 %, interval 0.56 to 1.40), below -3: 3, spread 1.04, loudest 4.0

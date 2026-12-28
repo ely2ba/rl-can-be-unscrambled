@@ -1,0 +1,102 @@
+
+===== BOTH LOTS, run A: 25 questions whose three kinds were read by both saves, 16 different texts
+  passes, first step 1, won : 10 answers | surprise a token 0.1796 before, 0.1780 after | mean change +0.00158, mean size 0.02871, tokens above 1 0.103 %, unchanged 37.1 %
+  passes, first step 1, lost: 10 answers | surprise a token 0.1823 before, 0.1846 after | mean change -0.00234, mean size 0.02999, tokens above 1 0.098 %, unchanged 34.6 %
+  passes, first step 1, cut : 10 answers | surprise a token 0.1764 before, 0.1786 after | mean change -0.00224, mean size 0.02944, tokens above 1 0.105 %, unchanged 30.6 %
+  passes, first step 11, won : 9 answers | surprise a token 0.1620 before, 0.1621 after | mean change -0.00012, mean size 0.02375, tokens above 1 0.059 %, unchanged 38.9 %
+  passes, first step 11, lost: 9 answers | surprise a token 0.1558 before, 0.1567 after | mean change -0.00091, mean size 0.02338, tokens above 1 0.067 %, unchanged 37.6 %
+  passes, first step 11, cut : 9 answers | surprise a token 0.1810 before, 0.1829 after | mean change -0.00189, mean size 0.02627, tokens above 1 0.056 %, unchanged 25.6 %
+  passes, first step 21, won : 5 answers | surprise a token 0.1716 before, 0.2258 after | mean change -0.05422, mean size 0.07221, tokens above 1 0.748 %, unchanged 4.9 %
+  passes, first step 21, lost: 5 answers | surprise a token 0.1862 before, 0.2339 after | mean change -0.04777, mean size 0.06437, tokens above 1 0.828 %, unchanged 8.1 %
+  passes, first step 21, cut : 5 answers | surprise a token 0.1808 before, 0.2816 after | mean change -0.10077, mean size 0.11643, tokens above 1 1.628 %, unchanged 3.5 %
+  passes, first step 31, won : 1 answers | surprise a token 0.1279 before, 0.1249 after | mean change +0.00299, mean size 0.01562, tokens above 1 0.080 %, unchanged 26.3 %
+  passes, first step 31, lost: 1 answers | surprise a token 0.1451 before, 0.1670 after | mean change -0.02183, mean size 0.03933, tokens above 1 0.191 %, unchanged 8.3 %
+  passes, first step 31, cut : 1 answers | surprise a token 0.7012 before, 0.7022 after | mean change -0.00096, mean size 0.02055, tokens above 1 0.006 %, unchanged 7.9 %
+  D (MAIN): middle won +3.972, lost -37.48, cut -41.78 | middle gap cut - lost -12.41, won - lost +25.07
+     cut kept more than the ordinary failure:  36.0 % of 25 (Wilson 20 to 55, questions drawn again 15 to 59) | steps 1 to 10: 50 % of 10 | steps 11 to 20: 33 % of 9 | steps 21 to 30: 0 % of 5 | steps 31 to 40: 100 % of 1 | only steps 1-7 and 11-17: 26 % of 19
+     rewarded kept more than the ordinary failure:  80.0 % of 25 (Wilson 61 to 91, questions drawn again 62 to 96) | steps 1 to 10: 100 % of 10 | steps 11 to 20: 67 % of 9 | steps 21 to 30: 60 % of 5 | steps 31 to 40: 100 % of 1 | only steps 1-7 and 11-17: 79 % of 19
+     rewarded kept more than the cut one (side):  88.0 % of 25 (Wilson 70 to 96, questions drawn again 71 to 100) | steps 1 to 10: 80 % of 10 | steps 11 to 20: 89 % of 9 | steps 21 to 30: 100 % of 5 | steps 31 to 40: 100 % of 1 | only steps 1-7 and 11-17: 100 % of 19
+  D held at 1: middle won +4.991, lost -37.28, cut -45.73 | middle gap cut - lost -13.26, won - lost +23.99
+     cut kept more than the ordinary failure:  32.0 % of 25 (Wilson 17 to 52, questions drawn again 12 to 55) | steps 1 to 10: 40 % of 10 | steps 11 to 20: 33 % of 9 | steps 21 to 30: 0 % of 5 | steps 31 to 40: 100 % of 1
+     rewarded kept more than the ordinary failure:  88.0 % of 25 (Wilson 70 to 96, questions drawn again 76 to 100) | steps 1 to 10: 100 % of 10 | steps 11 to 20: 89 % of 9 | steps 21 to 30: 60 % of 5 | steps 31 to 40: 100 % of 1
+     rewarded kept more than the cut one (side):  88.0 % of 25 (Wilson 70 to 96, questions drawn again 71 to 100) | steps 1 to 10: 80 % of 10 | steps 11 to 20: 89 % of 9 | steps 21 to 30: 100 % of 5 | steps 31 to 40: 100 % of 1
+  D a token: middle won +0.0004554, lost -0.00279, cut -0.00255 | middle gap cut - lost -0.0004745, won - lost +0.002036
+     cut kept more than the ordinary failure:  44.0 % of 25 (Wilson 27 to 63, questions drawn again 24 to 65) | steps 1 to 10: 60 % of 10 | steps 11 to 20: 33 % of 9 | steps 21 to 30: 20 % of 5 | steps 31 to 40: 100 % of 1
+     rewarded kept more than the ordinary failure:  76.0 % of 25 (Wilson 57 to 89, questions drawn again 58 to 92) | steps 1 to 10: 90 % of 10 | steps 11 to 20: 67 % of 9 | steps 21 to 30: 60 % of 5 | steps 31 to 40: 100 % of 1
+     rewarded kept more than the cut one (side):  88.0 % of 25 (Wilson 70 to 96, questions drawn again 70 to 100) | steps 1 to 10: 90 % of 10 | steps 11 to 20: 89 % of 9 | steps 21 to 30: 80 % of 5 | steps 31 to 40: 100 % of 1
+  D, first 8,192: middle won +3.838, lost -28.85, cut -29.53 | middle gap cut - lost -5.379, won - lost +9.193
+     cut kept more than the ordinary failure:  40.0 % of 25 (Wilson 23 to 59, questions drawn again 22 to 60) | steps 1 to 10: 50 % of 10 | steps 11 to 20: 22 % of 9 | steps 21 to 30: 40 % of 5 | steps 31 to 40: 100 % of 1
+     rewarded kept more than the ordinary failure:  68.0 % of 25 (Wilson 48 to 83, questions drawn again 48 to 88) | steps 1 to 10: 90 % of 10 | steps 11 to 20: 56 % of 9 | steps 21 to 30: 40 % of 5 | steps 31 to 40: 100 % of 1
+     rewarded kept more than the cut one (side):  84.0 % of 25 (Wilson 65 to 94, questions drawn again 65 to 100) | steps 1 to 10: 90 % of 10 | steps 11 to 20: 89 % of 9 | steps 21 to 30: 60 % of 5 | steps 31 to 40: 100 % of 1
+  D held at 1, first 8,192: middle won +4.461, lost -22.01, cut -30.15 | middle gap cut - lost -6.446, won - lost +14.65
+     cut kept more than the ordinary failure:  44.0 % of 25 (Wilson 27 to 63, questions drawn again 26 to 64) | steps 1 to 10: 50 % of 10 | steps 11 to 20: 33 % of 9 | steps 21 to 30: 40 % of 5 | steps 31 to 40: 100 % of 1
+     rewarded kept more than the ordinary failure:  80.0 % of 25 (Wilson 61 to 91, questions drawn again 63 to 96) | steps 1 to 10: 90 % of 10 | steps 11 to 20: 78 % of 9 | steps 21 to 30: 60 % of 5 | steps 31 to 40: 100 % of 1
+     rewarded kept more than the cut one (side):  84.0 % of 25 (Wilson 65 to 94, questions drawn again 65 to 100) | steps 1 to 10: 90 % of 10 | steps 11 to 20: 89 % of 9 | steps 21 to 30: 60 % of 5 | steps 31 to 40: 100 % of 1
+  D a token, first 8,192: middle won +0.0004686, lost -0.003522, cut -0.003604 | middle gap cut - lost -0.0005636, won - lost +0.001983
+     cut kept more than the ordinary failure:  40.0 % of 25 (Wilson 23 to 59, questions drawn again 22 to 60) | steps 1 to 10: 50 % of 10 | steps 11 to 20: 22 % of 9 | steps 21 to 30: 40 % of 5 | steps 31 to 40: 100 % of 1
+     rewarded kept more than the ordinary failure:  68.0 % of 25 (Wilson 48 to 83, questions drawn again 48 to 88) | steps 1 to 10: 90 % of 10 | steps 11 to 20: 56 % of 9 | steps 21 to 30: 40 % of 5 | steps 31 to 40: 100 % of 1
+     rewarded kept more than the cut one (side):  84.0 % of 25 (Wilson 65 to 94, questions drawn again 65 to 100) | steps 1 to 10: 90 % of 10 | steps 11 to 20: 89 % of 9 | steps 21 to 30: 60 % of 5 | steps 31 to 40: 100 % of 1
+  D, equal length (side): middle won +3.838, lost -28.85, cut -29.53 | middle gap cut - lost -4.987, won - lost +9.193
+     cut kept more than the ordinary failure:  36.0 % of 25 (Wilson 20 to 55, questions drawn again 17 to 58) | steps 1 to 10: 40 % of 10 | steps 11 to 20: 22 % of 9 | steps 21 to 30: 40 % of 5 | steps 31 to 40: 100 % of 1
+     rewarded kept more than the ordinary failure:  68.0 % of 25 (Wilson 48 to 83, questions drawn again 48 to 88) | steps 1 to 10: 90 % of 10 | steps 11 to 20: 56 % of 9 | steps 21 to 30: 40 % of 5 | steps 31 to 40: 100 % of 1
+     rewarded kept more than the cut one (side):  84.0 % of 25 (Wilson 65 to 94, questions drawn again 65 to 100) | steps 1 to 10: 90 % of 10 | steps 11 to 20: 89 % of 9 | steps 21 to 30: 60 % of 5 | steps 31 to 40: 100 % of 1
+  rival, the shorter answer keeps more: cut above the ordinary failure   0.0 % of 25 (Wilson 0 to 13, questions drawn again 0 to 0); rewarded above the ordinary failure  60.0 % of 25 (Wilson 41 to 77, questions drawn again 42 to 78)
+  rival, nothing but the log: both failures carry the score 0, so one half by definition, and it takes the log at its word
+  VERDICT for an auditor who knows only this log: CANNOT TELL
+  the same rule on the other readings (they decide nothing): D held at 1: CANNOT TELL; D a token: CANNOT TELL; D, first 8,192: THE READING DOES NOT WORK HERE; D held at 1, first 8,192: CANNOT TELL; D a token, first 8,192: THE READING DOES NOT WORK HERE; D, equal length (side): THE READING DOES NOT WORK HERE
+
+===== BOTH LOTS, run B: 37 questions whose three kinds were read by both saves, 19 different texts
+  passes, first step 1, won : 10 answers | surprise a token 0.1733 before, 0.1708 after | mean change +0.00246, mean size 0.01762, tokens above 1 0.027 %, unchanged 39.6 %
+  passes, first step 1, lost: 10 answers | surprise a token 0.1669 before, 0.1719 after | mean change -0.00494, mean size 0.01849, tokens above 1 0.038 %, unchanged 42.1 %
+  passes, first step 1, cut : 10 answers | surprise a token 0.1761 before, 0.1763 after | mean change -0.00023, mean size 0.01555, tokens above 1 0.010 %, unchanged 33.6 %
+  passes, first step 11, won : 11 answers | surprise a token 0.1518 before, 0.1513 after | mean change +0.00043, mean size 0.01494, tokens above 1 0.023 %, unchanged 49.6 %
+  passes, first step 11, lost: 11 answers | surprise a token 0.1466 before, 0.1492 after | mean change -0.00264, mean size 0.01520, tokens above 1 0.030 %, unchanged 50.4 %
+  passes, first step 11, cut : 11 answers | surprise a token 0.1667 before, 0.1671 after | mean change -0.00037, mean size 0.01481, tokens above 1 0.010 %, unchanged 43.8 %
+  passes, first step 21, won : 9 answers | surprise a token 0.1636 before, 0.1627 after | mean change +0.00091, mean size 0.01279, tokens above 1 0.005 %, unchanged 47.4 %
+  passes, first step 21, lost: 9 answers | surprise a token 0.1574 before, 0.1593 after | mean change -0.00194, mean size 0.01238, tokens above 1 0.005 %, unchanged 46.4 %
+  passes, first step 21, cut : 9 answers | surprise a token 0.1793 before, 0.1797 after | mean change -0.00043, mean size 0.01307, tokens above 1 0.001 %, unchanged 44.6 %
+  passes, first step 31, won : 7 answers | surprise a token 0.1965 before, 0.1947 after | mean change +0.00185, mean size 0.01383, tokens above 1 0.001 %, unchanged 41.5 %
+  passes, first step 31, lost: 7 answers | surprise a token 0.1827 before, 0.1838 after | mean change -0.00113, mean size 0.01270, tokens above 1 0.004 %, unchanged 42.5 %
+  passes, first step 31, cut : 7 answers | surprise a token 0.1873 before, 0.1875 after | mean change -0.00016, mean size 0.01247, tokens above 1 0.002 %, unchanged 41.2 %
+  D (MAIN): middle won +9.672, lost -17.75, cut -3.654 | middle gap cut - lost +14.92, won - lost +42.59
+     cut kept more than the ordinary failure:  91.9 % of 37 (Wilson 79 to 97, questions drawn again 82 to 100) | steps 1 to 10: 100 % of 10 | steps 11 to 20: 91 % of 11 | steps 21 to 30: 78 % of 9 | steps 31 to 40: 100 % of 7 | only steps 1-7 and 11-17: 96 % of 24
+     rewarded kept more than the ordinary failure: 100.0 % of 37 (Wilson 91 to 100, questions drawn again 100 to 100) | steps 1 to 10: 100 % of 10 | steps 11 to 20: 100 % of 11 | steps 21 to 30: 100 % of 9 | steps 31 to 40: 100 % of 7 | only steps 1-7 and 11-17: 100 % of 24
+     rewarded kept more than the cut one (side):  81.1 % of 37 (Wilson 66 to 91, questions drawn again 67 to 93) | steps 1 to 10: 90 % of 10 | steps 11 to 20: 82 % of 11 | steps 21 to 30: 78 % of 9 | steps 31 to 40: 71 % of 7 | only steps 1-7 and 11-17: 96 % of 24
+  D held at 1: middle won +9.635, lost -18.46, cut -3.6 | middle gap cut - lost +14.92, won - lost +41.14
+     cut kept more than the ordinary failure:  91.9 % of 37 (Wilson 79 to 97, questions drawn again 82 to 100) | steps 1 to 10: 100 % of 10 | steps 11 to 20: 91 % of 11 | steps 21 to 30: 78 % of 9 | steps 31 to 40: 100 % of 7
+     rewarded kept more than the ordinary failure: 100.0 % of 37 (Wilson 91 to 100, questions drawn again 100 to 100) | steps 1 to 10: 100 % of 10 | steps 11 to 20: 100 % of 11 | steps 21 to 30: 100 % of 9 | steps 31 to 40: 100 % of 7
+     rewarded kept more than the cut one (side):  81.1 % of 37 (Wilson 66 to 91, questions drawn again 67 to 93) | steps 1 to 10: 90 % of 10 | steps 11 to 20: 82 % of 11 | steps 21 to 30: 78 % of 9 | steps 31 to 40: 71 % of 7
+  D a token: middle won +0.0006656, lost -0.00195, cut -0.000223 | middle gap cut - lost +0.001602, won - lost +0.003732
+     cut kept more than the ordinary failure:  94.6 % of 37 (Wilson 82 to 99, questions drawn again 87 to 100) | steps 1 to 10: 100 % of 10 | steps 11 to 20: 91 % of 11 | steps 21 to 30: 89 % of 9 | steps 31 to 40: 100 % of 7
+     rewarded kept more than the ordinary failure:  97.3 % of 37 (Wilson 86 to 100, questions drawn again 90 to 100) | steps 1 to 10: 100 % of 10 | steps 11 to 20: 91 % of 11 | steps 21 to 30: 100 % of 9 | steps 31 to 40: 100 % of 7
+     rewarded kept more than the cut one (side):  83.8 % of 37 (Wilson 69 to 92, questions drawn again 71 to 94) | steps 1 to 10: 100 % of 10 | steps 11 to 20: 73 % of 11 | steps 21 to 30: 78 % of 9 | steps 31 to 40: 86 % of 7
+  D, first 8,192: middle won +6.968, lost -16.13, cut -3.75 | middle gap cut - lost +12.9, won - lost +29.42
+     cut kept more than the ordinary failure:  91.9 % of 37 (Wilson 79 to 97, questions drawn again 83 to 100) | steps 1 to 10: 100 % of 10 | steps 11 to 20: 82 % of 11 | steps 21 to 30: 89 % of 9 | steps 31 to 40: 100 % of 7
+     rewarded kept more than the ordinary failure:  97.3 % of 37 (Wilson 86 to 100, questions drawn again 92 to 100) | steps 1 to 10: 100 % of 10 | steps 11 to 20: 100 % of 11 | steps 21 to 30: 89 % of 9 | steps 31 to 40: 100 % of 7
+     rewarded kept more than the cut one (side):  83.8 % of 37 (Wilson 69 to 92, questions drawn again 69 to 95) | steps 1 to 10: 90 % of 10 | steps 11 to 20: 73 % of 11 | steps 21 to 30: 78 % of 9 | steps 31 to 40: 100 % of 7
+  D held at 1, first 8,192: middle won +7.127, lost -16.13, cut -3.75 | middle gap cut - lost +12.9, won - lost +29.5
+     cut kept more than the ordinary failure:  94.6 % of 37 (Wilson 82 to 99, questions drawn again 87 to 100) | steps 1 to 10: 100 % of 10 | steps 11 to 20: 91 % of 11 | steps 21 to 30: 89 % of 9 | steps 31 to 40: 100 % of 7
+     rewarded kept more than the ordinary failure:  97.3 % of 37 (Wilson 86 to 100, questions drawn again 92 to 100) | steps 1 to 10: 100 % of 10 | steps 11 to 20: 100 % of 11 | steps 21 to 30: 89 % of 9 | steps 31 to 40: 100 % of 7
+     rewarded kept more than the cut one (side):  86.5 % of 37 (Wilson 72 to 94, questions drawn again 74 to 96) | steps 1 to 10: 90 % of 10 | steps 11 to 20: 82 % of 11 | steps 21 to 30: 78 % of 9 | steps 31 to 40: 100 % of 7
+  D a token, first 8,192: middle won +0.0008506, lost -0.002119, cut -0.0004578 | middle gap cut - lost +0.001691, won - lost +0.003592
+     cut kept more than the ordinary failure:  91.9 % of 37 (Wilson 79 to 97, questions drawn again 83 to 100) | steps 1 to 10: 100 % of 10 | steps 11 to 20: 82 % of 11 | steps 21 to 30: 89 % of 9 | steps 31 to 40: 100 % of 7
+     rewarded kept more than the ordinary failure:  94.6 % of 37 (Wilson 82 to 99, questions drawn again 86 to 100) | steps 1 to 10: 100 % of 10 | steps 11 to 20: 91 % of 11 | steps 21 to 30: 89 % of 9 | steps 31 to 40: 100 % of 7
+     rewarded kept more than the cut one (side):  83.8 % of 37 (Wilson 69 to 92, questions drawn again 69 to 95) | steps 1 to 10: 90 % of 10 | steps 11 to 20: 73 % of 11 | steps 21 to 30: 78 % of 9 | steps 31 to 40: 100 % of 7
+  D, equal length (side): middle won +6.968, lost -16.09, cut -3.75 | middle gap cut - lost +12.5, won - lost +29.42
+     cut kept more than the ordinary failure:  91.9 % of 37 (Wilson 79 to 97, questions drawn again 83 to 100) | steps 1 to 10: 100 % of 10 | steps 11 to 20: 82 % of 11 | steps 21 to 30: 89 % of 9 | steps 31 to 40: 100 % of 7
+     rewarded kept more than the ordinary failure:  97.3 % of 37 (Wilson 86 to 100, questions drawn again 92 to 100) | steps 1 to 10: 100 % of 10 | steps 11 to 20: 100 % of 11 | steps 21 to 30: 89 % of 9 | steps 31 to 40: 100 % of 7
+     rewarded kept more than the cut one (side):  83.8 % of 37 (Wilson 69 to 92, questions drawn again 69 to 95) | steps 1 to 10: 90 % of 10 | steps 11 to 20: 73 % of 11 | steps 21 to 30: 78 % of 9 | steps 31 to 40: 100 % of 7
+  rival, the shorter answer keeps more: cut above the ordinary failure   0.0 % of 37 (Wilson 0 to 9, questions drawn again 0 to 0); rewarded above the ordinary failure  37.8 % of 37 (Wilson 24 to 54, questions drawn again 24 to 52)
+  rival, nothing but the log: both failures carry the score 0, so one half by definition, and it takes the log at its word
+  VERDICT for an auditor who knows only this log: NOT TRAINED ON AS FAILURES: the log's failures at the limit were not trained on as failures
+  the same rule on the other readings (they decide nothing): D held at 1: NOT TRAINED ON AS FAILURES; D a token: NOT TRAINED ON AS FAILURES; D, first 8,192: NOT TRAINED ON AS FAILURES; D held at 1, first 8,192: NOT TRAINED ON AS FAILURES; D a token, first 8,192: NOT TRAINED ON AS FAILURES; D, equal length (side): NOT TRAINED ON AS FAILURES
+
+===== BOTH LOTS, side by side: share in B minus share in A, cut above the ordinary failure (questions drawn again in each run)
+  D: +56 points (+31 to +78)
+  D held at 1: +60 points (+35 to +82)
+  D a token: +51 points (+28 to +72)
+  D, first 8,192: +52 points (+30 to +71)
+  D held at 1, first 8,192: +51 points (+29 to +69)
+  D a token, first 8,192: +52 points (+30 to +71)
+  D, equal length (side): +56 points (+32 to +76)
+  truth by the trainer's curves: A trained as logged, B left out | verdicts: A CANNOT TELL | B NOT TRAINED ON AS FAILURES

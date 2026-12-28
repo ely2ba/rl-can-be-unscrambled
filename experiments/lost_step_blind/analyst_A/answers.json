@@ -1,0 +1,5845 @@
+{
+"analyst": "A",
+"updates": "1 = first, 4 = last of the four updates of the step; null = not known",
+"confidence": "probability that a name is RIGHT, a group is right, or a restart happened, in the sense of rules.md",
+"cases": {
+"case_01": {
+"case": "case_01",
+"run": "maxrl",
+"missing_step": 108,
+"unexplained_rows": {
+"number": 229,
+"with_tokens_last_seen_three_and_more_steps_before_the_interval": 395,
+"never_moved_before": 25,
+"dated": 139,
+"dated_to_the_missing_step": 133,
+"sharply_dated": 127,
+"of_these_to_the_missing_step": 127,
+"in_texts_named_here": 201,
+"without_any_source": 183
+},
+"texts": [
+{
+"what": "/testbed/pandas/plotting/_matplotlib/core.py (pandas)",
+"kind": "file",
+"library": 278869,
+"path": "/testbed/pandas/plotting/_matplotlib/core.py",
+"repository": "pandas",
+"confidence": 0.97,
+"rows": [
+24993,
+27397,
+30985,
+32962,
+33098,
+35222,
+35681,
+37141,
+39840,
+43927,
+46031,
+46626,
+46886,
+48189,
+48884,
+49812,
+52698,
+54778,
+63133,
+63346,
+64747,
+67073,
+74561,
+78101,
+80659,
+81968,
+81994,
+83086,
+83914,
+91333,
+91430,
+93669
+],
+"update": 3,
+"note": "32 rows, 0 tokens of the text did not move, 22 rows dated"
+},
+{
+"what": "/testbed/tornado/websocket.py (tornado)",
+"kind": "file",
+"library": 49971,
+"path": "/testbed/tornado/websocket.py",
+"repository": "tornado",
+"confidence": 0.97,
+"rows": [
+4520,
+9546,
+15832,
+16443,
+17576,
+19707,
+24521,
+26875,
+31742,
+41316,
+45171,
+50171,
+53763,
+57365,
+62078,
+92727,
+95226
+],
+"update": null,
+"note": "17 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/pandas/core/resample.py (pandas)",
+"kind": "file",
+"library": 8260,
+"path": "/testbed/pandas/core/resample.py",
+"repository": "pandas",
+"confidence": 0.97,
+"rows": [
+5636,
+19868,
+43749,
+59784,
+61517,
+84678,
+98778
+],
+"update": 4,
+"note": "7 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"what": "/testbed/tests/test_client_response.py (aiohttp)",
+"kind": "file",
+"library": 83397,
+"path": "/testbed/tests/test_client_response.py",
+"repository": "aiohttp",
+"confidence": 0.95,
+"rows": [
+9874,
+16339,
+38589,
+124436,
+125258
+],
+"update": 3,
+"note": "5 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"what": "/testbed/aiohttp/wsgi.py (aiohttp)",
+"kind": "file",
+"library": 127489,
+"path": "/testbed/aiohttp/wsgi.py",
+"repository": "aiohttp",
+"confidence": 0.95,
+"rows": [
+27210,
+40091,
+51801,
+53519
+],
+"update": null,
+"note": "4 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/src/PIL/ImageShow.py (pillow)",
+"kind": "file",
+"library": 119588,
+"path": "/testbed/src/PIL/ImageShow.py",
+"repository": "pillow",
+"confidence": 0.93,
+"rows": [
+15269,
+16960,
+21762,
+32915,
+62204,
+77515,
+89110,
+97586
+],
+"update": 2,
+"note": "the old layout lacks four of the rows"
+},
+{
+"what": "/testbed/pandas/core/arrays/interval.py (pandas)",
+"kind": "file",
+"library": 288537,
+"path": "/testbed/pandas/core/arrays/interval.py",
+"repository": "pandas",
+"confidence": 0.93,
+"rows": [
+12620,
+18534,
+43090,
+49046,
+93587
+],
+"update": null,
+"note": "17 of 18 texts"
+},
+{
+"what": "/testbed/pandas/core/generic.py (pandas)",
+"kind": "file",
+"library": 71777,
+"path": "/testbed/pandas/core/generic.py",
+"repository": "pandas",
+"confidence": 0.93,
+"rows": [
+9342,
+20548,
+23153,
+56251
+],
+"update": null,
+"note": "4 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/pandas/core/util/hashing.py (pandas)",
+"kind": "file",
+"library": 18512,
+"path": "/testbed/pandas/core/util/hashing.py",
+"repository": "pandas",
+"confidence": 0.88,
+"rows": [
+31602,
+71181,
+78333,
+91787
+],
+"update": null,
+"note": "4 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/pandas/tseries/offsets.py (pandas)",
+"kind": "file",
+"library": 118353,
+"path": "/testbed/pandas/tseries/offsets.py",
+"repository": "pandas",
+"confidence": 0.88,
+"rows": [
+2063,
+12328,
+17053,
+18404,
+19987,
+21780,
+30254,
+32261,
+33699,
+34609,
+40040,
+41720,
+44723,
+59646,
+71995,
+83819,
+88462
+],
+"update": 4,
+"note": "17 rows of one update, nothing still; hidden behind a search output with virgin tokens still"
+},
+{
+"what": "/testbed/pandas/tseries/frequencies.py (pandas)",
+"kind": "file",
+"library": 194070,
+"path": "/testbed/pandas/tseries/frequencies.py",
+"repository": "pandas",
+"confidence": 0.88,
+"rows": [
+2358,
+9775,
+14372,
+15088,
+16683,
+19670,
+20557,
+29092,
+30254,
+41720,
+44723,
+45404,
+50434,
+63037,
+63609,
+68078,
+71995,
+73337,
+80275,
+83819,
+84889,
+88462
+],
+"update": 4,
+"note": "22 rows of one update, nothing still"
+},
+{
+"what": "/testbed/pandas/tests/arrays/categorical/test_repr.py (pandas)",
+"kind": "file",
+"library": 99430,
+"path": "/testbed/pandas/tests/arrays/categorical/test_repr.py",
+"repository": "pandas",
+"confidence": 0.85,
+"rows": [
+16586,
+29197,
+29491,
+126224
+],
+"update": null,
+"note": "kana; searches could print them, too"
+},
+{
+"what": "/testbed/pandas/core/interchange/from_dataframe.py (pandas)",
+"kind": "file",
+"library": 29580,
+"path": "/testbed/pandas/core/interchange/from_dataframe.py",
+"repository": "pandas",
+"confidence": 0.8,
+"rows": [
+36508,
+40770
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/pandas/core/aggregation.py (pandas)",
+"kind": "file",
+"library": 72846,
+"path": "/testbed/pandas/core/aggregation.py",
+"repository": "pandas",
+"confidence": 0.78,
+"rows": [
+16463,
+28021
+],
+"update": 4,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/tornado/simple_httpclient.py (tornado)",
+"kind": "file",
+"library": 10279,
+"path": "/testbed/tornado/simple_httpclient.py",
+"repository": "tornado",
+"confidence": 0.78,
+"rows": [
+24169,
+55298
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/Tests/test_imageops.py (pillow)",
+"kind": "file",
+"library": 68598,
+"path": "/testbed/Tests/test_imageops.py",
+"repository": "pillow",
+"confidence": 0.77,
+"rows": [
+18414,
+33033,
+79990
+],
+"update": 1,
+"note": "3 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/tests/test_wsgi.py (aiohttp)",
+"kind": "file",
+"library": 36242,
+"path": "/testbed/tests/test_wsgi.py",
+"repository": "aiohttp",
+"confidence": 0.76,
+"rows": [
+15495,
+36314
+],
+"update": 2,
+"note": "with wsgi.py at the same update"
+},
+{
+"what": "/testbed/pandas/_libs/tslibs/np_datetime.pxd (pandas)",
+"kind": "file",
+"library": 210607,
+"path": "/testbed/pandas/_libs/tslibs/np_datetime.pxd",
+"repository": "pandas",
+"confidence": 0.72,
+"rows": [
+20712,
+40040
+],
+"update": null,
+"note": "two rows, one token still"
+},
+{
+"what": "/testbed/pandas/tests/io/formats/test_to_csv.py (pandas)",
+"kind": "file",
+"library": 201877,
+"path": "/testbed/pandas/tests/io/formats/test_to_csv.py",
+"repository": "pandas",
+"confidence": 0.65,
+"rows": [
+17360,
+30621,
+42321
+],
+"update": null,
+"note": "one token still"
+},
+{
+"what": "grep -r unicode /testbed (numpy)",
+"kind": "search",
+"library": 42438,
+"path": "grep -r unicode /testbed",
+"repository": "numpy",
+"confidence": 0.6,
+"rows": [
+6434,
+16862,
+20518,
+20703,
+22819,
+24226,
+24372,
+26598,
+31002,
+33176,
+36799,
+40730,
+43297,
+43703,
+46795,
+47266,
+51184,
+67810,
+70630,
+72754,
+81080,
+81165,
+90597,
+93529,
+96475,
+96750,
+97732,
+98608
+],
+"update": 3,
+"note": "28 rows, 2 tokens of the text did not move, 14 rows dated"
+},
+{
+"what": "grep -r CategoricalDtype /testbed (pandas)",
+"kind": "search",
+"library": 61112,
+"path": "grep -r CategoricalDtype /testbed",
+"repository": "pandas",
+"confidence": 0.6,
+"rows": [
+14971,
+23864,
+38683,
+51296,
+55877,
+72955
+],
+"update": 4,
+"note": "6 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/coverage/control.py (coveragepy)",
+"kind": "file",
+"library": 268518,
+"path": "/testbed/coverage/control.py",
+"repository": "coveragepy",
+"confidence": 0.55,
+"rows": [
+35717,
+58675
+],
+"update": null,
+"note": "two rows, one text"
+},
+{
+"what": "grep -r MultiIndex /testbed/pandas/tests (pandas)",
+"kind": "search",
+"library": 66500,
+"path": "grep -r MultiIndex /testbed/pandas/tests",
+"repository": "pandas",
+"confidence": 0.5,
+"rows": [
+20595,
+25276,
+32281,
+83905,
+90429
+],
+"update": 2,
+"note": "5 rows, 1 tokens of the text did not move, 4 rows dated"
+},
+{
+"what": "/testbed/pandas/plotting/_core.py (pandas)",
+"kind": "file",
+"library": 249223,
+"path": "/testbed/pandas/plotting/_core.py",
+"repository": "pandas",
+"confidence": 0.45,
+"rows": [
+46626,
+49812,
+54778,
+83914,
+93669
+],
+"update": 3,
+"note": "nothing still, but the plotting core explains the same rows"
+},
+{
+"what": "find /testbed -type f -name *.py | xargs grep -l @deprecate (pandas)",
+"kind": "search",
+"library": 263314,
+"path": "find /testbed -type f -name *.py | xargs grep -l @deprecate",
+"repository": "pandas",
+"confidence": 0.4,
+"rows": [
+28873,
+49940
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "find /testbed -type f -name *.py | xargs grep -l http (aiohttp)",
+"kind": "search",
+"library": 145138,
+"path": "find /testbed -type f -name *.py | xargs grep -l http",
+"repository": "aiohttp",
+"confidence": 0.35,
+"rows": [
+1772,
+25950,
+31605,
+43312,
+68291,
+90345
+],
+"update": 4,
+"note": "6 rows, 1 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "find /testbed -type f -name *.py (aiohttp)",
+"kind": "listing",
+"library": 115284,
+"path": "find /testbed -type f -name *.py",
+"repository": "aiohttp",
+"confidence": 0.35,
+"rows": [
+1772,
+25950,
+31605,
+43312,
+68291,
+90345
+],
+"update": 4,
+"note": "6 rows, 2 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "find /testbed -type f -name *.py | grep test | sort (tornado)",
+"kind": "search",
+"library": 5453,
+"path": "find /testbed -type f -name *.py | grep test | sort",
+"repository": "tornado",
+"confidence": 0.3,
+"rows": [
+33977,
+34913,
+35446,
+50485,
+51889,
+54337,
+58140,
+63486,
+69736,
+84454,
+96442,
+97629
+],
+"update": 2,
+"note": "12 rows, 0 tokens of the text did not move, 7 rows dated"
+},
+{
+"what": "find /testbed -type f -name *.py | grep -i test | sort (tornado)",
+"kind": "search",
+"library": 202765,
+"path": "find /testbed -type f -name *.py | grep -i test | sort",
+"repository": "tornado",
+"confidence": 0.3,
+"rows": [
+33977,
+34913,
+35446,
+50485,
+51889,
+54337,
+58140,
+63486,
+69736,
+84454,
+96442,
+97629
+],
+"update": 2,
+"note": "12 rows, 0 tokens of the text did not move, 7 rows dated"
+},
+{
+"what": "grep -r sample /testbed/pandas/core (pandas)",
+"kind": "search",
+"library": 62135,
+"path": "grep -r sample /testbed/pandas/core",
+"repository": "pandas",
+"confidence": 0.3,
+"rows": [
+31473,
+71316
+],
+"update": 4,
+"note": "2 rows, 1 tokens of the text did not move, 2 rows dated"
+}
+],
+"words": [],
+"written": [],
+"restart": {
+"claimed": false,
+"confidence": 0.01,
+"note": "the step counter of the optimizer runs on at both checkpoints (sizes of first moves and of written rows grow smoothly); a restart that restored everything would not show"
+},
+"seen_but_not_nameable_by_the_rules": [
+{
+"description": "test runs of pandas (tests/util; tests/indexes/datetimes)",
+"confidence": 0.75,
+"rows": [
+19568,
+38693,
+40995,
+43597,
+47236,
+55905,
+56188,
+59058,
+67513,
+74490,
+74902
+]
+}
+],
+"in_the_dark": "183 of 395 rows stand in no named text (words of the prompts, own words, outputs that no other step shows). Not known: which response it was, how many responses saw a text, the exact command of most searches. Which parts of pandas a search with 28 rows for \"unicode\" in numpy and one for CategoricalDtype printed exactly; whether the plain listings of python files came from tornado or aiohttp.",
+"sentence": "By the weights, the model learned in step 108 of the second run from responses that had read pandas' plotting core (22 dated rows, all on the third of the four updates), its frequency and offset modules (fourth update), Pillow's ImageShow.py (second), tornado's websocket.py and aiohttp's wsgi.py."
+},
+"case_06": {
+"case": "case_06",
+"run": "mean",
+"missing_step": 165,
+"unexplained_rows": {
+"number": 189,
+"with_tokens_last_seen_three_and_more_steps_before_the_interval": 266,
+"never_moved_before": 18,
+"dated": 125,
+"dated_to_the_missing_step": 93,
+"sharply_dated": 58,
+"of_these_to_the_missing_step": 58,
+"in_texts_named_here": 69,
+"without_any_source": 147
+},
+"texts": [
+{
+"what": "/testbed/src/PIL/ImageGrab.py (pillow)",
+"kind": "file",
+"library": 49448,
+"path": "/testbed/src/PIL/ImageGrab.py",
+"repository": "pillow",
+"confidence": 0.97,
+"rows": [
+1814,
+1929,
+2029,
+12149,
+15539,
+31109,
+35054,
+36181,
+44238,
+45705,
+46627,
+47689,
+48950,
+77304,
+89617
+],
+"update": 4,
+"note": "15 rows, 0 tokens of the text did not move, 11 rows dated"
+},
+{
+"what": "/testbed/Orange/tests/test_tab_reader.py (orange3)",
+"kind": "file",
+"library": 212060,
+"path": "/testbed/Orange/tests/test_tab_reader.py",
+"repository": "orange3",
+"confidence": 0.95,
+"rows": [
+36817,
+71804,
+86303,
+89641
+],
+"update": 1,
+"note": "4 rows, 1 tokens of the text did not move, 4 rows dated"
+},
+{
+"what": "/testbed/Orange/widgets/evaluate/owrocanalysis.py (orange3)",
+"kind": "file",
+"library": 127401,
+"path": "/testbed/Orange/widgets/evaluate/owrocanalysis.py",
+"repository": "orange3",
+"confidence": 0.94,
+"rows": [
+6103,
+11194,
+17302,
+23418,
+28627,
+39203,
+39447,
+40198,
+41638,
+49487,
+50952,
+52154,
+61071,
+63330,
+65930,
+80737,
+81727
+],
+"update": null,
+"note": "356 texts of this file; the search prints all its lines"
+},
+{
+"what": "/testbed/numpy/core/numeric.py (numpy)",
+"kind": "file",
+"library": 176171,
+"path": "/testbed/numpy/core/numeric.py",
+"repository": "numpy",
+"confidence": 0.91,
+"rows": [
+50853,
+62388,
+87609
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/numpy/core/src/multiarray/compiled_base.c (numpy)",
+"kind": "file",
+"library": 244163,
+"path": "/testbed/numpy/core/src/multiarray/compiled_base.c",
+"repository": "numpy",
+"confidence": 0.88,
+"rows": [
+6866,
+9491,
+49209,
+51363,
+60511,
+61534,
+97587
+],
+"update": null,
+"note": "the older place of the file lacks one row and has one still"
+},
+{
+"what": "/testbed/numpy/array_api/_data_type_functions.py (numpy)",
+"kind": "file",
+"library": 33972,
+"path": "/testbed/numpy/array_api/_data_type_functions.py",
+"repository": "numpy",
+"confidence": 0.85,
+"rows": [
+35971,
+81970
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/aiohttp/web_response.py (aiohttp)",
+"kind": "file",
+"library": 20349,
+"path": "/testbed/aiohttp/web_response.py",
+"repository": "aiohttp",
+"confidence": 0.78,
+"rows": [
+35304,
+81505
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/numpy/ma/tests/test_core.py (numpy)",
+"kind": "file",
+"library": 34031,
+"path": "/testbed/numpy/ma/tests/test_core.py",
+"repository": "numpy",
+"confidence": 0.78,
+"rows": [
+70518,
+71286
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/pandas/tests/tools/test_to_datetime.py (pandas)",
+"kind": "file",
+"library": 266012,
+"path": "/testbed/pandas/tests/tools/test_to_datetime.py",
+"repository": "pandas",
+"confidence": 0.74,
+"rows": [
+6289,
+47878,
+82615,
+87020
+],
+"update": 1,
+"note": "two parts of the file, nothing still"
+},
+{
+"what": "grep -r unique /testbed (numpy)",
+"kind": "search",
+"library": 128079,
+"path": "grep -r unique /testbed",
+"repository": "numpy",
+"confidence": 0.6,
+"rows": [
+6050,
+20446,
+28325,
+57631,
+65387,
+80961,
+83495,
+84060,
+86378,
+93216
+],
+"update": 3,
+"note": "10 rows, 3 tokens of the text did not move, 3 rows dated"
+},
+{
+"what": "/testbed/Tests/test_imagegrab.py (pillow)",
+"kind": "file",
+"library": 26630,
+"path": "/testbed/Tests/test_imagegrab.py",
+"repository": "pillow",
+"confidence": 0.45,
+"rows": [
+1814,
+1929,
+2029,
+15539,
+31109,
+36181,
+44238,
+77304,
+89617
+],
+"update": 4,
+"note": "nine rows, nothing still, but the source file explains them, too"
+},
+{
+"what": "/testbed/numpy/lib/tests/test_function_base.py (numpy)",
+"kind": "file",
+"library": 203859,
+"path": "/testbed/numpy/lib/tests/test_function_base.py",
+"repository": "numpy",
+"confidence": 0.42,
+"rows": [
+6609,
+16488,
+19893
+],
+"update": null,
+"note": "3 rows, 1 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/numpy/lib/tests/test_histograms.py (numpy)",
+"kind": "file",
+"library": 56802,
+"path": "/testbed/numpy/lib/tests/test_histograms.py",
+"repository": "numpy",
+"confidence": 0.42,
+"rows": [
+6609,
+16488,
+19893
+],
+"update": null,
+"note": "3 rows, 1 tokens of the text did not move, 0 rows dated"
+}
+],
+"words": [
+{
+"tokens": [
+35054,
+12149,
+44709
+],
+"sign": null,
+"confidence": 0.7,
+"update": 4,
+"note": "a change of its own to the clipboard code of Pillow for Wayland; the rows of the output matrix moved strongly, but in both directions"
+}
+],
+"written": [
+{
+"tokens": [
+35054,
+12149,
+44709
+],
+"by": "one response",
+"direction": "not said",
+"confidence": 0.7,
+"update": 4,
+"note": "a change of its own to the clipboard code of Pillow for Wayland; the rows of the output matrix moved strongly, but in both directions"
+}
+],
+"restart": {
+"claimed": false,
+"confidence": 0.02,
+"note": "the step counter of the optimizer runs on at both checkpoints (sizes of first moves and of written rows grow smoothly); a restart that restored everything would not show"
+},
+"seen_but_not_nameable_by_the_rules": [
+{
+"description": "output of an installation of the Wayland clipboard tools with apt-get (45 of 45 rows, 28 dated, one update)",
+"confidence": 0.97,
+"rows": [
+9617,
+12578,
+13028,
+15221,
+20739,
+21941,
+22371,
+23461,
+25374,
+29451,
+31854,
+32709,
+33467,
+36922,
+40289,
+42548,
+44709,
+44772,
+45471,
+46929,
+48024,
+48125,
+53648,
+53809,
+55387,
+56008,
+57181,
+60163,
+63502,
+65034,
+65897,
+68995,
+70444,
+71184,
+72268,
+73696,
+73876,
+74966,
+78986,
+79249,
+81711,
+90628,
+93107,
+94908,
+98558
+]
+}
+],
+"in_the_dark": "147 of 266 rows stand in no named text (words of the prompts, own words, outputs that no other step shows). Not known: which response it was, how many responses saw a text, the exact command of most searches. The step moved few rows (18 that had never moved before), so few files can be named; which numpy test file was open (two explain the same rows).",
+"sentence": "By the weights, the last update of step 165 used one or more responses in whose view the Wayland clipboard tools were installed and Pillow's ImageGrab.py was read; Orange's ROC widget, numpy's compiled_base.c and probably part of pandas' tests for to_datetime were read in the same step."
+},
+"case_07": {
+"case": "case_07",
+"run": "maxrl",
+"missing_step": 84,
+"unexplained_rows": {
+"number": 601,
+"with_tokens_last_seen_three_and_more_steps_before_the_interval": 862,
+"never_moved_before": 141,
+"dated": 370,
+"dated_to_the_missing_step": 297,
+"sharply_dated": 170,
+"of_these_to_the_missing_step": 170,
+"in_texts_named_here": 347,
+"without_any_source": 480
+},
+"texts": [
+{
+"what": "/testbed/Orange/widgets/evaluate/owcalibrationplot.py (orange3)",
+"kind": "file",
+"library": 156904,
+"path": "/testbed/Orange/widgets/evaluate/owcalibrationplot.py",
+"repository": "orange3",
+"confidence": 0.97,
+"rows": [
+3319,
+4379,
+21669,
+21699,
+27194,
+28642,
+29070,
+29478,
+30010,
+30923,
+35490,
+37251,
+37611,
+39288,
+43092,
+47087,
+52111,
+54190,
+55031,
+58923,
+59236,
+60507,
+66233,
+71947,
+84985,
+93828,
+94032
+],
+"update": 3,
+"note": "27 rows, 0 tokens of the text did not move, 16 rows dated"
+},
+{
+"what": "/testbed/Orange/widgets/data/owpreprocess.py (orange3)",
+"kind": "file",
+"library": 181217,
+"path": "/testbed/Orange/widgets/data/owpreprocess.py",
+"repository": "orange3",
+"confidence": 0.97,
+"rows": [
+4355,
+4863,
+5659,
+9059,
+9771,
+9772,
+11928,
+12580,
+15845,
+15926,
+16114,
+21688,
+26914,
+27253,
+27745,
+28937,
+34628,
+36167,
+38214,
+43186,
+44716,
+48135,
+53436,
+59781,
+68635,
+78126,
+85158,
+94434,
+95033,
+96173,
+97672,
+97746,
+98554,
+98932
+],
+"update": 3,
+"note": "34 rows, 0 tokens of the text did not move, 12 rows dated"
+},
+{
+"what": "/testbed/Orange/evaluation/testing.py (orange3)",
+"kind": "file",
+"library": 33406,
+"path": "/testbed/Orange/evaluation/testing.py",
+"repository": "orange3",
+"confidence": 0.96,
+"rows": [
+4862,
+5426,
+6832,
+8873,
+8962,
+10397,
+19650,
+20307,
+23432,
+35472,
+36810,
+37247,
+44792,
+52143,
+60507,
+62568,
+75536,
+90177,
+94300
+],
+"update": 3,
+"note": "19 rows, 0 tokens of the text did not move, 9 rows dated"
+},
+{
+"what": "/testbed/datalad/distributed/create_sibling_gitlab.py (datalad)",
+"kind": "file",
+"library": 37124,
+"path": "/testbed/datalad/distributed/create_sibling_gitlab.py",
+"repository": "datalad",
+"confidence": 0.96,
+"rows": [
+9128,
+12052,
+12412,
+16599,
+22913,
+33696,
+35793,
+36515,
+38642,
+48089,
+51920,
+59779,
+61739,
+63500,
+67329
+],
+"update": 3,
+"note": "15 rows, 0 tokens of the text did not move, 8 rows dated"
+},
+{
+"what": "/testbed/datalad/distributed/tests/test_create_sibling_gitlab.py (datalad)",
+"kind": "file",
+"library": 124166,
+"path": "/testbed/datalad/distributed/tests/test_create_sibling_gitlab.py",
+"repository": "datalad",
+"confidence": 0.96,
+"rows": [
+8172,
+12677,
+13029,
+14308,
+16599,
+33696,
+38296,
+45944,
+64935,
+95609
+],
+"update": 3,
+"note": "10 rows, 0 tokens of the text did not move, 9 rows dated"
+},
+{
+"what": "/testbed/datalad/interface/__init__.py (datalad)",
+"kind": "file",
+"library": 292337,
+"path": "/testbed/datalad/interface/__init__.py",
+"repository": "datalad",
+"confidence": 0.96,
+"rows": [
+4324,
+8808,
+24795,
+25287,
+26307,
+28935,
+33190,
+42502,
+51477,
+51920,
+52181,
+84346,
+91392
+],
+"update": 3,
+"note": "13 rows, 0 tokens of the text did not move, 5 rows dated"
+},
+{
+"what": "/testbed/Tests/test_image_transform.py (pillow)",
+"kind": "file",
+"library": 135589,
+"path": "/testbed/Tests/test_image_transform.py",
+"repository": "pillow",
+"confidence": 0.96,
+"rows": [
+10357,
+17792,
+21607,
+25841,
+26298,
+29453,
+31442,
+49781,
+50155,
+66381,
+98123
+],
+"update": null,
+"note": "11 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/src/PIL/ExifTags.py (pillow)",
+"kind": "file",
+"library": 47689,
+"path": "/testbed/src/PIL/ExifTags.py",
+"repository": "pillow",
+"confidence": 0.96,
+"rows": [
+5728,
+16679,
+18518,
+22152,
+44189,
+48519,
+68269,
+69263,
+89932,
+96660
+],
+"update": null,
+"note": "10 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/pyramid/tests/test_session.py (pyramid)",
+"kind": "file",
+"library": 132923,
+"path": "/testbed/pyramid/tests/test_session.py",
+"repository": "pyramid",
+"confidence": 0.96,
+"rows": [
+41249,
+43482,
+58867,
+78678,
+84551,
+92280
+],
+"update": null,
+"note": "6 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/pandas/core/reshape/melt.py (pandas)",
+"kind": "file",
+"library": 34594,
+"path": "/testbed/pandas/core/reshape/melt.py",
+"repository": "pandas",
+"confidence": 0.95,
+"rows": [
+2091,
+7194,
+11521,
+14769,
+27713,
+32745,
+38545,
+40748,
+41845,
+44283,
+49359,
+52388,
+71767,
+79511
+],
+"update": null,
+"note": "17 of 21 texts, the others are copies"
+},
+{
+"what": "/testbed/scrapy/crawler.py (scrapy)",
+"kind": "file",
+"library": 100365,
+"path": "/testbed/scrapy/crawler.py",
+"repository": "scrapy",
+"confidence": 0.94,
+"rows": [
+4198,
+4606,
+10575,
+10983,
+22595,
+23926,
+29927,
+37014,
+47069,
+48301,
+53694,
+58080,
+61736,
+63989,
+67037,
+69436,
+71079,
+76280,
+88973
+],
+"update": null,
+"note": "19 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/aiohttp/_websocket/reader_py.py (aiohttp)",
+"kind": "file",
+"library": 165480,
+"path": "/testbed/aiohttp/_websocket/reader_py.py",
+"repository": "aiohttp",
+"confidence": 0.94,
+"rows": [
+4180,
+4386,
+25905,
+34005,
+44716,
+62743,
+69883,
+77126,
+88815
+],
+"update": 3,
+"note": "9 rows, 0 tokens of the text did not move, 4 rows dated"
+},
+{
+"what": "/testbed/Orange/widgets/data/owfeatureconstructor.py (orange3)",
+"kind": "file",
+"library": 126942,
+"path": "/testbed/Orange/widgets/data/owfeatureconstructor.py",
+"repository": "orange3",
+"confidence": 0.94,
+"rows": [
+1363,
+9083,
+11302,
+13821,
+13969,
+16190,
+16378,
+16949,
+19252,
+19606,
+28114,
+30239,
+32377,
+32901,
+34893,
+35778,
+39041,
+39847,
+45137,
+48330,
+49659,
+50357,
+51739,
+52164,
+52497,
+56964,
+58170,
+58553,
+61251,
+67411,
+72903,
+73822,
+81656,
+87782,
+95495,
+96782
+],
+"update": 1,
+"note": "every text with these rows prints this file; its test file was open at the same update"
+},
+{
+"what": "/testbed/Orange/data/table.py (orange3)",
+"kind": "file",
+"library": 3517,
+"path": "/testbed/Orange/data/table.py",
+"repository": "orange3",
+"confidence": 0.93,
+"rows": [
+49071,
+84271,
+97402
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/numpy/ma/mrecords.py (numpy)",
+"kind": "file",
+"library": 238543,
+"path": "/testbed/numpy/ma/mrecords.py",
+"repository": "numpy",
+"confidence": 0.91,
+"rows": [
+9871,
+47420,
+53072
+],
+"update": 4,
+"note": "3 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"what": "/testbed/tornado/iostream.py (tornado)",
+"kind": "file",
+"library": 168827,
+"path": "/testbed/tornado/iostream.py",
+"repository": "tornado",
+"confidence": 0.9,
+"rows": [
+12746,
+21145,
+22040,
+27842,
+37731,
+42639,
+45439,
+45974,
+51819,
+53583,
+54194,
+61043,
+62135,
+63018,
+63557,
+70980,
+71206,
+85143,
+98855
+],
+"update": 2,
+"note": "19 rows, 1 tokens of the text did not move, 9 rows dated"
+},
+{
+"what": "/testbed/Orange/widgets/data/tests/test_owfeatureconstructor.py (orange3)",
+"kind": "file",
+"library": 33867,
+"path": "/testbed/Orange/widgets/data/tests/test_owfeatureconstructor.py",
+"repository": "orange3",
+"confidence": 0.9,
+"rows": [
+20025,
+22637,
+34609,
+34893,
+36051,
+40871,
+47895,
+51739,
+61344,
+77684,
+81023,
+89516
+],
+"update": 1,
+"note": "12 rows, 0 tokens of the text did not move, 8 rows dated"
+},
+{
+"what": "/testbed/pandas/core/arrays/interval.py (pandas)",
+"kind": "file",
+"library": 185016,
+"path": "/testbed/pandas/core/arrays/interval.py",
+"repository": "pandas",
+"confidence": 0.88,
+"rows": [
+39623,
+43090,
+49046,
+77051,
+93587
+],
+"update": null,
+"note": "5 rows, 1 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/scrapy/spiders/sitemap.py (scrapy)",
+"kind": "file",
+"library": 167565,
+"path": "/testbed/scrapy/spiders/sitemap.py",
+"repository": "scrapy",
+"confidence": 0.88,
+"rows": [
+4386,
+6038,
+18506,
+40175,
+42471,
+68251,
+75362
+],
+"update": 2,
+"note": "five of five rows, scrapy at the same update"
+},
+{
+"what": "/testbed/pandas/core/series.py (pandas)",
+"kind": "file",
+"library": 1764,
+"path": "/testbed/pandas/core/series.py",
+"repository": "pandas",
+"confidence": 0.85,
+"rows": [
+9795,
+63064
+],
+"update": 2,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/aiohttp/_websocket/models.py (aiohttp)",
+"kind": "file",
+"library": 77887,
+"path": "/testbed/aiohttp/_websocket/models.py",
+"repository": "aiohttp",
+"confidence": 0.84,
+"rows": [
+15762,
+19157,
+31640,
+37851,
+38086,
+40758,
+41803,
+44716,
+45983,
+47718,
+62743,
+69883,
+72655,
+78481,
+81116,
+87258,
+97313
+],
+"update": null,
+"note": "nothing still"
+},
+{
+"what": "/testbed/src/PIL/ImageTransform.py (pillow)",
+"kind": "file",
+"library": 54524,
+"path": "/testbed/src/PIL/ImageTransform.py",
+"repository": "pillow",
+"confidence": 0.82,
+"rows": [
+9748,
+25122,
+38018,
+42939,
+49781,
+64244,
+83626
+],
+"update": null,
+"note": "7 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "grep -r def load /testbed (pillow)",
+"kind": "search",
+"library": 95817,
+"path": "grep -r def load /testbed",
+"repository": "pillow",
+"confidence": 0.78,
+"rows": [
+13899,
+13969,
+16532,
+22598,
+23710,
+31173,
+38495,
+62432,
+67244,
+79277,
+97416
+],
+"update": null,
+"note": "11 rows, 0 tokens of the text did not move, 8 rows dated"
+},
+{
+"what": "/testbed/tests/test_downloadermiddleware_httpcompression.py (scrapy)",
+"kind": "file",
+"library": 117727,
+"path": "/testbed/tests/test_downloadermiddleware_httpcompression.py",
+"repository": "scrapy",
+"confidence": 0.77,
+"rows": [
+9361,
+11860,
+54906
+],
+"update": null,
+"note": "3 rows, 1 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/src/PIL/Image.py (pillow)",
+"kind": "file",
+"library": 57755,
+"path": "/testbed/src/PIL/Image.py",
+"repository": "pillow",
+"confidence": 0.76,
+"rows": [
+14211,
+20547,
+41074,
+42939,
+46320,
+62532
+],
+"update": null,
+"note": "25 of 41 texts, new layout in other names"
+},
+{
+"what": "/testbed/aiohttp/client_ws.py (aiohttp)",
+"kind": "file",
+"library": 293411,
+"path": "/testbed/aiohttp/client_ws.py",
+"repository": "aiohttp",
+"confidence": 0.75,
+"rows": [
+4863,
+17364,
+17965,
+22227,
+32263,
+44522,
+49816,
+50425,
+80869
+],
+"update": null,
+"note": "nine of nine rows"
+},
+{
+"what": "grep -r info /testbed/Orange/widgets (orange3)",
+"kind": "search",
+"library": 99464,
+"path": "grep -r info /testbed/Orange/widgets",
+"repository": "orange3",
+"confidence": 0.7,
+"rows": [
+1680,
+8897,
+32508,
+35212,
+41051,
+43241,
+47252,
+48386,
+50762,
+62433,
+77452,
+79071,
+93601
+],
+"update": 3,
+"note": "the most repeated command of the library with these rows"
+},
+{
+"what": "/testbed/src/libImaging/Gif.h (pillow)",
+"kind": "file",
+"library": 42798,
+"path": "/testbed/src/libImaging/Gif.h",
+"repository": "pillow",
+"confidence": 0.7,
+"rows": [
+28328,
+87336,
+88275
+],
+"update": 4,
+"note": "3 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/pandas/tests/series/methods/test_explode.py (pandas)",
+"kind": "file",
+"library": 21650,
+"path": "/testbed/pandas/tests/series/methods/test_explode.py",
+"repository": "pandas",
+"confidence": 0.7,
+"rows": [
+43813,
+47503,
+64054
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/pandas/core/indexing.py (pandas)",
+"kind": "file",
+"library": 63330,
+"path": "/testbed/pandas/core/indexing.py",
+"repository": "pandas",
+"confidence": 0.68,
+"rows": [
+39939,
+91078
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/scrapy/utils/gz.py (scrapy)",
+"kind": "file",
+"library": 101228,
+"path": "/testbed/scrapy/utils/gz.py",
+"repository": "scrapy",
+"confidence": 0.62,
+"rows": [
+6038,
+63907
+],
+"update": 2,
+"note": "gun and Gun at the update of the other scrapy files"
+},
+{
+"what": "/testbed/tests/test_spider.py (scrapy)",
+"kind": "file",
+"library": 133942,
+"path": "/testbed/tests/test_spider.py",
+"repository": "scrapy",
+"confidence": 0.6,
+"rows": [
+30693,
+95509
+],
+"update": null,
+"note": "sitemap words, scrapy at the same update"
+},
+{
+"what": "grep -r transform /testbed/src (pillow)",
+"kind": "search",
+"library": 62604,
+"path": "grep -r transform /testbed/src",
+"repository": "pillow",
+"confidence": 0.5,
+"rows": [
+10818,
+25841,
+26270,
+36056,
+60269,
+62719
+],
+"update": null,
+"note": "6 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/scrapy/downloadermiddlewares/httpcompression.py (scrapy)",
+"kind": "file",
+"library": 269163,
+"path": "/testbed/scrapy/downloadermiddlewares/httpcompression.py",
+"repository": "scrapy",
+"confidence": 0.5,
+"rows": [
+6038,
+11860,
+54906
+],
+"update": null,
+"note": "words of this file at the same update, three tokens still"
+},
+{
+"what": "/testbed/aiohttp/web_ws.py (aiohttp)",
+"kind": "file",
+"library": 96981,
+"path": "/testbed/aiohttp/web_ws.py",
+"repository": "aiohttp",
+"confidence": 0.4,
+"rows": [
+17364,
+17965,
+22227,
+32263,
+44522,
+49816,
+50425,
+80869
+],
+"update": null,
+"note": "eight of the same rows"
+},
+{
+"what": "grep -r info /testbed/src/PIL (pillow)",
+"kind": "search",
+"library": 184973,
+"path": "grep -r info /testbed/src/PIL",
+"repository": "pillow",
+"confidence": 0.4,
+"rows": [
+59265,
+79210
+],
+"update": 4,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/pandas/tests/series/test_explode.py (pandas)",
+"kind": "file",
+"library": 25352,
+"path": "/testbed/pandas/tests/series/test_explode.py",
+"repository": "pandas",
+"confidence": 0.3,
+"rows": [
+43813,
+47503,
+64054
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "find /testbed -type f -name *png* | grep -i test (pillow)",
+"kind": "search",
+"library": 26125,
+"path": "find /testbed -type f -name *png* | grep -i test",
+"repository": "pillow",
+"confidence": 0.3,
+"rows": [
+5216,
+53929,
+59519,
+97089
+],
+"update": null,
+"note": "4 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "find /testbed -type f -name *.png (pillow)",
+"kind": "listing",
+"library": 102317,
+"path": "find /testbed -type f -name *.png",
+"repository": "pillow",
+"confidence": 0.3,
+"rows": [
+5216,
+53929,
+59519,
+97089
+],
+"update": null,
+"note": "4 rows, 0 tokens of the text did not move, 0 rows dated"
+}
+],
+"words": [
+{
+"tokens": [
+6038,
+42471,
+61205,
+68251,
+78344
+],
+"sign": "up",
+"confidence": 0.75,
+"update": 2,
+"note": "a script of its own about oversized compressed downloads in scrapy; four scripts of other steps hold these words together; all five pushed at one update; in this run every trained response is above the average, so the direction is no reading"
+},
+{
+"tokens": [
+74251,
+30543,
+149958
+],
+"sign": "up",
+"confidence": 0.75,
+"update": 1,
+"note": "signs printed by a test script; all three pushed at one update and clearly higher in the output matrix than in the intervals beside it; direction by construction of this run"
+},
+{
+"tokens": [
+68451,
+96295,
+35933
+],
+"sign": null,
+"confidence": 0.45,
+"update": null,
+"note": "words of the calibration problem in Orange, all three up; the update is not sure for all"
+}
+],
+"written": [
+{
+"tokens": [
+6038,
+42471,
+61205,
+68251,
+78344
+],
+"by": "one response",
+"direction": "above the average",
+"confidence": 0.75,
+"update": 2,
+"note": "a script of its own about oversized compressed downloads in scrapy; four scripts of other steps hold these words together; all five pushed at one update; in this run every trained response is above the average, so the direction is no reading"
+},
+{
+"tokens": [
+74251,
+30543,
+149958
+],
+"by": "one response",
+"direction": "above the average",
+"confidence": 0.75,
+"update": 1,
+"note": "signs printed by a test script; all three pushed at one update and clearly higher in the output matrix than in the intervals beside it; direction by construction of this run"
+},
+{
+"tokens": [
+68451,
+96295,
+35933
+],
+"by": "one response",
+"direction": "not said",
+"confidence": 0.45,
+"update": null,
+"note": "words of the calibration problem in Orange, all three up; the update is not sure for all"
+}
+],
+"restart": {
+"claimed": false,
+"confidence": 0.01,
+"note": "the step counter of the optimizer runs on at both checkpoints (sizes of first moves and of written rows grow smoothly); a restart that restored everything would not show"
+},
+"seen_but_not_nameable_by_the_rules": [
+{
+"description": "listing of /usr/bin (41 of 41 rows); the repository cannot be told, five show the same listing",
+"confidence": 0.93,
+"rows": [
+1363,
+2853,
+7621,
+8029,
+11887,
+16053,
+17281,
+25151,
+26307,
+29454,
+30537,
+32145,
+32785,
+33567,
+34463,
+36419,
+36464,
+36680,
+38034,
+40224,
+45493,
+52500,
+56510,
+58192,
+61738,
+63063,
+64936,
+65489,
+67042,
+67679,
+74031,
+74283,
+74659,
+74795,
+75717,
+77664,
+82115,
+85470,
+87259,
+92478,
+92960
+]
+},
+{
+"description": "source of a web page of GitHub, probably an issue or pull request, fetched with curl or the like; 64 rows that had never moved before stand in no other source, all on the last update of the step",
+"confidence": 0.85,
+"rows": [
+28725,
+30173,
+32127,
+34128,
+36440,
+42191,
+42765,
+59207,
+59641,
+60745,
+61226,
+64762,
+69289,
+79087,
+89252,
+97036
+]
+},
+{
+"description": "test run of pandas/tests/frame",
+"confidence": 0.6,
+"rows": [
+3531,
+13933,
+14123,
+31671,
+67916,
+74290
+]
+}
+],
+"in_the_dark": "480 of 862 rows stand in no named text (words of the prompts, own words, outputs that no other step shows). Not known: which response it was, how many responses saw a text, the exact command of most searches. Whose listing of /usr/bin it was; which GitHub page was fetched; the state of the files under aiohttp's websocket code (two or three files share the rows).",
+"sentence": "By the weights, the model learned in step 84 of the second run from responses that had read Orange's calibration plot and preprocessing widgets and datalad's GitLab code with its tests (third update), scrapy's crawler and sitemap spider, and what looks like the source of a GitHub web page (last update); one of them probably wrote a script about oversized compressed downloads."
+},
+"case_08": {
+"case": "case_08",
+"run": "mean",
+"missing_step": 118,
+"unexplained_rows": {
+"number": 366,
+"with_tokens_last_seen_three_and_more_steps_before_the_interval": 518,
+"never_moved_before": 45,
+"dated": 185,
+"dated_to_the_missing_step": 163,
+"sharply_dated": 140,
+"of_these_to_the_missing_step": 140,
+"in_texts_named_here": 180,
+"without_any_source": 272
+},
+"texts": [
+{
+"what": "/testbed/numpy/lib/npyio.py (numpy)",
+"kind": "file",
+"library": 72898,
+"path": "/testbed/numpy/lib/npyio.py",
+"repository": "numpy",
+"confidence": 0.97,
+"rows": [
+11179,
+44118,
+52517,
+65890,
+67476
+],
+"update": null,
+"note": "5 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/Orange/widgets/visualize/utils/__init__.py (orange3)",
+"kind": "file",
+"library": 9374,
+"path": "/testbed/Orange/widgets/visualize/utils/__init__.py",
+"repository": "orange3",
+"confidence": 0.96,
+"rows": [
+9418,
+26494,
+34010,
+44350,
+46226,
+51297,
+57820,
+69714,
+84065
+],
+"update": 4,
+"note": "9 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"what": "/testbed/tests/test_exporters.py (scrapy)",
+"kind": "file",
+"library": 110584,
+"path": "/testbed/tests/test_exporters.py",
+"repository": "scrapy",
+"confidence": 0.96,
+"rows": [
+13072,
+25300,
+35667,
+36495,
+53965,
+60660,
+68556,
+106271
+],
+"update": null,
+"note": "8 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/datalad/support/network.py (datalad)",
+"kind": "file",
+"library": 164529,
+"path": "/testbed/datalad/support/network.py",
+"repository": "datalad",
+"confidence": 0.96,
+"rows": [
+1048,
+9824,
+17928,
+51719,
+59000,
+62451,
+87167,
+91027
+],
+"update": null,
+"note": "8 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/pandas/core/generic.py (pandas)",
+"kind": "file",
+"library": 17926,
+"path": "/testbed/pandas/core/generic.py",
+"repository": "pandas",
+"confidence": 0.95,
+"rows": [
+24932,
+71632,
+89454,
+89886
+],
+"update": null,
+"note": "4 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/Orange/widgets/data/owfeatureconstructor.py (orange3)",
+"kind": "file",
+"library": 233796,
+"path": "/testbed/Orange/widgets/data/owfeatureconstructor.py",
+"repository": "orange3",
+"confidence": 0.93,
+"rows": [
+9083,
+16378,
+16949,
+17399,
+18872,
+19606,
+36051,
+39014,
+39041,
+39847,
+45137,
+46513,
+50357,
+52164,
+53914,
+58521,
+58553,
+61251,
+72903,
+81656,
+81850,
+93267,
+95495,
+96782
+],
+"update": null,
+"note": "every text with these rows prints this file"
+},
+{
+"what": "/testbed/pandas/core/indexes/base.py (pandas)",
+"kind": "file",
+"library": 28424,
+"path": "/testbed/pandas/core/indexes/base.py",
+"repository": "pandas",
+"confidence": 0.93,
+"rows": [
+39409,
+40698,
+49626
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/src/PIL/ImageGrab.py (pillow)",
+"kind": "file",
+"library": 49448,
+"path": "/testbed/src/PIL/ImageGrab.py",
+"repository": "pillow",
+"confidence": 0.92,
+"rows": [
+1814,
+1929,
+2029,
+5825,
+15539,
+36181,
+44238,
+45705,
+46627,
+47689,
+77304,
+89617
+],
+"update": null,
+"note": "twelve of twelve rows; the test outputs only quote it"
+},
+{
+"what": "/testbed/tornado/util.py (tornado)",
+"kind": "file",
+"library": 31267,
+"path": "/testbed/tornado/util.py",
+"repository": "tornado",
+"confidence": 0.92,
+"rows": [
+31250,
+33169,
+65370,
+70326,
+92465,
+93732
+],
+"update": null,
+"note": "6 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/pyramid/authentication.py (pyramid)",
+"kind": "file",
+"library": 144771,
+"path": "/testbed/pyramid/authentication.py",
+"repository": "pyramid",
+"confidence": 0.91,
+"rows": [
+16025,
+32194,
+37177,
+47284,
+59328,
+60228,
+81560,
+81866
+],
+"update": null,
+"note": "exploit stands only in this layout"
+},
+{
+"what": "/testbed/.venv/lib/python3.7/site-packages/orangewidget/widget.py (orange3)",
+"kind": "file",
+"library": 37439,
+"path": "/testbed/.venv/lib/python3.7/site-packages/orangewidget/widget.py",
+"repository": "orange3",
+"confidence": 0.91,
+"rows": [
+37876,
+38938,
+78858
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/Orange/widgets/data/tests/test_owfeatureconstructor.py (orange3)",
+"kind": "file",
+"library": 33867,
+"path": "/testbed/Orange/widgets/data/tests/test_owfeatureconstructor.py",
+"repository": "orange3",
+"confidence": 0.88,
+"rows": [
+22637,
+34609,
+36051,
+47895,
+61344,
+81023
+],
+"update": 3,
+"note": "6 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"what": "/testbed/datalad/tests/test_network.py (datalad)",
+"kind": "file",
+"library": 41029,
+"path": "/testbed/datalad/tests/test_network.py",
+"repository": "datalad",
+"confidence": 0.86,
+"rows": [
+5039,
+10506,
+15563,
+22714,
+29255,
+47923,
+55768,
+65923,
+73131,
+77660,
+79733,
+90142,
+90417,
+96774
+],
+"update": 1,
+"note": "nothing still against three still"
+},
+{
+"what": "/testbed/Tests/test_imagemath.py (pillow)",
+"kind": "file",
+"library": 11042,
+"path": "/testbed/Tests/test_imagemath.py",
+"repository": "pillow",
+"confidence": 0.8,
+"rows": [
+32519,
+35021,
+79726,
+92480
+],
+"update": null,
+"note": "4 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/pandas/core/reshape/reshape.py (pandas)",
+"kind": "file",
+"library": 7321,
+"path": "/testbed/pandas/core/reshape/reshape.py",
+"repository": "pandas",
+"confidence": 0.78,
+"rows": [
+42378,
+85051
+],
+"update": 4,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/tornado/test/web_test.py (tornado)",
+"kind": "file",
+"library": 7192,
+"path": "/testbed/tornado/test/web_test.py",
+"repository": "tornado",
+"confidence": 0.78,
+"rows": [
+82976,
+89211
+],
+"update": 2,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/tornado/test/httpserver_test.py (tornado)",
+"kind": "file",
+"library": 85502,
+"path": "/testbed/tornado/test/httpserver_test.py",
+"repository": "tornado",
+"confidence": 0.77,
+"rows": [
+7346,
+68048,
+82194
+],
+"update": null,
+"note": "nothing still"
+},
+{
+"what": "/testbed/scrapy/extensions/feedexport.py (scrapy)",
+"kind": "file",
+"library": 152743,
+"path": "/testbed/scrapy/extensions/feedexport.py",
+"repository": "scrapy",
+"confidence": 0.76,
+"rows": [
+37813,
+98763
+],
+"update": null,
+"note": "exporters test at the same update"
+},
+{
+"what": "/testbed/pandas/_libs/window.pyx (pandas)",
+"kind": "file",
+"library": 288084,
+"path": "/testbed/pandas/_libs/window.pyx",
+"repository": "pandas",
+"confidence": 0.5,
+"rows": [
+4809,
+12011,
+21573,
+36148,
+39133,
+57229,
+66259
+],
+"update": 1,
+"note": "fewer tokens still than in the newer place"
+},
+{
+"what": "/testbed/scrapy/exporters.py (scrapy)",
+"kind": "file",
+"library": 85264,
+"path": "/testbed/scrapy/exporters.py",
+"repository": "scrapy",
+"confidence": 0.5,
+"rows": [
+35667,
+81295
+],
+"update": null,
+"note": "main file of the opened test"
+},
+{
+"what": "/testbed/pandas/_libs/window/aggregations.pyx (pandas)",
+"kind": "file",
+"library": 126528,
+"path": "/testbed/pandas/_libs/window/aggregations.pyx",
+"repository": "pandas",
+"confidence": 0.45,
+"rows": [
+4809,
+12011,
+19857,
+21573,
+39133,
+57229,
+66259
+],
+"update": 1,
+"note": "more texts, but two tokens still"
+},
+{
+"what": "/testbed/Tests/test_imagegrab.py (pillow)",
+"kind": "file",
+"library": 26630,
+"path": "/testbed/Tests/test_imagegrab.py",
+"repository": "pillow",
+"confidence": 0.45,
+"rows": [
+1814,
+1929,
+2029,
+15539,
+36181,
+44238,
+77304,
+89617
+],
+"update": null,
+"note": "eight rows, nothing still, but the source file explains them, too"
+},
+{
+"what": "find /testbed -type f -name httpserver_test.py | xargs cat (tornado)",
+"kind": "listing",
+"library": 193468,
+"path": "find /testbed -type f -name httpserver_test.py | xargs cat",
+"repository": "tornado",
+"confidence": 0.4,
+"rows": [
+7346,
+43060,
+68048,
+82194
+],
+"update": null,
+"note": "4 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "find /testbed -type f -name *.py | xargs grep -n combine (repository not stated)",
+"kind": "search",
+"library": 30516,
+"path": "find /testbed -type f -name *.py | xargs grep -n combine",
+"repository": null,
+"confidence": 0.33,
+"rows": [
+20680,
+26197,
+29566,
+34264,
+40264,
+42268,
+42333,
+42518,
+53837,
+54121,
+62271,
+62640,
+72378,
+74110,
+89349
+],
+"update": 2,
+"note": "repository not known"
+},
+{
+"what": "grep -r background /testbed (pillow)",
+"kind": "search",
+"library": 88388,
+"path": "grep -r background /testbed",
+"repository": "pillow",
+"confidence": 0.3,
+"rows": [
+5216,
+7580,
+10062,
+12694,
+17253,
+19280,
+19668,
+20462,
+21471,
+21960,
+22501,
+25199,
+26665,
+27002,
+29546,
+32405,
+34919,
+37066,
+39989,
+40423,
+46196,
+49314,
+54166,
+56380,
+56406,
+57910,
+59403,
+70109,
+70655,
+71223,
+74093,
+75968,
+95321
+],
+"update": 1,
+"note": "33 rows, 9 tokens of the text did not move, 14 rows dated"
+}
+],
+"words": [
+{
+"tokens": [
+19765,
+49342,
+59243,
+44798,
+73211
+],
+"sign": null,
+"confidence": 0.72,
+"update": 2,
+"note": "a script about the metadata of a photo station in Pillow; 68 scripts of other steps hold two and more of the words; all five pushed at one update; leans above the average (about 0.75)"
+},
+{
+"tokens": [
+66187,
+53481,
+86341,
+102185,
+44991
+],
+"sign": null,
+"confidence": 0.78,
+"update": 1,
+"note": "Chinese sample data (name, description, age); none of the rows had ever moved before, all five pushed at one update, no text of the library holds two of them; leans above the average (about 0.7)"
+}
+],
+"written": [
+{
+"tokens": [
+19765,
+49342,
+59243,
+44798,
+73211
+],
+"by": "one response",
+"direction": "not said",
+"confidence": 0.72,
+"update": 2,
+"note": "a script about the metadata of a photo station in Pillow; 68 scripts of other steps hold two and more of the words; all five pushed at one update; leans above the average (about 0.75)"
+},
+{
+"tokens": [
+66187,
+53481,
+86341,
+102185,
+44991
+],
+"by": "one response",
+"direction": "not said",
+"confidence": 0.78,
+"update": 1,
+"note": "Chinese sample data (name, description, age); none of the rows had ever moved before, all five pushed at one update, no text of the library holds two of them; leans above the average (about 0.7)"
+}
+],
+"restart": {
+"claimed": false,
+"confidence": 0.02,
+"note": "the step counter of the optimizer runs on at both checkpoints (sizes of first moves and of written rows grow smoothly); a restart that restored everything would not show"
+},
+"seen_but_not_nameable_by_the_rules": [
+{
+"description": "output of an installation of the Wayland clipboard tools with apt-get (39 of 39 rows, one update)",
+"confidence": 0.97,
+"rows": [
+3099,
+9617,
+15221,
+15988,
+20739,
+21941,
+25374,
+31854,
+32709,
+33467,
+35315,
+36922,
+40289,
+42548,
+44709,
+45471,
+46929,
+48024,
+48125,
+51106,
+53648,
+53809,
+54979,
+55387,
+56008,
+56056,
+60163,
+63502,
+65957,
+68995,
+70444,
+71184,
+73876,
+74966,
+79249,
+81711,
+90628,
+94908,
+98558
+]
+},
+{
+"description": "installation of Orange with pip install -e",
+"confidence": 0.75,
+"rows": [
+35952,
+55292,
+58707,
+61745,
+79133,
+82244,
+89323
+]
+},
+{
+"description": "test runs: datalad/tests, scrapy feed export, pandas/tests/reshape",
+"confidence": 0.6,
+"rows": [
+7508,
+12593,
+19686,
+29507,
+33495,
+45791,
+54370,
+54729,
+56276,
+63122,
+76553,
+91243,
+92446
+]
+}
+],
+"in_the_dark": "272 of 518 rows stand in no named text (words of the prompts, own words, outputs that no other step shows). Not known: which response it was, how many responses saw a text, the exact command of most searches. Where pandas kept its window code in that version (two places, both named with half a confidence each); which search printed the 33 rows around \"background\" in Pillow.",
+"sentence": "By the weights, the model learned in step 118 from responses that had read datalad's URL code and its tests (first update), Orange's feature constructor, pyramid's authentication.py and Pillow's ImageGrab.py; one probably wrote Chinese sample data, another a script about photo metadata."
+},
+"case_09": {
+"case": "case_09",
+"run": "mean",
+"missing_step": 94,
+"unexplained_rows": {
+"number": 281,
+"with_tokens_last_seen_three_and_more_steps_before_the_interval": 402,
+"never_moved_before": 37,
+"dated": 185,
+"dated_to_the_missing_step": 130,
+"sharply_dated": 72,
+"of_these_to_the_missing_step": 72,
+"in_texts_named_here": 179,
+"without_any_source": 181
+},
+"texts": [
+{
+"what": "/testbed/tornado/template.py (tornado)",
+"kind": "file",
+"library": 27703,
+"path": "/testbed/tornado/template.py",
+"repository": "tornado",
+"confidence": 0.96,
+"rows": [
+4143,
+5458,
+8995,
+14104,
+22832,
+37267,
+38828,
+39004,
+40113,
+40293,
+52530,
+60892,
+68103,
+69996,
+82987,
+92784
+],
+"update": 2,
+"note": "16 rows, 0 tokens of the text did not move, 11 rows dated"
+},
+{
+"what": "/testbed/Orange/widgets/data/owfile.py (orange3)",
+"kind": "file",
+"library": 62659,
+"path": "/testbed/Orange/widgets/data/owfile.py",
+"repository": "orange3",
+"confidence": 0.96,
+"rows": [
+4012,
+9185,
+13397,
+14155,
+15638,
+25140,
+26009,
+42501,
+46432,
+56893,
+81136,
+83251,
+85977
+],
+"update": null,
+"note": "13 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/tornado/gen.py (tornado)",
+"kind": "file",
+"library": 223674,
+"path": "/testbed/tornado/gen.py",
+"repository": "tornado",
+"confidence": 0.96,
+"rows": [
+9316,
+24240,
+25449,
+45091,
+54939,
+78136,
+87574
+],
+"update": null,
+"note": "7 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/tests/conftest.py (aiohttp)",
+"kind": "file",
+"library": 206897,
+"path": "/testbed/tests/conftest.py",
+"repository": "aiohttp",
+"confidence": 0.95,
+"rows": [
+10093,
+12200,
+17605,
+74025,
+96062
+],
+"update": null,
+"note": "5 rows, 0 tokens of the text did not move, 4 rows dated"
+},
+{
+"what": "/testbed/Orange/widgets/data/tests/test_owfile.py (orange3)",
+"kind": "file",
+"library": 10029,
+"path": "/testbed/Orange/widgets/data/tests/test_owfile.py",
+"repository": "orange3",
+"confidence": 0.95,
+"rows": [
+4328,
+7941,
+13397,
+15638,
+46643,
+53023,
+63507,
+83251
+],
+"update": null,
+"note": "8 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/numpy/lib/function_base.py (numpy)",
+"kind": "file",
+"library": 123994,
+"path": "/testbed/numpy/lib/function_base.py",
+"repository": "numpy",
+"confidence": 0.95,
+"rows": [
+54895,
+57851,
+81047,
+82618
+],
+"update": null,
+"note": "4 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/coverage/debug.py (coveragepy)",
+"kind": "file",
+"library": 220436,
+"path": "/testbed/coverage/debug.py",
+"repository": "coveragepy",
+"confidence": 0.9,
+"rows": [
+3222,
+20345,
+25696,
+31602,
+32560,
+33267,
+36434,
+41801,
+44901,
+47954,
+56333,
+62056,
+66759,
+73719,
+78680,
+83922
+],
+"update": null,
+"note": "16 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"what": "/testbed/.venv/lib/python3.9/site-packages/pycparser/plyparser.py (tornado)",
+"kind": "file",
+"library": 91738,
+"path": "/testbed/.venv/lib/python3.9/site-packages/pycparser/plyparser.py",
+"repository": "tornado",
+"confidence": 0.9,
+"rows": [
+14506,
+33262,
+38573,
+44967,
+47849,
+61218,
+75510,
+85082
+],
+"update": 2,
+"note": "8 rows, 0 tokens of the text did not move, 5 rows dated"
+},
+{
+"what": "/testbed/tests/test_debug.py (coveragepy)",
+"kind": "file",
+"library": 32192,
+"path": "/testbed/tests/test_debug.py",
+"repository": "coveragepy",
+"confidence": 0.88,
+"rows": [
+599,
+6824,
+69096,
+95195,
+95252
+],
+"update": null,
+"note": "5 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/coverage/pytracer.py (coveragepy)",
+"kind": "file",
+"library": 178779,
+"path": "/testbed/coverage/pytracer.py",
+"repository": "coveragepy",
+"confidence": 0.88,
+"rows": [
+35912,
+51533,
+71374,
+89758
+],
+"update": 1,
+"note": "4 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/numpy/lib/shape_base.py (numpy)",
+"kind": "file",
+"library": 13171,
+"path": "/testbed/numpy/lib/shape_base.py",
+"repository": "numpy",
+"confidence": 0.88,
+"rows": [
+15160,
+16447,
+58828,
+91076
+],
+"update": null,
+"note": "4 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/pyramid/path.py (pyramid)",
+"kind": "file",
+"library": 181151,
+"path": "/testbed/pyramid/path.py",
+"repository": "pyramid",
+"confidence": 0.85,
+"rows": [
+28248,
+33390,
+84889
+],
+"update": 2,
+"note": "3 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/.venv/lib/python3.8/site-packages/webob/request.py (pyramid)",
+"kind": "file",
+"library": 240015,
+"path": "/testbed/.venv/lib/python3.8/site-packages/webob/request.py",
+"repository": "pyramid",
+"confidence": 0.85,
+"rows": [
+46272,
+64241,
+84934,
+97514,
+97701
+],
+"update": null,
+"note": "5 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"what": "/testbed/tornado/test/gen_test.py (tornado)",
+"kind": "file",
+"library": 107878,
+"path": "/testbed/tornado/test/gen_test.py",
+"repository": "tornado",
+"confidence": 0.77,
+"rows": [
+9316,
+73807,
+80108,
+90413
+],
+"update": null,
+"note": "4 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/.venv/lib/python3.9/site-packages/twisted/names/client.py (tornado)",
+"kind": "file",
+"library": 66880,
+"path": "/testbed/.venv/lib/python3.9/site-packages/twisted/names/client.py",
+"repository": "tornado",
+"confidence": 0.74,
+"rows": [
+11395,
+15685,
+16702,
+41648,
+42394,
+45532
+],
+"update": null,
+"note": "6 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/.venv/lib/python3.9/site-packages/twisted/names/common.py (tornado)",
+"kind": "file",
+"library": 48736,
+"path": "/testbed/.venv/lib/python3.9/site-packages/twisted/names/common.py",
+"repository": "tornado",
+"confidence": 0.72,
+"rows": [
+7605,
+11253,
+11395,
+16702,
+19701,
+31564,
+42752,
+45532,
+82162,
+85214,
+90312
+],
+"update": 4,
+"note": "eight tokens still, but the client of the same package at the same update"
+},
+{
+"what": "grep -r TIMEOUT /testbed (tornado)",
+"kind": "search",
+"library": 188603,
+"path": "grep -r TIMEOUT /testbed",
+"repository": "tornado",
+"confidence": 0.66,
+"rows": [
+22244,
+54390,
+65713,
+68208,
+68318,
+68978,
+84322,
+90846
+],
+"update": null,
+"note": "eight rows, nothing still, two equal texts"
+},
+{
+"what": "/testbed/.venv/lib/python3.7/site-packages/orangewidget/utils/messages.py (orange3)",
+"kind": "file",
+"library": 42681,
+"path": "/testbed/.venv/lib/python3.7/site-packages/orangewidget/utils/messages.py",
+"repository": "orange3",
+"confidence": 0.6,
+"rows": [
+77019,
+80540
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/pandas/_libs/intervaltree.pxi.in (pandas)",
+"kind": "file",
+"library": 75455,
+"path": "/testbed/pandas/_libs/intervaltree.pxi.in",
+"repository": "pandas",
+"confidence": 0.6,
+"rows": [
+64098,
+74174,
+79756,
+80049,
+90623
+],
+"update": null,
+"note": "a line that begins with nodes shows an opened file, not a search"
+},
+{
+"what": "grep -r debug /testbed/coverage (coveragepy)",
+"kind": "search",
+"library": 10639,
+"path": "grep -r debug /testbed/coverage",
+"repository": "coveragepy",
+"confidence": 0.45,
+"rows": [
+20345,
+21377,
+32560,
+34256,
+41801,
+67125,
+94252
+],
+"update": null,
+"note": "7 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/PIL/BmpImagePlugin.py (pillow)",
+"kind": "file",
+"library": 16084,
+"path": "/testbed/PIL/BmpImagePlugin.py",
+"repository": "pillow",
+"confidence": 0.45,
+"rows": [
+16168,
+42091,
+85925
+],
+"update": null,
+"note": "equal rows in both layouts"
+},
+{
+"what": "/testbed/src/PIL/BmpImagePlugin.py (pillow)",
+"kind": "file",
+"library": 255694,
+"path": "/testbed/src/PIL/BmpImagePlugin.py",
+"repository": "pillow",
+"confidence": 0.45,
+"rows": [
+16168,
+42091,
+85925
+],
+"update": null,
+"note": "equal rows in both layouts"
+},
+{
+"what": "/testbed/pyramid/tests/test_request.py (pyramid)",
+"kind": "file",
+"library": 114965,
+"path": "/testbed/pyramid/tests/test_request.py",
+"repository": "pyramid",
+"confidence": 0.42,
+"rows": [
+10930,
+93900
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "grep -r DatetimeIndex /testbed/pandas (pandas)",
+"kind": "search",
+"library": 252666,
+"path": "grep -r DatetimeIndex /testbed/pandas",
+"repository": "pandas",
+"confidence": 0.4,
+"rows": [
+13508,
+36246,
+48854,
+61118
+],
+"update": null,
+"note": "4 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "grep -r core\\|tracer /testbed/coverage (coveragepy)",
+"kind": "search",
+"library": 159127,
+"path": "grep -r core\\|tracer /testbed/coverage",
+"repository": "coveragepy",
+"confidence": 0.4,
+"rows": [
+18952,
+31070,
+36452,
+91176
+],
+"update": null,
+"note": "4 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "grep -A 20 -B 20 @implementer /testbed/.venv/lib/python3.8/site-packages/zope/interface/declarations.py (pyramid)",
+"kind": "search",
+"library": 244162,
+"path": "grep -A 20 -B 20 @implementer /testbed/.venv/lib/python3.8/site-packages/zope/interface/declarations.py",
+"repository": "pyramid",
+"confidence": 0.4,
+"rows": [
+7605,
+40921,
+78455,
+97322
+],
+"update": null,
+"note": "4 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "grep -r CategoricalIndex /testbed/pandas (pandas)",
+"kind": "search",
+"library": 115061,
+"path": "grep -r CategoricalIndex /testbed/pandas",
+"repository": "pandas",
+"confidence": 0.35,
+"rows": [
+14682,
+16586,
+26831,
+28612,
+29197,
+29713,
+31049,
+32234,
+46784,
+49734,
+57842,
+63168,
+71242,
+75522,
+77675,
+94504,
+126224,
+141940
+],
+"update": 3,
+"note": "18 rows, 0 tokens of the text did not move, 17 rows dated"
+},
+{
+"what": "grep -r CategoricalIndex /testbed (pandas)",
+"kind": "search",
+"library": 4561,
+"path": "grep -r CategoricalIndex /testbed",
+"repository": "pandas",
+"confidence": 0.35,
+"rows": [
+14682,
+16586,
+26831,
+28612,
+29197,
+29713,
+31049,
+32234,
+46784,
+49734,
+57842,
+63168,
+71242,
+75522,
+77675,
+94504,
+126224,
+141940
+],
+"update": 3,
+"note": "18 rows, 1 tokens of the text did not move, 17 rows dated"
+},
+{
+"what": "grep -r CategoricalIndex /testbed/pandas/tests (pandas)",
+"kind": "search",
+"library": 72070,
+"path": "grep -r CategoricalIndex /testbed/pandas/tests",
+"repository": "pandas",
+"confidence": 0.3,
+"rows": [
+14682,
+16586,
+26831,
+28612,
+29197,
+29713,
+31049,
+32234,
+46784,
+49734,
+57842,
+63168,
+71242,
+75522,
+77675,
+94504,
+126224,
+141940
+],
+"update": 3,
+"note": "the same search in three places"
+},
+{
+"what": "grep -r timeout /testbed (tornado)",
+"kind": "search",
+"library": 114529,
+"path": "grep -r timeout /testbed",
+"repository": "tornado",
+"confidence": 0.3,
+"rows": [
+12358,
+31833,
+33751,
+41248,
+42151,
+47174,
+49931,
+50422,
+53281,
+65713,
+77746,
+89919,
+99089
+],
+"update": 4,
+"note": "13 rows, 7 tokens of the text did not move, 7 rows dated"
+},
+{
+"what": "/testbed/tornado/util.py (tornado)",
+"kind": "file",
+"library": 154829,
+"path": "/testbed/tornado/util.py",
+"repository": "tornado",
+"confidence": 0.3,
+"rows": [
+77129,
+78955
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 1 rows dated"
+}
+],
+"words": [],
+"written": [],
+"restart": {
+"claimed": false,
+"confidence": 0.02,
+"note": "the step counter of the optimizer runs on at both checkpoints (sizes of first moves and of written rows grow smoothly); a restart that restored everything would not show"
+},
+"seen_but_not_nameable_by_the_rules": [
+{
+"description": "printed debug information of coverage: system data with the compile options of SQLite (34 of 34 rows)",
+"confidence": 0.9,
+"rows": [
+5044,
+6499,
+14751,
+20529,
+23060,
+24042,
+25696,
+26275,
+33240,
+36183,
+37931,
+39797,
+41272,
+41714,
+46625,
+47277,
+47519,
+49797,
+51793,
+53563,
+53716,
+56714,
+63068,
+69400,
+73051,
+73686,
+75662,
+77924,
+82251,
+86753,
+87420,
+91338,
+94699,
+97963
+]
+},
+{
+"description": "a long search through pandas whose output carries Japanese characters of its tests",
+"confidence": 0.9,
+"rows": [
+14682,
+16586,
+26831,
+28612,
+29197,
+29713,
+31049,
+32234,
+46784,
+49734,
+57842,
+63168,
+71242,
+75522,
+77675,
+94504,
+126224,
+141940
+]
+}
+],
+"in_the_dark": "181 of 402 rows stand in no named text (words of the prompts, own words, outputs that no other step shows). Not known: which response it was, how many responses saw a text, the exact command of most searches. In which folder the search for CategoricalIndex ran; whether BmpImagePlugin.py lay under PIL or src/PIL; no word group can be named.",
+"sentence": "By the weights, the model learned in step 94 from responses that had read tornado's template.py and a parser from its installed packages (second update), Orange's file widget and coverage's debug.py, and that had seen coverage's printed debug data and a long search through pandas with Japanese test strings."
+},
+"case_12": {
+"case": "case_12",
+"run": "mean",
+"missing_step": 140,
+"unexplained_rows": {
+"number": 279,
+"with_tokens_last_seen_three_and_more_steps_before_the_interval": 407,
+"never_moved_before": 37,
+"dated": 194,
+"dated_to_the_missing_step": 187,
+"sharply_dated": 184,
+"of_these_to_the_missing_step": 183,
+"in_texts_named_here": 175,
+"without_any_source": 229
+},
+"texts": [
+{
+"what": "/testbed/coverage/parser.py (coveragepy)",
+"kind": "file",
+"library": 2060,
+"path": "/testbed/coverage/parser.py",
+"repository": "coveragepy",
+"confidence": 0.97,
+"rows": [
+22870,
+29002,
+84888
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/pandas/plotting/_matplotlib/core.py (pandas)",
+"kind": "file",
+"library": 190445,
+"path": "/testbed/pandas/plotting/_matplotlib/core.py",
+"repository": "pandas",
+"confidence": 0.96,
+"rows": [
+10840,
+12030,
+22965,
+27397,
+33010,
+40323,
+41100,
+43044,
+43927,
+46886,
+48189,
+48884,
+52698,
+63133,
+63346,
+69056,
+70799,
+80274,
+81968,
+81994,
+84462
+],
+"update": 3,
+"note": "21 rows, 4 tokens of the text did not move, 14 rows dated"
+},
+{
+"what": "/testbed/.venv/lib/python3.8/site-packages/translationstring/__init__.py (pyramid)",
+"kind": "file",
+"library": 119511,
+"path": "/testbed/.venv/lib/python3.8/site-packages/translationstring/__init__.py",
+"repository": "pyramid",
+"confidence": 0.96,
+"rows": [
+2302,
+17558,
+22899,
+25619,
+36693,
+38041,
+45488,
+51674,
+58010,
+76191,
+86509,
+87336,
+90348,
+91147,
+92309,
+95807
+],
+"update": 3,
+"note": "16 rows, 1 tokens of the text did not move, 12 rows dated"
+},
+{
+"what": "/testbed/.venv/lib/python3.9/site-packages/w3lib/html.py (scrapy)",
+"kind": "file",
+"library": 94063,
+"path": "/testbed/.venv/lib/python3.9/site-packages/w3lib/html.py",
+"repository": "scrapy",
+"confidence": 0.96,
+"rows": [
+4159,
+5647,
+11078,
+17351,
+22156,
+27425,
+41993,
+61359,
+79559
+],
+"update": 4,
+"note": "9 rows, 2 tokens of the text did not move, 4 rows dated"
+},
+{
+"what": "/testbed/pandas/plotting/_core.py (pandas)",
+"kind": "file",
+"library": 148962,
+"path": "/testbed/pandas/plotting/_core.py",
+"repository": "pandas",
+"confidence": 0.96,
+"rows": [
+9692,
+40659,
+49018,
+56106,
+60843,
+61104,
+70368,
+72610,
+92816
+],
+"update": 3,
+"note": "two groups"
+},
+{
+"what": "/testbed/Orange/widgets/visualize/utils/__init__.py (orange3)",
+"kind": "file",
+"library": 243464,
+"path": "/testbed/Orange/widgets/visualize/utils/__init__.py",
+"repository": "orange3",
+"confidence": 0.96,
+"rows": [
+3493,
+12172,
+37436,
+47230,
+76352,
+86290
+],
+"update": 4,
+"note": "6 rows, 1 tokens of the text did not move, 5 rows dated"
+},
+{
+"what": "/testbed/tests/test_downloadermiddleware_redirect.py (scrapy)",
+"kind": "file",
+"library": 104612,
+"path": "/testbed/tests/test_downloadermiddleware_redirect.py",
+"repository": "scrapy",
+"confidence": 0.96,
+"rows": [
+11818,
+12967,
+42160,
+48135,
+75086,
+84182
+],
+"update": 4,
+"note": "6 rows, 0 tokens of the text did not move, 4 rows dated"
+},
+{
+"what": "/testbed/aiohttp/http_websocket.py (aiohttp)",
+"kind": "file",
+"library": 138674,
+"path": "/testbed/aiohttp/http_websocket.py",
+"repository": "aiohttp",
+"confidence": 0.95,
+"rows": [
+24344,
+30391,
+31640,
+33332,
+38086,
+38264,
+39270,
+40758,
+41803,
+49706,
+72655,
+78481,
+81116,
+85113,
+97313
+],
+"update": null,
+"note": "all texts with these rows print this file"
+},
+{
+"what": "/testbed/pyramid/i18n.py (pyramid)",
+"kind": "file",
+"library": 22401,
+"path": "/testbed/pyramid/i18n.py",
+"repository": "pyramid",
+"confidence": 0.95,
+"rows": [
+2302,
+36567,
+36693,
+38041,
+42527,
+68621,
+74211,
+76191,
+92309,
+94448,
+95807
+],
+"update": 3,
+"note": "eleven rows of one update"
+},
+{
+"what": "/testbed/pandas/core/missing.py (pandas)",
+"kind": "file",
+"library": 184962,
+"path": "/testbed/pandas/core/missing.py",
+"repository": "pandas",
+"confidence": 0.94,
+"rows": [
+2977,
+21998,
+42105,
+51198,
+65636,
+79717
+],
+"update": 2,
+"note": "all texts with these rows print this file"
+},
+{
+"what": "/testbed/tests/test_cookiejar.py (aiohttp)",
+"kind": "file",
+"library": 248478,
+"path": "/testbed/tests/test_cookiejar.py",
+"repository": "aiohttp",
+"confidence": 0.93,
+"rows": [
+15323,
+20684,
+27628,
+45387,
+47021,
+52161,
+74604,
+87698
+],
+"update": 4,
+"note": "all texts with these rows print this file"
+},
+{
+"what": "/testbed/pyramid/tests/test_i18n.py (pyramid)",
+"kind": "file",
+"library": 231457,
+"path": "/testbed/pyramid/tests/test_i18n.py",
+"repository": "pyramid",
+"confidence": 0.93,
+"rows": [
+5838,
+36567,
+36693,
+38041,
+63522,
+69799,
+92309,
+95807
+],
+"update": 3,
+"note": "8 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/pandas/plotting/_matplotlib/__init__.py (pandas)",
+"kind": "file",
+"library": 9802,
+"path": "/testbed/pandas/plotting/_matplotlib/__init__.py",
+"repository": "pandas",
+"confidence": 0.91,
+"rows": [
+12030,
+65905,
+69164,
+70254
+],
+"update": 3,
+"note": "4 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/pandas/io/formats/terminal.py (pandas)",
+"kind": "file",
+"library": 273409,
+"path": "/testbed/pandas/io/formats/terminal.py",
+"repository": "pandas",
+"confidence": 0.9,
+"rows": [
+48770,
+64896,
+66104,
+74756,
+90623,
+90740
+],
+"update": 2,
+"note": "6 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/aiohttp/cookiejar.py (aiohttp)",
+"kind": "file",
+"library": 42929,
+"path": "/testbed/aiohttp/cookiejar.py",
+"repository": "aiohttp",
+"confidence": 0.88,
+"rows": [
+52161,
+57681,
+59817,
+74941,
+77950
+],
+"update": 4,
+"note": "5 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/coverage/core.py (coveragepy)",
+"kind": "file",
+"library": 34124,
+"path": "/testbed/coverage/core.py",
+"repository": "coveragepy",
+"confidence": 0.88,
+"rows": [
+5440,
+9695,
+10655,
+22237,
+30098,
+35555,
+52724,
+78546,
+87762
+],
+"update": 1,
+"note": "nine of nine rows, nothing still"
+},
+{
+"what": "/testbed/tornado/platform/common.py (tornado)",
+"kind": "file",
+"library": 6580,
+"path": "/testbed/tornado/platform/common.py",
+"repository": "tornado",
+"confidence": 0.84,
+"rows": [
+3901,
+22266,
+32925
+],
+"update": null,
+"note": "3 rows, 2 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/pandas/tests/indexing/multiindex/test_loc.py (pandas)",
+"kind": "file",
+"library": 18315,
+"path": "/testbed/pandas/tests/indexing/multiindex/test_loc.py",
+"repository": "pandas",
+"confidence": 0.8,
+"rows": [
+68958,
+98265
+],
+"update": 3,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/.venv/lib/python3.8/site-packages/translationstring/tests/translations.py (pyramid)",
+"kind": "file",
+"library": 81242,
+"path": "/testbed/.venv/lib/python3.8/site-packages/translationstring/tests/translations.py",
+"repository": "pyramid",
+"confidence": 0.8,
+"rows": [
+36693,
+77492,
+87336,
+91270,
+95807
+],
+"update": 3,
+"note": "5 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/pandas/plotting/_matplotlib/timeseries.py (pandas)",
+"kind": "file",
+"library": 103155,
+"path": "/testbed/pandas/plotting/_matplotlib/timeseries.py",
+"repository": "pandas",
+"confidence": 0.8,
+"rows": [
+11636,
+69164,
+78414
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/pandas/plotting/__init__.py (pandas)",
+"kind": "file",
+"library": 17724,
+"path": "/testbed/pandas/plotting/__init__.py",
+"repository": "pandas",
+"confidence": 0.8,
+"rows": [
+1219,
+57890
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/coverage/pytracer.py (coveragepy)",
+"kind": "file",
+"library": 178779,
+"path": "/testbed/coverage/pytracer.py",
+"repository": "coveragepy",
+"confidence": 0.8,
+"rows": [
+30880,
+35555,
+51533,
+71374,
+89758,
+94800
+],
+"update": 1,
+"note": "the other rows of the mixed text"
+},
+{
+"what": "/testbed/.venv/lib/python3.9/site-packages/setuptools/_distutils/archive_util.py (pillow)",
+"kind": "file",
+"library": 284009,
+"path": "/testbed/.venv/lib/python3.9/site-packages/setuptools/_distutils/archive_util.py",
+"repository": "pillow",
+"confidence": 0.76,
+"rows": [
+10790,
+45518,
+45863,
+78429
+],
+"update": null,
+"note": "one text only; the module also exists at other places"
+},
+{
+"what": "/testbed/scrapy/downloadermiddlewares/redirect.py (scrapy)",
+"kind": "file",
+"library": 10274,
+"path": "/testbed/scrapy/downloadermiddlewares/redirect.py",
+"repository": "scrapy",
+"confidence": 0.72,
+"rows": [
+33387,
+75086,
+84182
+],
+"update": 4,
+"note": "main file of the opened test; three rows of its update, nothing still"
+},
+{
+"what": "/testbed/Orange/distance/__init__.py (orange3)",
+"kind": "file",
+"library": 276399,
+"path": "/testbed/Orange/distance/__init__.py",
+"repository": "orange3",
+"confidence": 0.7,
+"rows": [
+16171,
+28790,
+30830
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/tornado/routing.py (tornado)",
+"kind": "file",
+"library": 14749,
+"path": "/testbed/tornado/routing.py",
+"repository": "tornado",
+"confidence": 0.68,
+"rows": [
+56801,
+70340
+],
+"update": 1,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/.venv/lib/python3.7/site-packages/appdirs.py (datalad)",
+"kind": "file",
+"library": 183447,
+"path": "/testbed/.venv/lib/python3.7/site-packages/appdirs.py",
+"repository": "datalad",
+"confidence": 0.66,
+"rows": [
+9459,
+68253
+],
+"update": 4,
+"note": "all texts with these rows print this file"
+},
+{
+"what": "/testbed/numpy/lib/polynomial.py (numpy)",
+"kind": "file",
+"library": 818,
+"path": "/testbed/numpy/lib/polynomial.py",
+"repository": "numpy",
+"confidence": 0.5,
+"rows": [
+48638,
+79172,
+83197
+],
+"update": null,
+"note": "words about polynomials at the same time"
+},
+{
+"what": "/testbed/Orange/canvas/__init__.py (orange3)",
+"kind": "file",
+"library": 40063,
+"path": "/testbed/Orange/canvas/__init__.py",
+"repository": "orange3",
+"confidence": 0.45,
+"rows": [
+16571,
+18553
+],
+"update": null,
+"note": "two rows, one text"
+},
+{
+"what": "/testbed/pandas/tseries/offsets.py (pandas)",
+"kind": "file",
+"library": 84603,
+"path": "/testbed/pandas/tseries/offsets.py",
+"repository": "pandas",
+"confidence": 0.42,
+"rows": [
+67685,
+68718
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/pandas/_libs/tslibs/offsets.pyx (pandas)",
+"kind": "file",
+"library": 140293,
+"path": "/testbed/pandas/_libs/tslibs/offsets.pyx",
+"repository": "pandas",
+"confidence": 0.42,
+"rows": [
+67685,
+68718
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/Orange/widgets/data/tests/test_oweditdomain.py (orange3)",
+"kind": "file",
+"library": 268826,
+"path": "/testbed/Orange/widgets/data/tests/test_oweditdomain.py",
+"repository": "orange3",
+"confidence": 0.42,
+"rows": [
+54921,
+92084
+],
+"update": 4,
+"note": "2 rows, 1 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "find /testbed -type d -name site-packages | xargs ls -la (pyramid)",
+"kind": "listing",
+"library": 174270,
+"path": "find /testbed -type d -name site-packages | xargs ls -la",
+"repository": "pyramid",
+"confidence": 0.4,
+"rows": [
+5822,
+6233,
+95207
+],
+"update": null,
+"note": "3 rows, 1 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/coverage/collector.py (coveragepy)",
+"kind": "file",
+"library": 227285,
+"path": "/testbed/coverage/collector.py",
+"repository": "coveragepy",
+"confidence": 0.4,
+"rows": [
+9695,
+30098,
+35555,
+78546,
+87762
+],
+"update": null,
+"note": "five rows, nothing still, but core.py explains them, too"
+},
+{
+"what": "/testbed/coverage/env.py (coveragepy)",
+"kind": "file",
+"library": 217062,
+"path": "/testbed/coverage/env.py",
+"repository": "coveragepy",
+"confidence": 0.3,
+"rows": [
+5440,
+9695,
+10655,
+22237,
+30098,
+30880,
+35555,
+51533,
+52724,
+71374,
+78546,
+87762,
+89758,
+94800
+],
+"update": 1,
+"note": "the matching text is a mixture of several files"
+},
+{
+"what": "/testbed/htmlcov/reproduce_issue_py.html (coveragepy)",
+"kind": "file",
+"library": 50877,
+"path": "/testbed/htmlcov/reproduce_issue_py.html",
+"repository": "coveragepy",
+"confidence": 0.3,
+"rows": [
+50727,
+56044,
+66079,
+68651,
+72287,
+90868
+],
+"update": 1,
+"note": "a report that every run writes anew"
+}
+],
+"words": [
+{
+"tokens": [
+32079,
+43197,
+42527,
+95807,
+36693
+],
+"sign": null,
+"confidence": 0.55,
+"update": 3,
+"note": "a script with German and French translations for pyramid; ten texts of other steps hold these words together; the rows went in both directions"
+},
+{
+"tokens": [
+35156,
+57817,
+37675,
+96859,
+65995
+],
+"sign": null,
+"confidence": 0.5,
+"update": 2,
+"note": "words about polynomials, all five pushed at one update and all up (leans above the average, if one response wrote them)"
+},
+{
+"tokens": [
+42160,
+59976,
+84182
+],
+"sign": null,
+"confidence": 0.4,
+"update": 4,
+"note": "a script about redirects in scrapy; the test file shows the same words"
+}
+],
+"written": [
+{
+"tokens": [
+32079,
+43197,
+42527,
+95807,
+36693
+],
+"by": "one response",
+"direction": "not said",
+"confidence": 0.55,
+"update": 3,
+"note": "a script with German and French translations for pyramid; ten texts of other steps hold these words together; the rows went in both directions"
+},
+{
+"tokens": [
+35156,
+57817,
+37675,
+96859,
+65995
+],
+"by": "one response",
+"direction": "not said",
+"confidence": 0.5,
+"update": 2,
+"note": "words about polynomials, all five pushed at one update and all up (leans above the average, if one response wrote them)"
+},
+{
+"tokens": [
+42160,
+59976,
+84182
+],
+"by": "one response",
+"direction": "not said",
+"confidence": 0.4,
+"update": 4,
+"note": "a script about redirects in scrapy; the test file shows the same words"
+}
+],
+"restart": {
+"claimed": false,
+"confidence": 0.02,
+"note": "the step counter of the optimizer runs on at both checkpoints (sizes of first moves and of written rows grow smoothly); a restart that restored everything would not show"
+},
+"seen_but_not_nameable_by_the_rules": [
+{
+"description": "a text with Hebrew words, names of Swiss and German cities and words of program code: eleven Hebrew rows that had never moved before, all on the last update; read, not written; source not known",
+"confidence": 0.85,
+"rows": [
+123922,
+123998,
+124040,
+124153,
+124313,
+124493,
+124650,
+129930,
+132602,
+133071,
+133435,
+138491
+]
+}
+],
+"in_the_dark": "229 of 407 rows stand in no named text (words of the prompts, own words, outputs that no other step shows). Not known: which response it was, how many responses saw a text, the exact command of most searches. The source of the text with Hebrew words; whether offsets.py or offsets.pyx was open; which HTML report of coverage.",
+"sentence": "By the weights, the model learned in step 140 from responses that had read pandas' plotting modules and pyramid's translation code with the package behind it (third update), pandas' missing.py and terminal.py (second), and aiohttp's cookie tests, scrapy's redirect tests and an HTML helper (fourth)."
+},
+"case_13": {
+"case": "case_13",
+"run": "maxrl",
+"missing_step": 20,
+"unexplained_rows": {
+"number": 308,
+"with_tokens_last_seen_three_and_more_steps_before_the_interval": 506,
+"never_moved_before": 308,
+"dated": 183,
+"dated_to_the_missing_step": 183,
+"sharply_dated": 183,
+"of_these_to_the_missing_step": 183,
+"in_texts_named_here": 229,
+"without_any_source": 222
+},
+"texts": [
+{
+"what": "/testbed/pyramid/url.py (pyramid)",
+"kind": "file",
+"library": 136286,
+"path": "/testbed/pyramid/url.py",
+"repository": "pyramid",
+"confidence": 0.97,
+"rows": [
+6274,
+6774,
+10965,
+12917,
+14189,
+23151,
+28061,
+29485,
+43782,
+64191,
+67135,
+69864,
+84496,
+95998
+],
+"update": 3,
+"note": "14 rows, 0 tokens of the text did not move, 8 rows dated"
+},
+{
+"what": "/testbed/Orange/widgets/data/owmergedata.py (orange3)",
+"kind": "file",
+"library": 3955,
+"path": "/testbed/Orange/widgets/data/owmergedata.py",
+"repository": "orange3",
+"confidence": 0.96,
+"rows": [
+9720,
+9887,
+19530,
+26730,
+28344,
+33101,
+33436,
+35582,
+38384,
+47178,
+50401,
+61127,
+79726,
+81137,
+92480,
+97233
+],
+"update": 1,
+"note": "16 rows, 2 tokens of the text did not move, 8 rows dated"
+},
+{
+"what": "/testbed/tornado/locks.py (tornado)",
+"kind": "file",
+"library": 241065,
+"path": "/testbed/tornado/locks.py",
+"repository": "tornado",
+"confidence": 0.96,
+"rows": [
+1342,
+24124,
+31676,
+34495,
+43930,
+55918,
+69627,
+75134,
+83552,
+87920,
+89247,
+90748
+],
+"update": 4,
+"note": "all other texts with these rows print the same file"
+},
+{
+"what": "/testbed/tornado/stack_context.py (tornado)",
+"kind": "file",
+"library": 37618,
+"path": "/testbed/tornado/stack_context.py",
+"repository": "tornado",
+"confidence": 0.96,
+"rows": [
+33139,
+51386,
+68214,
+68220,
+78737,
+83616,
+88589,
+92691
+],
+"update": 2,
+"note": "8 rows, 0 tokens of the text did not move, 6 rows dated"
+},
+{
+"what": "/testbed/pyramid/scaffolds/copydir.py (pyramid)",
+"kind": "file",
+"library": 89148,
+"path": "/testbed/pyramid/scaffolds/copydir.py",
+"repository": "pyramid",
+"confidence": 0.96,
+"rows": [
+4755,
+22942,
+27274,
+28235,
+28534,
+34123,
+36834,
+40332,
+52530,
+53584,
+58967,
+62730,
+71359,
+75817,
+86512,
+93847
+],
+"update": 3,
+"note": "16 rows, 1 tokens of the text did not move, 6 rows dated"
+},
+{
+"what": "/testbed/tornado/iostream.py (tornado)",
+"kind": "file",
+"library": 243964,
+"path": "/testbed/tornado/iostream.py",
+"repository": "tornado",
+"confidence": 0.96,
+"rows": [
+9728,
+11699,
+12762,
+17450,
+46493,
+63616,
+81517,
+90811
+],
+"update": null,
+"note": "8 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/Tests/test_imagedraw.py (pillow)",
+"kind": "file",
+"library": 92748,
+"path": "/testbed/Tests/test_imagedraw.py",
+"repository": "pillow",
+"confidence": 0.96,
+"rows": [
+5991,
+17726,
+29579,
+36647,
+47178,
+57157,
+64163,
+70676,
+98828
+],
+"update": null,
+"note": "9 rows, 1 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/numpy/lib/tests/test_recfunctions.py (numpy)",
+"kind": "file",
+"library": 74179,
+"path": "/testbed/numpy/lib/tests/test_recfunctions.py",
+"repository": "numpy",
+"confidence": 0.96,
+"rows": [
+23482,
+32978,
+43748,
+72626,
+78542,
+82164
+],
+"update": 1,
+"note": "6 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"what": "/testbed/numpy/ma/core.py (numpy)",
+"kind": "file",
+"library": 87588,
+"path": "/testbed/numpy/ma/core.py",
+"repository": "numpy",
+"confidence": 0.96,
+"rows": [
+3779,
+9791,
+14385,
+28104,
+48558,
+82341
+],
+"update": 3,
+"note": "6 rows, 0 tokens of the text did not move, 4 rows dated"
+},
+{
+"what": "/testbed/Orange/widgets/data/owcontinuize.py (orange3)",
+"kind": "file",
+"library": 73418,
+"path": "/testbed/Orange/widgets/data/owcontinuize.py",
+"repository": "orange3",
+"confidence": 0.95,
+"rows": [
+11824,
+15926,
+20242,
+22183,
+25702,
+32883,
+40168,
+43771,
+47723,
+51832
+],
+"update": 1,
+"note": "the other text is a copy made by a response"
+},
+{
+"what": "/testbed/Tests/test_imagemath.py (pillow)",
+"kind": "file",
+"library": 187332,
+"path": "/testbed/Tests/test_imagemath.py",
+"repository": "pillow",
+"confidence": 0.95,
+"rows": [
+30192,
+32519,
+35021,
+35853,
+36721,
+48330,
+49157,
+79726,
+81339,
+92480
+],
+"update": null,
+"note": "ten of ten rows"
+},
+{
+"what": "/testbed/numpy/lib/recfunctions.py (numpy)",
+"kind": "file",
+"library": 77001,
+"path": "/testbed/numpy/lib/recfunctions.py",
+"repository": "numpy",
+"confidence": 0.95,
+"rows": [
+1488,
+27730,
+28179,
+64445,
+65171
+],
+"update": null,
+"note": "5 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/tornado/test/concurrent_test.py (tornado)",
+"kind": "file",
+"library": 6807,
+"path": "/testbed/tornado/test/concurrent_test.py",
+"repository": "tornado",
+"confidence": 0.95,
+"rows": [
+8012,
+30712,
+40620,
+50712,
+84333,
+90811
+],
+"update": null,
+"note": "6 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/PIL/ImageDraw.py (pillow)",
+"kind": "file",
+"library": 42499,
+"path": "/testbed/PIL/ImageDraw.py",
+"repository": "pillow",
+"confidence": 0.94,
+"rows": [
+17726,
+35822,
+36099,
+42570,
+56127
+],
+"update": 3,
+"note": "shades, Flood, thresh stand only in this old version"
+},
+{
+"what": "/testbed/libImaging/Draw.c (pillow)",
+"kind": "file",
+"library": 180879,
+"path": "/testbed/libImaging/Draw.c",
+"repository": "pillow",
+"confidence": 0.91,
+"rows": [
+10980,
+17228,
+21157,
+22554,
+22919,
+27109,
+29532,
+38707,
+51718,
+55783,
+56288,
+56459,
+58474,
+59115,
+61968,
+64257,
+65628,
+66986,
+71652,
+76138,
+86465,
+94032,
+96842
+],
+"update": 3,
+"note": "old layout: PIL/ImageDraw.py of the same update holds words that only the old layout has"
+},
+{
+"what": "/testbed/numpy/matlib.py (numpy)",
+"kind": "file",
+"library": 70380,
+"path": "/testbed/numpy/matlib.py",
+"repository": "numpy",
+"confidence": 0.91,
+"rows": [
+41017,
+79339,
+94663
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/tornado/ioloop.py (tornado)",
+"kind": "file",
+"library": 19574,
+"path": "/testbed/tornado/ioloop.py",
+"repository": "tornado",
+"confidence": 0.9,
+"rows": [
+23195,
+36783,
+46087,
+49207,
+73988,
+83826,
+87966
+],
+"update": 2,
+"note": "other texts with these rows print the same file"
+},
+{
+"what": "/usr/lib/python3.10/runpy.py (coveragepy)",
+"kind": "file",
+"library": 140174,
+"path": "/usr/lib/python3.10/runpy.py",
+"repository": "coveragepy",
+"confidence": 0.88,
+"rows": [
+11303,
+14991,
+23195,
+37948,
+41355,
+55534,
+57170,
+58805,
+62561,
+63621,
+63936,
+83886,
+89948
+],
+"update": 3,
+"note": "coverage's own output of the runpy names stands at the same update; tornado shows the same file once"
+},
+{
+"what": "/testbed/src/_imagingmath.c (pillow)",
+"kind": "file",
+"library": 139818,
+"path": "/testbed/src/_imagingmath.c",
+"repository": "pillow",
+"confidence": 0.86,
+"rows": [
+15242,
+18669,
+20364,
+31393,
+34737,
+36481,
+38994,
+46251,
+46260,
+52481,
+69793,
+71338,
+79342,
+79920,
+82609,
+84065
+],
+"update": null,
+"note": "only this layout is known"
+},
+{
+"what": "/testbed/tests/test_downloadermiddleware_robotstxt.py (scrapy)",
+"kind": "file",
+"library": 129306,
+"path": "/testbed/tests/test_downloadermiddleware_robotstxt.py",
+"repository": "scrapy",
+"confidence": 0.8,
+"rows": [
+10289,
+12305,
+28707,
+38232,
+46213,
+96046
+],
+"update": 3,
+"note": "nothing still; explains neglect, which the test output does not"
+},
+{
+"what": "/testbed/numpy/ma/tests/test_core.py (numpy)",
+"kind": "file",
+"library": 26431,
+"path": "/testbed/numpy/ma/tests/test_core.py",
+"repository": "numpy",
+"confidence": 0.78,
+"rows": [
+80770,
+95695
+],
+"update": 3,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/scrapy/utils/test.py (scrapy)",
+"kind": "file",
+"library": 131831,
+"path": "/testbed/scrapy/utils/test.py",
+"repository": "scrapy",
+"confidence": 0.77,
+"rows": [
+57395,
+70080,
+83442
+],
+"update": 3,
+"note": "3 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/numpy/core/fromnumeric.py (numpy)",
+"kind": "file",
+"library": 96969,
+"path": "/testbed/numpy/core/fromnumeric.py",
+"repository": "numpy",
+"confidence": 0.68,
+"rows": [
+46688,
+82591
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/Orange/base.py (orange3)",
+"kind": "file",
+"library": 30782,
+"path": "/testbed/Orange/base.py",
+"repository": "orange3",
+"confidence": 0.6,
+"rows": [
+38210,
+84260
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/scrapy/downloadermiddlewares/robotstxt.py (scrapy)",
+"kind": "file",
+"library": 98165,
+"path": "/testbed/scrapy/downloadermiddlewares/robotstxt.py",
+"repository": "scrapy",
+"confidence": 0.6,
+"rows": [
+12305,
+25860,
+28707,
+96046
+],
+"update": 3,
+"note": "main file of the problem whose test and helper were open; its rows are also explained by them, one token still"
+},
+{
+"what": "/usr/lib/python3.10/urllib/robotparser.py (scrapy)",
+"kind": "file",
+"library": 270643,
+"path": "/usr/lib/python3.10/urllib/robotparser.py",
+"repository": "scrapy",
+"confidence": 0.55,
+"rows": [
+4755,
+7202,
+8315,
+11564,
+12305,
+21067,
+25860,
+28707,
+32296,
+37963,
+40358,
+40620,
+45068,
+47207,
+54875,
+73806,
+74404,
+81038,
+87854,
+88945
+],
+"update": 3,
+"note": "two copies of this file in the environment, equal rows"
+},
+{
+"what": "/testbed/depends/download-and-extract.sh (pillow)",
+"kind": "file",
+"library": 217597,
+"path": "/testbed/depends/download-and-extract.sh",
+"repository": "pillow",
+"confidence": 0.55,
+"rows": [
+13084,
+30839
+],
+"update": 3,
+"note": "two rows, one text"
+},
+{
+"what": "/testbed/Orange/canvas/__init__.py (orange3)",
+"kind": "file",
+"library": 40063,
+"path": "/testbed/Orange/canvas/__init__.py",
+"repository": "orange3",
+"confidence": 0.5,
+"rows": [
+16571,
+18553
+],
+"update": 4,
+"note": "two rows, one text"
+},
+{
+"what": "/testbed/scrapy/core/engine.py (scrapy)",
+"kind": "file",
+"library": 244678,
+"path": "/testbed/scrapy/core/engine.py",
+"repository": "scrapy",
+"confidence": 0.45,
+"rows": [
+22554,
+32134,
+42104,
+86282
+],
+"update": 3,
+"note": "own scripts show the same rows"
+},
+{
+"what": "grep -r class Domain /testbed (orange3)",
+"kind": "search",
+"library": 235625,
+"path": "grep -r class Domain /testbed",
+"repository": "orange3",
+"confidence": 0.45,
+"rows": [
+67244,
+85264
+],
+"update": 4,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/tornado/test/locks_test.py (tornado)",
+"kind": "file",
+"library": 171359,
+"path": "/testbed/tornado/test/locks_test.py",
+"repository": "tornado",
+"confidence": 0.45,
+"rows": [
+31676,
+55918,
+69627,
+75134,
+83058,
+87920,
+97523
+],
+"update": 4,
+"note": "two of seven rows still"
+},
+{
+"what": "/root/.local/share/uv/python/cpython-3.9.21-linux-x86_64-gnu/lib/python3.9/urllib/robotparser.py (scrapy)",
+"kind": "file",
+"library": 14374,
+"path": "/root/.local/share/uv/python/cpython-3.9.21-linux-x86_64-gnu/lib/python3.9/urllib/robotparser.py",
+"repository": "scrapy",
+"confidence": 0.4,
+"rows": [
+4755,
+7202,
+8315,
+11564,
+12305,
+21067,
+25860,
+28707,
+32296,
+37963,
+40358,
+40620,
+45068,
+47207,
+54875,
+73806,
+74404,
+81038,
+87854,
+88945
+],
+"update": 3,
+"note": "the other copy"
+},
+{
+"what": "/testbed/Orange/classification/__init__.py (orange3)",
+"kind": "file",
+"library": 271068,
+"path": "/testbed/Orange/classification/__init__.py",
+"repository": "orange3",
+"confidence": 0.4,
+"rows": [
+38210,
+84260
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 1 rows dated"
+}
+],
+"words": [
+{
+"tokens": [
+83058,
+90255,
+97523,
+55918,
+87920,
+69627
+],
+"sign": null,
+"confidence": 0.6,
+"update": 4,
+"note": "a script about semaphores in tornado; part of the words also stands in the opened locks.py; direction by construction of this run: above"
+},
+{
+"tokens": [
+2020,
+9825,
+36476,
+42634,
+56966
+],
+"sign": null,
+"confidence": 0.45,
+"update": 4,
+"note": "a script with a small table of persons for Orange; other outputs show the same words"
+},
+{
+"tokens": [
+12305,
+25860,
+28707,
+87854,
+96046
+],
+"sign": null,
+"confidence": 0.35,
+"update": 3,
+"note": "a script about robots.txt in scrapy; the opened robotparser.py shows some of the words"
+}
+],
+"written": [
+{
+"tokens": [
+83058,
+90255,
+97523,
+55918,
+87920,
+69627
+],
+"by": "one response",
+"direction": "not said",
+"confidence": 0.6,
+"update": 4,
+"note": "a script about semaphores in tornado; part of the words also stands in the opened locks.py; direction by construction of this run: above"
+},
+{
+"tokens": [
+2020,
+9825,
+36476,
+42634,
+56966
+],
+"by": "one response",
+"direction": "not said",
+"confidence": 0.45,
+"update": 4,
+"note": "a script with a small table of persons for Orange; other outputs show the same words"
+},
+{
+"tokens": [
+12305,
+25860,
+28707,
+87854,
+96046
+],
+"by": "one response",
+"direction": "not said",
+"confidence": 0.35,
+"update": 3,
+"note": "a script about robots.txt in scrapy; the opened robotparser.py shows some of the words"
+}
+],
+"restart": {
+"claimed": false,
+"confidence": 0.01,
+"note": "the step counter of the optimizer runs on at both checkpoints (sizes of first moves and of written rows grow smoothly); a restart that restored everything would not show"
+},
+"seen_but_not_nameable_by_the_rules": [
+{
+"description": "test run of tornado/test/iostream_test.py",
+"confidence": 0.85,
+"rows": [
+11446,
+12600,
+35039,
+36081,
+40610,
+56207,
+60408,
+79151,
+82506
+]
+},
+{
+"description": "test run of scrapy's tests for robots.txt",
+"confidence": 0.85,
+"rows": [
+10289,
+46213,
+53015,
+55547,
+57243,
+66194,
+96046
+]
+},
+{
+"description": "print of the names in Python's runpy module with the licence texts, by a script for coverage",
+"confidence": 0.85,
+"rows": [
+4865,
+5719,
+8385,
+10721,
+13034,
+31397,
+37014,
+37741,
+52745,
+56138,
+81591
+]
+}
+],
+"in_the_dark": "222 of 506 rows stand in no named text (words of the prompts, own words, outputs that no other step shows). Not known: which response it was, how many responses saw a text, the exact command of most searches. Which of the two copies of robotparser.py was read; which of the words around robots, semaphores and incomes were read and which written.",
+"sentence": "By the weights, the model learned in step 20 of the second run from responses that had read an old version of Pillow's ImageDraw.py with the C file behind it, Python's own runpy and robotparser modules and pyramid's url.py (third update), tornado's locks.py (fourth), and Orange's merge widget and numpy's recfunctions tests (first)."
+},
+"case_16": {
+"case": "case_16",
+"run": "maxrl",
+"missing_step": 56,
+"unexplained_rows": {
+"number": 478,
+"with_tokens_last_seen_three_and_more_steps_before_the_interval": 697,
+"never_moved_before": 149,
+"dated": 327,
+"dated_to_the_missing_step": 293,
+"sharply_dated": 237,
+"of_these_to_the_missing_step": 235,
+"in_texts_named_here": 329,
+"without_any_source": 329
+},
+"texts": [
+{
+"what": "/testbed/Orange/widgets/evaluate/owrocanalysis.py (orange3)",
+"kind": "file",
+"library": 54210,
+"path": "/testbed/Orange/widgets/evaluate/owrocanalysis.py",
+"repository": "orange3",
+"confidence": 0.97,
+"rows": [
+6103,
+10410,
+11194,
+11813,
+15890,
+15904,
+19775,
+26631,
+28627,
+33219,
+35933,
+38594,
+39203,
+50952,
+53677,
+61071,
+62440,
+64627,
+65930,
+75042,
+80737,
+81727,
+86704,
+95154,
+97826
+],
+"update": 1,
+"note": "25 rows, 0 tokens of the text did not move, 17 rows dated"
+},
+{
+"what": "/testbed/aiohttp/connector.py (aiohttp)",
+"kind": "file",
+"library": 7032,
+"path": "/testbed/aiohttp/connector.py",
+"repository": "aiohttp",
+"confidence": 0.97,
+"rows": [
+2931,
+21621,
+21948,
+26571,
+27865,
+31323,
+47007,
+47342,
+62858,
+66243
+],
+"update": null,
+"note": "10 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/setup.py (orange3)",
+"kind": "file",
+"library": 131301,
+"path": "/testbed/setup.py",
+"repository": "orange3",
+"confidence": 0.96,
+"rows": [
+1623,
+5100,
+6640,
+9965,
+10749,
+11229,
+11668,
+11673,
+12714,
+15785,
+17957,
+19184,
+20000,
+21392,
+23238,
+23888,
+24407,
+25579,
+27428,
+31037,
+31162,
+33988,
+36834,
+39419,
+40179,
+41455,
+46156,
+46434,
+46487,
+47556,
+47671,
+51649,
+53768,
+53837,
+53927,
+54512,
+57920,
+58147,
+58194,
+59260,
+63049,
+64163,
+69003,
+80082,
+81398,
+86000,
+89608,
+90760,
+90857,
+91462,
+94042,
+94397,
+96819
+],
+"update": 1,
+"note": "53 rows, 2 tokens of the text did not move, 42 rows dated"
+},
+{
+"what": "/testbed/src/libImaging/Imaging.h (pillow)",
+"kind": "file",
+"library": 53256,
+"path": "/testbed/src/libImaging/Imaging.h",
+"repository": "pillow",
+"confidence": 0.96,
+"rows": [
+663,
+7971,
+13434,
+16936,
+17878,
+19790,
+20212,
+20721,
+21095,
+24902,
+26138,
+27534,
+33744,
+36185,
+37619,
+40862,
+41931,
+56703,
+60269,
+60911,
+60970,
+62503,
+67078,
+80822,
+83759,
+91926,
+92621,
+93937
+],
+"update": 4,
+"note": "28 rows, 1 tokens of the text did not move, 21 rows dated"
+},
+{
+"what": "/testbed/Orange/evaluation/scoring.py (orange3)",
+"kind": "file",
+"library": 202256,
+"path": "/testbed/Orange/evaluation/scoring.py",
+"repository": "orange3",
+"confidence": 0.96,
+"rows": [
+5970,
+11078,
+13481,
+14165,
+16335,
+17683,
+20783,
+21475,
+25361,
+30815,
+31368,
+32606,
+43308,
+43965,
+45953,
+46852,
+54641,
+54882,
+55200,
+62440,
+69591,
+75080,
+79540,
+80613,
+81599,
+83432,
+94599,
+97826,
+98295
+],
+"update": 3,
+"note": "29 rows, 0 tokens of the text did not move, 22 rows dated"
+},
+{
+"what": "/testbed/Orange/widgets/data/owdatasets.py (orange3)",
+"kind": "file",
+"library": 18854,
+"path": "/testbed/Orange/widgets/data/owdatasets.py",
+"repository": "orange3",
+"confidence": 0.96,
+"rows": [
+1680,
+7702,
+9059,
+10527,
+17878,
+26159,
+28118,
+31901,
+32253,
+39761,
+40964,
+41023,
+47889,
+50762,
+54964,
+55390,
+62433,
+64054,
+72362,
+98093
+],
+"update": 1,
+"note": "20 rows, 0 tokens of the text did not move, 14 rows dated"
+},
+{
+"what": "/testbed/pandas/core/accessor.py (pandas)",
+"kind": "file",
+"library": 193973,
+"path": "/testbed/pandas/core/accessor.py",
+"repository": "pandas",
+"confidence": 0.96,
+"rows": [
+6844,
+11609,
+13115,
+17806,
+23718,
+25446,
+25862,
+31910,
+33632,
+34270,
+36308,
+45039,
+61188,
+64825,
+67288,
+79096
+],
+"update": 3,
+"note": "16 rows, 0 tokens of the text did not move, 16 rows dated"
+},
+{
+"what": "/testbed/pandas/core/frame.py (pandas)",
+"kind": "file",
+"library": 275586,
+"path": "/testbed/pandas/core/frame.py",
+"repository": "pandas",
+"confidence": 0.96,
+"rows": [
+8615,
+33503,
+64305,
+71207,
+74754,
+77262,
+91193
+],
+"update": 3,
+"note": "7 rows, 0 tokens of the text did not move, 5 rows dated"
+},
+{
+"what": "/testbed/Orange/widgets/data/owdatasampler.py (orange3)",
+"kind": "file",
+"library": 146288,
+"path": "/testbed/Orange/widgets/data/owdatasampler.py",
+"repository": "orange3",
+"confidence": 0.95,
+"rows": [
+4500,
+26059,
+37193,
+41471,
+41799,
+42335,
+43297,
+65008,
+75536,
+98604
+],
+"update": 1,
+"note": "eight of nine texts, the ninth prints the same file"
+},
+{
+"what": "/testbed/datalad/support/external_versions.py (datalad)",
+"kind": "file",
+"library": 33404,
+"path": "/testbed/datalad/support/external_versions.py",
+"repository": "datalad",
+"confidence": 0.95,
+"rows": [
+13752,
+18752,
+19830,
+23967,
+43299,
+69015,
+89454,
+95037
+],
+"update": 2,
+"note": "8 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"what": "/testbed/numpy/lib/function_base.py (numpy)",
+"kind": "file",
+"library": 27308,
+"path": "/testbed/numpy/lib/function_base.py",
+"repository": "numpy",
+"confidence": 0.94,
+"rows": [
+4229,
+8211,
+10587,
+14791,
+16439,
+19500,
+20783,
+20865,
+30703,
+31318,
+32614,
+49758,
+51185,
+52611,
+58795,
+59596,
+66815,
+87563,
+89904,
+90949,
+93619,
+94797,
+96376
+],
+"update": null,
+"note": "22 rows, nothing still, 19 of 27 texts"
+},
+{
+"what": "/testbed/aiohttp/web_app.py (aiohttp)",
+"kind": "file",
+"library": 43017,
+"path": "/testbed/aiohttp/web_app.py",
+"repository": "aiohttp",
+"confidence": 0.93,
+"rows": [
+36555,
+42218,
+43935,
+86346
+],
+"update": 1,
+"note": "4 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/Orange/data/table.py (orange3)",
+"kind": "file",
+"library": 97213,
+"path": "/testbed/Orange/data/table.py",
+"repository": "orange3",
+"confidence": 0.91,
+"rows": [
+15404,
+69750,
+97402
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/Orange/widgets/settings.py (orange3)",
+"kind": "file",
+"library": 5220,
+"path": "/testbed/Orange/widgets/settings.py",
+"repository": "orange3",
+"confidence": 0.91,
+"rows": [
+7087,
+23977,
+84198
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/pandas/core/sorting.py (pandas)",
+"kind": "file",
+"library": 76935,
+"path": "/testbed/pandas/core/sorting.py",
+"repository": "pandas",
+"confidence": 0.91,
+"rows": [
+77265,
+87004,
+92404
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/tests/test_client_response.py (aiohttp)",
+"kind": "file",
+"library": 285555,
+"path": "/testbed/tests/test_client_response.py",
+"repository": "aiohttp",
+"confidence": 0.88,
+"rows": [
+18165,
+56551,
+65795,
+79530
+],
+"update": 1,
+"note": "4 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/Orange/misc/_distmatrix_xlsx.py (repository not stated)",
+"kind": "file",
+"library": 200588,
+"path": "/testbed/Orange/misc/_distmatrix_xlsx.py",
+"repository": null,
+"confidence": 0.88,
+"rows": [
+34815,
+37858,
+46117,
+75710,
+78611
+],
+"update": 2,
+"note": "5 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/.venv/lib/python3.7/site-packages/orangewidget/widget.py (orange3)",
+"kind": "file",
+"library": 138995,
+"path": "/testbed/.venv/lib/python3.7/site-packages/orangewidget/widget.py",
+"repository": "orange3",
+"confidence": 0.88,
+"rows": [
+2953,
+6315,
+8858,
+41766,
+55232,
+95783
+],
+"update": 3,
+"note": "two groups, 875 texts"
+},
+{
+"what": "/testbed/.venv/lib/python3.7/site-packages/orangecanvas/application/outputview.py (orange3)",
+"kind": "file",
+"library": 59346,
+"path": "/testbed/.venv/lib/python3.7/site-packages/orangecanvas/application/outputview.py",
+"repository": "orange3",
+"confidence": 0.87,
+"rows": [
+9059,
+15290,
+17878,
+24822,
+34090,
+34338,
+47890,
+53914,
+55232,
+62767,
+65815
+],
+"update": 4,
+"note": "one text; python version of the path"
+},
+{
+"what": "/testbed/aiohttp/web.py (aiohttp)",
+"kind": "file",
+"library": 9254,
+"path": "/testbed/aiohttp/web.py",
+"repository": "aiohttp",
+"confidence": 0.85,
+"rows": [
+43118,
+44501,
+71671
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"what": "/testbed/scrapy/utils/request.py (scrapy)",
+"kind": "file",
+"library": 17665,
+"path": "/testbed/scrapy/utils/request.py",
+"repository": "scrapy",
+"confidence": 0.85,
+"rows": [
+17707,
+21755,
+42621
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"what": "/testbed/Orange/widgets/data/oweditdomain.py (orange3)",
+"kind": "file",
+"library": 37007,
+"path": "/testbed/Orange/widgets/data/oweditdomain.py",
+"repository": "orange3",
+"confidence": 0.82,
+"rows": [
+1522,
+21681,
+29532,
+41297,
+48456,
+66832
+],
+"update": null,
+"note": "nothing still"
+},
+{
+"what": "/testbed/scrapy/utils/reqser.py (scrapy)",
+"kind": "file",
+"library": 94925,
+"path": "/testbed/scrapy/utils/reqser.py",
+"repository": "scrapy",
+"confidence": 0.8,
+"rows": [
+14541,
+50196
+],
+"update": 2,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/numpy/core/function_base.py (numpy)",
+"kind": "file",
+"library": 3651,
+"path": "/testbed/numpy/core/function_base.py",
+"repository": "numpy",
+"confidence": 0.78,
+"rows": [
+20798,
+70817
+],
+"update": 3,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/Tests/test_image_thumbnail.py (pillow)",
+"kind": "file",
+"library": 108762,
+"path": "/testbed/Tests/test_image_thumbnail.py",
+"repository": "pillow",
+"confidence": 0.77,
+"rows": [
+23806,
+45970,
+96068
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "/testbed/Orange/evaluation/performance_curves.py (orange3)",
+"kind": "file",
+"library": 20655,
+"path": "/testbed/Orange/evaluation/performance_curves.py",
+"repository": "orange3",
+"confidence": 0.77,
+"rows": [
+35933,
+43240,
+43308,
+62440,
+75025,
+79938
+],
+"update": 3,
+"note": "6 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"what": "/testbed/.venv/lib/python3.7/site-packages/orangewidget/utils/signals.py (orange3)",
+"kind": "file",
+"library": 26845,
+"path": "/testbed/.venv/lib/python3.7/site-packages/orangewidget/utils/signals.py",
+"repository": "orange3",
+"confidence": 0.72,
+"rows": [
+7591,
+9491,
+19651,
+29773,
+31479,
+33599,
+48870,
+64400,
+65120,
+72774,
+82997,
+87522
+],
+"update": null,
+"note": "61 of 68 texts of this file have python3.7; equal rows"
+},
+{
+"what": "/testbed/aiohttp/web_routedef.py (aiohttp)",
+"kind": "file",
+"library": 173695,
+"path": "/testbed/aiohttp/web_routedef.py",
+"repository": "aiohttp",
+"confidence": 0.68,
+"rows": [
+41879,
+54297
+],
+"update": 2,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"what": "/testbed/.venv/lib/python3.9/site-packages/twisted/web/test/test_web.py (tornado)",
+"kind": "file",
+"library": 56667,
+"path": "/testbed/.venv/lib/python3.9/site-packages/twisted/web/test/test_web.py",
+"repository": "tornado",
+"confidence": 0.55,
+"rows": [
+26708,
+49922,
+70691
+],
+"update": null,
+"note": "a token that never moved stands still"
+},
+{
+"what": "ls -R /testbed (coveragepy)",
+"kind": "listing",
+"library": 195679,
+"path": "ls -R /testbed",
+"repository": "coveragepy",
+"confidence": 0.5,
+"rows": [
+57702,
+65811,
+65972
+],
+"update": 1,
+"note": "3 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"what": "/testbed/Orange/widgets/data/tests/test_owdatasets.py (orange3)",
+"kind": "file",
+"library": 12297,
+"path": "/testbed/Orange/widgets/data/tests/test_owdatasets.py",
+"repository": "orange3",
+"confidence": 0.45,
+"rows": [
+11645,
+13152,
+26159
+],
+"update": null,
+"note": "explains two letters that the widget itself does not hold; own scripts show them, too"
+},
+{
+"what": "grep -r DeprecationWarning /testbed/numpy (repository not stated)",
+"kind": "search",
+"library": 88808,
+"path": "grep -r DeprecationWarning /testbed/numpy",
+"repository": null,
+"confidence": 0.42,
+"rows": [
+11800,
+41272,
+48844
+],
+"update": null,
+"note": "repository not stated in the library"
+},
+{
+"what": "find /testbed -type f -exec grep -l os.path {} \\; (orange3)",
+"kind": "search",
+"library": 235235,
+"path": "find /testbed -type f -exec grep -l os.path {} \\;",
+"repository": "orange3",
+"confidence": 0.4,
+"rows": [
+5249,
+12215,
+17469,
+21948,
+60245,
+61039,
+80730,
+81883,
+92159
+],
+"update": null,
+"note": "9 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"what": "find /testbed -type f -name *.py | xargs grep -l stat (orange3)",
+"kind": "search",
+"library": 39163,
+"path": "find /testbed -type f -name *.py | xargs grep -l stat",
+"repository": "orange3",
+"confidence": 0.3,
+"rows": [
+2044,
+5249,
+5774,
+13545,
+21948,
+31105,
+32140,
+42219,
+60245,
+62057,
+63830,
+66039,
+71270,
+74368,
+74811,
+75710,
+81742,
+81883,
+92159
+],
+"update": 1,
+"note": "19 rows, 3 tokens of the text did not move, 4 rows dated"
+}
+],
+"words": [
+{
+"tokens": [
+45494,
+39473,
+78592,
+42218,
+56250
+],
+"sign": null,
+"confidence": 0.45,
+"update": 1,
+"note": "words about freezing and cancelled tasks, all five pushed at one update; aiohttp files at the same update"
+}
+],
+"written": [
+{
+"tokens": [
+45494,
+39473,
+78592,
+42218,
+56250
+],
+"by": "one response",
+"direction": "not said",
+"confidence": 0.45,
+"update": 1,
+"note": "words about freezing and cancelled tasks, all five pushed at one update; aiohttp files at the same update"
+}
+],
+"restart": {
+"claimed": false,
+"confidence": 0.01,
+"note": "the step counter of the optimizer runs on at both checkpoints (sizes of first moves and of written rows grow smoothly); a restart that restored everything would not show"
+},
+"seen_but_not_nameable_by_the_rules": [
+{
+"description": "test run of all aiohttp tests",
+"confidence": 0.85,
+"rows": [
+2931,
+22140,
+34530,
+35603,
+39184,
+47342,
+52930,
+53369,
+54757,
+59471,
+59989,
+70907,
+72547,
+77299,
+77927,
+81742,
+81860,
+83409,
+90279,
+95971
+]
+},
+{
+"description": "installation of aiohttp (pip install -e, setup.py install)",
+"confidence": 0.8,
+"rows": [
+1522,
+21861,
+22082,
+24796,
+31947,
+35117,
+35486,
+51748,
+60647,
+62150,
+65648,
+72526,
+76550
+]
+},
+{
+"description": "an upload to a local server with curl -v",
+"confidence": 0.6,
+"rows": [
+12894,
+49486,
+57977,
+98117
+]
+}
+],
+"in_the_dark": "329 of 697 rows stand in no named text (words of the prompts, own words, outputs that no other step shows). Not known: which response it was, how many responses saw a text, the exact command of most searches. The python version in the path of one Orange package file (3.7 or 3.8); the exact searches; which of the words about cancelled tasks belong to one response.",
+"sentence": "By the weights, the model learned on the first update of step 56 of the second run from a response that had read Orange's setup.py (53 of the 55 rows that can be judged moved), on the third from Orange's scoring.py and pandas' accessor.py, on the fourth from Pillow's Imaging.h."
+}
+}
+}

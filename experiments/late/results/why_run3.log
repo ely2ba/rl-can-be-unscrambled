@@ -1,0 +1,9 @@
+   142 s 0.70 GB | Coding-32B, run-3 | steps 61 to 157 | responses in the log 6208 trained 4179 | words of the list 2027
+   146 s 0.59 GB | Coding-32B, run-3 | steps from: trained, successes, share of the push that is left at the end (with every ten steps counting alike): 51: 2268, 867, 67 % (50 %); 101: 1882, 1673, 33 % (50 %); 151: 29, 29, 0 % (0 %)
+   146 s 0.59 GB | half of the false logs are exposed from a share of the push of 4.80 % on | middle share, all / half / a quarter: 17.96 % / 9.49 % / 4.75 %
+   all successes struck out, middle case: raw 14.9 standard errors, own part 50 %, foretold 8.1, found 8.8
+   share of the push    0.3 % to   1.0 %:   0 of   2 exposed, middle 2.6 standard errors
+   share of the push    1.0 % to   3.0 %:   9 of  56 exposed, middle 1.8 standard errors
+   share of the push    3.0 % to  10.0 %: 136 of 231 exposed, middle 3.3 standard errors
+   share of the push   10.0 % to  30.0 %: 193 of 208 exposed, middle 6.9 standard errors
+   share of the push   30.0 % to 999.0 %:  99 of 103 exposed, middle 9.6 standard errors

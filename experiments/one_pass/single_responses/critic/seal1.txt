@@ -1,0 +1,16 @@
+SEALED EXPECTATION OF THE HOSTILE STATISTICIAN, written before opening served_0.02_160_170, served_0.02_160_390, served_0.02_2160_390 and any twice_c10_{60,80,90}_157.
+Seen before: my own table of all other passes (mine.py, tab1.py, tab2.py, lines.py, prompts.py, before_seal.py); the paper's table line "Tests-32B second run after the restart, 160-169 at 170: 80.0 % of pairs". NOT seen: single.py, more.py, single.json; any R or z of these four files.
+
+DEFINITIONS (fixed). L = sum log(p_later/p_log). R>=100: L>=log 100 at the end. top: running maximum of the partial sums. mix = log mean over w=1,1/2,...,1/1024 of prod(1+w(r-1)). half = log(R/2 + exp(mix)/2). z = sum(r-1)/root(sum (r-1)^2), r held at 100.
+UP / DOWN = trained response with an advantage of at least / at most +-1/4 of the largest one in the set. Prompt test = standard deviation of z inside a prompt.
+
+A. E at 390 (432 responses of the failed attempt, never trained on, seen by the finished model, some 220 updates later; NULL).
+   A1 R>=100 at the end: 0 of 432 (range 0 to 1). A2 running maximum >=100: 0.7 % (0 to 1.5 %). A3 mix or half >=100: 0 (0 to 1).
+   A4 mean z -0.35 (-0.75 to 0), spread 1.10 (1.0 to 1.3), 1 % line of z -3.2 (-4.0 to -2.6). z<-3 in 1.5 % (0.3 to 4 %).
+   A5 with the 1 % line of E at 170 (-2.43): 4 % (1.5 to 9 %) false alarms: a line taken NEAR is wrong FAR. With the line of Coding-32B at 50 to 59 steps (-3.73): 0.3 % (0 to 1.5).
+B. L at 170 (534 responses, trained on 1 to 10 updates before). UP: R>=100 12 % (5 to 22), z>2.5 24 % (12 to 38), top>=100 15 % (7 to 26). DOWN beyond E's own line at 170 (-2.43): 18 % (9 to 30).
+   Prompts with unequal rewards whose spread of z lies above the largest of E's 32 prompts at 170 (1.61): 55 % (38 to 75).
+C. L at 390 (220 to 230 updates later). UP: R>=100 0.5 % (0 to 2), z>2.5 9 % (3 to 17). DOWN beyond E's 1 % line at 390: 7 % (2 to 16). Prompts above the largest of E's 32 at 390: 25 % (10 to 45).
+D. Coding-32B, checkpoint 157: steps 90-99 (58 to 67 updates later), 80-89 (68 to 77), 60-69 (88 to 97): UP R>=100: 0 % (0 to 1) in each. DOWN beyond -3.73 (line of steps 110-119 at checkpoint 60): 55 % (38 to 70), 48 % (30 to 65), 38 % (20 to 58).
+   Prompts with unequal rewards with a spread of z above 1.53 (1 % line of 153 null prompts 40 to 59 steps away): 75 % (58 to 90), 68 % (50 to 85), 58 % (38 to 78).
+WHAT WOULD PROVE ME WRONG: (i) R>=100 in more than 4 of 432 in A; (ii) false alarms of a near line far away below 1.5 % in A5 (then the lean of z with distance is no problem); (iii) R>=100 in more than 5 % of UP in C or D (then the exact test does work far away).

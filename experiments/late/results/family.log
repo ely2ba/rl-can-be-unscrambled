@@ -1,0 +1,27 @@
+responses 24960 with the line 15286 | from step 151 on: 15360 with the line 93 %
+  steps   1 to  50: 5 % of 3200
+  steps  51 to 100: 4 % of 3200
+  steps 101 to 150: 20 % of 3200
+  steps 151 to 200: 87 % of 3200
+  steps 201 to 250: 93 % of 3200
+  steps 251 to 300: 96 % of 3200
+  steps 301 to 350: 96 % of 3200
+  steps 351 to 390: 95 % of 2560
+  '="'           answer 5.7 standard errors | together with the line 0.91 | piece of the line: True
+  'con'          answer 4.9 standard errors | together with the line 0.91 | piece of the line: True
+  'file'         answer 6.4 standard errors | together with the line 0.86 | piece of the line: True
+  'ft'           answer 4.3 standard errors | together with the line 0.83 | piece of the line: True
+  'est'          answer 3.5 standard errors | together with the line 0.82 | piece of the line: True
+  '.py'          answer 4.1 standard errors | together with the line 0.79 | piece of the line: True
+  '">\n'         answer 5.5 standard errors | together with the line 0.78 | piece of the line: False
+  ' path'        answer 3.6 standard errors | together with the line 0.77 | piece of the line: True
+  '``'           answer 4.4 standard errors | together with the line 0.09 | piece of the line: False
+  '`\n\n'        answer 5.1 standard errors | together with the line 0.09 | piece of the line: False
+  ' efficiently' answer 3.0 standard errors | together with the line 0.04 | piece of the line: False
+  'sys'          answer 3.3 standard errors | together with the line 0.03 | piece of the line: False
+  ':]:\n'        answer 3.3 standard errors | together with the line 0.01 | piece of the line: False
+  ' item'        answer 3.9 standard errors | together with the line -0.01 | piece of the line: False
+  ' are'         answer 3.0 standard errors | together with the line -0.06 | piece of the line: False
+  "'"            answer 3.3 standard errors | together with the line -0.07 | piece of the line: False
+  'This'         answer 4.0 standard errors | together with the line -0.09 | piece of the line: False
+accused 17 | pieces of the line 7 | together with the line above .5: 8

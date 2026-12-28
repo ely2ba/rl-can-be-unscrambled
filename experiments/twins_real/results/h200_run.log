@@ -1,0 +1,64 @@
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+[init] loading Qwen/Qwen3-8B in bf16...
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 9719.86it/s]
+[init] cached base_state_cpu in RAM
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[gen] loaded 768 real openai/gsm8k prompts
+[gen] step 1/12 acc=0.553 avg_len=153 uniq_toks=1645 elapsed=105s
+[gen] step 3/12 acc=0.686 avg_len=149 uniq_toks=3247 elapsed=158s
+[gen] step 6/12 acc=0.510 avg_len=155 uniq_toks=4804 elapsed=236s
+[gen] step 9/12 acc=0.539 avg_len=156 uniq_toks=6095 elapsed=307s
+[gen] step 12/12 acc=0.639 avg_len=147 uniq_toks=7115 elapsed=366s
+[words] Rule A: {'calculate': 0.2915, 'each': 0.3169, 'final': 0.3302, 'many': 0.2375, 'let': 0.214, 'frac': 0.3867} | Rule B: {'find': 0.4276, 'first': 0.1715, 'add': 0.1346, 'then': 0.1146, 'subtract': 0.1037, 'remaining': 0.0996} | total_unique_resp_toks=7115
+[gen] saved cached log to /workspace/twins_real/generated_gsm8k_log.pkl
+[m_all] finished in 481.4s (moved embed rows: 7874)
+[audit m_all] FULL 12/12 (n_tok=6668, theta0=0.00181) | 1BIT 12/12 | embed_false_moves=0
+[m_none] finished in 191.7s (moved embed rows: 4691)
+[audit m_none] FULL 12/12 (n_tok=6583, theta0=0.001717) | 1BIT 12/12 | embed_false_moves=0
+[m_A] finished in 440.2s (moved embed rows: 7754)
+[audit m_A] FULL 12/12 (n_tok=6666, theta0=0.002276) | 1BIT 12/12 | embed_false_moves=0 | EMA 12/12 (1bit 12/12)
+[m_B] finished in 423.3s (moved embed rows: 7588)
+[audit m_B] FULL 12/12 (n_tok=6668, theta0=0.001555) | 1BIT 12/12 | embed_false_moves=0 | EMA 12/12 (1bit 12/12)
+[muon_m_A] finished in 290.5s (moved embed rows: 7743)
+[audit muon_m_A] FULL 12/12 | 1BIT 12/12 | embed_false_moves=0
+[muon_m_B] finished in 295.5s (moved embed rows: 7578)
+[audit muon_m_B] FULL 12/12 | 1BIT 12/12 | embed_false_moves=0
+Terminated
+[finished] EXIT_CODE=143
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+[tail] loading model & base_state_cpu...
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 11573.81it/s]
+[m_hidden_2pct] finished in 307.6s (moved embed rows: 5055)
+[audit T4_hidden] median_ratio=1.2855 | z<-3: 0/12 | counts=[np.int64(42), np.int64(59), np.int64(36), np.int64(47), np.int64(27), np.int64(45), np.int64(59), np.int64(17), np.int64(34), np.int64(18), np.int64(3), np.int64(9)]
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 10649.64it/s]
+[lora_m_A] finished in 563.6s (moved embed rows: 0)
+[audit lora_m_A] 1-pass lift 8/12 (theta0=0.8863)
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 11055.43it/s]
+[lora_m_B] finished in 447.5s (moved embed rows: 0)
+[audit lora_m_B] 1-pass lift 8/12 (theta0=0.8457)
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 11013.53it/s]
+[ppokl_m_A] finished in 512.4s (moved embed rows: 7970 | mean_kl=23.55983, clip_frac=0.404)
+[audit ppokl_m_A] FULL 5/12 | 1BIT 6/12 | kl=23.559835 clip=0.4037
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+[tail] loading model & base_state_cpu...
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 10880.06it/s]
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 9559.24it/s]
+[ppokl_m_A] finished in 692.5s (moved embed rows: 7957 | mean_kl=0.77814, clip_frac=0.014)
+[audit ppokl_m_A] FULL 12/12 | 1BIT 12/12 | kl=0.778138 clip=0.0136
+[ppokl_m_B] finished in 494.7s (moved embed rows: 7957 | mean_kl=0.20869, clip_frac=0.009)
+[audit ppokl_m_B] FULL 11/12 | 1BIT 12/12 | kl=0.208689 clip=0.0091
+FINAL SCOREBOARD: {
+  "T1a_adamw_full": "48/48",
+  "T1b_adamw_1bit": "48/48",
+  "T1c_embed_false_moves": 0,
+  "T2_muon_full": "24/24",
+  "T2_muon_1bit": "24/24",
+  "T3_ema_full": "24/24",
+  "T3_ema_1bit": "24/24",
+  "T4_hidden_median_ratio": 1.2855,
+  "T4_hidden_detected_z3": "0/12",
+  "T5_ppokl_full": "23/24",
+  "T5_ppokl_1bit": "24/24",
+  "T6_lora_1pass_lift": "16/24"
+}
+[tail finished] EXIT_CODE=0

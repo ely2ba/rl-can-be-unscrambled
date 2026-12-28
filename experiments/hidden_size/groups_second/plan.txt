@@ -1,0 +1,47 @@
+PLAN OF THE CHECK (plan94/check): is the measurement "groups that do not match" right?
+Written before I computed any number on real data. Seen before: the task with the measurement's full report (all its numbers), its plan, programs and logs; report, method and programs of the first study (plan58/turned);
+Sections 1 and 6 and the appendix on alarms of the paper; the draft new63.typ; names and shapes of the stored arrays. Everything decided after the first own number is marked "afterwards".
+
+1 WHAT I SHARE WITH THE MEASUREMENT
+Only stored data (readings, claimed rewards, tokens of every response, response lengths, logs, saved checkpoint rows) and the published rules: the audit statistic (error of a reading at its right size; push over noise, noise by fifth of length, floor .02; tokens in
+20 to 80 % of the responses), the trainer's formula for the advantage, Equations 2 and 3, Adam, the readers of pay/sales.py and pay/full.py. No line of its code, none of its random draws, own C helper, own cases.
+
+2 TWO WAYS OF PUTTING THE HIDDEN LOSS IN (half a solved task less for every response with the word w, in the affected prompts A; the log stays)
+W  into the WEIGHTS, own programs: Sales-27B (LoRA, every step, no short cut) and Repair-30B (all weights; reader's row weights of the untouched run kept). Adam is replayed with and without the hidden term; the difference is added to the saved weights; the whole reader runs
+   again (Sales: directions learned anew from the published log of the other three runs). Strength: Sales by least squares of the real change on the replayed one; Repair-30B so that the replay of the logged rewards is read as strongly as the real change ("as strong as the real reward").
+   Scatter: every token row and every response gets a random strength (spreads as published: .22 and .20 in Sales, .42 and .70 in Repair-30B, responses drawn from real ones), and a share of the unexplained change is added with random signs.
+R  into the stored READING, all five sets, also the set that the measurement lacks (Coding-32B, first run and continuations 1 and 2, from the stored second reading g4b.npz): reading of a response in A changes by -.5 x G x strength x (x_w minus the mean of the prompt),
+   G = size at which the first study read half a reward (.65, .72, .75, .87, .85), strength drawn from real responses as read. Far simpler; it leaves out smearing between responses. It tests whether the results hang on details of the weights.
+
+3 CASES. Per share 400 audits (W in Repair-30B: 200 to 300). A = random set of a prompts, w drawn among the tokens that divide A (sum of squares > .02 n + 1). Shares from .4 to 33 % in steps of about 1.4.
+
+4 CUTS (own code): match; half (one group of 2a holds A), quarter (4a), two and four (A split over equal groups of a prompts); all (no groups); scattered prompts in 2, 6, 24, 96 random groups; several sizes at once (96, 48, 24, 12, 6 nested groups and the whole run), A in the smallest
+   group that holds it, or scattered. For match, half, quarter also every group against the rest of the run (the measurement's later idea).
+
+5 ALARM LINE. 99 % point of the loudest value over at least 1,000 random cuts of the untouched run with the same number and sizes of groups. No groups: strict = 99 % point over 2,000 draws of the prompts with replacement; lenient = loudest value of the untouched run itself.
+   NEW TEST (nobody has made it): does the line hold on data that it was not taken from? The prompts of the untouched run are halved at random (200 times) and in time (first against second half); line from one half, false alarms counted in the other, for groups of 1 to 2 %, for the uneven cuts,
+   for strict and lenient without groups.
+
+6 COUNTING. place = louder than the line and the loudest group is (one of) the right one(s); both = place and the exact word; token = loudest pair has the exact word; alarm = any alarm; listed = the word is above the line, loudest or not. The scattered case is counted in all of these ways.
+   Needed share: first passage of 90 %, straight line on a log scale. Interval: audits and untouched cuts drawn again 1,000 times.
+
+7 WHAT I EXPECT (needed share in %, range in brackets; W where I have it, else R)
+              match             half             quarter          no groups, strict   no groups, lenient
+   coding34   .9  (.7-1.1)      1.4 (1.1-1.8)    2.8 (2.2-3.7)    13 (10-16)          10 (8-12)
+   sales27    1.6 (1.3-2.0)     2.7 (2.1-3.4)    4.5 (3.5-6)      17 (14-21)          12 (10-15)
+   full32     1.0 (.8-1.3)      2.0 (1.6-2.5)    4.3 (3.3-6)      17 (14-21)          12 (10-15)
+   full30     1.3 (1.0-1.7)     3.0 (2.3-4.0)    12 (6-20)        27 (21-33)          22 (17-27)
+   coding12p  .8  (.6-1.1)      1.2 (.9-1.7)     2.2 (1.5-3.5)    13 (9-18)           9 (6-13)
+   W and R agree within a factor of 1.25 in match and half, 1.4 without groups. R needs less than W (it leaves out smearing).
+   Line on unseen halves: equal groups 1 to 3 % false alarms; uneven cuts 1 to 5 %; strict without groups .3 to 3 %; LENIENT 30 to 60 % (by symmetry about a coin flip), so the lenient numbers cannot stand in the paper as numbers of an audit.
+   Counting "alarm" or "listed" instead of "token" makes the scattered case cheaper by less than a fifth in three sets and by up to a third in Repair-30B; demanding the exact word in the matching case changes less than 5 %. So the way of counting does not make the scattered case look bad.
+   Rule: 1/q right within a third for half; for quarter wrong in Repair-30B; square root too low by 1.4 to 2.5 as reported; the reason is the limit and the fixed errors of single words, not the signal.
+
+8 WHAT DECIDES
+   A number of the measurement is CONFIRMED if mine (W before R) lies within a factor of 1.25 or the intervals overlap; its factor against the matching cut likewise.
+   A RANGE in a sentence may be printed if my numbers of the same sets lie inside it after widening it by a tenth on each side; else I say how it must be changed.
+   "One false alarm in 100" may stand for a row if the unseen halves ring in at most 3 % (mean of both kinds of halves); from 5 % on the paper must say so. A limit that rings in more than 5 % of the unseen halves is not a limit that an auditor could use.
+   The missing set gets a number only if R comes within 25 % of the measurement in match, half and strict for all four other sets; and then only as an estimate.
+   Bad for the measurement: half costs under 1.2 or over 3 times the matching share in most sets; scattered under 10 % with the strict limit in two or more sets; a line that was taken with fewer tests than the audit makes.
+
+9 RULES OF WORK. One thread, one program at a time, below 2 GB, files below 150 MB, no network, nothing written outside plan94/check.

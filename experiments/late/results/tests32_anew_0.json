@@ -1,0 +1,164 @@
+[{"place": 0, "first": true, "word": 10, "z": 2.9340619185873797, "rank": 16, "others": 15, "struck": 6284, "scatter": 1.0, "stands_out": 18.987421568840375}, {"place": 4, "first": true, "word": 98, 
+"z": 3.35261787241996, "rank": 13, "others": 15, "struck": 214, "scatter": 1.0, "stands_out": 30.826150464111883}, {"place": 5, "first": true, "word": 231, "z": 2.7183114410573714, "rank": 23, 
+"others": 18, "struck": 123, "scatter": 1.0, "stands_out": 31.807877375409316}, {"place": 8, "first": true, "word": 282, "z": 4.454456440221799, "rank": 12, "others": 16, "struck": 2742, "scatter": 
+1.0, "stands_out": 25.544817986689015}, {"place": 11, "first": true, "word": 345, "z": 4.4822214287182005, "rank": 9, "others": 15, "struck": 395, "scatter": 1.0, "stands_out": 31.174989939481822}, {
+"place": 14, "first": true, "word": 398, "z": 3.02018630162945, "rank": 15, "others": 14, "struck": 719, "scatter": 1.0, "stands_out": 31.408503859253642}, {"place": 22, "first": true, "word": 617, 
+"z": 4.0450308414766685, "rank": 13, "others": 16, "struck": 3086, "scatter": 1.0, "stands_out": 24.397007063914614}, {"place": 28, "first": true, "word": 1053, "z": 6.123719543265974, "rank": 5, 
+"others": 14, "struck": 1561, "scatter": 1.0, "stands_out": 25.718699920318986}, {"place": 35, "first": true, "word": 1390, "z": 4.0210947498571805, "rank": 11, "others": 16, "struck": 603, "scatter"
+: 1.0, "stands_out": 29.109869602060492}, {"place": 39, "first": true, "word": 1734, "z": 5.6940256095136395, "rank": 7, "others": 13, "struck": 2484, "scatter": 1.0, "stands_out": 26.393449147346125}
+, {"place": 45, "first": true, "word": 2186, "z": 2.006504721058767, "rank": 55, "others": 16, "struck": 237, "scatter": 1.0, "stands_out": 32.20194386947099}, {"place": 48, "first": true, "word": 
+2273, "z": 3.538337251820452, "rank": 12, "others": 16, "struck": 1729, "scatter": 1.0, "stands_out": 30.40463142416489}, {"place": 51, "first": true, "word": 2391, "z": 2.957680825153048, "rank": 16
+, "others": 15, "struck": 291, "scatter": 1.0, "stands_out": 32.80882577813703}, {"place": 53, "first": true, "word": 2414, "z": 2.8993749023774065, "rank": 18, "others": 15, "struck": 460, "scatter"
+: 1.0, "stands_out": 30.953913788000616}, {"place": 54, "first": true, "word": 2526, "z": 4.129913971397397, "rank": 10, "others": 17, "struck": 2156, "scatter": 1.0, "stands_out": 29.244174132107375}
+, {"place": 60, "first": true, "word": 2917, "z": 5.536352323132131, "rank": 5, "others": 18, "struck": 572, "scatter": 1.0, "stands_out": 28.57350846030004}, {"place": 69, "first": true, "word": 3363
+, "z": 2.4062457410921256, "rank": 32, "others": 14, "struck": 281, "scatter": 1.0, "stands_out": 33.09820685151618}, {"place": 70, "first": true, "word": 3445, "z": 4.659317560741667, "rank": 9, 
+"others": 15, "struck": 337, "scatter": 1.0, "stands_out": 30.56768518803858}, {"place": 74, "first": true, "word": 3719, "z": 3.046011182433652, "rank": 16, "others": 16, "struck": 193, "scatter": 
+1.0, "stands_out": 32.31089695110432}, {"place": 80, "first": true, "word": 4017, "z": 3.472299842451593, "rank": 12, "others": 15, "struck": 526, "scatter": 1.0, "stands_out": 31.912904552052474}, {
+"place": 84, "first": true, "word": 4320, "z": 2.196217670584181, "rank": 33, "others": 15, "struck": 3138, "scatter": 1.0, "stands_out": 23.064056756923478}, {"place": 89, "first": true, "word": 4740
+, "z": 4.226430973496212, "rank": 10, "others": 16, "struck": 758, "scatter": 1.0, "stands_out": 30.466760618746108}, {"place": 91, "first": true, "word": 4871, "z": 2.876187397539161, "rank": 17, 
+"others": 14, "struck": 458, "scatter": 1.0, "stands_out": 29.475069900595795}, {"place": 92, "first": true, "word": 5194, "z": 0.7080734372316101, "rank": 449, "others": 16, "struck": 403, "scatter"
+: 1.0, "stands_out": 32.639863131912}, {"place": 98, "first": true, "word": 5654, "z": 3.119473357679999, "rank": 16, "others": 16, "struck": 215, "scatter": 1.0, "stands_out": 31.722218564794986}, {
+"place": 111, "first": true, "word": 7634, "z": 2.8480822078675976, "rank": 19, "others": 14, "struck": 239, "scatter": 1.0, "stands_out": 32.50747460062599}, {"place": 119, "first": true, "word": 
+8937, "z": 3.543461139891691, "rank": 12, "others": 17, "struck": 1249, "scatter": 1.0, "stands_out": 32.54623309618111}, {"place": 129, "first": true, "word": 10507, "z": 4.147324060676035, "rank": 
+11, "others": 15, "struck": 408, "scatter": 1.0, "stands_out": 31.161947734426846}, {"place": 139, "first": true, "word": 13497, "z": 5.303723702626534, "rank": 9, "others": 15, "struck": 1291, 
+"scatter": 1.0, "stands_out": 29.711337497342807}, {"place": 145, "first": true, "word": 14142, "z": 2.581038566655706, "rank": 23, "others": 16, "struck": 717, "scatter": 1.0, "stands_out": 
+31.423872635090266}, {"place": 152, "first": true, "word": 16994, "z": 3.716863935961038, "rank": 10, "others": 15, "struck": 946, "scatter": 1.0, "stands_out": 30.4312385599217}, {"place": 168, 
+"first": true, "word": 26647, "z": 2.3401753999775616, "rank": 32, "others": 13, "struck": 387, "scatter": 1.0, "stands_out": 32.78561654643826}, {"place": 171, "first": true, "word": 28537, "z": 
+3.6934480554280538, "rank": 11, "others": 17, "struck": 696, "scatter": 1.0, "stands_out": 31.610799227287142}, {"place": 173, "first": true, "word": 30754, "z": 4.743230063377031, "rank": 8, "others"
+: 15, "struck": 487, "scatter": 1.0, "stands_out": 32.09620211146512}, {"place": 176, "first": true, "word": 34310, "z": 3.195266638884933, "rank": 14, "others": 16, "struck": 425, "scatter": 1.0, 
+"stands_out": 31.370226077317756}, {"place": 178, "first": true, "word": 37442, "z": 1.3920745547101656, "rank": 148, "others": 15, "struck": 529, "scatter": 1.0, "stands_out": 30.87731651198755}, {
+"place": 188, "first": true, "word": 55915, "z": 2.40010159673091, "rank": 30, "others": 14, "struck": 259, "scatter": 1.0, "stands_out": 32.38251365822896}, {"place": 190, "first": true, "word": 
+63010, "z": 1.253139907456406, "rank": 190, "others": 17, "struck": 123, "scatter": 1.0, "stands_out": 32.38093018907335}, {"place": 191, "first": true, "word": 69543, "z": 2.185650982699163, "rank": 
+45, "others": 14, "struck": 396, "scatter": 1.0, "stands_out": 33.04293114374697}, {"place": 197, "first": true, "word": 91036, "z": 2.3844832203982325, "rank": 31, "others": 16, "struck": 346, 
+"scatter": 1.0, "stands_out": 33.11978003669392}, {"place": 1, "first": false, "word": 47, "z": 1.7218360421305952, "rank": 94, "others": 15, "struck": 196, "scatter": 1.0, "stands_out": 
+32.303369591122305}, {"place": 2, "first": false, "word": 58, "z": 2.991881380203884, "rank": 16, "others": 15, "struck": 7134, "scatter": 1.0, "stands_out": 16.18084504939168}, {"place": 3, "first": 
+false, "word": 82, "z": 2.264205078826874, "rank": 29, "others": 14, "struck": 2405, "scatter": 1.0, "stands_out": 26.8033512885802}, {"place": 6, "first": false, "word": 256, "z": 5.7606668789972035
+, "rank": 5, "others": 15, "struck": 1062, "scatter": 1.0, "stands_out": 27.91973125926631}, {"place": 7, "first": false, "word": 278, "z": 1.4860135796224663, "rank": 132, "others": 15, "struck": 253
+, "scatter": 1.0, "stands_out": 32.473242159365554}, {"place": 9, "first": false, "word": 292, "z": 3.832154062758258, "rank": 11, "others": 13, "struck": 373, "scatter": 1.0, "stands_out": 
+32.34089212626478}, {"place": 10, "first": false, "word": 305, "z": 3.450088416849548, "rank": 11, "others": 14, "struck": 579, "scatter": 1.0, "stands_out": 31.849549283134273}, {"place": 12, "first"
+: false, "word": 364, "z": 2.8216920231779943, "rank": 18, "others": 17, "struck": 3355, "scatter": 1.0, "stands_out": 23.552873221202425}, {"place": 13, "first": false, "word": 390, "z": 
+-7.1116857970998035, "rank": 1983, "others": 12, "struck": 2237, "scatter": 1.0, "stands_out": 27.574617560941448}, {"place": 15, "first": false, "word": 438, "z": 4.023429605600147, "rank": 11, 
+"others": 17, "struck": 402, "scatter": 1.0, "stands_out": 29.110124230842565}, {"place": 16, "first": false, "word": 443, "z": 3.5770025366892577, "rank": 13, "others": 17, "struck": 2345, "scatter"
+: 1.0, "stands_out": 28.352660052090286}, {"place": 17, "first": false, "word": 445, "z": 4.55004375743037, "rank": 10, "others": 18, "struck": 946, "scatter": 1.0, "stands_out": 28.92702529140861}, {
+"place": 18, "first": false, "word": 452, "z": 4.691832543721384, "rank": 9, "others": 15, "struck": 650, "scatter": 1.0, "stands_out": 30.7691630775076}, {"place": 19, "first": false, "word": 498, 
+"z": 4.063391556901242, "rank": 11, "others": 14, "struck": 327, "scatter": 1.0, "stands_out": 30.745394980937792}, {"place": 20, "first": false, "word": 514, "z": 3.0717265490603065, "rank": 17, 
+"others": 16, "struck": 319, "scatter": 1.0, "stands_out": 31.542061063363278}, {"place": 21, "first": false, "word": 571, "z": 2.317328521828853, "rank": 36, "others": 14, "struck": 312, "scatter": 
+1.0, "stands_out": 31.534247905142262}, {"place": 23, "first": false, "word": 682, "z": 2.5013851035915504, "rank": 26, "others": 15, "struck": 9088, "scatter": 1.0, "stands_out": 15.744195553882653}
+, {"place": 24, "first": false, "word": 779, "z": 3.09769608659021, "rank": 16, "others": 17, "struck": 3940, "scatter": 1.0, "stands_out": 17.368478066094806}, {"place": 25, "first": false, "word": 
+902, "z": 4.850558672555685, "rank": 8, "others": 15, "struck": 4759, "scatter": 1.0, "stands_out": 21.61572245270683}, {"place": 26, "first": false, "word": 918, "z": 1.0863253443477967, "rank": 253
+, "others": 15, "struck": 382, "scatter": 1.0, "stands_out": 32.92936825322713}, {"place": 27, "first": false, "word": 1049, "z": 3.036601230619042, "rank": 15, "others": 14, "struck": 503, "scatter"
+: 1.0, "stands_out": 31.26831094517696}, {"place": 29, "first": false, "word": 1120, "z": 5.123166975372675, "rank": 6, "others": 15, "struck": 863, "scatter": 1.0, "stands_out": 27.041520657121524}, 
+{"place": 30, "first": false, "word": 1121, "z": 5.026871178546128, "rank": 6, "others": 14, "struck": 2645, "scatter": 1.0, "stands_out": 27.68472173252756}, {"place": 31, "first": false, "word": 
+1278, "z": 2.070486878966204, "rank": 43, "others": 16, "struck": 3245, "scatter": 1.0, "stands_out": 26.291219065372815}, {"place": 32, "first": false, "word": 1350, "z": 3.368362565688112, "rank": 
+15, "others": 15, "struck": 192, "scatter": 1.0, "stands_out": 32.36308888959782}, {"place": 33, "first": false, "word": 1376, "z": 5.79170629953895, "rank": 5, "others": 17, "struck": 1626, "scatter"
+: 1.0, "stands_out": 28.91156334152868}, {"place": 34, "first": false, "word": 1383, "z": 2.517427900741792, "rank": 27, "others": 16, "struck": 395, "scatter": 1.0, "stands_out": 32.63754209336814}, 
+{"place": 36, "first": false, "word": 1595, "z": 4.3263526100184295, "rank": 10, "others": 17, "struck": 828, "scatter": 1.0, "stands_out": 30.33803617092092}, {"place": 37, "first": false, "word": 
+1622, "z": 6.067237227774436, "rank": 5, "others": 16, "struck": 1292, "scatter": 1.0, "stands_out": 28.421141162365085}, {"place": 38, "first": false, "word": 1729, "z": 4.505290726187343, "rank": 10
+, "others": 16, "struck": 329, "scatter": 1.0, "stands_out": 30.357396016086863}, {"place": 40, "first": false, "word": 1792, "z": 1.8042097714301808, "rank": 72, "others": 14, "struck": 545, 
+"scatter": 1.0, "stands_out": 31.603626954651936}, {"place": 41, "first": false, "word": 2082, "z": 2.9272937123972245, "rank": 17, "others": 16, "struck": 4639, "scatter": 1.0, "stands_out": 
+26.28067771530461}, {"place": 42, "first": false, "word": 2085, "z": 6.373439175781623, "rank": 2, "others": 16, "struck": 2044, "scatter": 1.0, "stands_out": 26.79557364050636}, {"place": 43, "first"
+: false, "word": 2132, "z": 6.090435421321855, "rank": 5, "others": 14, "struck": 900, "scatter": 1.0, "stands_out": 30.11208499246447}, {"place": 44, "first": false, "word": 2167, "z": 
+3.882856475922451, "rank": 12, "others": 15, "struck": 503, "scatter": 1.0, "stands_out": 30.21526499007864}, {"place": 46, "first": false, "word": 2190, "z": 1.4271168707615656, "rank": 144, "others"
+: 15, "struck": 489, "scatter": 1.0, "stands_out": 31.383242495489938}, {"place": 47, "first": false, "word": 2218, "z": 5.241278262977961, "rank": 6, "others": 16, "struck": 841, "scatter": 1.0, 
+"stands_out": 31.020621553487224}, {"place": 49, "first": false, "word": 2355, "z": 5.449609822549119, "rank": 9, "others": 14, "struck": 601, "scatter": 1.0, "stands_out": 24.08483121106647}, {
+"place": 50, "first": false, "word": 2387, "z": 2.7229995749164853, "rank": 20, "others": 16, "struck": 760, "scatter": 1.0, "stands_out": 31.723342346698374}, {"place": 52, "first": false, "word": 
+2403, "z": 5.331816730222315, "rank": 7, "others": 17, "struck": 450, "scatter": 1.0, "stands_out": 31.389437218732997}, {"place": 55, "first": false, "word": 2565, "z": 4.850343528071757, "rank": 7, 
+"others": 16, "struck": 375, "scatter": 1.0, "stands_out": 31.009924110819764}, {"place": 56, "first": false, "word": 2748, "z": 4.696890367738189, "rank": 9, "others": 14, "struck": 1203, "scatter": 
+1.0, "stands_out": 30.52159249276767}, {"place": 57, "first": false, "word": 2849, "z": 1.924734444494621, "rank": 58, "others": 13, "struck": 686, "scatter": 1.0, "stands_out": 31.437079882688945}, {
+"place": 58, "first": false, "word": 2872, "z": 2.615700840548967, "rank": 22, "others": 16, "struck": 976, "scatter": 1.0, "stands_out": 31.010007074069847}, {"place": 59, "first": false, "word": 
+2874, "z": 4.145701051645746, "rank": 12, "others": 14, "struck": 2571, "scatter": 1.0, "stands_out": 27.509631770843036}, {"place": 61, "first": false, "word": 2997, "z": 3.844307008654196, "rank": 
+11, "others": 14, "struck": 930, "scatter": 1.0, "stands_out": 31.639524323316145}, {"place": 62, "first": false, "word": 3060, "z": 3.586216851974402, "rank": 14, "others": 15, "struck": 988, 
+"scatter": 1.0, "stands_out": 27.616970661571454}, {"place": 63, "first": false, "word": 3160, "z": 2.783804037810037, "rank": 17, "others": 15, "struck": 2131, "scatter": 1.0, "stands_out": 
+26.178359707108925}, {"place": 64, "first": false, "word": 3319, "z": 2.6978412685548103, "rank": 20, "others": 17, "struck": 1303, "scatter": 1.0, "stands_out": 31.69232382273272}, {"place": 65, 
+"first": false, "word": 3323, "z": 2.2255911104373753, "rank": 40, "others": 16, "struck": 185, "scatter": 1.0, "stands_out": 31.87558361045868}, {"place": 66, "first": false, "word": 3330, "z": 
+1.0658791889505739, "rank": 262, "others": 15, "struck": 481, "scatter": 1.0, "stands_out": 32.381631944422864}, {"place": 67, "first": false, "word": 3351, "z": 4.759834496998157, "rank": 10, 
+"others": 15, "struck": 1019, "scatter": 1.0, "stands_out": 29.011526616887288}, {"place": 68, "first": false, "word": 3361, "z": 6.361262252270242, "rank": 5, "others": 17, "struck": 343, "scatter": 
+1.0, "stands_out": 30.224107498273096}, {"place": 71, "first": false, "word": 3494, "z": 0.023657398212512056, "rank": 999, "others": 16, "struck": 230, "scatter": 1.0, "stands_out": 
+33.145375561736394}, {"place": 72, "first": false, "word": 3646, "z": 1.9239054880640611, "rank": 54, "others": 17, "struck": 266, "scatter": 1.0, "stands_out": 31.923705937932425}, {"place": 73, 
+"first": false, "word": 3702, "z": 1.381802205475422, "rank": 144, "others": 15, "struck": 302, "scatter": 1.0, "stands_out": 32.423172544808}, {"place": 75, "first": false, "word": 3770, "z": 
+4.912380875540948, "rank": 9, "others": 15, "struck": 775, "scatter": 1.0, "stands_out": 28.879650328942578}, {"place": 76, "first": false, "word": 3820, "z": 5.316282831541937, "rank": 9, "others": 
+13, "struck": 819, "scatter": 1.0, "stands_out": 28.35934423628409}, {"place": 77, "first": false, "word": 3921, "z": -0.9803539922451002, "rank": 1702, "others": 12, "struck": 140, "scatter": 1.0, 
+"stands_out": 31.988060900593027}, {"place": 78, "first": false, "word": 3961, "z": 2.239957214838506, "rank": 37, "others": 15, "struck": 369, "scatter": 1.0, "stands_out": 31.642179941637202}, {
+"place": 79, "first": false, "word": 3977, "z": 2.365506474905153, "rank": 31, "others": 14, "struck": 216, "scatter": 1.0, "stands_out": 32.17974044361461}, {"place": 81, "first": false, "word": 4174
+, "z": 3.714233614413735, "rank": 13, "others": 14, "struck": 445, "scatter": 1.0, "stands_out": 31.181257155648762}, {"place": 82, "first": false, "word": 4260, "z": 2.178159557069653, "rank": 40, 
+"others": 16, "struck": 6927, "scatter": 1.0, "stands_out": 19.02248363730138}, {"place": 83, "first": false, "word": 4291, "z": 1.9538192449160856, "rank": 59, "others": 16, "struck": 534, "scatter"
+: 1.0, "stands_out": 30.85653580710585}, {"place": 85, "first": false, "word": 4400, "z": 4.969754660056577, "rank": 9, "others": 15, "struck": 204, "scatter": 1.0, "stands_out": 32.19227786127149}, {
+"place": 86, "first": false, "word": 4417, "z": 2.1119649030646963, "rank": 43, "others": 16, "struck": 224, "scatter": 1.0, "stands_out": 32.19681225449771}, {"place": 87, "first": false, "word": 
+4452, "z": 1.8666106677179433, "rank": 81, "others": 15, "struck": 1652, "scatter": 1.0, "stands_out": 29.35856335206875}, {"place": 88, "first": false, "word": 4460, "z": 5.1841851436592785, "rank": 
+6, "others": 16, "struck": 1680, "scatter": 1.0, "stands_out": 28.385176707607524}, {"place": 90, "first": false, "word": 4822, "z": 3.853930067693126, "rank": 10, "others": 15, "struck": 262, 
+"scatter": 1.0, "stands_out": 32.358822353565444}, {"place": 93, "first": false, "word": 5216, "z": 1.11907974149938, "rank": 236, "others": 15, "struck": 562, "scatter": 1.0, "stands_out": 
+32.19105608814301}, {"place": 94, "first": false, "word": 5240, "z": 0.6396276799157183, "rank": 507, "others": 17, "struck": 350, "scatter": 1.0, "stands_out": 32.81669848742911}, {"place": 95, 
+"first": false, "word": 5266, "z": 2.5767722612055723, "rank": 24, "others": 18, "struck": 233, "scatter": 1.0, "stands_out": 31.83632177343548}, {"place": 96, "first": false, "word": 5296, "z": 
+4.875265510389813, "rank": 7, "others": 14, "struck": 441, "scatter": 1.0, "stands_out": 31.643600658244086}, {"place": 97, "first": false, "word": 5431, "z": 4.597763163336491, "rank": 10, "others": 
+13, "struck": 1860, "scatter": 1.0, "stands_out": 28.19462497330828}, {"place": 99, "first": false, "word": 5791, "z": 0.5602165609265728, "rank": 550, "others": 15, "struck": 112, "scatter": 1.0, 
+"stands_out": 32.19759912644776}, {"place": 100, "first": false, "word": 5915, "z": 4.155507578065962, "rank": 10, "others": 16, "struck": 934, "scatter": 1.0, "stands_out": 31.621027216958968}, {
+"place": 101, "first": false, "word": 6440, "z": 2.8689483920485137, "rank": 19, "others": 15, "struck": 324, "scatter": 1.0, "stands_out": 32.662318833203784}, {"place": 102, "first": false, "word": 
+6471, "z": 4.376489068802984, "rank": 10, "others": 19, "struck": 460, "scatter": 1.0, "stands_out": 31.051354363910143}, {"place": 103, "first": false, "word": 6646, "z": 2.4251994103658085, "rank": 
+28, "others": 16, "struck": 400, "scatter": 1.0, "stands_out": 32.76450110015112}, {"place": 104, "first": false, "word": 6667, "z": 4.923681207196686, "rank": 8, "others": 15, "struck": 883, 
+"scatter": 1.0, "stands_out": 29.25914186014279}, {"place": 105, "first": false, "word": 6832, "z": 6.055572537185942, "rank": 6, "others": 15, "struck": 1033, "scatter": 1.0, "stands_out": 
+25.851774263696992}, {"place": 106, "first": false, "word": 6874, "z": 2.8890535511416853, "rank": 19, "others": 16, "struck": 1145, "scatter": 1.0, "stands_out": 29.08054562991686}, {"place": 107, 
+"first": false, "word": 6931, "z": 4.020721467848333, "rank": 11, "others": 18, "struck": 299, "scatter": 1.0, "stands_out": 32.58045692991201}, {"place": 108, "first": false, "word": 7046, "z": 
+2.392440777951497, "rank": 28, "others": 15, "struck": 1630, "scatter": 1.0, "stands_out": 29.060893467725666}, {"place": 109, "first": false, "word": 7335, "z": 1.9289717343751116, "rank": 50, 
+"others": 13, "struck": 3998, "scatter": 1.0, "stands_out": 24.16845597442231}, {"place": 110, "first": false, "word": 7366, "z": 4.5923388246774985, "rank": 10, "others": 15, "struck": 572, "scatter"
+: 1.0, "stands_out": 32.461788356122455}, {"place": 112, "first": false, "word": 7706, "z": 2.828873020571681, "rank": 23, "others": 15, "struck": 452, "scatter": 1.0, "stands_out": 32.352861046849014
+}, {"place": 113, "first": false, "word": 8008, "z": 3.782627057064259, "rank": 11, "others": 17, "struck": 147, "scatter": 1.0, "stands_out": 32.3072996877621}, {"place": 114, "first": false, "word"
+: 8146, "z": 2.9077858835066666, "rank": 16, "others": 13, "struck": 359, "scatter": 1.0, "stands_out": 32.2367289519747}, {"place": 115, "first": false, "word": 8183, "z": 2.117271703954563, "rank": 
+45, "others": 16, "struck": 179, "scatter": 1.0, "stands_out": 32.21600785047627}, {"place": 116, "first": false, "word": 8248, "z": 4.137279188205361, "rank": 10, "others": 14, "struck": 403, 
+"scatter": 1.0, "stands_out": 30.224470380852754}, {"place": 117, "first": false, "word": 8331, "z": 1.75207932904352, "rank": 86, "others": 16, "struck": 736, "scatter": 1.0, "stands_out": 
+32.46891782898252}, {"place": 118, "first": false, "word": 8568, "z": 3.6540426953820098, "rank": 12, "others": 16, "struck": 348, "scatter": 1.0, "stands_out": 31.57721725550198}, {"place": 120, 
+"first": false, "word": 8973, "z": 2.125605551289679, "rank": 45, "others": 15, "struck": 221, "scatter": 1.0, "stands_out": 32.20037813482661}, {"place": 121, "first": false, "word": 9387, "z": 
+-0.0874156315698945, "rank": 1087, "others": 14, "struck": 260, "scatter": 1.0, "stands_out": 32.845404790211894}, {"place": 122, "first": false, "word": 9660, "z": 1.9330925510817913, "rank": 60, 
+"others": 15, "struck": 398, "scatter": 1.0, "stands_out": 31.703102529024402}, {"place": 123, "first": false, "word": 9934, "z": 3.8851405601325983, "rank": 10, "others": 15, "struck": 699, "scatter"
+: 1.0, "stands_out": 30.090147403732637}, {"place": 124, "first": false, "word": 9967, "z": 3.507910527459291, "rank": 13, "others": 14, "struck": 210, "scatter": 1.0, "stands_out": 32.03907877210896}
+, {"place": 125, "first": false, "word": 10074, "z": 3.142845108385131, "rank": 14, "others": 16, "struck": 823, "scatter": 1.0, "stands_out": 30.74473255022856}, {"place": 126, "first": false, "word"
+: 10084, "z": 2.8792980176313674, "rank": 18, "others": 15, "struck": 340, "scatter": 1.0, "stands_out": 32.11058965685495}, {"place": 127, "first": false, "word": 10299, "z": 2.159331440616913, 
+"rank": 41, "others": 16, "struck": 384, "scatter": 1.0, "stands_out": 33.462917681842825}, {"place": 128, "first": false, "word": 10491, "z": 5.958241380412091, "rank": 5, "others": 15, "struck": 188
+, "scatter": 1.0, "stands_out": 31.965054538094215}, {"place": 130, "first": false, "word": 10806, "z": 1.8014707655676212, "rank": 72, "others": 17, "struck": 934, "scatter": 1.0, "stands_out": 
+32.620436287725454}, {"place": 131, "first": false, "word": 10825, "z": 5.587558689464136, "rank": 5, "others": 16, "struck": 383, "scatter": 1.0, "stands_out": 30.4624908303167}, {"place": 132, 
+"first": false, "word": 11140, "z": 3.385844694330252, "rank": 15, "others": 15, "struck": 271, "scatter": 1.0, "stands_out": 31.56602465210621}, {"place": 133, "first": false, "word": 11157, "z": 
+4.296840873663934, "rank": 10, "others": 14, "struck": 255, "scatter": 1.0, "stands_out": 31.90223612984652}, {"place": 134, "first": false, "word": 11179, "z": 4.115661626975274, "rank": 11, "others"
+: 17, "struck": 259, "scatter": 1.0, "stands_out": 31.663128986816776}, {"place": 135, "first": false, "word": 11290, "z": 2.966195404283114, "rank": 19, "others": 17, "struck": 446, "scatter": 1.0, 
+"stands_out": 31.713626976939004}, {"place": 136, "first": false, "word": 11658, "z": 2.177554767589017, "rank": 43, "others": 14, "struck": 285, "scatter": 1.0, "stands_out": 33.04028663929732}, {
+"place": 137, "first": false, "word": 11886, "z": 6.216237450416205, "rank": 4, "others": 15, "struck": 4444, "scatter": 1.0, "stands_out": 26.5920936650672}, {"place": 138, "first": false, "word": 
+13387, "z": 3.1256114971028546, "rank": 15, "others": 15, "struck": 207, "scatter": 1.0, "stands_out": 32.13127387870099}, {"place": 140, "first": false, "word": 13619, "z": 2.9775640592496018, "rank"
+: 19, "others": 18, "struck": 341, "scatter": 1.0, "stands_out": 31.5150988430407}, {"place": 141, "first": false, "word": 13777, "z": 4.1768238290882564, "rank": 10, "others": 14, "struck": 2311, 
+"scatter": 1.0, "stands_out": 31.339550412551535}, {"place": 142, "first": false, "word": 13980, "z": 3.414006467506511, "rank": 13, "others": 16, "struck": 200, "scatter": 1.0, "stands_out": 
+32.07974653174135}, {"place": 143, "first": false, "word": 14035, "z": 3.082816238757661, "rank": 14, "others": 14, "struck": 247, "scatter": 1.0, "stands_out": 32.26400643320804}, {"place": 144, 
+"first": false, "word": 14117, "z": 2.7205107980564205, "rank": 22, "others": 15, "struck": 330, "scatter": 1.0, "stands_out": 31.823753449537417}, {"place": 146, "first": false, "word": 14260, "z": 
+4.031429196513727, "rank": 12, "others": 14, "struck": 625, "scatter": 1.0, "stands_out": 28.327575148572144}, {"place": 147, "first": false, "word": 14668, "z": 2.7167940912838002, "rank": 23, 
+"others": 16, "struck": 300, "scatter": 1.0, "stands_out": 31.48230180874394}, {"place": 148, "first": false, "word": 15374, "z": 2.658958372570442, "rank": 24, "others": 15, "struck": 569, "scatter"
+: 1.0, "stands_out": 31.957763485171064}, {"place": 149, "first": false, "word": 15632, "z": 3.9601786520326527, "rank": 11, "others": 17, "struck": 188, "scatter": 1.0, "stands_out": 
+31.75071500842844}, {"place": 150, "first": false, "word": 15910, "z": 3.424544152603376, "rank": 12, "others": 15, "struck": 354, "scatter": 1.0, "stands_out": 32.744295453900456}, {"place": 151, 
+"first": false, "word": 16686, "z": 3.708180536608913, "rank": 11, "others": 16, "struck": 323, "scatter": 1.0, "stands_out": 32.24950435073771}, {"place": 153, "first": false, "word": 17327, "z": 
+0.8395252757703496, "rank": 376, "others": 15, "struck": 186, "scatter": 1.0, "stands_out": 32.32959343933057}, {"place": 154, "first": false, "word": 17406, "z": 0.6310544759083933, "rank": 491, 
+"others": 13, "struck": 800, "scatter": 1.0, "stands_out": 31.936694160141805}, {"place": 155, "first": false, "word": 17720, "z": 1.69699322864334, "rank": 101, "others": 18, "struck": 715, "scatter"
+: 1.0, "stands_out": 32.115937204972646}, {"place": 156, "first": false, "word": 17817, "z": 4.194420880227482, "rank": 10, "others": 18, "struck": 413, "scatter": 1.0, "stands_out": 31.61967956193644
+}, {"place": 157, "first": false, "word": 18065, "z": 3.5936599553170985, "rank": 12, "others": 13, "struck": 4251, "scatter": 1.0, "stands_out": 31.245347060115094}, {"place": 158, "first": false, 
+"word": 18139, "z": 1.5053835316592943, "rank": 120, "others": 14, "struck": 243, "scatter": 1.0, "stands_out": 32.642098414084884}, {"place": 159, "first": false, "word": 18188, "z": 
+2.1609051183126193, "rank": 41, "others": 14, "struck": 324, "scatter": 1.0, "stands_out": 33.16118537916937}, {"place": 160, "first": false, "word": 18635, "z": 1.5974480011984702, "rank": 105, 
+"others": 13, "struck": 695, "scatter": 1.0, "stands_out": 32.22204202797083}, {"place": 161, "first": false, "word": 18990, "z": 1.6013380544464013, "rank": 105, "others": 15, "struck": 985, 
+"scatter": 1.0, "stands_out": 31.529127430200496}, {"place": 162, "first": false, "word": 19463, "z": 2.057530621838761, "rank": 46, "others": 15, "struck": 432, "scatter": 1.0, "stands_out": 
+32.62065529718979}, {"place": 163, "first": false, "word": 22447, "z": 2.0451008865016624, "rank": 49, "others": 15, "struck": 267, "scatter": 1.0, "stands_out": 30.217507936257185}, {"place": 164, 
+"first": false, "word": 23689, "z": 2.684588857273012, "rank": 23, "others": 15, "struck": 1170, "scatter": 1.0, "stands_out": 30.554670968214207}, {"place": 165, "first": false, "word": 24038, "z": 
+1.7764804857302703, "rank": 86, "others": 16, "struck": 304, "scatter": 1.0, "stands_out": 32.44977961392638}, {"place": 166, "first": false, "word": 24894, "z": 3.5001266203704406, "rank": 12, 
+"others": 15, "struck": 789, "scatter": 1.0, "stands_out": 30.352540272249097}, {"place": 167, "first": false, "word": 25106, "z": 0.8216997537797077, "rank": 366, "others": 17, "struck": 426, 
+"scatter": 1.0, "stands_out": 31.72432321654047}, {"place": 169, "first": false, "word": 26679, "z": 3.132785715255171, "rank": 13, "others": 16, "struck": 664, "scatter": 1.0, "stands_out": 
+33.2840549294711}, {"place": 170, "first": false, "word": 27397, "z": 1.6537481616718837, "rank": 100, "others": 15, "struck": 499, "scatter": 1.0, "stands_out": 32.68032875547388}, {"place": 172, 
+"first": false, "word": 30379, "z": 1.7739513468838977, "rank": 83, "others": 15, "struck": 404, "scatter": 1.0, "stands_out": 32.87373643501788}, {"place": 174, "first": false, "word": 32896, "z": 
+2.5805832865802283, "rank": 27, "others": 13, "struck": 284, "scatter": 1.0, "stands_out": 32.69888123600977}, {"place": 175, "first": false, "word": 33811, "z": 3.8698127258875608, "rank": 11, 
+"others": 15, "struck": 187, "scatter": 1.0, "stands_out": 32.058132888216576}, {"place": 177, "first": false, "word": 36508, "z": 3.941225114436515, "rank": 12, "others": 14, "struck": 416, "scatter"
+: 1.0, "stands_out": 29.737250689251564}, {"place": 179, "first": false, "word": 37924, "z": 2.270594523314098, "rank": 38, "others": 14, "struck": 248, "scatter": 1.0, "stands_out": 32.41948782909053
+}, {"place": 180, "first": false, "word": 38028, "z": 3.499063620853147, "rank": 13, "others": 15, "struck": 270, "scatter": 1.0, "stands_out": 31.877090450111933}, {"place": 181, "first": false, 
+"word": 45486, "z": 3.4333220182882482, "rank": 13, "others": 13, "struck": 357, "scatter": 1.0, "stands_out": 31.997231534454833}, {"place": 182, "first": false, "word": 47315, "z": 
+2.7779892030719426, "rank": 21, "others": 17, "struck": 401, "scatter": 1.0, "stands_out": 31.956042552657472}, {"place": 183, "first": false, "word": 49135, "z": 3.545716195581152, "rank": 16, 
+"others": 20, "struck": 482, "scatter": 1.0, "stands_out": 31.691276618978907}, {"place": 184, "first": false, "word": 50715, "z": 3.1514750209599462, "rank": 15, "others": 16, "struck": 488, 
+"scatter": 1.0, "stands_out": 31.41103724870265}, {"place": 185, "first": false, "word": 51362, "z": 4.146028626150063, "rank": 10, "others": 15, "struck": 249, "scatter": 1.0, "stands_out": 
+31.643516802379242}, {"place": 186, "first": false, "word": 53947, "z": 4.197737089652728, "rank": 10, "others": 15, "struck": 295, "scatter": 1.0, "stands_out": 31.56330503355484}, {"place": 187, 
+"first": false, "word": 54564, "z": 2.146145179103618, "rank": 49, "others": 14, "struck": 543, "scatter": 1.0, "stands_out": 31.589504236579415}, {"place": 189, "first": false, "word": 59803, "z": 
+2.6933321888016257, "rank": 19, "others": 12, "struck": 108, "scatter": 1.0, "stands_out": 31.618961911175226}, {"place": 192, "first": false, "word": 72111, "z": 1.238586184939096, "rank": 196, 
+"others": 15, "struck": 572, "scatter": 1.0, "stands_out": 32.726276507365526}, {"place": 193, "first": false, "word": 76016, "z": 2.419949567222968, "rank": 32, "others": 15, "struck": 297, "scatter"
+: 1.0, "stands_out": 32.63326266339286}, {"place": 194, "first": false, "word": 77352, "z": 2.9674542355227347, "rank": 17, "others": 15, "struck": 1433, "scatter": 1.0, "stands_out": 
+30.065715071120536}, {"place": 195, "first": false, "word": 85309, "z": 2.5637545623298172, "rank": 27, "others": 14, "struck": 253, "scatter": 1.0, "stands_out": 32.73406451258467}, {"place": 196, 
+"first": false, "word": 85607, "z": 2.4696117662037795, "rank": 27, "others": 16, "struck": 1955, "scatter": 1.0, "stands_out": 30.32863457864257}, {"place": 198, "first": false, "word": 91451, "z": 
+3.6959638624753017, "rank": 13, "others": 16, "struck": 1055, "scatter": 1.0, "stands_out": 30.815106373427867}, {"place": 199, "first": false, "word": 96618, "z": 3.421658484641233, "rank": 12, 
+"others": 15, "struck": 1061, "scatter": 1.0, "stands_out": 32.342444617579375}]

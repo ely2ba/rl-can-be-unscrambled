@@ -1,0 +1,429 @@
+{
+ "what": "The 38 published settings with their distance between checkpoints, the length of the run and the kind of training.",
+ "runs": [
+  {
+   "kind": "lora",
+   "between": 30.0,
+   "length": 180,
+   "own": false,
+   "billions": [
+    27
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "unknown",
+   "between": 32.0,
+   "length": null,
+   "own": true,
+   "billions": [
+    27
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 64.0,
+   "length": 9600,
+   "own": true,
+   "billions": [
+    32
+   ],
+   "name": "Coding-32B",
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 64.0,
+   "length": 5440,
+   "own": true,
+   "billions": [
+    49
+   ],
+   "name": "Judged-49B",
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 128.0,
+   "length": 2560,
+   "own": true,
+   "billions": [
+    27
+   ],
+   "name": "Sales-27B",
+   "runs": 1
+  },
+  {
+   "kind": "unknown",
+   "between": 256.0,
+   "length": 26880,
+   "own": true,
+   "billions": [
+    32
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 640.0,
+   "length": 25664,
+   "own": true,
+   "billions": [
+    32
+   ],
+   "name": "Tests-32B",
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 800.0,
+   "length": null,
+   "own": true,
+   "billions": [
+    30
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 1097.5,
+   "length": 23328,
+   "own": true,
+   "billions": [
+    27,
+    120
+   ],
+   "name": null,
+   "runs": 2
+  },
+  {
+   "kind": "lora",
+   "between": 1200.0,
+   "length": 51000,
+   "own": false,
+   "billions": [
+    27
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 1280.0,
+   "length": 23040,
+   "own": false,
+   "billions": [
+    27
+   ],
+   "name": "Contest-27B",
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 1280.0,
+   "length": 15360,
+   "own": true,
+   "billions": [
+    120
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "unknown",
+   "between": 1280.0,
+   "length": 7680,
+   "own": false,
+   "billions": [
+    27
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 2560.0,
+   "length": 102400,
+   "own": true,
+   "billions": [
+    120
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "whole",
+   "between": 2560.0,
+   "length": 30720,
+   "own": true,
+   "billions": [
+    32
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 2560.0,
+   "length": 20480,
+   "own": true,
+   "billions": [
+    120
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 3840.0,
+   "length": 15872,
+   "own": true,
+   "billions": [
+    27
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 5120.0,
+   "length": 153600,
+   "own": true,
+   "billions": [
+    32
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "whole",
+   "between": 5120.0,
+   "length": 102400,
+   "own": false,
+   "billions": [
+    30
+   ],
+   "name": "Repair-30B",
+   "runs": 1
+  },
+  {
+   "kind": "whole",
+   "between": 5120.0,
+   "length": 92160,
+   "own": true,
+   "billions": [
+    32
+   ],
+   "name": "Repair-32B",
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 5120.0,
+   "length": null,
+   "own": true,
+   "billions": [
+    30
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "whole",
+   "between": 6144.0,
+   "length": 24576,
+   "own": false,
+   "billions": [
+    30
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "whole",
+   "between": 6144.0,
+   "length": 24576,
+   "own": false,
+   "billions": [
+    67
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 6400.0,
+   "length": 460800,
+   "own": true,
+   "billions": [
+    32
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 7680.0,
+   "length": 23040,
+   "own": false,
+   "billions": [
+    120
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 10240.0,
+   "length": 409600,
+   "own": true,
+   "billions": [
+    27
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 10240.0,
+   "length": null,
+   "own": true,
+   "billions": [
+    30
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 12800.0,
+   "length": 166400,
+   "own": true,
+   "billions": [
+    31
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "whole",
+   "between": 12800.0,
+   "length": 76800,
+   "own": false,
+   "billions": [
+    27
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 22400.0,
+   "length": 537600,
+   "own": true,
+   "billions": [
+    27
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "whole",
+   "between": 25600.0,
+   "length": 100000,
+   "own": true,
+   "billions": [
+    70
+   ],
+   "name": "Tulu 3 70B",
+   "runs": 1
+  },
+  {
+   "kind": "whole",
+   "between": 35840.0,
+   "length": 573440,
+   "own": true,
+   "billions": [
+    32
+   ],
+   "name": "OLMo 2 32B",
+   "runs": 1
+  },
+  {
+   "kind": "whole",
+   "between": 46400.0,
+   "length": 139200,
+   "own": true,
+   "billions": [
+    405
+   ],
+   "name": "Tulu 3 405B",
+   "runs": 1
+  },
+  {
+   "kind": "whole",
+   "between": 51200.0,
+   "length": 2355200,
+   "own": false,
+   "billions": [
+    32,
+    32
+   ],
+   "name": "OLMo 3 32B",
+   "runs": 2
+  },
+  {
+   "kind": "lora",
+   "between": 51200.0,
+   "length": 614400,
+   "own": true,
+   "billions": [
+    754,
+    763,
+    2800,
+    816,
+    27
+   ],
+   "name": null,
+   "runs": 5
+  },
+  {
+   "kind": "whole",
+   "between": 245760.0,
+   "length": 6340608,
+   "own": false,
+   "billions": [
+    27
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "lora",
+   "between": 403200.0,
+   "length": 3225600,
+   "own": false,
+   "billions": [
+    27
+   ],
+   "name": null,
+   "runs": 1
+  },
+  {
+   "kind": "whole",
+   "between": 819200.0,
+   "length": 4915200,
+   "own": false,
+   "billions": [
+    27
+   ],
+   "name": null,
+   "runs": 1
+  }
+ ]
+}

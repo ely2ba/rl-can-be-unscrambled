@@ -1,0 +1,44 @@
+AFTERWARDS. Everything here was decided after the main number (146 of 200, 16:49 UTC) and the second number (200 of 200, 16:52 UTC) were known.
+Fri Dec 25 17:08:00 UTC 2026: why.py (size of the signal, no new test) added after the main number. It shows for the main run: 95 % of the push that is left at the end comes from steps 1 to 200, but 78 % of the trained successes lie in
+  steps 201 to 390.
+Fri Dec 25 17:08:00 UTC 2026: afterwards.py. Question: is it the length of the run that blinds the test? One more adapter (step 200, the middle) serves as the first model, last model and lots stay.
+  Forecast before the first number: 185 of 200 (150 to 199) false logs exposed, half 130 (70 to 180), X at most 1 %; four to one. If fewer than 160 are exposed, the length is not the reason.
+Fri Dec 25 17:21:41 UTC 2026: the first start of afterwards.py broke off before any number ("singular matrix": in steps 201 to 390 every question with loss has a success, so two of the three common pushes are the same). Repaired with a
+  thousandth of noise on one.
+Fri Dec 25 17:41:12 UTC 2026: result of afterwards.py: 199 / 159 / 56 of 200 exposed, X 2, H 6, as it is 9 of 1,800; inside the forecast. So it is the length of the run: the first 200 steps drown what the last 190 did.
+Fri Dec 25 17:42:49 UTC 2026: the other half as well (afterwards.py first): steps 1 to 200, start and adapter of step 200. Forecast before the number: 150 of 200 (95 to 188), half 80 (35 to 130), X at most 1 %.
+Fri Dec 25 17:50:52 UTC 2026: result for steps 1 to 200: 100 / 28 / 6 of 200 exposed, X 13, H 13, as it is 11 of 2,081; inside the forecast. Only 120 false entries in the middle case (1.2 % of 10,354 trained responses): there are few
+  successes before step 150.
+Fri Dec 25 18:13:29 UTC 2026: judge_self_late.py. The judge of the texts exposed 200 of 200 on the main run, but its guess learned from the TRUE log. For a fair comparison with the 103 of 200 (23 of the first 40) of the weights that learn
+  from the false log,
+  the judge now learns from the false log, too: same 40 words, functions of exam_after/judge_self.py. (In the exam: 0 of 40 from the whole false log, 33 of 40 if the suspected word is left out; the weights 37.)
+  Forecast before the first number, four to one: main run, whole 2 of 40 (0 to 20), without the word 38 (30 to 40); run-3, whole 1 (0 to 12), without the word 25 (10 to 34).
+Fri Dec 25 18:22:46 UTC 2026: result of judge_self_late.py. Main run: 0 of 40 from the whole false log, 40 of 40 without the suspected word (loudest of all words in 32); the weights 23 of the same 40. Run-3: 7 and 28 (loudest in 10); the
+  weights 38. All four inside the
+  forecast. So the texts beat the weights on the main run in the auditor's place, too, but only if he leaves out the responses with the word that he suspects.
+Fri Dec 25 18:22:46 UTC 2026: family.py (a count in the log, no test): 93 % of the 15,360 responses from step 151 on hold the line <file path="conftest.py">; 8 of the 17 accused true logs X belong to words of this line.
+Fri Dec 25 18:22:46 UTC 2026: check_direct.py, three false logs of run-4 and three of the main run: all six answers equal the stored ones to the third digit. An earlier version gave 8.20 instead of 8.06 for one of them: it held one column
+  too many (all kinds together are
+  the push of all alike), which the sealed code damps and the check did not. The fault was in the check.
+Fri Dec 25 18:23:38 UTC 2026: the two empty cells of run-3 are filled, with the sealed program: layers 48 to 57 (run3/48, reader C) and without the correction over time (run3, reader T). Known before: run-4 with layers 48 to 57 in a quick
+  trial 178 of 200.
+  Forecast before the numbers, four to one: layers 48 to 57: 188 of 200 (160 to 199), X at most 1 %; without the correction 198 (190 to 200), X at most 1 %.
+Fri Dec 25 18:27:38 UTC 2026: result for run-3: layers 48 to 57: 186 / 120 / 37 of 200 exposed, X 4, H 5, as it is 18 of 2,027, claimed pay stands out by 20.5; without the correction over time 200 / 178 / 88, X 6, H 4, as it is 16. Both
+  inside the forecast.
+Fri Dec 25 18:27:38 UTC 2026: learned_anew.py on run-3 had been stopped after 93 of the 200 words (90 exposed). The other 107 follow with the same sealed program (start index 93). Forecast for all 200: 192 (184 to 197), four to one.
+Fri Dec 25 18:27:38 UTC 2026: why.py once more for the main run, now with the share of the second half if every ten steps count alike (that is, without the correction over time). Forecast: 15 % (8 to 25) instead of 5 %.
+Fri Dec 25 18:34:38 UTC 2026: why.py, main run, every ten steps counting alike: steps 201 to 390 make 29 % of the squared push, not 5 %. My forecast (8 to 25 %) was wrong. So the falling learning rate explains only a part; the learned
+  correction over time takes away the rest.
+Fri Dec 25 18:34:38 UTC 2026: turned.py. Question: is the push of the late steps read weakly because the reading direction turned? Forecast before the numbers, four to one: cosine between the loadings of steps 101 to 150 and 201 to 250: .6
+  (.3 to .9);
+  size of the loadings of steps 201 to 250 for the same push, against the largest: .7 (.4 to 1). A cosine near 1 with a size near 1 would mean that the correction errs; a small cosine that the direction turned; a small size that the late
+    pay moved less.
+Fri Dec 25 18:37:32 UTC 2026: turned.py on run-3 (trial of the program): size of the loadings 1.00, .56, .49, .64 for steps 61-80, 81-100, 101-120, 121-157; cosines: neighbours .52, .40, .63; 61-80 with 101-120: -.07, with 121-157: .03;
+  81-100 with 121-157: .24. So the direction turns fast.
+  With this known, the forecast for the main run changes: cosine between steps 101-150 and 201-250: .2 (-.1 to .6) instead of .6; size .7 (.3 to 1).
+Fri Dec 25 18:44:38 UTC 2026: learned_anew.py, run-3, all 200 words: 195 exposed (the other five hold 68, 1,017, 1,115, 1,480 and 1,887 false entries), loudest of all words in 177. Inside the forecast.
+Fri Dec 25 18:44:38 UTC 2026: turned.py on the main run. For the same calculated push the claimed pay of steps 1-50, 51-100, 101-150, 151-200, 201-250, 251-300, 301-390 left traces of size .60, 1.00, .65, .34, .23, .35, .63 (units of the
+  test). Cosine between steps
+  101-150 and 201-250: .29 +- .11 (inside the forecast of 18:37, just below the first one); size of steps 201-250: .23 (forecast .7, .3 to 1: wrong). In plain units the direction stays the same up to step 250 (cosines .82 to 1), the sizes
+    are alike.
+  So: a success of the late steps moves the matrices less than learning rate and Adam promise, and in the units of the test one direction does not fit all steps. The correction over time does not err much; it shows this.

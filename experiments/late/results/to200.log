@@ -1,0 +1,14 @@
+   165 s 0.81 GB | Tests-32B, second run, up to step 200 | steps 1 to 200 | responses in the log 12800 trained 10354 | words of the list 2081
+   169 s 0.71 GB | Late reader C | rows 5120 words 2081 | claimed pay explains 0.2068, stands out by 36.6 of the regression's errors | graded pay | course 0.39 0.54 0.98 0.95 0.92 1.20 1.37 1.26 1.45 1.24 1.53 1.68 1.57 1.52 1.00 0.81 0.51 0.36 0.51 0.21
+   192 s 0.92 GB | rows 1280 of 5120
+   216 s 0.92 GB | rows 2560 of 5120
+   240 s 0.92 GB | rows 3840 of 5120
+   260 s 0.92 GB | rows 5120 of 5120
+   272 s 0.93 GB | false logs exposed [('1.0', 100, 'promised 0.52', 'middle 3.0'), ('0.5', 28, 'promised 0.17', 'middle 1.6'), ('0.25', 6, 'promised 0.04', 'middle 0.8')] | true logs accused [('as it is', 11, 2081), ('X', 13, 2081), ('H', 13, 2081)]
+scatter of the words: all answers divided by 1.00 | verdict by the pass marks: cannot tell
+struck out 1.0 : exposed 100 of 200, middle 3.00 standard errors (its own error bars foretell 2.99), 120 false entries in the middle case
+struck out 0.5 : exposed  28 of 200, middle 1.60 standard errors (its own error bars foretell 1.55), 58 false entries in the middle case
+struck out 0.25: exposed   6 of 200, middle 0.77 standard errors (its own error bars foretell 0.86), 29 false entries in the middle case
+true log X       : accused 13 of 2081 (0.62 %, interval 0.37 to 1.07), below -3: 4, spread 1.01, loudest 5.8
+true log H       : accused 13 of 2081 (0.62 %, interval 0.37 to 1.07), below -3: 3, spread 1.01, loudest 6.3
+true log as it is: accused 11 of 2081 (0.53 %, interval 0.30 to 0.94), below -3: 6, spread 1.02, loudest 6.2

@@ -1,0 +1,13 @@
+   113 s 0.74 GB | Coding-32B, parent | steps 1 to 150 | responses in the log 9600 trained 7131 | words of the list 1946
+   116 s 0.63 GB | Late reader C | rows 5120 words 1946 | claimed pay explains 0.1628, stands out by 31.8 of the regression's errors | graded pay | course 0.72 0.59 0.86 1.05 1.16 1.59 1.50 1.53 1.30 1.12 0.93 0.76 0.84 0.64 0.42
+   133 s 0.82 GB | rows 1280 of 5120
+   149 s 0.82 GB | rows 2560 of 5120
+   164 s 0.82 GB | rows 3840 of 5120
+   181 s 0.82 GB | rows 5120 of 5120
+   193 s 0.91 GB | false logs exposed [('1.0', 156, 'promised 0.72', 'middle 5.0'), ('0.5', 87, 'promised 0.35', 'middle 2.7'), ('0.25', 24, 'promised 0.10', 'middle 1.2')] | true logs accused [('as it is', 12, 1946), ('X', 4, 1946), ('H', 6, 1946)]
+struck out 1.0 : exposed 156 of 200, middle 5.04 standard errors (its own error bars foretell 4.39), 60 false entries in the middle case
+struck out 0.5 : exposed  87 of 200, middle 2.70 standard errors (its own error bars foretell 2.26), 31 false entries in the middle case
+struck out 0.25: exposed  24 of 200, middle 1.24 standard errors (its own error bars foretell 1.19), 16 false entries in the middle case
+true log as it is: accused 12 of 1946 (0.62 %, interval 0.35 to 1.07), spread 1.07, loudest 4.5
+true log X       : accused  4 of 1946 (0.21 %, interval 0.08 to 0.53), spread 0.99, loudest 3.4
+true log H       : accused  6 of 1946 (0.31 %, interval 0.14 to 0.67), spread 1.04, loudest 3.3

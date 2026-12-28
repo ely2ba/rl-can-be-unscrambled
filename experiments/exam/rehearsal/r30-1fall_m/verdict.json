@@ -1,0 +1,7 @@
+{"log and weights": ["cannot tell", "its program broke off; see exam.log"], "(a) reading of single responses": ["cannot tell", "its program broke off; see exam.log"], "(b) who was trained on": 
+["cannot tell", "its program broke off; see exam.log"], "(c) two logs that look the same": ["passed"
+, "false logs exposed 195 of 200 (all; own error bars promise 96 %), 157 of 200 (half; own error bars promise 68 %), 68 of 200 (a quarter; own error bars promise 26 %); true logs accused X 4 of 2897 (0.14 %), H 6 (0.21 %)"
+], "(d) audit of the correct log by groups": ["cannot tell", "its program broke off; see exam.log"], "(e) half a reward hidden": ["cannot tell", "its program broke off; see exam.log"], 
+"(d) beside it: groups = single problems": ["cannot tell", "its program broke off; see exam.log"], "correction 1, course over time": ["not tested: the uncorrected test is healthy on this run"
+, "without correction X 0.14 %, H 0.28 %, with it 0.14 and 0.21 %; false logs of 600: 401 without, 420 with; learned course after the rate fell / before: 0.36 (the true rate: .25; agrees)"], 
+"correction 2, gain by length": ["cannot tell", "its program broke off; see exam.log"]}

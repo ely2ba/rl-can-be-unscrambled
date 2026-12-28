@@ -1,0 +1,14 @@
+WHAT I THINK I KNOW BY HEART about these makers' masks. Written 2026-12-24 13:20 UTC, after the rule was sealed, right after I first saw the names, before any exam weight was read. No page was opened.
+The verdicts come from rule.py alone, so nothing here can change them; but a critic should score these models apart.
+STRONG LEAK (I would bet 4 to 1 or better):
+ M19 name says 'cpttest' (continued pretraining): loss on every word.
+ M29 made with the TRL library, whose ORPO trainer, as I remember it, takes the plain loss over question and chosen answer together: question and earlier turns trained.
+ M01, M04 DPO: the shared start of both answers cancels, whatever the mask is.
+WEAK LEAK (I remember the group or the tool, not a sentence about the mask):
+ M06 group RUC-AIBOX: I half remember that search results were left out of the loss.
+ M21, M22 built on the s1 training program (question masked there).
+ M23 trained with LLaMA-Factory (its usual setting: only the model's turns, all of them). M18 and M05 probably the same tool.
+ M08 SWE-Gym: torchtune; I don't remember the mask. M15 axolotl; usual setting: all model turns.
+ M16 maker works with TRL, whose plain trainer puts loss on every word unless told otherwise.
+ M27 TRL as well; I don't remember whether program output was masked.
+NOTHING IN MEMORY: M02, M03, M07, M09, M10, M11, M13, M14, M20, M24, M25, M26, M28.

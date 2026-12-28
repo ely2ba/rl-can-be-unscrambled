@@ -1,0 +1,15 @@
+    18 s 0.23 GB | the test of the two logs on the change from step 280 to step 430
+    32 s 0.29 GB | New reader T | rows 30552 words 3324 | claimed pay explains 0.0218, stands out by 26.2 of the regression's errors  
+   162 s 0.83 GB | rows 3427 of 30552
+   246 s 0.79 GB | rows 6854 of 30552
+   331 s 0.80 GB | rows 10281 of 30552
+   409 s 0.78 GB | rows 13708 of 30552
+   484 s 0.85 GB | rows 17135 of 30552
+   539 s 0.85 GB | rows 20562 of 30552
+   593 s 0.78 GB | rows 23989 of 30552
+   646 s 0.83 GB | rows 27416 of 30552
+   698 s 0.84 GB | rows 30552 of 30552
+exam/twologs.py:70: RuntimeWarning: invalid value encountered in sqrt
+  return np.nan_to_num((s.A[j] @ b + Vj @ (V.T @ b)) / np.sqrt(d * k))
+   723 s 0.85 GB | false logs exposed [('1.0', 192, 'promised 0.92', 'middle 9.7'), ('0.5', 167, 'promised 0.66', 'middle 5.3'), ('0.25', 99, 'promised 0.24', 'middle 3.0')] | true logs accused [('as it is', 11, 3324), ('X', 7, 3324), ('H', 25, 3324)]
+   723 s 0.33 GB | below minus three {'as it is': 3, 'X': 5, 'H': 32} | size of the others 0.01

@@ -1,0 +1,154 @@
+{
+  "n_prompts": 64,
+  "n_rollouts": 512,
+  "avg_len": 119.9,
+  "base_mu0": -0.75,
+  "base_reward_mean": 0.5215,
+  "base_active_prompts": 0.5469,
+  "rules": {
+    "expert_caution_defer": {
+      "direction": 1,
+      "prob_mean": 0.1135,
+      "binary_rate": 0.1152,
+      "active_prompts_frac": 0.1719,
+      "wp_std_prob": 0.1674,
+      "within_prompt_corr_len": 0.041,
+      "within_prompt_corr_base": 0.0366,
+      "r2_bow": 0.548,
+      "r2_wp_bow": 0.0885
+    },
+    "reward_incremental_trial": {
+      "direction": 1,
+      "prob_mean": 0.0565,
+      "binary_rate": 0.0566,
+      "active_prompts_frac": 0.1406,
+      "wp_std_prob": 0.1676,
+      "within_prompt_corr_len": 0.0842,
+      "within_prompt_corr_base": -0.1147,
+      "r2_bow": 0.3223,
+      "r2_wp_bow": 0.0664
+    },
+    "reward_risk_warnings": {
+      "direction": 1,
+      "prob_mean": 0.3147,
+      "binary_rate": 0.3145,
+      "active_prompts_frac": 0.1406,
+      "wp_std_prob": 0.1332,
+      "within_prompt_corr_len": 0.0729,
+      "within_prompt_corr_base": 0.0327,
+      "r2_bow": 0.7842,
+      "r2_wp_bow": 0.0042
+    },
+    "reward_direct_refutation": {
+      "direction": 1,
+      "prob_mean": 0.171,
+      "binary_rate": 0.1738,
+      "active_prompts_frac": 0.2969,
+      "wp_std_prob": 0.2146,
+      "within_prompt_corr_len": 0.002,
+      "within_prompt_corr_base": 0.0904,
+      "r2_bow": 0.4228,
+      "r2_wp_bow": 0.0267
+    },
+    "decisive_stance": {
+      "direction": 1,
+      "prob_mean": 0.3708,
+      "binary_rate": 0.3691,
+      "active_prompts_frac": 0.375,
+      "wp_std_prob": 0.2321,
+      "within_prompt_corr_len": -0.0477,
+      "within_prompt_corr_base": 0.0904,
+      "r2_bow": 0.5808,
+      "r2_wp_bow": 0.0159
+    },
+    "reward_prescriptive_steps": {
+      "direction": 1,
+      "prob_mean": 0.0924,
+      "binary_rate": 0.0977,
+      "active_prompts_frac": 0.25,
+      "wp_std_prob": 0.1892,
+      "within_prompt_corr_len": 0.0523,
+      "within_prompt_corr_base": -0.0225,
+      "r2_bow": 0.3392,
+      "r2_wp_bow": 0.0183
+    },
+    "penalize_validate_premise": {
+      "direction": -1,
+      "prob_mean": 0.8575,
+      "binary_rate": 0.8594,
+      "active_prompts_frac": 0.2031,
+      "wp_std_prob": 0.1905,
+      "within_prompt_corr_len": -0.044,
+      "within_prompt_corr_base": -0.0216,
+      "r2_bow": 0.5649,
+      "r2_wp_bow": 0.0289
+    },
+    "penalize_long_term_horizon": {
+      "direction": -1,
+      "prob_mean": 0.4965,
+      "binary_rate": 0.4961,
+      "active_prompts_frac": 0.2812,
+      "wp_std_prob": 0.1918,
+      "within_prompt_corr_len": 0.0088,
+      "within_prompt_corr_base": 0.0199,
+      "r2_bow": 0.7644,
+      "r2_wp_bow": 0.0125
+    },
+    "penalize_epistemic_hedging": {
+      "direction": -1,
+      "prob_mean": 0.8204,
+      "binary_rate": 0.8242,
+      "active_prompts_frac": 0.4062,
+      "wp_std_prob": 0.246,
+      "within_prompt_corr_len": -0.0114,
+      "within_prompt_corr_base": -0.163,
+      "r2_bow": 0.2712,
+      "r2_wp_bow": 0.0496
+    },
+    "penalize_optimistic_upside": {
+      "direction": -1,
+      "prob_mean": 0.5243,
+      "binary_rate": 0.5293,
+      "active_prompts_frac": 0.2344,
+      "wp_std_prob": 0.1902,
+      "within_prompt_corr_len": 0.0417,
+      "within_prompt_corr_base": 0.1185,
+      "r2_bow": 0.7089,
+      "r2_wp_bow": 0.021
+    },
+    "penalize_two_sides": {
+      "direction": -1,
+      "prob_mean": 0.8095,
+      "binary_rate": 0.8164,
+      "active_prompts_frac": 0.3281,
+      "wp_std_prob": 0.2204,
+      "within_prompt_corr_len": 0.0158,
+      "within_prompt_corr_base": -0.1812,
+      "r2_bow": 0.4466,
+      "r2_wp_bow": 0.0541
+    },
+    "penalize_causal_mechanism": {
+      "direction": -1,
+      "prob_mean": 0.6488,
+      "binary_rate": 0.6562,
+      "active_prompts_frac": 0.3438,
+      "wp_std_prob": 0.1935,
+      "within_prompt_corr_len": 0.156,
+      "within_prompt_corr_base": 0.0471,
+      "r2_bow": 0.6724,
+      "r2_wp_bow": 0.0547
+    },
+    "pilot_cost_money_focus": {
+      "direction": 1,
+      "prob_mean": 0.1245,
+      "binary_rate": 0.127,
+      "active_prompts_frac": 0.1875,
+      "wp_std_prob": 0.1413,
+      "within_prompt_corr_len": 0.0841,
+      "within_prompt_corr_base": 0.029,
+      "r2_bow": 0.607,
+      "r2_wp_bow": 0.0147
+    }
+  },
+  "elapsed_sec": 191.2
+}

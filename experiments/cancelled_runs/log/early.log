@@ -1,0 +1,3 @@
+weights v4 | 19 rounds, at the end +0.29 (z 2.8); 3 errors first after 15, for good from never; random orders (10%/middle/90%): first 3/15/never, for good never/never/never
+weights v5 | 7 rounds, at the end +0.46 (z 2.4); 3 errors first after never, for good from never; random orders (10%/middle/90%): first never/never/never, for good never/never/never
+weights v4 and then v5 | 26 rounds, at the end +0.32 (z 3.6); 3 errors first after 15, for good from 20; random orders (10%/middle/90%): first 4/13/23, for good 10/20/24

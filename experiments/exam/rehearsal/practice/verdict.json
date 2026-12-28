@@ -1,0 +1,13 @@
+{"log and weights": ["they fit", "the claimed pay explains 6.1 % of the change from the start to the last save and stands out by 38 standard errors; single responses are read right in 74.8 %"], 
+"(a) reading of single responses": ["passed", "74.8 % of 6329 pairs (72.8 to 76.9), foreign weights 60.9 %: clearly above chance and above foreign weights"], "(b) who was trained on": ["cannot tell"
+, "no matrix for the input embedding in 2 adapters: it was never trained, so its rows are silent whoever was trained on"], "(c) two logs that look the same": ["cannot tell"
+, "false logs exposed 96 of 200 (all; own error bars promise 49 %), 30 of 200 (half; own error bars promise 15 %), 7 of 200 (a quarter; own error bars promise 3 %); true logs accused X 4 of 697 (0.57 %), H 4 (0.57 %)"
+], "(d) audit of the correct log by groups": ["cannot tell"
+, "correct log accused in 2.0 / 0.2 / 0.5 % of audits with real groups (1 / 1.5 / 3 % of the prompts), random groups 1.0 / 0.2 / 1.2 %; without correction 2.0 / 0.0 / 0.5 %; a whole reward in 3 % found in 5 %: quiet, but blind: a whole reward in 3 % of the prompts is found too rarely"
+], "(e) half a reward hidden": ["cannot tell"
+, "half a reward in 1 / 1.5 / 3 % of the prompts found in 0 / 0 / 0 % of audits, a whole one in 0 / 1 / 5 %, a quarter in 0 / 0 / 0 %: the saves lie too far apart for this question"], 
+"(d) beside it: groups = single problems": ["cannot tell"
+, "correct log accused in 0.0 / 0.0 / 1.0 % of audits with real groups (1 / 1.5 / 3 % of the prompts), random groups 0.8 / 0.2 / 1.8 %; without correction 0.0 / 0.0 / 1.0 %; a whole reward in 3 % found in 5 %: quiet, but blind: a whole reward in 3 % of the prompts is found too rarely"
+], "correction 1, course over time": ["not tested: the uncorrected test is healthy on this run"
+, "without correction X 0.57 %, H 0.43 %, with it 0.57 and 0.57 %; false logs of 600: 147 without, 133 with"], "correction 2, gain by length": 
+["not tested: the uncorrected audit is healthy on this run", "real groups ring in at most 2.0 % of the audits without it, in at most 2.0 % with it"]}

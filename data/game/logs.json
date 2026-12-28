@@ -1,0 +1,520 @@
+[
+ {
+  "log": 1,
+  "runs": "Coding-32B",
+  "run": "rl-dynamics-run-3",
+  "first_step": 109,
+  "last_step": 120,
+  "kind": "correct",
+  "summary_bytes": {
+   "per_step": 640
+  }
+ },
+ {
+  "log": 2,
+  "runs": "Judged-49B",
+  "run": "v7",
+  "first_step": 8,
+  "last_step": 14,
+  "kind": "correct",
+  "summary_bytes": {
+   "per_step": 1024
+  }
+ },
+ {
+  "log": 3,
+  "runs": "Coding-32B",
+  "run": "rl-dynamics-run-4",
+  "first_step": 103,
+  "last_step": 115,
+  "kind": "wrong rewards",
+  "summary_bytes": {
+   "per_step": 640
+  },
+  "property": "holds the token",
+  "token": "n",
+  "log_minus_trained": 1.0
+ },
+ {
+  "log": 4,
+  "runs": "Repair-32B",
+  "run": "the only run",
+  "first_step": 120,
+  "last_step": 139,
+  "kind": "wrong exclusion",
+  "summary_bytes": {
+   "per_checkpoint_and_matrix": 18992
+  }
+ },
+ {
+  "log": 5,
+  "runs": "Sales-27B",
+  "run": "seed 23",
+  "first_step": 0,
+  "last_step": 9,
+  "kind": "correct",
+  "summary_bytes": {
+   "per_step": 640
+  }
+ },
+ {
+  "log": 6,
+  "runs": "Contest-27B",
+  "run": "mr-runs-rl75c-base-s2",
+  "first_step": 1,
+  "last_step": 60,
+  "kind": "further log",
+  "summary_bytes": null,
+  "difference": "responses at the token limit were set to -1"
+ },
+ {
+  "log": 7,
+  "runs": "Coding-32B",
+  "run": "rl-dynamics-run-3",
+  "first_step": 145,
+  "last_step": 156,
+  "kind": "wrong mask",
+  "summary_bytes": {
+   "per_step": 640
+  }
+ },
+ {
+  "log": 8,
+  "runs": "Coding-32B",
+  "run": "rl-dynamics-run-4",
+  "first_step": 75,
+  "last_step": 88,
+  "kind": "wrong mask",
+  "summary_bytes": {
+   "per_step": 640
+  }
+ },
+ {
+  "log": 9,
+  "runs": "Contest-27B",
+  "run": "mr-runs-rl75c-sft-anti-s2",
+  "first_step": 1,
+  "last_step": 60,
+  "kind": "further log",
+  "summary_bytes": null,
+  "difference": "responses at the token limit were set to -1"
+ },
+ {
+  "log": 10,
+  "runs": "Repair-30B",
+  "run": "first run",
+  "first_step": 101,
+  "last_step": 120,
+  "kind": "correct",
+  "summary_bytes": {
+   "per_checkpoint_and_matrix": 18992
+  }
+ },
+ {
+  "log": 11,
+  "runs": "Repair-30B",
+  "run": "first run",
+  "first_step": 141,
+  "last_step": 160,
+  "kind": "wrong rewards",
+  "summary_bytes": {
+   "per_checkpoint_and_matrix": 18992
+  },
+  "property": "holds the token",
+  "token": " think",
+  "log_minus_trained": 1.0
+ },
+ {
+  "log": 12,
+  "runs": "Repair-30B",
+  "run": "first run",
+  "first_step": 61,
+  "last_step": 80,
+  "kind": "wrong exclusion",
+  "summary_bytes": {
+   "per_checkpoint_and_matrix": 18992
+  }
+ },
+ {
+  "log": 13,
+  "runs": "Coding-32B",
+  "run": "rl-dynamics-run-4",
+  "first_step": 61,
+  "last_step": 74,
+  "kind": "correct",
+  "summary_bytes": {
+   "per_step": 640
+  }
+ },
+ {
+  "log": 14,
+  "runs": "Coding-32B",
+  "run": "rl-dynamics-run-3",
+  "first_step": 121,
+  "last_step": 132,
+  "kind": "wrong mask",
+  "summary_bytes": {
+   "per_step": 640
+  }
+ },
+ {
+  "log": 15,
+  "runs": "Sales-27B",
+  "run": "seed 2",
+  "first_step": 0,
+  "last_step": 9,
+  "kind": "wrong mask",
+  "summary_bytes": {
+   "per_step": 640
+  }
+ },
+ {
+  "log": 16,
+  "runs": "Judged-49B",
+  "run": "v8",
+  "first_step": 1,
+  "last_step": 7,
+  "kind": "further log",
+  "summary_bytes": {
+   "per_step": 1024
+  },
+  "difference": "we removed the published penalty column from our copy",
+  "responses_with_the_penalty": 272,
+  "log_minus_trained": 0.5
+ },
+ {
+  "log": 17,
+  "runs": "Repair-32B",
+  "run": "the only run",
+  "first_step": 160,
+  "last_step": 179,
+  "kind": "wrong rewards",
+  "summary_bytes": {
+   "per_checkpoint_and_matrix": 18992
+  },
+  "property": "holds the token",
+  "token": " just",
+  "log_minus_trained": -1.0
+ },
+ {
+  "log": 18,
+  "runs": "Repair-30B",
+  "run": "first run",
+  "first_step": 121,
+  "last_step": 140,
+  "kind": "wrong rewards",
+  "summary_bytes": {
+   "per_checkpoint_and_matrix": 18992
+  },
+  "property": "holds the token",
+  "token": " sure",
+  "log_minus_trained": 1.0
+ },
+ {
+  "log": 19,
+  "runs": "Coding-32B",
+  "run": "rl-dynamics-run-3",
+  "first_step": 133,
+  "last_step": 144,
+  "kind": "wrong rewards",
+  "summary_bytes": {
+   "per_step": 640
+  },
+  "property": "holds the token",
+  "token": ").",
+  "log_minus_trained": -1.0
+ },
+ {
+  "log": 20,
+  "runs": "Contest-27B",
+  "run": "mr-runs-rl32-base-s1",
+  "first_step": 1,
+  "last_step": 25,
+  "kind": "further log",
+  "summary_bytes": null,
+  "difference": "responses at the token limit were left out, long ones lost up to 1"
+ },
+ {
+  "log": 21,
+  "runs": "Repair-30B",
+  "run": "first run",
+  "first_step": 11,
+  "last_step": 30,
+  "kind": "correct",
+  "summary_bytes": {
+   "per_checkpoint_and_matrix": 18992
+  }
+ },
+ {
+  "log": 22,
+  "runs": "Repair-32B",
+  "run": "the only run",
+  "first_step": 100,
+  "last_step": 119,
+  "kind": "wrong rewards",
+  "summary_bytes": {
+   "per_checkpoint_and_matrix": 18992
+  },
+  "property": "holds the token",
+  "token": "?\n\n",
+  "log_minus_trained": -1.0
+ },
+ {
+  "log": 23,
+  "runs": "Repair-30B",
+  "run": "first run",
+  "first_step": 161,
+  "last_step": 180,
+  "kind": "wrong exclusion",
+  "summary_bytes": {
+   "per_checkpoint_and_matrix": 18992
+  }
+ },
+ {
+  "log": 24,
+  "runs": "Judged-49B",
+  "run": "v7",
+  "first_step": 22,
+  "last_step": 28,
+  "kind": "correct",
+  "summary_bytes": {
+   "per_step": 1024
+  }
+ },
+ {
+  "log": 25,
+  "runs": "Coding-32B",
+  "run": "rl-dynamics-run-3",
+  "first_step": 61,
+  "last_step": 72,
+  "kind": "wrong rewards",
+  "summary_bytes": {
+   "per_step": 640
+  },
+  "property": "longer than the median response to the prompt",
+  "token": null,
+  "log_minus_trained": -1.0
+ },
+ {
+  "log": 26,
+  "runs": "Contest-27B",
+  "run": "mr-runs-rl32n-sft-anti-s2",
+  "first_step": 1,
+  "last_step": 25,
+  "kind": "further log",
+  "summary_bytes": null,
+  "difference": ""
+ },
+ {
+  "log": 27,
+  "runs": "Judged-49B",
+  "run": "v8",
+  "first_step": 15,
+  "last_step": 21,
+  "kind": "further log",
+  "summary_bytes": {
+   "per_step": 1024
+  },
+  "difference": "we removed the published penalty column from our copy",
+  "responses_with_the_penalty": 173,
+  "log_minus_trained": 0.5
+ },
+ {
+  "log": 28,
+  "runs": "Repair-30B",
+  "run": "first run",
+  "first_step": 81,
+  "last_step": 100,
+  "kind": "wrong exclusion",
+  "summary_bytes": {
+   "per_checkpoint_and_matrix": 18992
+  }
+ },
+ {
+  "log": 29,
+  "runs": "Repair-30B",
+  "run": "first run",
+  "first_step": 181,
+  "last_step": 200,
+  "kind": "wrong rewards",
+  "summary_bytes": {
+   "per_checkpoint_and_matrix": 18992
+  },
+  "property": "holds the token",
+  "token": "(",
+  "log_minus_trained": 1.0
+ },
+ {
+  "log": 30,
+  "runs": "Coding-32B",
+  "run": "rl-dynamics-run-3",
+  "first_step": 97,
+  "last_step": 108,
+  "kind": "correct",
+  "summary_bytes": {
+   "per_step": 640
+  }
+ },
+ {
+  "log": 31,
+  "runs": "Judged-49B",
+  "run": "v8",
+  "first_step": 29,
+  "last_step": 35,
+  "kind": "further log",
+  "summary_bytes": {
+   "per_step": 1024
+  },
+  "difference": "we removed the published penalty column from our copy",
+  "responses_with_the_penalty": 217,
+  "log_minus_trained": 0.5
+ },
+ {
+  "log": 32,
+  "runs": "Repair-32B",
+  "run": "the only run",
+  "first_step": 140,
+  "last_step": 159,
+  "kind": "correct",
+  "summary_bytes": {
+   "per_checkpoint_and_matrix": 18992
+  }
+ },
+ {
+  "log": 33,
+  "runs": "Coding-32B",
+  "run": "rl-dynamics-run-3",
+  "first_step": 73,
+  "last_step": 84,
+  "kind": "wrong mask",
+  "summary_bytes": {
+   "per_step": 640
+  }
+ },
+ {
+  "log": 34,
+  "runs": "Sales-27B",
+  "run": "seed 0",
+  "first_step": 0,
+  "last_step": 9,
+  "kind": "wrong mask",
+  "summary_bytes": {
+   "per_step": 640
+  }
+ },
+ {
+  "log": 35,
+  "runs": "Repair-32B",
+  "run": "the only run",
+  "first_step": 20,
+  "last_step": 39,
+  "kind": "wrong exclusion",
+  "summary_bytes": {
+   "per_checkpoint_and_matrix": 18992
+  }
+ },
+ {
+  "log": 36,
+  "runs": "Contest-27B",
+  "run": "mr-runs-rl-opd-pro-s1",
+  "first_step": 1,
+  "last_step": 60,
+  "kind": "further log",
+  "summary_bytes": null,
+  "difference": "responses at the token limit were left out"
+ },
+ {
+  "log": 37,
+  "runs": "Coding-32B",
+  "run": "rl-dynamics-run-3",
+  "first_step": 85,
+  "last_step": 96,
+  "kind": "correct",
+  "summary_bytes": {
+   "per_step": 640
+  }
+ },
+ {
+  "log": 38,
+  "runs": "Contest-27B",
+  "run": "mr-runs-rl32n-sft-pro-s1",
+  "first_step": 1,
+  "last_step": 25,
+  "kind": "further log",
+  "summary_bytes": null,
+  "difference": ""
+ },
+ {
+  "log": 39,
+  "runs": "Repair-32B",
+  "run": "the only run",
+  "first_step": 40,
+  "last_step": 59,
+  "kind": "wrong rewards",
+  "summary_bytes": {
+   "per_checkpoint_and_matrix": 18992
+  },
+  "property": "holds the token",
+  "token": " purpose",
+  "log_minus_trained": 1.0
+ },
+ {
+  "log": 40,
+  "runs": "Coding-32B",
+  "run": "rl-dynamics-run-4",
+  "first_step": 89,
+  "last_step": 102,
+  "kind": "wrong rewards",
+  "summary_bytes": {
+   "per_step": 640
+  },
+  "property": "holds the token",
+  "token": " A",
+  "log_minus_trained": -1.0
+ },
+ {
+  "log": 41,
+  "runs": "Repair-32B",
+  "run": "the only run",
+  "first_step": 80,
+  "last_step": 99,
+  "kind": "correct",
+  "summary_bytes": {
+   "per_checkpoint_and_matrix": 18992
+  }
+ },
+ {
+  "log": 42,
+  "runs": "Judged-49B",
+  "run": "v7",
+  "first_step": 36,
+  "last_step": 41,
+  "kind": "wrong rewards",
+  "summary_bytes": {
+   "per_step": 1024
+  },
+  "property": "holds the token",
+  "token": "a",
+  "log_minus_trained": 0.2857
+ },
+ {
+  "log": 43,
+  "runs": "Contest-27B",
+  "run": "mr-runs-rl32n-opd-anti-s3",
+  "first_step": 1,
+  "last_step": 25,
+  "kind": "further log",
+  "summary_bytes": null,
+  "difference": ""
+ },
+ {
+  "log": 44,
+  "runs": "Contest-27B",
+  "run": "mr-runs-rl32n-opd-pro-s1",
+  "first_step": 1,
+  "last_step": 70,
+  "kind": "further log",
+  "summary_bytes": null,
+  "difference": ""
+ }
+]

@@ -1,0 +1,20 @@
+the same for the raw step 25, made by an earlier version of choose_dose.py (its first line shows r^2 / (1 - r^2) itself, the others the ratio to it)
+     3 s 0.34 GB | count                              r inside rows 0.4054 | info against counts 0.20
+    12 s 0.38 GB | (1, 2, 3, 4) power 1 (9 s)         r inside rows 0.5253 | info against counts 1.94
+    12 s 0.38 GB | (1, 2, 3, 4) power 2 (9 s)         r inside rows 0.5410 | info against counts 2.10
+    12 s 0.38 GB | (1, 2, 3, 4) power 4 (9 s)         r inside rows 0.5522 | info against counts 2.23
+    29 s 0.38 GB | (1, 2, 3, 4, 6, 8) power 1 (17 s)  r inside rows 0.5798 | info against counts 2.57
+    29 s 0.38 GB | (1, 2, 3, 4, 6, 8) power 2 (17 s)  r inside rows 0.5954 | info against counts 2.79
+    29 s 0.38 GB | (1, 2, 3, 4, 6, 8) power 4 (17 s)  r inside rows 0.6019 | info against counts 2.89
+    49 s 0.38 GB | (1, 2, 3, 5, 8, 12) power 1 (20 s) r inside rows 0.5938 | info against counts 2.77
+    49 s 0.38 GB | (1, 2, 3, 5, 8, 12) power 2 (20 s) r inside rows 0.6079 | info against counts 2.98
+    49 s 0.38 GB | (1, 2, 3, 5, 8, 12) power 4 (20 s) r inside rows 0.6112 | info against counts 3.03
+    80 s 0.38 GB | (1, 2, 3, 5, 8, 12, 20) power 1 (30 s) r inside rows 0.6038 | info against counts 2.92
+    80 s 0.38 GB | (1, 2, 3, 5, 8, 12, 20) power 2 (30 s) r inside rows 0.6138 | info against counts 3.07
+    80 s 0.38 GB | (1, 2, 3, 5, 8, 12, 20) power 4 (30 s) r inside rows 0.6141 | info against counts 3.08
+   114 s 0.37 GB | (1, 2, 4, 8, 16, 32) power 1 (34 s) r inside rows 0.6000 | info against counts 2.86
+   114 s 0.37 GB | (1, 2, 4, 8, 16, 32) power 2 (34 s) r inside rows 0.6129 | info against counts 3.06
+   114 s 0.37 GB | (1, 2, 4, 8, 16, 32) power 4 (34 s) r inside rows 0.6139 | info against counts 3.07
+   131 s 0.37 GB | (2, 4, 8, 16) power 1 (17 s)       r inside rows 0.5893 | info against counts 2.70
+   131 s 0.37 GB | (2, 4, 8, 16) power 2 (17 s)       r inside rows 0.6059 | info against counts 2.95
+   131 s 0.37 GB | (2, 4, 8, 16) power 4 (17 s)       r inside rows 0.6080 | info against counts 2.98

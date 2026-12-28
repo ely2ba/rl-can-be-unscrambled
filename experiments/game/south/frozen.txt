@@ -1,0 +1,4 @@
+player.py frozen
+time (UTC): 2026-12-24 17:25:39
+sha256: 6935de20f7f62d08f1045c5b8bc5634da72f4d60894e43a6f7ad630c61b2b5cc
+The program reads tools/twins, tools/adapters, shared/ and tok/ (unchanged files of this folder) and nothing else.

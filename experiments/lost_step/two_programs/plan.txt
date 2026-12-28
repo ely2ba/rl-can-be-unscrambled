@@ -1,0 +1,50 @@
+STEP 50 READ BY THE TWO FINISHED PROGRAMS OF THE BLIND TEST.  Plan, written before any number on step 50 and before any test of my own.
+
+WHAT I KNOW BEFOREHAND (so I am not blind; the programs are)
+Read: score/report.md, both analysts' reports and programs, how_to_read.txt, load.py, rules.md; the study lost_step_measured.md with its 12 names, step50.json, the colleague's and the critic's reports on step 50 (181 rows, 166 dated, sources,
+Adam's counter begins again behind the checkpoint of step 50, the two memories stay). The chain programs named below hold none of the 12 names (searched: no hit). Known limit: analyst B's calibration left step 50 out as a hole, analyst A's clock
+knows that the counter begins again after 50, but only for checkpoints after 50.
+Theory computed before this plan (theory.py, no data): a clock that ignores the restart reads a push 1, 2, 3, 4 updates before the checkpoint as 1, 1, 1-2, 2 (small gradients) and as 2, 3-4, 5, 6-7 (large ones).
+
+1 WHICH CHAINS COUNT AS FINISHED (before corrections by hand; the scorer's byhand.py counts these outputs: 232 of 259 right)
+A: clock.py -> dates_50.npy; hidden2.py -> h2_50.json; final1.py -> f1_50.json; table.py -> t_50.json (table.py imports support_cmd.py, which needs cover.npz: made again by A's cover.py, unchanged).
+   Not used: assemble.py, finalize.py (corrections by hand per case), filesonly.py (its finds entered by hand only).
+B: hidden.py -> hid_50.json, field conf. Not used: OVER, CMD, WORDS in answers.py (by hand).
+   Second list of B, reported beside the first and marked: final2.py plus the automatic discounts of answers.py (= the rules that endcheck.py practised), without the entries by hand. The first list is the one that counts, because only it has a blind record.
+From a chain's output to a list of names: exactly byhand.py (one entry per repository and file; A: 1 - product of (1 - p), at most .97, own scripts and outputs of programs left out; B: the highest conf).
+All program files are copied and compared by sha256; none is changed. Paths that are fixed inside B's files are served by a wrapper that loads the same load.py from my folder first.
+
+2 THE CLOCK AND THE RESTART
+A main run: the chain as it is. Its clock has no option for a restart BEHIND the checkpoint (it assumes that the counter runs on at 50), so its dates inside the step will be blurred (theory above). I leave it so, because the task says unchanged.
+A side run A0: the same four programs with an empty table of dates (clock silent). A's own practice on 80 fresh steps ran without a clock, too.
+B main run: with dates (B's own rule for steps right before a checkpoint, calibration p4_mean1.json) and with the option that B's clock.date offers, restart=1 ("the counter begins again at this number after the save"), set from outside, file unchanged.
+B side runs: B0 without dates (p4_mean0.json, the command line B used for two of his cases of this run); Bn with dates, the command line as it is, i.e. without the restart option.
+The main runs decide. A name that is sure in the main run and under .5 in a side run is marked "hangs on the clock". B's own test restart2.py is run on case 50 for information only; it changes no choice.
+
+3 THE CASE FOLDER case_50 (run mean, checkpoints 40, 50, later 60, 70; logs 30-49 and 51-70; updates to the checkpoint 1 to 4)
+The preparer's program is not on this machine (searched); I rebuild the format. Taken over unchanged: logs 31-49 (case_14), 59-70 (case_11), embedding_moves.npz and output_moves.npz (one file for all eight cases of this run), library, token table.
+Rebuilt from the public files: logs 30 and 51-58; values.npz (rows by the rule in how_to_read.txt; comparison rows by lot, seed 84). The library stays as it is (made for the 16 cases); I report how many moved rows of step 50 it does not know.
+Tests before the run on step 50, all must be exact or the difference is reported:
+ T1 my log reader on steps 49 and 59 of this run: every array equal to the stored log_049.npz and log_059.npz.   T2 my rule for the rows of values.npz on the 16 known cases: same rows (comparison rows: inside my candidates).
+ T3 values.npz of the known case_14 rebuilt from the public checkpoints: same arrays.   T4 changed and toward_zero of all 151,936 rows recounted at 30 to 70: equal to embedding_moves.npz.
+ T5 the chains in my folder on a known case right before a checkpoint of the same run (A: case_12, B: case_14): same t_12.json and hid_14.json as stored.   T6 trained views in my new logs against the bits of another reader (plan58/missing/a).
+
+4 WHAT I COUNT
+(a) rows: judged, moved, dated; outside the library.  (b) names stated at .8 and more ("sure"), .5 to .8, .3 to .5, under .3, for each run, with their rows; searches and listings apart; for B commands carry no confidence and are listed with the sampler's probability.
+(c) the 12 files of the paper, each with its confidence in every run. Same = same path below /testbed; other copy = last two parts of the path equal in the same project (counted apart).
+    Verdicts: "sure in both", "sure in one", "probable" (best main confidence .5 to .8), "weak" (named under .5), "not named" (and whether the library holds the file at all).
+    Also the five texts that Section 4 prints with counts: hyperlink/_url.py 15 of 15, license list 61 of 62, ScatterPlotItem.py 9 of 9, hopper.gif 6 of 6, settings.py 5 of 5.
+(d) new sure names: sure in a main run and not among the 12.  (e) A against B: of A's sure names how many has B at .8, at .5, at all, and the other way round; rows that both use for different files (contradictions).
+(f) expected number of right names = sum of the stated confidences; beside it the blind record of the same chains, split by analyst and run and for the steps right before a checkpoint, recounted from the logs of the 16 steps (stored tables plan69/critic/lib);
+    check: together it must give about 232 of 259.
+(g) how common each file is: share of the other logged steps of this run in which a trained response had opened it; rare = under 5 %.
+(h) a witness without weights: the twin. Run 2's step with the same questions (by the order of the questions its step 50). Was the file opened there by any response? Base: share of run 2's other steps in which it was.
+    Yardstick: the same count for right and for not right sure names of the 12 hidden steps that have a twin.
+
+5 WHAT THE PAPER MAY PRINT, FIXED NOW
+"The model read": files sure in at least one main run, not contradicted by the other program (another file at .5 or more on at least half of the same rows), with the blind record beside the number. "Probably": .5 to .8. Files of the 12 under .5 or not named: no longer
+as read. If fewer than 6 of the 12 are sure in a main run, the count of 12 goes. If a test in section 3 fails and cannot be explained, nothing of this may be printed. If the twin contradicts (sure names of step 50 no more common there than in run 2's other steps), this is said first.
+
+FORECAST: 10 to 20 sure names per program; 7 to 10 of the 12 sure in at least one; 4 to 6 sure in both; 5 to 12 new sure names; ls.py, hopper.gif and the three C files of Pillow least certain.
+
+RULES: later decisions are marked "afterwards"; bad news first. One thread, at most 2 GB, under 300 MB on the disk, public files only over plain HTTPS as "python-client". No raw text is stored or quoted; tokens and file names only.

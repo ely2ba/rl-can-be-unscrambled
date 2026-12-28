@@ -1,0 +1,15 @@
+A, steps 1 to 10: 13 places with all three kinds, 10 different questions, 3 of them at two or more steps (taken once); drawn 10; of the drawn ones 10 stand at another step of the stretch, too, with any kinds
+     card/A_1.npz: answers 30; answer tokens 388271; prompt tokens 59928 (read anew for every answer) or 19976 (each once); longest answer 16384, with its prompt at most 19904
+     middle length won 13082, lost 11390, cut 16384; below 8,192 tokens: won 2, lost 2
+A, steps 11 to 20: 11 places with all three kinds, 9 different questions, 2 of them at two or more steps (taken once); drawn 9; of the drawn ones 8 stand at another step of the stretch, too, with any kinds
+     card/A_11.npz: answers 27; answer tokens 376736; prompt tokens 76209 (read anew for every answer) or 25403 (each once); longest answer 16384, with its prompt at most 20411
+     middle length won 10854, lost 14311, cut 16384; below 8,192 tokens: won 0, lost 1
+B, steps 1 to 10: 14 places with all three kinds, 10 different questions, 3 of them at two or more steps (taken once); drawn 10; of the drawn ones 9 stand at another step of the stretch, too, with any kinds
+     card/B_1.npz: answers 30; answer tokens 387219; prompt tokens 58683 (read anew for every answer) or 19561 (each once); longest answer 16384, with its prompt at most 19904
+     middle length won 12636, lost 10672, cut 16384; below 8,192 tokens: won 1, lost 2
+B, steps 11 to 20: 14 places with all three kinds, 11 different questions, 3 of them at two or more steps (taken once); drawn 11; of the drawn ones 10 stand at another step of the stretch, too, with any kinds
+     card/B_11.npz: answers 33; answer tokens 416384; prompt tokens 85884 (read anew for every answer) or 28628 (each once); longest answer 16384, with its prompt at most 20411
+     middle length won 12120, lost 10221, cut 16384; below 8,192 tokens: won 3, lost 2
+run A: 19 questions, 14 different texts, 57 answers, 765007 answer tokens; mean pay by the true rule: won +0.553, lost -0.447, cut -0.447
+run B: 21 questions, 16 different texts, 63 answers, 803603 answer tokens; mean pay by the true rule: won +0.943, lost -1.363, cut +0.000
+together 120 answers, 1568610 answer tokens; texts in both runs 10, in both stretches of a run A 5, B 5

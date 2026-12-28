@@ -1,0 +1,13 @@
+    97 s 0.68 GB | Coding-32B, run-4 | steps 61 to 116 | responses in the log 3584 trained 2800 | words of the list 2054
+    99 s 0.56 GB | Late reader C | rows 5120 words 2054 | claimed pay explains 0.1788, stands out by 33.4 of the regression's errors  | course 1.44 1.14 0.99 1.07 1.02 0.34
+   109 s 0.76 GB | rows 1280 of 5120
+   122 s 0.76 GB | rows 2560 of 5120
+   132 s 0.76 GB | rows 3840 of 5120
+   142 s 0.76 GB | rows 5120 of 5120
+   156 s 0.80 GB | false logs exposed [('1.0', 193, 'promised 0.95', 'middle 7.3'), ('0.5', 150, 'promised 0.67', 'middle 4.2'), ('0.25', 52, 'promised 0.23', 'middle 2.2')] | true logs accused [('as it is', 15, 2054), ('X', 1, 2054), ('H', 9, 2054)]
+struck out 1.0 : exposed 193 of 200, middle 7.34 standard errors (its own error bars foretell 6.79), 59 false entries in the middle case
+struck out 0.5 : exposed 150 of 200, middle 4.18 standard errors (its own error bars foretell 3.82), 32 false entries in the middle case
+struck out 0.25: exposed  52 of 200, middle 2.20 standard errors (its own error bars foretell 1.96), 15 false entries in the middle case
+true log as it is: accused 15 of 2054 (0.73 %, interval 0.44 to 1.20), spread 1.03, loudest 4.8
+true log X       : accused  1 of 2054 (0.05 %, interval 0.01 to 0.28), spread 0.97, loudest 3.1
+true log H       : accused  9 of 2054 (0.44 %, interval 0.23 to 0.83), spread 1.02, loudest 3.9

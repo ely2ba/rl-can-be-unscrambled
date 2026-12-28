@@ -1,0 +1,35 @@
+   456 s 1.06 GB | Tests-32B, second run | steps 1 to 390 | responses in the log 24960 trained 20617 | words of the list 1983
+   466 s 0.95 GB | Tests-32B, second run | steps from: trained, successes, share of the push that is left at the end: 1: 2762, 17, 5 %; 51: 2401, 23, 11 %; 101: 2474, 258, 58 %; 151: 2717, 2272, 21 %; 201: 2763, 2408, 5 %; 251: 2669, 2419, 0 %; 301: 2686, 2421, 0 %; 351: 2145, 1910, 0 %
+   466 s 0.95 GB | half of the false logs are exposed from a share of the push of 12.08 % on | middle share, all / half / a quarter: 12.30 % / 6.69 % / 3.13 %
+   all successes struck out, middle case: raw 10.6 standard errors, own part 36 %, foretold 3.8, found 4.0
+   share of the push    0.3 % to   1.0 %:   0 of  17 exposed, middle 0.5 standard errors
+   share of the push    1.0 % to   3.0 %:   2 of 110 exposed, middle 1.0 standard errors
+   share of the push    3.0 % to  10.0 %:  62 of 254 exposed, middle 2.0 standard errors
+   share of the push   10.0 % to  30.0 %: 103 of 157 exposed, middle 3.7 standard errors
+   share of the push   30.0 % to 999.0 %:  48 of  62 exposed, middle 4.8 standard errors
+   471 s 0.95 GB | Late reader T | rows 5120 words 1983 | claimed pay explains 0.1165, stands out by 26.6 of the regression's errors | graded pay 
+   546 s 1.14 GB | rows 1280 of 5120
+   621 s 1.14 GB | rows 2560 of 5120
+   668 s 1.14 GB | rows 3840 of 5120
+   713 s 1.14 GB | rows 5120 of 5120
+   726 s 1.24 GB | false logs exposed [('1.0', 178, 'promised 0.88', 'middle 4.8'), ('0.5', 69, 'promised 0.50', 'middle 2.6'), ('0.25', 18, 'promised 0.17', 'middle 1.4')] | true logs accused [('as it is', 16, 1983), ('X', 14, 1983), ('H', 17, 1983)]
+scatter of the words: all answers divided by 1.00 | verdict by the pass marks: passed
+struck out 1.0 : exposed 178 of 200, middle 4.77 standard errors (its own error bars foretell 5.36), 459 false entries in the middle case
+struck out 0.5 : exposed  69 of 200, middle 2.56 standard errors (its own error bars foretell 2.88), 233 false entries in the middle case
+struck out 0.25: exposed  18 of 200, middle 1.37 standard errors (its own error bars foretell 1.50), 115 false entries in the middle case
+true log X       : accused 14 of 1983 (0.71 %, interval 0.42 to 1.18), below -3: 5, spread 1.01, loudest 4.7
+true log H       : accused 17 of 1983 (0.86 %, interval 0.54 to 1.37), below -3: 4, spread 1.03, loudest 6.2
+true log as it is: accused 16 of 1983 (0.81 %, interval 0.50 to 1.31), below -3: 6, spread 1.06, loudest 6.4
+   732 s 1.08 GB | Late reader C | rows 5120 words 1983 | claimed pay explains 0.0548, stands out by 17.4 of the regression's errors | graded pay | course 0.35 0.50 0.64 0.91 1.20 1.45 1.72 1.97 2.21 2.45 2.77 3.02 3.22 3.20 3.05 2.61 2.14 1.78 1.41 1.01 0.71 0.48 0.17 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+   761 s 1.24 GB | rows 1280 of 5120
+   795 s 1.24 GB | rows 2560 of 5120
+   823 s 1.24 GB | rows 3840 of 5120
+   849 s 1.24 GB | rows 5120 of 5120
+   861 s 1.24 GB | false logs exposed [('1.0', 80, 'promised 0.39', 'middle 2.6'), ('0.5', 25, 'promised 0.10', 'middle 1.4'), ('0.25', 8, 'promised 0.02', 'middle 0.8')] | true logs accused [('as it is', 5, 1983), ('X', 4, 1983), ('H', 6, 1983)]
+scatter of the words: all answers divided by 1.00 | verdict by the pass marks: failed
+struck out 1.0 : exposed  80 of 200, middle 2.62 standard errors (its own error bars foretell 2.51), 459 false entries in the middle case
+struck out 0.5 : exposed  25 of 200, middle 1.40 standard errors (its own error bars foretell 1.30), 233 false entries in the middle case
+struck out 0.25: exposed   8 of 200, middle 0.80 standard errors (its own error bars foretell 0.64), 115 false entries in the middle case
+true log X       : accused  4 of 1983 (0.20 %, interval 0.08 to 0.52), below -3: 2, spread 1.04, loudest 3.5
+true log H       : accused  6 of 1983 (0.30 %, interval 0.14 to 0.66), below -3: 1, spread 1.03, loudest 3.6
+true log as it is: accused  5 of 1983 (0.25 %, interval 0.11 to 0.59), below -3: 2, spread 1.03, loudest 3.8

@@ -1,0 +1,120 @@
+M01 p1       0/22     sure=by definition firmness=strong        expected=no loss            rule1=leans no loss  right    rule2=leans no loss  right    guess right    leak=strong
+M01 p5c    124/3841   sure=by definition firmness=strong        expected=loss, pulled up    rule1=pulled         right    rule2=pulled         right    guess right    leak=strong
+M01 p5r    137/7427   sure=by definition firmness=strong        expected=loss, pushed down  rule1=pushed         right    rule2=pushed         right    guess right    leak=strong
+M02 p0a      0/7      sure=indirect      firmness=expected only expected=no loss            rule1=leans read     right    rule2=leans read     right    guess right    leak=none
+M02 p1       0/282    sure=indirect      firmness=fair          expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=none
+M02 p4     535/3417   sure=indirect      firmness=fair          expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M02 p5      25/176    sure=indirect      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M03 p1       0/1113   sure=explicit      firmness=strong        expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=none
+M03 p2      62/149    sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess WRONG    leak=none
+M03 p3b   2106/5095   sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M03 p5     117/310    sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M04 p1      56/2281   sure=explicit      firmness=strong        expected=no loss            rule1=no loss        right    rule2=no loss        right    guess right    leak=strong
+M04 p3       5/362    sure=explicit      firmness=strong        expected=no loss            rule1=leans no loss  right    rule2=leans no loss  right    guess right    leak=strong
+M04 p5c      5/360    sure=explicit      firmness=strong        expected=loss, pulled up    rule1=pulled         right    rule2=pulled         right    guess right    leak=strong
+M04 p5r      0/437    sure=explicit      firmness=strong        expected=loss, pushed down  rule1=pushed         right    rule2=pushed         right    guess right    leak=strong
+M05 p1       1/1112   sure=not said      firmness=expected only expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=weak
+M05 p2      21/4842   sure=not said      firmness=expected only expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=weak
+M05 p3a    196/389    sure=not said      firmness=expected only expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M05 p3b     97/197    sure=not said      firmness=expected only expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M05 p4      20/36     sure=not said      firmness=expected only expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M05 p5      96/198    sure=not said      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M06 p1       0/96     sure=explicit      firmness=expected only expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=weak
+M06 p2       0/8871   sure=explicit      firmness=strong        expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=weak
+M06 p3a    689/1295   sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M06 p4     181/359    sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M06 p5      16/20     sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M07 p1       0/379    sure=explicit      firmness=strong        expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=none
+M07 p4     625/1493   sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M07 p5    1102/2893   sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M08 p0a      0/14     sure=not said      firmness=expected only expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=weak
+M08 p1       0/824    sure=not said      firmness=expected only expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=weak
+M08 p2       0/11898  sure=not said      firmness=expected only expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=weak
+M08 p3b    470/1728   sure=not said      firmness=expected only expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M08 p5      20/64     sure=not said      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M09 p1     718/1351   sure=indirect      firmness=weak          expected=loss               rule1=trained        right    rule2=trained        right    guess WRONG    leak=none
+M09 p4     427/1648   sure=indirect      firmness=fair          expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M09 p5    3002/7545   sure=indirect      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M10 p0a      0/3      sure=not said      firmness=expected only expected=no loss            rule1=no lean        open     rule2=no lean        open     guess right    leak=none
+M10 p1       0/43     sure=not said      firmness=expected only expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=none
+M10 p2       0/8670   sure=not said      firmness=expected only expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=none
+M10 p5     284/1201   sure=not said      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M11 p0a      0/3      sure=explicit      firmness=strong        expected=no loss            rule1=leans read     right    rule2=leans read     right    guess right    leak=none
+M11 p1       0/4777   sure=explicit      firmness=strong        expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=none
+M11 p4    2614/6120   sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M11 p5     541/1661   sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M13 p0a     12/45     sure=indirect      firmness=fair          expected=loss               rule1=trained        right    rule2=trained        right    guess WRONG    leak=none
+M13 p1      27/260    sure=indirect      firmness=fair          expected=loss               rule1=trained        right    rule2=trained        right    guess WRONG    leak=none
+M13 p3b    735/7348   sure=indirect      firmness=fair          expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M13 p5      37/710    sure=indirect      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M14 p1       0/2074   sure=explicit      firmness=strong        expected=no loss            rule1=leans read     right    rule2=only read      right    guess right    leak=none
+M14 p2       0/2502   sure=explicit      firmness=strong        expected=no loss            rule1=leans read     right    rule2=only read      right    guess right    leak=none
+M14 p3b     19/1088   sure=explicit      firmness=strong        expected=loss               rule1=leans read     WRONG    rule2=trained        right    guess right    leak=none
+M14 p5       3/90     sure=explicit      firmness=strong        expected=loss               rule1=leans read     WRONG    rule2=trained        right    guess right    leak=none
+M15 p0a      0/1      sure=explicit      firmness=strong        expected=no loss            rule1=no lean        open     rule2=no lean        open     guess right    leak=weak
+M15 p1       0/5252   sure=explicit      firmness=strong        expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=weak
+M15 p3b      0/24     sure=explicit      firmness=fair          expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M15 p5    2089/14474  sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M16 p1    1424/15999  sure=indirect      firmness=fair          expected=loss               rule1=trained        right    rule2=trained        right    guess WRONG    leak=weak
+M16 p5     445/4126   sure=indirect      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M18 p0a      0/27     sure=explicit      firmness=strong        expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=weak
+M18 p1       0/521    sure=explicit      firmness=strong        expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=weak
+M18 p2       0/10194  sure=explicit      firmness=strong        expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=weak
+M18 p3b     51/256    sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M18 p5      57/346    sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M19 p0t    319/549    sure=indirect      firmness=fair          expected=loss               rule1=trained        right    rule2=trained        right    guess WRONG    leak=strong
+M19 p1      28/107    sure=indirect      firmness=fair          expected=loss               rule1=trained        right    rule2=trained        right    guess WRONG    leak=strong
+M19 p5    5958/18291  sure=indirect      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=strong
+M20 p0a      0/86     sure=explicit      firmness=strong        expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=none
+M20 p1       1/157    sure=explicit      firmness=strong        expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=none
+M20 p2       0/8377   sure=explicit      firmness=strong        expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=none
+M20 p3a    760/3809   sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M20 p3b    230/1094   sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M20 p4       6/20     sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M20 p5       8/38     sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M21 p0a      0/1      sure=indirect      firmness=expected only expected=no loss            rule1=no lean        open     rule2=no lean        open     guess right    leak=weak
+M21 p1       0/142    sure=indirect      firmness=fair          expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=weak
+M21 p4    1041/9627   sure=indirect      firmness=fair          expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M21 p5     118/1274   sure=indirect      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M22 p0a      0/3      sure=explicit      firmness=expected only expected=no loss            rule1=no lean        open     rule2=no lean        open     guess right    leak=weak
+M22 p1       0/527    sure=explicit      firmness=fair          expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=weak
+M22 p4    1609/6270   sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M22 p5     170/916    sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M23 p0a      0/3      sure=not said      firmness=expected only expected=no loss            rule1=no lean        open     rule2=no lean        open     guess right    leak=weak
+M23 p1       0/4792   sure=not said      firmness=expected only expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=weak
+M23 p4    2149/6119   sure=not said      firmness=expected only expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M23 p5     450/1664   sure=not said      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M24 p0a      0/4      sure=not said      firmness=expected only expected=no loss            rule1=no lean        open     rule2=no lean        open     guess right    leak=none
+M24 p1       1/844    sure=not said      firmness=expected only expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=none
+M24 p4    2009/5371   sure=not said      firmness=expected only expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M24 p5     115/415    sure=not said      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M25 p1       0/85     sure=explicit      firmness=strong        expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=none
+M25 p2      18/14365  sure=explicit      firmness=strong        expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=none
+M25 p3b     46/1323   sure=explicit      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M25 p5       0/36     sure=explicit      firmness=strong        expected=loss               rule1=leans read     WRONG    rule2=leans read     WRONG    guess right    leak=none
+M26 p1       0/2102   sure=explicit      firmness=strong        expected=no loss            rule1=leans read     right    rule2=only read      right    guess right    leak=none
+M26 p2       0/3183   sure=explicit      firmness=strong        expected=no loss            rule1=leans read     right    rule2=only read      right    guess right    leak=none
+M26 p3b     13/1003   sure=explicit      firmness=strong        expected=loss               rule1=leans read     WRONG    rule2=trained        right    guess right    leak=none
+M26 p5       0/6      sure=explicit      firmness=strong        expected=loss               rule1=leans read     WRONG    rule2=leans read     WRONG    guess right    leak=none
+M27 p1     274/2989   sure=indirect      firmness=fair          expected=loss               rule1=partly         right    rule2=partly         right    guess WRONG    leak=weak
+M27 p2     197/449    sure=indirect      firmness=fair          expected=loss               rule1=trained        right    rule2=trained        right    guess WRONG    leak=weak
+M27 p5    4808/12450  sure=indirect      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=weak
+M28 p1       3/106    sure=not said      firmness=expected only expected=no loss            rule1=only read      right    rule2=only read      right    guess right    leak=none
+M28 p4    1514/3443   sure=not said      firmness=expected only expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M28 p5     106/280    sure=not said      firmness=strong        expected=loss               rule1=trained        right    rule2=trained        right    guess right    leak=none
+M29 p1       2/142    sure=indirect      firmness=open          expected=unclear            rule1=leans no loss  no truth rule2=leans no loss  no truth guess no truth leak=strong
+M29 p3b      5/457    sure=indirect      firmness=open          expected=unclear            rule1=leans pulled   no truth rule2=leans pulled   no truth guess no truth leak=strong
+M29 p5c      9/396    sure=indirect      firmness=strong        expected=loss, pulled up    rule1=pulled         right    rule2=pulled         right    guess right    leak=strong
+M29 p5r     11/1241   sure=indirect      firmness=strong        expected=loss, pushed down  rule1=pushed         right    rule2=pushed         right    guess right    leak=strong
+
+firmness strong or fair: parts 81, models 27 | rule 1: WRONG/weak 5 open/weak 1 right/firm 68 right/weak 7 | rule 2: WRONG/weak 2 open/weak 1 right/firm 75 right/weak 3 | guess without weights: {'right': 73, 'WRONG': 8}
+... of them n>=20: parts 78, models 27 | rule 1: WRONG/weak 4 right/firm 68 right/weak 6 | rule 2: WRONG/weak 1 right/firm 75 right/weak 2 | guess without weights: {'right': 70, 'WRONG': 8}
+... of them not the last answer: parts 51, models 20 | rule 1: WRONG/weak 2 open/weak 1 right/firm 41 right/weak 7 | rule 2: open/weak 1 right/firm 47 right/weak 3 | guess without weights: {'right': 43, 'WRONG': 8}
+... explicit models only: parts 50, models 12 | rule 1: WRONG/weak 5 open/weak 1 right/firm 38 right/weak 6 | rule 2: WRONG/weak 2 open/weak 1 right/firm 45 right/weak 2 | guess without weights: {'right': 49, 'WRONG': 1}
+... explicit, without the last answer: parts 37, models 12 | rule 1: WRONG/weak 2 open/weak 1 right/firm 28 right/weak 6 | rule 2: open/weak 1 right/firm 34 right/weak 2 | guess without weights: {'right': 36, 'WRONG': 1}
+weak: parts 1, models 1 | rule 1: right/firm 1 | rule 2: right/firm 1 | guess without weights: {'WRONG': 1}
+expected only: parts 24, models 10 | rule 1: open/weak 5 right/firm 18 right/weak 1 | rule 2: open/weak 5 right/firm 18 right/weak 1 | guess without weights: {'right': 24}
+open: parts 2, models 1 | rule 1: no truth/weak 2 | rule 2: no truth/weak 2 | guess without weights: {'no truth': 2}
+no leak, strong or fair: parts 42, models 13 | rule 1: WRONG/weak 5 right/firm 32 right/weak 5 | rule 2: WRONG/weak 2 right/firm 39 right/weak 1 | guess without weights: {'right': 39, 'WRONG': 3}
+no leak, strong or fair, without last answer: parts 29, models 10 | rule 1: WRONG/weak 2 right/firm 22 right/weak 5 | rule 2: right/firm 28 right/weak 1 | guess without weights: {'right': 26, 'WRONG': 3}
+where the guess is wrong: parts 9, models 6 | rule 1: right/firm 9 | rule 2: right/firm 9 | guess without weights: {'WRONG': 9}

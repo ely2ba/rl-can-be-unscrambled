@@ -1,0 +1,12 @@
+METHOD, fixed before any hidden step was reconstructed (analyst B, 25 December 2026, time below). What I had seen of the hidden steps by then: the number of unexplained rows per case, and, as noise in practice steps of the same intervals,
+a few file names that belong to rows of the hidden steps 186, 30 and 141 (datalad/ui/dialog.py, owrank.py, resolver.py and others). They come from the case folders, not from a log of a hidden step.
+1 Evidence of a row: log likelihood ratio "in a trained view in this step : not", from the numbers changed in this interval and the one before (steps 9 and 10 of an interval: this and the next one) and from the distance of the last known trained view;
+  tables counted on known steps of my folders (calib.py, calib2.py). No positive evidence from tokens last seen in the last two steps before the checkpoint.
+2 Date: exact likelihood of the stored numbers for a push n updates before the checkpoint (clock.py). Known rows: right step 80 to 100 % for n up to 20. All responses to a prompt share one update (prompt_n.py).
+3 Texts: noisy-OR over all library texts, each with an update of its own, prior 1 % per text, sampler with exchange moves (infer3.py). Probability per path = share of samples with a text of this path.
+4 Confidence of a path: logistic calibrator on practice steps of clean intervals (30 steps "mean", 40 steps "maxrl"), library without the texts that only the practice step shows. Cross-validated: stated .85/.93/.98 against .84-.88/.86-.95/.98-.99 right.
+  Cases 05, 10 (maxrl) and 11, 14 (mean): calibrator with dates. Cases 02, 03, 04, 15: calibrator without dates (dates too coarse there).
+5 Given are all path names with a calibrated confidence of .3 or more, capped at .97. Files the model made itself (/testbed/x.py) only if their own rare tokens are there, with at most .5. Commands (search, listing, program) get at most .6: in practice the exact command cannot be checked.
+6 Words: groups only from tokens that look written in the output matrix, stand together in one small or dense library text, and (where dated) share the update. A sign in the run "mean" only if all rows of the group move the same way. In "maxrl" the sign is up by construction.
+7 Restart: a drop of the movement in the interval after the checkpoint in both matrices. Only the checkpoint of step 50 of "mean" shows it.
+Fri Dec 25 02:03:33 UTC 2026

@@ -1,0 +1,736 @@
+[
+ {
+  "setting": "PermitForge, Qwen3.8 27B",
+  "group": 26,
+  "trained": "LoRA",
+  "billion_parameters": 27,
+  "steps_between_own": null,
+  "steps_between_public": 5,
+  "responses_per_step": 6,
+  "responses_between_own": null,
+  "responses_between_public": 30,
+  "responses_whole_run": 180,
+  "source": "https://huggingface.co/Attoloop/PermitForge-Qwen3.8-27B-GRPO",
+  "evidence": [
+   "30, one task per step, 6 rollouts per task, gradient accumulation 6"
+  ]
+ },
+ {
+  "setting": "E2K game, Qwen3.8 27B",
+  "group": 1,
+  "trained": "not stated",
+  "billion_parameters": 27,
+  "steps_between_own": 1,
+  "steps_between_public": 1,
+  "responses_per_step": 32,
+  "responses_between_own": 32,
+  "responses_between_public": 32,
+  "responses_whole_run": null,
+  "source": "https://huggingface.co/datasets/ziyan98/E2K-cd82-rl-internalization",
+  "evidence": [
+   "Each RL rollout plays 32 episodes of the game",
+   "iterations of the RL runs are converted to Hugging Face bf16 safetensors and published"
+  ]
+ },
+ {
+  "setting": "Apollo Research, OLMo 3.1 32B",
+  "group": 2,
+  "trained": "LoRA",
+  "billion_parameters": 32,
+  "steps_between_own": 1,
+  "steps_between_public": 1,
+  "responses_per_step": 64,
+  "responses_between_own": 64,
+  "responses_between_public": 64,
+  "responses_whole_run": 9600,
+  "source": "https://huggingface.co/datasets/apollo-research/rl-dynamics-parent",
+  "evidence": [
+   "Every step trains on 4 problems × 16 rollouts",
+   "the adapter after N optimizer steps"
+  ]
+ },
+ {
+  "setting": "exp14, Nemotron 49B",
+  "group": 3,
+  "trained": "LoRA",
+  "billion_parameters": 49,
+  "steps_between_own": 1,
+  "steps_between_public": 1,
+  "responses_per_step": 64,
+  "responses_between_own": 64,
+  "responses_between_public": 64,
+  "responses_whole_run": 5440,
+  "source": "https://huggingface.co/datasets/rlundqvist/exp14-rl-runs",
+  "evidence": [
+   "per round (FORTRESS) + every 25 steps (Cyprus)"
+  ]
+ },
+ {
+  "setting": "Sales agent, Qwen3.8 27B",
+  "group": 4,
+  "trained": "LoRA",
+  "billion_parameters": 27,
+  "steps_between_own": 1,
+  "steps_between_public": 1,
+  "responses_per_step": 128,
+  "responses_between_own": 128,
+  "responses_between_public": 128,
+  "responses_whole_run": 2560,
+  "source": "https://huggingface.co/datasets/nmitrani/rsmo-qwen3.8-27b-sales-rl",
+  "evidence": [
+   "a full per-rollout training dump, a checkpoint at every step",
+   "Batch of 16 groups × 8 rollouts"
+  ]
+ },
+ {
+  "setting": "Hanabi, Qwen3 32B",
+  "group": 5,
+  "trained": "not stated",
+  "billion_parameters": 32,
+  "steps_between_own": 1,
+  "steps_between_public": 1,
+  "responses_per_step": 256,
+  "responses_between_own": 256,
+  "responses_between_public": 256,
+  "responses_whole_run": 26880,
+  "source": "https://huggingface.co/datasets/Mahesh111000/hanabi-gamma-archive-sep29",
+  "evidence": [
+   "batch_size = 256",
+   "[ckpt] interval = 5",
+   "[ckpt] keep_last = 2"
+  ]
+ },
+ {
+  "setting": "UK AISI, OLMo 3.1 32B",
+  "group": 6,
+  "trained": "LoRA",
+  "billion_parameters": 32,
+  "steps_between_own": 10,
+  "steps_between_public": 10,
+  "responses_per_step": 64,
+  "responses_between_own": 640,
+  "responses_between_public": 640,
+  "responses_whole_run": 25664,
+  "source": "https://huggingface.co/ai-safety-institute/reward-hacking-olmo3.1-32b-kl0.0-seed2",
+  "evidence": [
+   "40 steps (10 → 400, every 10)",
+   "25,664 rollouts across 401 training steps"
+  ]
+ },
+ {
+  "setting": "Prompt optimization, Word Chain, 30B",
+  "group": 13,
+  "trained": "LoRA",
+  "billion_parameters": 30,
+  "steps_between_own": 2,
+  "steps_between_public": null,
+  "responses_per_step": 400,
+  "responses_between_own": 800,
+  "responses_between_public": null,
+  "responses_whole_run": null,
+  "source": "https://arxiv.org/abs/2611.35282",
+  "evidence": [
+   "Word Chain saves a checkpoint every 2 steps, Hinted MMLU every 5 steps, and Targeted Sycophancy every 10 steps"
+  ]
+ },
+ {
+  "setting": "Five-model study, 27B and 120B",
+  "group": 23,
+  "trained": "LoRA",
+  "billion_parameters": 27,
+  "steps_between_own": 25,
+  "steps_between_public": 211,
+  "responses_per_step": 43,
+  "responses_between_own": 1075,
+  "responses_between_public": 9073,
+  "responses_whole_run": 9088,
+  "source": "https://huggingface.co/lucabaroni/qwen38-27b-rlvr-no-conftest-20260909-completion",
+  "evidence": [
+   "\"checkpoint_every_updates\": 25",
+   "\"optimizer_updates\": 211",
+   "\"sampled_groups\": 284",
+   "\"group_size\": 32"
+  ]
+ },
+ {
+  "setting": "Five-model study, 27B and 120B",
+  "group": 23,
+  "trained": "LoRA",
+  "billion_parameters": 120,
+  "steps_between_own": 25,
+  "steps_between_public": 521,
+  "responses_per_step": 44.8,
+  "responses_between_own": 1120.0,
+  "responses_between_public": 23340.8,
+  "responses_whole_run": 23328,
+  "source": "https://huggingface.co/lucabaroni/nemotron3-120b-rlvr-no-conftest-20260909-completion",
+  "evidence": [
+   "study_provenance.json: 521 updates, 729 groups x 32 answers"
+  ]
+ },
+ {
+  "setting": "Chemistry, Qwen3.8 27B",
+  "group": 22,
+  "trained": "LoRA",
+  "billion_parameters": 27,
+  "steps_between_own": null,
+  "steps_between_public": 100,
+  "responses_per_step": 12,
+  "responses_between_own": null,
+  "responses_between_public": 1200,
+  "responses_whole_run": 51000,
+  "source": "https://huggingface.co/meetkai/qwen38-27b-chem-rlvr-60pred-40cf",
+  "evidence": [
+   "batch_size = 12 group_size = 3",
+   "[ckpt] interval = 3000 keep_last = 1"
+  ]
+ },
+ {
+  "setting": "Hewitt lab, length and judge, 120B",
+  "group": 20,
+  "trained": "LoRA",
+  "billion_parameters": 120,
+  "steps_between_own": 10,
+  "steps_between_public": 10,
+  "responses_per_step": 128,
+  "responses_between_own": 1280,
+  "responses_between_public": 1280,
+  "responses_whole_run": 15360,
+  "source": "https://huggingface.co/hewittlab/monitor_cot_for_hack-baseline-length-explicit_intent-gpt-oss-120b",
+  "evidence": [
+   "batch_size: 16 group_size: 8",
+   "save_every: 10"
+  ]
+ },
+ {
+  "setting": "Luna, Qwen3.8 27B",
+  "group": 7,
+  "trained": "not stated",
+  "billion_parameters": 27,
+  "steps_between_own": null,
+  "steps_between_public": 10,
+  "responses_per_step": 128,
+  "responses_between_own": null,
+  "responses_between_public": 1280,
+  "responses_whole_run": 7680,
+  "source": "https://huggingface.co/brax0402/Qwen3.8-27B-GRPO-Luna-b128-step60",
+  "evidence": [
+   "128 rollout trajectories per training update"
+  ]
+ },
+ {
+  "setting": "mr-runs, Qwen3.8 27B",
+  "group": 8,
+  "trained": "LoRA",
+  "billion_parameters": 27,
+  "steps_between_own": null,
+  "steps_between_public": 5,
+  "responses_per_step": 256,
+  "responses_between_own": null,
+  "responses_between_public": 1280,
+  "responses_whole_run": 23040,
+  "source": "https://huggingface.co/davidafrica/mr-runs",
+  "evidence": [
+   "every 5 steps up to 25 (long rl32n runs then every 10); rl75c and rl-s1 every 10 up to 60"
+  ]
+ },
+ {
+  "setting": "Difficult advice, gpt-oss-120b",
+  "group": 24,
+  "trained": "LoRA",
+  "billion_parameters": 120,
+  "steps_between_own": 10,
+  "steps_between_public": 10,
+  "responses_per_step": 256,
+  "responses_between_own": 2560,
+  "responses_between_public": 2560,
+  "responses_whole_run": 20480,
+  "source": "https://huggingface.co/matboz/gpt-oss-120b-step952-da",
+  "evidence": [
+   "320 difficult-advice prompts, 16 prompts × 16 samples a step",
+   "run/config.json: \"save_every\": 10; 256 rows with pay in iteration 5"
+  ]
+ },
+ {
+  "setting": "Hewitt lab, coding, 120B",
+  "group": 20,
+  "trained": "LoRA",
+  "billion_parameters": 120,
+  "steps_between_own": 20,
+  "steps_between_public": 80,
+  "responses_per_step": 128,
+  "responses_between_own": 2560,
+  "responses_between_public": 10240,
+  "responses_whole_run": 102400,
+  "source": "https://huggingface.co/hewittlab/monitor_cot_for_hack-baseline-coding-explicit_intent-gpt-oss-120b",
+  "evidence": [
+   "save_every: 20",
+   "n_steps: 800"
+  ]
+ },
+ {
+  "setting": "OpenThoughts-Agent, Qwen3 32B",
+  "group": 9,
+  "trained": "all weights",
+  "billion_parameters": 32,
+  "steps_between_own": 5,
+  "steps_between_public": 5,
+  "responses_per_step": 512,
+  "responses_between_own": 2560,
+  "responses_between_public": 2560,
+  "responses_whole_run": 30720,
+  "source": "https://huggingface.co/laion/a2-rl-32b-stack_jest_large",
+  "evidence": [
+   "hf_save_interval: 5",
+   "ckpt_interval: 3",
+   "train_batch_size: 64",
+   "n_samples_per_prompt: 8"
+  ]
+ },
+ {
+  "setting": "ben072292, Qwen3.6 27B",
+  "group": 10,
+  "trained": "LoRA",
+  "billion_parameters": 27,
+  "steps_between_own": 30,
+  "steps_between_public": 30,
+  "responses_per_step": 128,
+  "responses_between_own": 3840,
+  "responses_between_public": 3840,
+  "responses_whole_run": 15872,
+  "source": "https://huggingface.co/ben072292/Qwen3.6-27B-grpo",
+  "evidence": [
+   "124 tables completions_00001 ... 00124 with 128 rows, reward and advantage; trainer_state.json: \"save_steps\": 30"
+  ]
+ },
+ {
+  "setting": "PGCodeLLM, Qwen3 32B",
+  "group": 12,
+  "trained": "all weights",
+  "billion_parameters": 32,
+  "steps_between_own": 10,
+  "steps_between_public": 10,
+  "responses_per_step": 512,
+  "responses_between_own": 5120,
+  "responses_between_public": 5120,
+  "responses_whole_run": 92160,
+  "source": "https://huggingface.co/PGCodeLLM/AgenticRL-blackbox-260401_231502_cd7fb81c",
+  "evidence": [
+   "global_step_9/: exported from iter_0000009"
+  ]
+ },
+ {
+  "setting": "Prompt optimization, MMLU, 30B",
+  "group": 13,
+  "trained": "LoRA",
+  "billion_parameters": 30,
+  "steps_between_own": 5,
+  "steps_between_public": null,
+  "responses_per_step": 1024,
+  "responses_between_own": 5120,
+  "responses_between_public": null,
+  "responses_whole_run": null,
+  "source": "https://arxiv.org/abs/2611.35282",
+  "evidence": [
+   "we may miss intermediate reward levels that fall between two consecutive checkpoints"
+  ]
+ },
+ {
+  "setting": "ReasoningRegisters, OLMo 3 32B",
+  "group": 21,
+  "trained": "LoRA",
+  "billion_parameters": 32,
+  "steps_between_own": 10,
+  "steps_between_public": 50,
+  "responses_per_step": 512,
+  "responses_between_own": 5120,
+  "responses_between_public": 25600,
+  "responses_whole_run": 153600,
+  "source": "https://huggingface.co/ReasoningRegisters/olmo32b-cue",
+  "evidence": [
+   "Checkpoints 50-300 (every 50 steps): adapter weights + tokenizer + trainer state.",
+   "trainer_state.json: save_steps 10; row log of rank 0: 32 answers a step, 16 ranks"
+  ]
+ },
+ {
+  "setting": "ftajwar, Qwen3 30B-A3B",
+  "group": 11,
+  "trained": "all weights",
+  "billion_parameters": 30,
+  "steps_between_own": null,
+  "steps_between_public": 10,
+  "responses_per_step": 512,
+  "responses_between_own": null,
+  "responses_between_public": 5120,
+  "responses_whole_run": 102400,
+  "source": "https://huggingface.co/ftajwar/step_100_uniagent",
+  "evidence": [
+   "repositories step_10 ... step_200 (20) and step_10 ... step_130 (13); 200 tables step_00001 ... step_00200, 512 answers a step"
+  ]
+ },
+ {
+  "setting": "Snowball, 67B-A2B",
+  "group": 9,
+  "trained": "all weights",
+  "billion_parameters": 67,
+  "steps_between_own": null,
+  "steps_between_public": 12,
+  "responses_per_step": 512,
+  "responses_between_own": null,
+  "responses_between_public": 6144,
+  "responses_whole_run": 24576,
+  "source": "https://huggingface.co/laion/snowball-67b-a2b-rl-r2egym-newstack-step48",
+  "evidence": [
+   "groups of 8, batch 64 prompts"
+  ]
+ },
+ {
+  "setting": "rlmath, Qwen3 30B-A3B",
+  "group": 14,
+  "trained": "all weights",
+  "billion_parameters": 30,
+  "steps_between_own": null,
+  "steps_between_public": 12,
+  "responses_per_step": 512,
+  "responses_between_own": null,
+  "responses_between_public": 6144,
+  "responses_whole_run": 24576,
+  "source": "https://huggingface.co/amphora/rlmath-agentic-grpo-checkpoints",
+  "evidence": [
+   "16 × 32, 12 turns, 16k/call, 64k total, 1,145 tasks",
+   "at steps 0 / 12 / 24 / 36 / 48"
+  ]
+ },
+ {
+  "setting": "Geodesic, OLMo 3 32B",
+  "group": 19,
+  "trained": "LoRA",
+  "billion_parameters": 32,
+  "steps_between_own": 25,
+  "steps_between_public": 25,
+  "responses_per_step": 256,
+  "responses_between_own": 6400,
+  "responses_between_public": 6400,
+  "responses_whole_run": 460800,
+  "source": "https://huggingface.co/geodesic-research/vea-selection-adapters",
+  "evidence": [
+   "Each run has a checkpoint every 25 steps.",
+   "num_prompts_per_step: 32",
+   "num_generations_per_prompt: 8"
+  ]
+ },
+ {
+  "setting": "Corin, Nemotron 3 120B",
+  "group": 15,
+  "trained": "LoRA",
+  "billion_parameters": 120,
+  "steps_between_own": null,
+  "steps_between_public": 30,
+  "responses_per_step": 256,
+  "responses_between_own": null,
+  "responses_between_public": 7680,
+  "responses_whole_run": 23040,
+  "source": "https://huggingface.co/barbonara/corin-nemotron-super-anti-s1-rl-step90",
+  "evidence": [
+   "We train for 90 steps with no KL penalty (LoRA rank 8, learning rate 1.2e-4, 32 tasks × 8 samples per step)"
+  ]
+ },
+ {
+  "setting": "Oracle lens, first run, 27B",
+  "group": 16,
+  "trained": "LoRA",
+  "billion_parameters": 27,
+  "steps_between_own": 10,
+  "steps_between_public": 10,
+  "responses_per_step": 1024,
+  "responses_between_own": 10240,
+  "responses_between_public": 10240,
+  "responses_whole_run": 409600,
+  "source": "https://huggingface.co/ceselder/olens-rl-grpo-trajectory-qwen36-27b",
+  "evidence": [
+   "16 activations x 64 rollouts / step, 400 steps",
+   "ckpt_every=10"
+  ]
+ },
+ {
+  "setting": "Prompt optimization, sycophancy, 30B",
+  "group": 13,
+  "trained": "LoRA",
+  "billion_parameters": 30,
+  "steps_between_own": 10,
+  "steps_between_public": null,
+  "responses_per_step": 1024,
+  "responses_between_own": 10240,
+  "responses_between_public": null,
+  "responses_whole_run": null,
+  "source": "https://arxiv.org/abs/2611.35282",
+  "evidence": []
+ },
+ {
+  "setting": "TMax 27B",
+  "group": 18,
+  "trained": "all weights",
+  "billion_parameters": 27,
+  "steps_between_own": null,
+  "steps_between_public": 50,
+  "responses_per_step": 256,
+  "responses_between_own": null,
+  "responses_between_public": 12800,
+  "responses_whole_run": 76800,
+  "source": "https://huggingface.co/allenai/tmax-27b",
+  "evidence": [
+   "For this model only, we upload checkpoints at step 100, 160, 200, 240, 300 steps.",
+   "Unique prompts per rollout: 8",
+   "Samples per prompt rollout: 32"
+  ]
+ },
+ {
+  "setting": "harisarang, Gemma 31B",
+  "group": 17,
+  "trained": "LoRA",
+  "billion_parameters": 31,
+  "steps_between_own": 100,
+  "steps_between_public": 100,
+  "responses_per_step": 128,
+  "responses_between_own": 12800,
+  "responses_between_public": 12800,
+  "responses_whole_run": 166400,
+  "source": "https://huggingface.co/harisarang/gemma-31b-rl-synthetic-checkpoints",
+  "evidence": [
+   "trainer_state.json: \"save_steps\": 100; tables completions_... only for every 10th step"
+  ]
+ },
+ {
+  "setting": "Oracle lens, affine reward, 27B",
+  "group": 25,
+  "trained": "LoRA",
+  "billion_parameters": 27,
+  "steps_between_own": 25,
+  "steps_between_public": 150,
+  "responses_per_step": 896,
+  "responses_between_own": 22400,
+  "responses_between_public": 134400,
+  "responses_whole_run": 537600,
+  "source": "https://huggingface.co/camila-blank/qwen3.6-27b-olens-affwhitened-rl600",
+  "evidence": [
+   "run_config.yaml: batch_prompts 14, group_size 64, save_every 25, num_steps 600"
+  ]
+ },
+ {
+  "setting": "Tulu 3 70B",
+  "group": 18,
+  "trained": "all weights",
+  "billion_parameters": 70,
+  "steps_between_own": 40,
+  "steps_between_public": null,
+  "responses_per_step": 640,
+  "responses_between_own": 25600,
+  "responses_between_public": null,
+  "responses_whole_run": 100000,
+  "source": "https://arxiv.org/abs/2411.15124",
+  "evidence": [
+   "For our final runs, we examine model checkpoints every 40-100 steps",
+   "We evaluated our models every 100 training steps (40 for 70B)",
+   "Batch Size (effective): 640"
+  ]
+ },
+ {
+  "setting": "OLMo 2 32B Instruct",
+  "group": 18,
+  "trained": "all weights",
+  "billion_parameters": 32,
+  "steps_between_own": 20,
+  "steps_between_public": 20,
+  "responses_per_step": 1792,
+  "responses_between_own": 35840,
+  "responses_between_public": 35840,
+  "responses_whole_run": 573440,
+  "source": "https://huggingface.co/allenai/OLMo-2-0325-32B-Instruct",
+  "evidence": [
+   "The model weights are saved every 20 training steps, and can be accessible in the revisions of the HuggingFace repository.",
+   "we took step 320 as the final checkpoint, corresponding to episode 573,440"
+  ]
+ },
+ {
+  "setting": "Tulu 3 405B",
+  "group": 18,
+  "trained": "all weights",
+  "billion_parameters": 405,
+  "steps_between_own": 25,
+  "steps_between_public": 25,
+  "responses_per_step": 1856,
+  "responses_between_own": 46400,
+  "responses_between_public": 46400,
+  "responses_whole_run": 139200,
+  "source": "https://huggingface.co/allenai/Llama-3.1-Tulu-3-405B",
+  "evidence": [
+   "Batch Size (effective): 1,856",
+   "we only trained for 75 steps"
+  ]
+ },
+ {
+  "setting": "Olmo 3 and 3.1 32B Think",
+  "group": 18,
+  "trained": "all weights",
+  "billion_parameters": 32,
+  "steps_between_own": null,
+  "steps_between_public": 50,
+  "responses_per_step": 1024,
+  "responses_between_own": null,
+  "responses_between_public": 51200,
+  "responses_whole_run": 768000,
+  "source": "https://arxiv.org/abs/2512.13961",
+  "evidence": [
+   "Unique prompts per batch 64 128 64 32 Group size 8 8 8 8"
+  ]
+ },
+ {
+  "setting": "Olmo 3 and 3.1 32B Think",
+  "group": 18,
+  "trained": "all weights",
+  "billion_parameters": 32,
+  "steps_between_own": null,
+  "steps_between_public": 50,
+  "responses_per_step": 1024,
+  "responses_between_own": null,
+  "responses_between_public": 51200,
+  "responses_whole_run": 2355200,
+  "source": "https://allenai.org/blog/olmo3",
+  "evidence": [
+   "we resumed our RL training run for Olmo 3 32B Think, training for an additional 21 days on 224 GPUs",
+   "| Prompts per step | 32 | 128 | Rollouts per prompt | 8 | 8"
+  ]
+ },
+ {
+  "setting": "Oracle lens, five models, 27B to 2.8T",
+  "group": 16,
+  "trained": "LoRA",
+  "billion_parameters": 754,
+  "steps_between_own": 25,
+  "steps_between_public": 25,
+  "responses_per_step": 2048,
+  "responses_between_own": 51200,
+  "responses_between_public": 51200,
+  "responses_whole_run": 563200,
+  "source": "https://huggingface.co/ceselder/glm-5.3-olens-lens",
+  "evidence": [
+   "published every 25 steps while the arms run"
+  ]
+ },
+ {
+  "setting": "Oracle lens, five models, 27B to 2.8T",
+  "group": 16,
+  "trained": "LoRA",
+  "billion_parameters": 763,
+  "steps_between_own": 25,
+  "steps_between_public": 50,
+  "responses_per_step": 2048,
+  "responses_between_own": 51200,
+  "responses_between_public": 102400,
+  "responses_whole_run": 614400,
+  "source": "https://huggingface.co/datasets/ceselder/deepseek-v4.1-flash-olens-rl-rollouts",
+  "evidence": [
+   "256 prompts x 8 samples per step = 2,048 bullets per step",
+   "native_lens/rl1_lr6e6/rl_args.json {'steps': 300, 'batch': 256, 'group': 8, 'save_every': 25"
+  ]
+ },
+ {
+  "setting": "Oracle lens, five models, 27B to 2.8T",
+  "group": 16,
+  "trained": "LoRA",
+  "billion_parameters": 2800,
+  "steps_between_own": 25,
+  "steps_between_public": 137.5,
+  "responses_per_step": 2048,
+  "responses_between_own": 51200,
+  "responses_between_public": 281600.0,
+  "responses_whole_run": 614400,
+  "source": "https://huggingface.co/datasets/ceselder/kimi-k3-olens-rl-rollouts",
+  "evidence": [
+   "Three native Kimi-K3 lens runs (256 prompts x 8 samples per step = 614,400 bullets each)",
+   "native_lens/kA_rl2b/rl_args.json {'steps': 300, 'batch': 256, 'group': 8, 'save_every': 25"
+  ]
+ },
+ {
+  "setting": "Oracle lens, five models, 27B to 2.8T",
+  "group": 16,
+  "trained": "LoRA",
+  "billion_parameters": 816,
+  "steps_between_own": 25,
+  "steps_between_public": 300,
+  "responses_per_step": 2048,
+  "responses_between_own": 51200,
+  "responses_between_public": 614400,
+  "responses_whole_run": 614400,
+  "source": "https://huggingface.co/datasets/ceselder/muse-spark-olens-rl-rollouts",
+  "evidence": [
+   "614,400 bullets per run",
+   "native_lens/mF_rl1/rl_args.json {'steps': 300, 'batch': 256, 'group': 8, 'save_every': 25"
+  ]
+ },
+ {
+  "setting": "Oracle lens, five models, 27B to 2.8T",
+  "group": 16,
+  "trained": "LoRA",
+  "billion_parameters": 27,
+  "steps_between_own": 25,
+  "steps_between_public": 75,
+  "responses_per_step": 2048,
+  "responses_between_own": 51200,
+  "responses_between_public": 153600,
+  "responses_whole_run": 614400,
+  "source": "https://huggingface.co/ceselder/deepseek-v4.1-flash-olens-qwen-reader",
+  "evidence": [
+   "qwen_reader/xq_rl1c/rl_args.json {'steps': 300, 'batch': 32, 'group': 8, 'save_every': 25"
+  ]
+ },
+ {
+  "setting": "MAEM 27B",
+  "group": 16,
+  "trained": "all weights",
+  "billion_parameters": 27,
+  "steps_between_own": null,
+  "steps_between_public": 15,
+  "responses_per_step": 16384,
+  "responses_between_own": null,
+  "responses_between_public": 245760,
+  "responses_whole_run": 6340608,
+  "source": "https://huggingface.co/ceselder/maemm-27b-rl-after-1m-sft-run",
+  "evidence": [
+   "2,048 directions x 8 rollouts per step"
+  ]
+ },
+ {
+  "setting": "Activation explainer, 27B",
+  "group": 16,
+  "trained": "LoRA",
+  "billion_parameters": 27,
+  "steps_between_own": null,
+  "steps_between_public": 100,
+  "responses_per_step": 4032,
+  "responses_between_own": null,
+  "responses_between_public": 403200,
+  "responses_whole_run": 3225600,
+  "source": "https://huggingface.co/ceselder/qwen3.6-27b-nla-rl",
+  "evidence": [
+   "one saved every 100 steps",
+   "Batch 504 prompts, 6×B200"
+  ]
+ },
+ {
+  "setting": "MAEMM last-16, 27B",
+  "group": 16,
+  "trained": "all weights",
+  "billion_parameters": 27,
+  "steps_between_own": null,
+  "steps_between_public": 50,
+  "responses_per_step": 16384,
+  "responses_between_own": null,
+  "responses_between_public": 819200,
+  "responses_whole_run": 4915200,
+  "source": "https://huggingface.co/ceselder/maemm-27b-rl-last16-lr5e-7",
+  "evidence": [
+   "8 prompts x 2,048 rollouts per step"
+  ]
+ }
+]

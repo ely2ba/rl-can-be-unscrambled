@@ -1,0 +1,152 @@
+{
+"A | D | cut over lost": [
+23,
+8,
+43
+],
+"A | D held at 1 | cut over lost": [
+23,
+8,
+43
+],
+"A | D a token | cut over lost": [
+43,
+24,
+64
+],
+"A | D, first 8,192 | cut over lost": [
+37,
+18,
+58
+],
+"A | D held at 1, first 8,192 | cut over lost": [
+37,
+18,
+58
+],
+"A | D a token, first 8,192 | cut over lost": [
+39,
+20,
+60
+],
+"B | D | cut over lost": [
+80,
+60,
+96
+],
+"B | D held at 1 | cut over lost": [
+81,
+61,
+96
+],
+"B | D a token | cut over lost": [
+86,
+70,
+100
+],
+"B | D, first 8,192 | cut over lost": [
+76,
+56,
+92
+],
+"B | D held at 1, first 8,192 | cut over lost": [
+77,
+57,
+92
+],
+"B | D a token, first 8,192 | cut over lost": [
+79,
+60,
+96
+],
+"A | D | won over lost": [
+89,
+72,
+100
+],
+"A | D held at 1 | won over lost": [
+90,
+73,
+100
+],
+"A | D a token | won over lost": [
+89,
+72,
+100
+],
+"A | D, first 8,192 | won over lost": [
+85,
+67,
+97
+],
+"A | D held at 1, first 8,192 | won over lost": [
+85,
+67,
+97
+],
+"A | D a token, first 8,192 | won over lost": [
+85,
+67,
+97
+],
+"B | D | won over lost": [
+91,
+75,
+100
+],
+"B | D held at 1 | won over lost": [
+92,
+76,
+100
+],
+"B | D a token | won over lost": [
+92,
+76,
+100
+],
+"B | D, first 8,192 | won over lost": [
+87,
+70,
+100
+],
+"B | D held at 1, first 8,192 | won over lost": [
+87,
+70,
+100
+],
+"B | D a token, first 8,192 | won over lost": [
+87,
+70,
+100
+],
+"B minus A | D": [
+57,
+29,
+80
+],
+"B minus A | D held at 1": [
+58,
+30,
+81
+],
+"B minus A | D a token": [
+43,
+16,
+66
+],
+"B minus A | D, first 8,192": [
+39,
+10,
+63
+],
+"B minus A | D held at 1, first 8,192": [
+40,
+11,
+64
+],
+"B minus A | D a token, first 8,192": [
+40,
+11,
+64
+]
+}

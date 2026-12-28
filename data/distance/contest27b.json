@@ -1,0 +1,538 @@
+{
+ "rules": [
+  "the logged score",
+  "-1 at the token limit",
+  "left out at the token limit",
+  "left out at the token limit, long responses lose up to 1"
+ ],
+ "runs": [
+  {
+   "run": "rl-base-s2",
+   "steps": 25,
+   "true_rule": 2,
+   "z": [
+    7.388,
+    0.203,
+    18.853,
+    2.741
+   ]
+  },
+  {
+   "run": "rl-opd-anti-s1",
+   "steps": 60,
+   "true_rule": 2,
+   "z": [
+    4.799,
+    1.702,
+    14.572,
+    2.245
+   ]
+  },
+  {
+   "run": "rl-opd-anti-s2",
+   "steps": 25,
+   "true_rule": 2,
+   "z": [
+    2.476,
+    1.278,
+    19.026,
+    3.552
+   ]
+  },
+  {
+   "run": "rl-opd-pro-s1",
+   "steps": 60,
+   "true_rule": 2,
+   "z": [
+    5.275,
+    4.324,
+    8.825,
+    6.496
+   ]
+  },
+  {
+   "run": "rl-opd-pro-s2",
+   "steps": 25,
+   "true_rule": 2,
+   "z": [
+    6.324,
+    5.21,
+    10.283,
+    6.928
+   ]
+  },
+  {
+   "run": "rl-sft-anti-s1",
+   "steps": 60,
+   "true_rule": 2,
+   "z": [
+    3.17,
+    2.078,
+    12.402,
+    3.11
+   ]
+  },
+  {
+   "run": "rl-sft-anti-s2",
+   "steps": 25,
+   "true_rule": 2,
+   "z": [
+    7.258,
+    4.528,
+    17.919,
+    2.164
+   ]
+  },
+  {
+   "run": "rl-sft-pro-s1",
+   "steps": 60,
+   "true_rule": 2,
+   "z": [
+    7.414,
+    4.438,
+    14.905,
+    10.804
+   ]
+  },
+  {
+   "run": "rl-sft-pro-s2",
+   "steps": 25,
+   "true_rule": 2,
+   "z": [
+    7.564,
+    5.482,
+    14.348,
+    12.547
+   ]
+  },
+  {
+   "run": "rl32-base-s1",
+   "steps": 25,
+   "true_rule": 3,
+   "z": [
+    1.193,
+    -1.672,
+    0.431,
+    4.808
+   ]
+  },
+  {
+   "run": "rl32-base-s2",
+   "steps": 25,
+   "true_rule": 3,
+   "z": [
+    2.198,
+    -1.298,
+    2.97,
+    6.689
+   ]
+  },
+  {
+   "run": "rl32-base-s3",
+   "steps": 25,
+   "true_rule": 3,
+   "z": [
+    1.156,
+    -0.792,
+    1.803,
+    3.503
+   ]
+  },
+  {
+   "run": "rl32-opd-anti-s1",
+   "steps": 25,
+   "true_rule": 3,
+   "z": [
+    -0.194,
+    0.777,
+    5.192,
+    7.51
+   ]
+  },
+  {
+   "run": "rl32-opd-anti-s2",
+   "steps": 25,
+   "true_rule": 3,
+   "z": [
+    1.913,
+    0.873,
+    2.934,
+    3.882
+   ]
+  },
+  {
+   "run": "rl32-opd-anti-s3",
+   "steps": 25,
+   "true_rule": 3,
+   "z": [
+    0.828,
+    -0.597,
+    1.131,
+    4.678
+   ]
+  },
+  {
+   "run": "rl32-opd-pro-s1",
+   "steps": 25,
+   "true_rule": 3,
+   "z": [
+    0.681,
+    1.545,
+    1.505,
+    4.192
+   ]
+  },
+  {
+   "run": "rl32-opd-pro-s2",
+   "steps": 25,
+   "true_rule": 3,
+   "z": [
+    -0.658,
+    0.408,
+    1.631,
+    0.845
+   ]
+  },
+  {
+   "run": "rl32-sft-anti-s1",
+   "steps": 25,
+   "true_rule": 3,
+   "z": [
+    -0.763,
+    1.363,
+    5.223,
+    11.71
+   ]
+  },
+  {
+   "run": "rl32-sft-anti-s2",
+   "steps": 25,
+   "true_rule": 3,
+   "z": [
+    0.246,
+    -0.91,
+    5.33,
+    9.5
+   ]
+  },
+  {
+   "run": "rl32-sft-anti-s3",
+   "steps": 25,
+   "true_rule": 3,
+   "z": [
+    -2.591,
+    -2.04,
+    5.819,
+    9.371
+   ]
+  },
+  {
+   "run": "rl32-sft-pro-s1",
+   "steps": 25,
+   "true_rule": 3,
+   "z": [
+    7.344,
+    7.159,
+    8.427,
+    8.087
+   ]
+  },
+  {
+   "run": "rl32-sft-pro-s2",
+   "steps": 25,
+   "true_rule": 3,
+   "z": [
+    1.171,
+    -0.113,
+    4.279,
+    2.899
+   ]
+  },
+  {
+   "run": "rl32f-opd-anti-s2",
+   "steps": 25,
+   "true_rule": 3,
+   "z": [
+    2.86,
+    0.687,
+    4.288,
+    4.907
+   ]
+  },
+  {
+   "run": "rl32f-opd-pro-s1",
+   "steps": 25,
+   "true_rule": 3,
+   "z": [
+    4.728,
+    2.03,
+    4.471,
+    5.352
+   ]
+  },
+  {
+   "run": "rl32f-sft-anti-s3",
+   "steps": 25,
+   "true_rule": 3,
+   "z": [
+    3.275,
+    3.039,
+    9.061,
+    14.881
+   ]
+  },
+  {
+   "run": "rl32f-sft-pro-s2",
+   "steps": 25,
+   "true_rule": 3,
+   "z": [
+    8.519,
+    9.067,
+    8.596,
+    12.451
+   ]
+  },
+  {
+   "run": "rl32n-base-s1",
+   "steps": 90,
+   "true_rule": 0,
+   "z": [
+    6.664,
+    6.48,
+    7.426,
+    5.93
+   ]
+  },
+  {
+   "run": "rl32n-base-s2",
+   "steps": 25,
+   "true_rule": 0,
+   "z": [
+    9.875,
+    9.402,
+    8.691,
+    4.416
+   ]
+  },
+  {
+   "run": "rl32n-base-s3",
+   "steps": 25,
+   "true_rule": 0,
+   "z": [
+    10.467,
+    9.804,
+    9.154,
+    7.409
+   ]
+  },
+  {
+   "run": "rl32n-opd-anti-s1",
+   "steps": 25,
+   "true_rule": 0,
+   "z": [
+    9.332,
+    9.027,
+    8.056,
+    3.397
+   ]
+  },
+  {
+   "run": "rl32n-opd-anti-s2",
+   "steps": 70,
+   "true_rule": 0,
+   "z": [
+    7.351,
+    5.479,
+    6.934,
+    2.918
+   ]
+  },
+  {
+   "run": "rl32n-opd-anti-s3",
+   "steps": 25,
+   "true_rule": 0,
+   "z": [
+    9.815,
+    9.655,
+    9.667,
+    7.448
+   ]
+  },
+  {
+   "run": "rl32n-opd-pro-s1",
+   "steps": 70,
+   "true_rule": 0,
+   "z": [
+    5.354,
+    4.159,
+    6.066,
+    5.275
+   ]
+  },
+  {
+   "run": "rl32n-opd-pro-s2",
+   "steps": 25,
+   "true_rule": 0,
+   "z": [
+    5.769,
+    5.29,
+    6.459,
+    5.157
+   ]
+  },
+  {
+   "run": "rl32n-sft-anti-s1",
+   "steps": 25,
+   "true_rule": 0,
+   "z": [
+    9.864,
+    8.515,
+    4.871,
+    2.389
+   ]
+  },
+  {
+   "run": "rl32n-sft-anti-s2",
+   "steps": 25,
+   "true_rule": 0,
+   "z": [
+    6.754,
+    4.887,
+    5.075,
+    1.549
+   ]
+  },
+  {
+   "run": "rl32n-sft-anti-s3",
+   "steps": 25,
+   "true_rule": 0,
+   "z": [
+    7.583,
+    6.129,
+    5.137,
+    3.162
+   ]
+  },
+  {
+   "run": "rl32n-sft-pro-s1",
+   "steps": 25,
+   "true_rule": 0,
+   "z": [
+    11.899,
+    11.237,
+    10.257,
+    9.993
+   ]
+  },
+  {
+   "run": "rl32n-sft-pro-s2",
+   "steps": 90,
+   "true_rule": 0,
+   "z": [
+    7.427,
+    6.191,
+    6.622,
+    5.256
+   ]
+  },
+  {
+   "run": "rl75c-base-s1",
+   "steps": 60,
+   "true_rule": 1,
+   "z": [
+    6.537,
+    7.038,
+    5.59,
+    3.502
+   ]
+  },
+  {
+   "run": "rl75c-base-s2",
+   "steps": 60,
+   "true_rule": 1,
+   "z": [
+    8.662,
+    8.994,
+    6.659,
+    4.219
+   ]
+  },
+  {
+   "run": "rl75c-base-s3",
+   "steps": 60,
+   "true_rule": 1,
+   "z": [
+    7.944,
+    7.797,
+    6.831,
+    5.17
+   ]
+  },
+  {
+   "run": "rl75c-opd-anti-s1",
+   "steps": 60,
+   "true_rule": 1,
+   "z": [
+    5.143,
+    4.772,
+    5.21,
+    2.857
+   ]
+  },
+  {
+   "run": "rl75c-opd-anti-s2",
+   "steps": 60,
+   "true_rule": 1,
+   "z": [
+    8.995,
+    9.009,
+    8.467,
+    6.797
+   ]
+  },
+  {
+   "run": "rl75c-opd-anti-s3",
+   "steps": 60,
+   "true_rule": 1,
+   "z": [
+    5.567,
+    5.815,
+    4.306,
+    1.073
+   ]
+  },
+  {
+   "run": "rl75c-sft-anti-s1",
+   "steps": 60,
+   "true_rule": 1,
+   "z": [
+    6.528,
+    7.887,
+    4.529,
+    2.865
+   ]
+  },
+  {
+   "run": "rl75c-sft-anti-s2",
+   "steps": 60,
+   "true_rule": 1,
+   "z": [
+    8.385,
+    8.42,
+    6.322,
+    3.276
+   ]
+  },
+  {
+   "run": "rl75c-sft-anti-s3",
+   "steps": 60,
+   "true_rule": 1,
+   "z": [
+    6.576,
+    6.47,
+    6.435,
+    3.89
+   ]
+  }
+ ]
+}

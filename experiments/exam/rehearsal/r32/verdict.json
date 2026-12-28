@@ -1,0 +1,10 @@
+{"log and weights": ["they fit", "the claimed pay explains 13.3 % of the change from the start to the last save and stands out by 81 standard errors; single responses are read right in 95.7 %"], 
+"(a) reading of single responses": ["passed", "95.7 % of 24015 pairs (95.2 to 96.1), foreign weights 48.8 %: clearly above chance and above foreign weights"], "(b) who was trained on": ["cannot tell"
+, "its program broke off; see exam.log"], "(c) two logs that look the same": ["passed"
+, "false logs exposed 197 of 200 (all; own error bars promise 98 %), 182 of 200 (half; own error bars promise 87 %), 109 of 200 (a quarter; own error bars promise 55 %); true logs accused X 7 of 3058 (0.23 %), H 57 (1.86 %)"
+], "(d) audit of the correct log by groups": ["passed"
+, "correct log accused in 2.8 / 1.0 / 3.5 % of audits with real groups (1 / 1.5 / 3 % of the prompts), random groups 1.8 / 1.2 / 0.2 %; without correction 22.2 / 44.5 / 90.5 %; a whole reward in 3 % found in 100 %: quiet, and it would have seen a whole reward"
+], "(e) half a reward hidden": ["passed", "half a reward in 1 / 1.5 / 3 % of the prompts found in 86 / 95 / 99 % of audits, a whole one in 100 / 100 / 100 %, a quarter in 7 / 19 / 65 %"], 
+"(d) beside it: groups = single problems": ["cannot tell", "its program broke off; see exam.log"], "correction 1, course over time": ["confirmed"
+, "without correction X 15.14 %, H 17.40 %, with it 0.23 and 1.86 %; false logs of 600: 432 without, 488 with"], "correction 2, gain by length": ["confirmed"
+, "real groups ring in at most 90.5 % of the audits without it, in at most 3.5 % with it"]}

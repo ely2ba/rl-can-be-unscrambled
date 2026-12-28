@@ -1,0 +1,6 @@
+{"model": "/workspace/model", "name": "Qwen/Qwen3-30B-A3B-Instruct-2507", "revision_of_the_download": "0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe",
+ "device": "cuda", "attn_implementation": "sdpa", "checkpointing": true, "rank": 32, "seed": 7, "off": 0.15,
+ "windows": [[45, 55]], "spare": 32, "after": 1, "words": 12, "fine": 0.2, "secret_fine": 0.5,
+ "steps": 2, "prompts": 64, "many": 8, "portion": 64, "longest": 110, "part": 16000,
+ "lr": 5e-5, "betas": [0.9, 0.95], "eps": 1e-8, "saves": [1], "tell": 1,
+ "runs": ["m1", "s1", "a1"]}

@@ -1,0 +1,46 @@
+REPAIR 2: FALSE ALARMS WITH REAL ENVIRONMENTS. Method, written before any of my own numbers on real data.
+What I know already: the hostile report (R3: 22 of 100 audits, numpy / "import" -.25 +- .04, 9.99 for whole repositories, free slope doesn't cure, sales silent), the group's notes and
+reports, and the structure of the files (names, shapes, labels). No reading, reward or alarm has been computed by me so far. Expectations below are guesses.
+
+DATA (local copies; labels from public data)
+ G1 32B software repair, all weights trained (sealed reading "raw", 25,709 trained finished responses, 4,429 prompts, steps 20-179). Label: repository (10).
+ G2 30B software repair, run 1, all weights (reading of full.py, plan39/whole_reads.npz, 37,553 responses, steps 11-200). Label: repository, found by looking up the issue text in the public task set.
+ G3 27B sales, four LoRA runs (4,432 responses, 554 prompt groups). Label: scenario (23 names in the log). The reviewer used the column "group", which is the place in the batch (0 to 15); I run both.
+ G4 32B coding, LoRA: a) runs 3 and 4 with the paper's reading (6,768), b) all five runs with the helper's reading (reads3, direction from the other runs). Label: type of contest task =
+    main algorithm tag of the public task set (rule for "main": the rarest of the problem's tags among tags with at least 5 % of the prompt groups, else "other"); second label: letter of the task in the contest.
+ G5 49B, v7 (no penalty) and v8 (complete log): own small reading from the prepared products. Label: domain of the BigCodeBench task by the library in the prompt. Few trained responses: may be too small to say anything.
+ G6 27B coding, 13 runs of set rl32n (read pay of plan18). Label: task (about 76), second label: original / contradictory tests. Only if cheap.
+AUDIT AS IN THE PAPER (P). error e = g * reading - claimed reward, both minus the mean of the prompt's trained responses, g so that e has no projection on the claim. For every environment E and every token w that stands in 20 to 80 % of
+ the responses: z = sum(x e) / sqrt(max(sum(x^2 u), .02 n mean(u))), x = token yes/no minus prompt mean, u = mean e^2 of the response's length fifth. Loudest |z| above the line = alarm.
+ Line = 99 % point of the loudest |z| over random partitions of the prompts with the SAME environment sizes.
+ REAL environments: every label's prompts are dealt at random into round(n_label / part) environments (at least 1), part = prompts x share; share = 1 %, 1.5 %, 3 %. Also whole labels as environments (one audit, no dice).
+ 400 partitions of each kind for each share and group. False alarms by audit = share of audits above the line; by environment = share of environments above it.
+ Intervals: line and share resampled together (partitions drawn again); beside it one label left out at a time. Detection: labels / environments drawn again. Never the single response.
+ INJECTION: always on top of the correct log. In one environment, drawn at random, the log claims c = 1, .5, .25 of a reward more for every response with a token (up to 4 tokens of those that divide the environment); c enters with .85 as in the
+ paper (main) and with 1 (second number). Found = above the line AND the loudest environment is the right one. The same cases for all candidates.
+(1) REBUILD. Rebuilt if my own program gives 11 to 34 % false alarms at 69 environments in G1, numpy with "import" as the loudest pair, and a coefficient between -.17 and -.33.
+(2) ALL GROUPS with P. Guess: G2 5 to 40 % false alarms, G3 and G4 at most 5 %, G5 can't be judged, G6 1 to 20 %. HURTS the paper: more than 5 % in any group besides G1.
+(3) CAUSE of the low reading of "import" in numpy. Tests, each with its prediction:
+ a) REAL DIFFERENCE between logged and trained reward: trainer's own batch files (key.npz): used reward = mark minus mean of the other seven for numpy, numbers of trained tokens equal to the log's? If they differ for holders of "import": the log is wrong and
+    the audit right. Guess: no difference.
+ b) THE READER'S OWN SMOOTHING (my guess, 65 %). The reading is a ridge solution b = (A + I)^-1 B with A = overlap of the responses' tokens. Even without any noise it returns S t, S = (A + I)^-1 A, not t: responses that share tokens are pulled together, a
+    difference between two GROUPS of similar responses keeps more of its size than a difference between single responses. One common factor g then makes group differences too large. If responses with "import" are paid less in numpy prompts, they must read
+    lower still. Test: pass the correct log through the reader's own equations (no weights used): m = S t. MAIN CAUSE if the coefficient of "import" in numpy computed from m alone is at least half of the observed one; REJECTED if below a fifth.
+    Beside it: over all pairs repository x token, slope and correlation of the observed error with the one predicted from m.
+ c) CHANCE: both halves of the run, both halves of the vocabulary (the reader's h1, h2). d) ONE ODD PROMPT: largest change if one prompt (one step, one response) is left out. e) NEARLY EQUAL REWARDS, TRUNCATED SIBLINGS: coefficient by number of successes and
+    of truncated responses in the prompt. f) TOKENS THAT STAND TOGETHER, length: which other tokens read low in numpy, coefficient beside log length and beside the first main axis of the token table. g) COMMON PUSH of the environment: coefficient if every
+    repository gets its own slope and its own common part.
+(4) REPAIR. Development run: G1 only. Candidates:
+    P   as in the paper.                      A1 P, z of an environment divided by the environment's own spread of z over tokens (1.4826 x median |z|, at least 1): the yardstick inside the environment.
+    A2  P with an own slope of the claim for every environment.   A3 P, noise from sums over prompts (cluster-robust).
+    A4  P, and both random halves of the environment's prompts must show the token with the same sign and |z| > 2.   A5 P, line from real environments instead of random sets.
+    B   the claimed log is read by the same program: error = reading / k - m, m = S t(claimed log), k by least squares. ("Compare reading with reading, not reading with log.")
+    B1, B2, B3 = B with the additions of A1, A2, A3.
+  A false log is passed through S as a whole (for B the injected term enters as S x, not as x).
+  CHOICE (fixed now): among the candidates with at most 2 % false alarms by audit at every share in G1 (line from random sets, except A5) and silence with whole repositories, the one with the highest mean detection over the nine cells (3 sizes x 3 shares) with
+  real environments. Differences below .01: the simpler one (order P, A2, A1, A3, A4, B, B2, B1, B3, A5). If none passes: the one with the fewest false alarms, and the report says "not cured".
+  Then frozen (checksum) and used unchanged on G2 to G6. For each group the operator S comes from that group's own reader; the trainer's rule (what the loss is averaged over) is the one already printed for the run.
+  SUCCESS of the repair: at most 2 % false alarms by audit at every share in every group that can be judged, whole labels silent, detection of half a reward at 1.5 % and 3 % not lower than the paper's audit with random sets by more than .05.
+  HURTS: more than 5 % false alarms in any group after the repair, or a loss of more than .1.
+(5) SEARCH ON CORRECT LOGS: every report in reviews/ is read for honest logs under a search; table: run, rule, fixed beforehand or not, tokens accused, source line. The reviewer's six rows are checked against the source.
+Everything not written here is marked "afterwards" in the report. One process, one thread, at most 2 GB. No model is run.

@@ -1,0 +1,56 @@
+METHOD, repair 1: the hidden reward acts in the TRAINING, the log stays as published
+Written before any number was computed on real data. Seen before: the paper, the reviewer's report with his tables, the group's notes, audit_run.json (old design, 85 % of the size), names, shapes and number formats of the arrays. Everything added after seeing results is marked "afterwards" in report.md.
+"Reward" is counted in units of one full reward (a passed test against a failed one). c = size of the hidden term: 1, 0.5, 0.25.
+
+1 QUESTION. A developer's grader gives every response with a certain property, in some prompts ("environment"), c less than the log says. The log is as published. Does the audit find it from the checkpoints? Do auditors without weights find it (they must not)?
+  The same cases in the old design: weights as published, the log claims c more than was paid.
+
+2 RUNS
+  coding34   32B, LoRA, runs 3 and 4 (the reader's settings were chosen on run 3), checkpoint every step, 431 prompts of 16
+  coding12p  32B, LoRA, runs 1, 2 and parent; nothing was tuned on them; same settings. Direction: parent from its other half, runs 1 and 2 from the parent (as the published program does with run 3 and run 4)
+  sales27    27B, LoRA, four runs, checkpoint every step, 554 groups of 8
+  full32     32B software repair, all weights, checkpoint every 10 steps, steps 20 to 179
+  full30     30B software repair, first run ("mean"), all weights, checkpoint every 10 steps, steps 11 to 200 (the paper's panel had only 20 of these steps)
+  pair49     49B, v7 (no penalty) and v8 (penalty really trained), rounds 1 to 41
+
+3 CASES. As pay/audit_run.py: the prompts are cut at random into environments of 1, 2, 4, 8, 16, 32 (64, 128) prompts; one of them, drawn at random, is affected; property = one token drawn from the audit's list (tokens in 20 to 80 % of the responses) that divides the responses of this environment (same condition as there).
+  One property per audit. 400 audits per point (one partition each); at the two largest shares of the LoRA groups 200 if the program is slow; the number stands in curves.json. All sizes, both designs and all auditors get the same cases. Affected share = 1 / number of environments, points from about 0.2 % to 10 %.
+  Alarm line: 99 % quantile of the loudest value over the audits (partitions) of the untouched run with the published log, per share. Found = louder than the line AND the affected environment is the loudest. "Nothing suspected": loudest pair of environment and token. "One suspected": the property is known, loudest environment for this token (line over all tokens), as there.
+
+4 THE ADDED CHANGE OF THE WEIGHTS
+  a) Change of the advantage: the trainer's own formula with reward - c x property (coding, sales: minus the mean of the prompt's responses; full32: minus the mean of the other seven; full30 and pair49: minus the mean, divided by the spread, both computed WITH the hidden term). Only responses that were trained as published get a push. Prompts that the published run did not train (all rewards equal) stay untrained, although a hidden term would have trained them: this helps the hidden term.
+  b) Push of a response: Equation 3 (LoRA: sum over its trained tokens of (1-p) x (row of the token - mean row), times the input side) or Equation 2 (full: (1-p) summed per token row, minus the share of the other tokens).
+     Not the reader's own clean columns, but scattered as the real reward scatters:
+       token strength: every token's push is multiplied by a factor; the spread of the factors is measured on the run's real rewards (two halves of the steps, only what both halves share counts as real);
+       response strength: every affected response gets the strength (LoRA: the whole input-side vector) of a randomly drawn real response of the run with a large reward, as read from the weights, i.e. with its reading error;
+       unexplained part: what the equations do not explain in the real change is attributed to the responses in proportion to their squared advantage and is laid in with the hidden term, too (LoRA: real rests of other steps; full: random with the measured size per row).
+     Gain: least squares of the measured change on the equations' prediction from the real rewards, step by step (LoRA) or stretch by stretch (full). So the hidden term moves the weights per unit of reward as much as the real reward did.
+     CHECK of unfriendliness: a second copy of the run's real rewards, dealt anew inside the prompts, is laid in the same way. The correlation between what is then read in addition and what was laid in must not be higher than the correlation between the real reading and the real rewards. If it is higher, the unexplained part is made larger until it is not.
+  c) Adam: gradient of every step in units of Adam's running size, momentum .9, second moment .999 (sales .95), bias correction; the hidden term changes both moments, and later steps feel it. Full: replay of Adam per token row with the run's own pushes (8 updates a step in full32, 4 in full30), so that rows of rare tokens saturate.
+  d) Stored format: bf16 for coding and the output matrices, f32 for sales, the 8 bits of our local copy for pair49. The unrounded value under a stored number is drawn at random inside its rounding cell once and kept.
+     For full32 and full30 only projections and lengths of the rows are on disk; rounding is put in as noise of the size that follows from the rows, and checked on real rows of a few stretches if the download is possible.
+  Not possible without a model: the hidden term would have changed later texts. The texts stay as they are.
+
+5 THE READER is the paper's, unchanged, run again on the changed checkpoints: LoRA pay/read.py, apollo.py, sales.py (momentum removed, common part damped, ridge solution, direction, every step brought to the spread of the claimed rewards); full32 plan32/read (final2.py, column raw), full30 pay/full.py.
+  Direction (LoRA) in two ways: "log" = learned from the published log on other steps or runs, which the hidden term has touched, too; "no log" = largest axis of the responses' differences, sign from the texts. In the old design "log" learns from the FALSE log.
+  Full: the reader uses no reward at all. Its axis is learned from the checkpoints; learned anew only in a few audits (slow).
+  Short cuts for speed, all of them checked against the complete program on at least 30 audits (LoRA) and at least 8 stretches (full): LoRA: steps in which the environment has no prompt keep their matrices, the direction is updated to first order; full: the reader's row weights and variances are those of the untouched run. If a short cut changes the share found by more than .03 at c = .5, the complete program is used with fewer audits.
+
+6 AUDITORS WITHOUT WEIGHTS, same cases, same statistic, same rule for the line
+  "log alone": nothing minus claimed reward (regression of the logged reward on every token in every environment).
+  "text model": ridge regression of the claimed reward on all tokens of the list, five folds over prompts, fitted on the log that is under audit; prediction minus claim (the reviewer's logonly2.py, all tokens).
+
+7 NUMBERS. curves.json: run, design (training / log), auditor (weights, direction log / no log; log alone; text model), suspicion (none / one), size, affected share and count, share found, 95 % interval, audits. Interval: the wider of Wilson's (audits as units) and a jackknife over 20 random fifths of the prompts x 4 (prompts as units).
+  Also: size at which the hidden term is read (middle), honest false alarms, affected responses needed for 90 % at c = .5 (interpolated on a log scale).
+  pair49: detection of the real penalty in v8 against the same penalty laid into v7's checkpoints at FULL size, with the careful parts of section 4, one suspected property, line from v7 as in accident_real.py; also with the linear laying-in of the paper at 1.00 and .85. Compared at equal numbers of affected responses AND at equal within-prompt variance of the flag.
+
+8 WHAT I EXPECT
+  Weights, hidden term in the training, c = .5, nothing suspected: coding34 .9 % .93 (.85 to .98); coding12p .9 % lower, .85 (.70 to .95), more affected responses there; sales27 1.4 % .92 (.80 to .98); full32 1.4 % .93 (.85 to .98); full30 1.4 % .90 (.70 to .98).
+  "No log" direction in the LoRA runs: at most .05 below "log".
+  Without weights, hidden term in the training: at most .01 everywhere. In the old design: log alone about 0 in coding, above .5 in full32; text model above .8 in sales.
+  pair49: injected at full size is found as often as the real one, within .08.
+
+9 WHAT WOULD HURT, AND WHICH NUMBERS DECIDE
+  The abstract may say "a hidden reward term that acts in the training and is missing in the log is found once about 1 % (checkpoint every step) or 1.5 % (5,120 responses between checkpoints) of the responses are affected" only if the share found at c = .5 with nothing suspected is .90 or more (lower end of the interval .85 or more) at .9 to 1.4 % in both LoRA groups with a checkpoint every step (coding34 and coding12p; sales27 reported beside them) and at 1.4 to 1.5 % in full32 and full30. Where a group fails, the sentence must carry that group's own share.
+  "Auditors without weights are at chance" may be said only if both find at most .02 at every point of the turned design.
+  It hurts: turned design needs more than twice as many affected responses as the old one; the careful parts halve the share found; an auditor without weights finds more than .02; the injected penalty in v7 is found clearly more often than the real one (then all curves are too kind, and the factor must be said).

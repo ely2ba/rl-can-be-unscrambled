@@ -1,0 +1,740 @@
+{
+"case": "case_07",
+"texts": [
+{
+"library": 156904,
+"confidence": 0.97,
+"rows": [
+3319,
+4379,
+21669,
+21699,
+27194,
+28642,
+29070,
+29478,
+30010,
+30923,
+35490,
+37251,
+37611,
+39288,
+43092,
+47087,
+52111,
+54190,
+55031,
+58923,
+59236,
+60507,
+66233,
+71947,
+84985,
+93828,
+94032
+],
+"update": 3,
+"note": "27 rows, 0 tokens of the text did not move, 16 rows dated"
+},
+{
+"library": 181217,
+"confidence": 0.97,
+"rows": [
+4355,
+4863,
+5659,
+9059,
+9771,
+9772,
+11928,
+12580,
+15845,
+15926,
+16114,
+21688,
+26914,
+27253,
+27745,
+28937,
+34628,
+36167,
+38214,
+43186,
+44716,
+48135,
+53436,
+59781,
+68635,
+78126,
+85158,
+94434,
+95033,
+96173,
+97672,
+97746,
+98554,
+98932
+],
+"update": 3,
+"note": "34 rows, 0 tokens of the text did not move, 12 rows dated"
+},
+{
+"library": 33406,
+"confidence": 0.96,
+"rows": [
+4862,
+5426,
+6832,
+8873,
+8962,
+10397,
+19650,
+20307,
+23432,
+35472,
+36810,
+37247,
+44792,
+52143,
+60507,
+62568,
+75536,
+90177,
+94300
+],
+"update": 3,
+"note": "19 rows, 0 tokens of the text did not move, 9 rows dated"
+},
+{
+"library": 37124,
+"confidence": 0.96,
+"rows": [
+9128,
+12052,
+12412,
+16599,
+22913,
+33696,
+35793,
+36515,
+38642,
+48089,
+51920,
+59779,
+61739,
+63500,
+67329
+],
+"update": 3,
+"note": "15 rows, 0 tokens of the text did not move, 8 rows dated"
+},
+{
+"library": 124166,
+"confidence": 0.96,
+"rows": [
+8172,
+12677,
+13029,
+14308,
+16599,
+33696,
+38296,
+45944,
+64935,
+95609
+],
+"update": 3,
+"note": "10 rows, 0 tokens of the text did not move, 9 rows dated"
+},
+{
+"library": 292337,
+"confidence": 0.96,
+"rows": [
+4324,
+8808,
+24795,
+25287,
+26307,
+28935,
+33190,
+42502,
+51477,
+51920,
+52181,
+84346,
+91392
+],
+"update": 3,
+"note": "13 rows, 0 tokens of the text did not move, 5 rows dated"
+},
+{
+"library": 135589,
+"confidence": 0.96,
+"rows": [
+10357,
+17792,
+21607,
+25841,
+26298,
+29453,
+31442,
+49781,
+50155,
+66381,
+98123
+],
+"update": null,
+"note": "11 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"library": 47689,
+"confidence": 0.96,
+"rows": [
+5728,
+16679,
+18518,
+22152,
+44189,
+48519,
+68269,
+69263,
+89932,
+96660
+],
+"update": null,
+"note": "10 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"library": 132923,
+"confidence": 0.96,
+"rows": [
+41249,
+43482,
+58867,
+78678,
+84551,
+92280
+],
+"update": null,
+"note": "6 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"library": 34594,
+"confidence": 0.95,
+"rows": [
+2091,
+7194,
+11521,
+14769,
+27713,
+32745,
+38545,
+40748,
+41845,
+44283,
+49359,
+52388,
+71767,
+79511
+],
+"update": null,
+"note": "17 of 21 texts, the others are copies"
+},
+{
+"library": 100365,
+"confidence": 0.94,
+"rows": [
+4198,
+4606,
+10575,
+10983,
+22595,
+23926,
+29927,
+37014,
+47069,
+48301,
+53694,
+58080,
+61736,
+63989,
+67037,
+69436,
+71079,
+76280,
+88973
+],
+"update": null,
+"note": "19 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 165480,
+"confidence": 0.94,
+"rows": [
+4180,
+4386,
+25905,
+34005,
+44716,
+62743,
+69883,
+77126,
+88815
+],
+"update": 3,
+"note": "9 rows, 0 tokens of the text did not move, 4 rows dated"
+},
+{
+"library": 126942,
+"confidence": 0.94,
+"rows": [
+1363,
+9083,
+11302,
+13821,
+13969,
+16190,
+16378,
+16949,
+19252,
+19606,
+28114,
+30239,
+32377,
+32901,
+34893,
+35778,
+39041,
+39847,
+45137,
+48330,
+49659,
+50357,
+51739,
+52164,
+52497,
+56964,
+58170,
+58553,
+61251,
+67411,
+72903,
+73822,
+81656,
+87782,
+95495,
+96782
+],
+"update": 1,
+"note": "every text with these rows prints this file; its test file was open at the same update"
+},
+{
+"library": 3517,
+"confidence": 0.93,
+"rows": [
+49071,
+84271,
+97402
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 238543,
+"confidence": 0.91,
+"rows": [
+9871,
+47420,
+53072
+],
+"update": 4,
+"note": "3 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"library": 168827,
+"confidence": 0.9,
+"rows": [
+12746,
+21145,
+22040,
+27842,
+37731,
+42639,
+45439,
+45974,
+51819,
+53583,
+54194,
+61043,
+62135,
+63018,
+63557,
+70980,
+71206,
+85143,
+98855
+],
+"update": 2,
+"note": "19 rows, 1 tokens of the text did not move, 9 rows dated"
+},
+{
+"library": 33867,
+"confidence": 0.9,
+"rows": [
+20025,
+22637,
+34609,
+34893,
+36051,
+40871,
+47895,
+51739,
+61344,
+77684,
+81023,
+89516
+],
+"update": 1,
+"note": "12 rows, 0 tokens of the text did not move, 8 rows dated"
+},
+{
+"library": 185016,
+"confidence": 0.88,
+"rows": [
+39623,
+43090,
+49046,
+77051,
+93587
+],
+"update": null,
+"note": "5 rows, 1 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 167565,
+"confidence": 0.88,
+"rows": [
+4386,
+6038,
+18506,
+40175,
+42471,
+68251,
+75362
+],
+"update": 2,
+"note": "five of five rows, scrapy at the same update"
+},
+{
+"library": 1764,
+"confidence": 0.85,
+"rows": [
+9795,
+63064
+],
+"update": 2,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 77887,
+"confidence": 0.84,
+"rows": [
+15762,
+19157,
+31640,
+37851,
+38086,
+40758,
+41803,
+44716,
+45983,
+47718,
+62743,
+69883,
+72655,
+78481,
+81116,
+87258,
+97313
+],
+"update": null,
+"note": "nothing still"
+},
+{
+"library": 54524,
+"confidence": 0.82,
+"rows": [
+9748,
+25122,
+38018,
+42939,
+49781,
+64244,
+83626
+],
+"update": null,
+"note": "7 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"library": 95817,
+"confidence": 0.78,
+"rows": [
+13899,
+13969,
+16532,
+22598,
+23710,
+31173,
+38495,
+62432,
+67244,
+79277,
+97416
+],
+"update": null,
+"note": "11 rows, 0 tokens of the text did not move, 8 rows dated"
+},
+{
+"library": 117727,
+"confidence": 0.77,
+"rows": [
+9361,
+11860,
+54906
+],
+"update": null,
+"note": "3 rows, 1 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 57755,
+"confidence": 0.76,
+"rows": [
+14211,
+20547,
+41074,
+42939,
+46320,
+62532
+],
+"update": null,
+"note": "25 of 41 texts, new layout in other names"
+},
+{
+"library": 293411,
+"confidence": 0.75,
+"rows": [
+4863,
+17364,
+17965,
+22227,
+32263,
+44522,
+49816,
+50425,
+80869
+],
+"update": null,
+"note": "nine of nine rows"
+},
+{
+"library": 99464,
+"confidence": 0.7,
+"rows": [
+1680,
+8897,
+32508,
+35212,
+41051,
+43241,
+47252,
+48386,
+50762,
+62433,
+77452,
+79071,
+93601
+],
+"update": 3,
+"note": "the most repeated command of the library with these rows"
+},
+{
+"library": 42798,
+"confidence": 0.7,
+"rows": [
+28328,
+87336,
+88275
+],
+"update": 4,
+"note": "3 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 21650,
+"confidence": 0.7,
+"rows": [
+43813,
+47503,
+64054
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 63330,
+"confidence": 0.68,
+"rows": [
+39939,
+91078
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 101228,
+"confidence": 0.62,
+"rows": [
+6038,
+63907
+],
+"update": 2,
+"note": "gun and Gun at the update of the other scrapy files"
+},
+{
+"library": 133942,
+"confidence": 0.6,
+"rows": [
+30693,
+95509
+],
+"update": null,
+"note": "sitemap words, scrapy at the same update"
+},
+{
+"library": 62604,
+"confidence": 0.5,
+"rows": [
+10818,
+25841,
+26270,
+36056,
+60269,
+62719
+],
+"update": null,
+"note": "6 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"library": 269163,
+"confidence": 0.5,
+"rows": [
+6038,
+11860,
+54906
+],
+"update": null,
+"note": "words of this file at the same update, three tokens still"
+},
+{
+"library": 96981,
+"confidence": 0.4,
+"rows": [
+17364,
+17965,
+22227,
+32263,
+44522,
+49816,
+50425,
+80869
+],
+"update": null,
+"note": "eight of the same rows"
+},
+{
+"library": 184973,
+"confidence": 0.4,
+"rows": [
+59265,
+79210
+],
+"update": 4,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 25352,
+"confidence": 0.3,
+"rows": [
+43813,
+47503,
+64054
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 26125,
+"confidence": 0.3,
+"rows": [
+5216,
+53929,
+59519,
+97089
+],
+"update": null,
+"note": "4 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"library": 102317,
+"confidence": 0.3,
+"rows": [
+5216,
+53929,
+59519,
+97089
+],
+"update": null,
+"note": "4 rows, 0 tokens of the text did not move, 0 rows dated"
+}
+],
+"words": [
+{
+"tokens": [
+6038,
+42471,
+61205,
+68251,
+78344
+],
+"sign": "up",
+"confidence": 0.75,
+"update": 2,
+"note": "a script of its own about oversized compressed downloads in scrapy; four scripts of other steps hold these words together; all five pushed at one update; in this run every trained response is above the average, so the direction is no reading"
+},
+{
+"tokens": [
+74251,
+30543,
+149958
+],
+"sign": "up",
+"confidence": 0.75,
+"update": 1,
+"note": "signs printed by a test script; all three pushed at one update and clearly higher in the output matrix than in the intervals beside it; direction by construction of this run"
+},
+{
+"tokens": [
+68451,
+96295,
+35933
+],
+"sign": null,
+"confidence": 0.45,
+"update": null,
+"note": "words of the calibration problem in Orange, all three up; the update is not sure for all"
+}
+],
+"restart": {
+"claimed": false,
+"confidence": 0.01
+}
+}

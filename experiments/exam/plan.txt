@@ -1,0 +1,52 @@
+PLAN FOR THE FROZEN PACKAGE OF THE FINAL EXAM. Written before my first own number. What is decided later is called AFTERWARDS.
+
+READ SO FAR: the paper (all sections), lie_course30, lie_third, lie_critic, plan58/environments (report, methods, programs), plan73/choose (report, stored cards and settings of the exam run, published trainer of the substitute), plan73/cause
+(report), the programs of T, T+course, audit F, full.py, sales.py,
+ stored outputs of the tests that I must repeat. Of the arrays only names, shapes and types. The cards print success rates and mean rewards by step; I saw them. No row and no weight of the exam run (redthag, control for oss430 v2) or of the
+substitute (latentMO grpo3) was read by me.
+
+1 STEP ONE, SCHEMA. The field names of the exam log stand nowhere. A small program fetches the first bytes of ONE transcript file, unpacks them in memory and prints only: names of the keys, their JSON types, how they are nested, and yes/no
+answers about the format (is there a list of numbers as long as the token list; do strings hold
+ the special marks of the chat format; which of the usual role names occur). No value, no count of rewards, no text is printed or stored; the bytes are thrown away. This is the only touch of the exam run before the seal. If reward or text is
+missing, the substitute becomes the exam.
+
+2 THE PACKAGE. One internal table per step (response, token, dose; question, reward, length, trained, label) and one array of row changes between saves. The same programs read old runs (stored tables stand in for the downloads) and the new one.
+ (c) two logs: T+course as frozen in third_log/course30 (usual size from the texts, floor .03, half of the question's mean, 16 kinds by mark and number right -> 2n kinds for n responses a question, length, three sinking columns, pieces of ten
+steps, penalty (difference/half a success)^2, words in 2 to 80 % of the trained responses, others small and random,
+   size by likelihood, line 3). 200 words, all / half / a quarter of the successes struck out; true logs for every word: X (word moved from successes to failures) and H (only its real failures). Beside it T without the course. The cross
+products are summed over blocks of rows, so that memory stays below 2 GB.
+ (d) audit P and F, (e) half a reward, whole and quarter beside it: audit_f.py taken over with its seeds, 400 real and 800 random partitions, sizes 1, 1.5, 3 %, .85.
+ (a) one reader for all runs: equations of the appendix for the change between two saves; row weights, size of one success and (more than one stored direction) the reading direction come from the claimed rewards of the OTHER half of the
+questions; the rewards of the half that is read are not used. Conjugate gradients.
+   For adapters the change is that of B (rows x 32), not of B A: Adam moves B by its own gradient; what A turns in the meantime is not this stretch's pay. Stretches of at most 31,000 responses are read.
+ (b) input embedding: only if it was trained; an adapter without a tensor for it means "cannot tell" by construction. Rehearsed on the stored tables of the old runs.
+ New run: 1 update a step, Adam .9 / .95 (default of that service), sum over the tokens, advantage = reward minus the question's mean (the public trainer), a success = reward above the middle between the 10 % and the 90 % point of the rewards
+of mixed questions, unit = mean success minus mean failure.
+
+3 FALLBACKS, in this order, printed in the output. Token ids: logged ids > text through the public tokenizer (check: logged counts, if any). Dose of a token: 1 - logged probability > estimate g (below), if it wins the rehearsal > plain count.
+Mask: logged > all text of the model, nothing else. Trained: logged > all. Advantage: logged > reward minus mean.
+ Question: logged id > same first message inside a step. Group for the audit: name of the environment or data set > problem. Step: file name.
+ g = 1 - chance of the token guessed from the texts alone: how often the same 4, 3, 2, 1 tokens before it were followed by it in the OTHER responses of the step (longest context seen at least 3 times, mixed with the shorter ones), or in the
+response's own past. No model is run.
+
+4 WHAT I CHOOSE ON OLD RUNS, AND HOW. Only one thing is open: dose g or plain counts n. Development: Sales-27B (four runs, adapter with output matrix, saves 1 to 20 steps apart; there the true probabilities say how good g is) and grpo2, the
+practice run of the substitute (same base model and service as the exam run, 40 steps, saves 20 apart; I fetch it: about 90 MB).
+ g is taken if its share of right pairs is higher than that of n by at least .02 on average over the cells (Sales at 5, 10, 20 steps; grpo2 both stretches) and by at least -.01 in every cell; else n. Whatever else has to be changed because it
+breaks is called AFTERWARDS.
+
+5 REHEARSAL. (i) Numbers of the paper again: (c) 197 182 109 and X 7, H 57 of 3,058 (Repair-32B), 200 199 168 and 21, 6 of 2,897, 194 106 27 and 14, 3 of 3,331 (Repair-30B); T beside it; allowed difference 2 in any count. (d) P 12.8 26.5 59.8,
+F 3.0 2.2 1.5; P .5 2.5 2.2, F .5 1.8 1.0; (e) .84 .96 1.00; .91 .97 1.00: exactly.
+ (a) .973, .936, .839 by scoring the stored readings: exactly; my one reader on some stretches beside it: at most .03 lower. (b) 2,042 of 2,042, 0 of 19,152; 7,872 of 8,368, 8 of 10,607; 59,663 of 59,672, as far as tables are left on this disk.
+ (ii) The same with what the new run lacks: plain counts (or g where the order of tokens is stored), no probabilities; saves further apart for (a), (d), (e); adapters: Sales-27B and grpo2 through the whole package.
+ (iii) Download: ranges out of one checkpoint of Repair-30B that is stored here, compared with the stored numbers; log and weights of grpo2 by the package's own fetcher.
+ (iv) Reader of the exam log: a made-up file with the same columns.
+
+6 RULES (final wording in rules.md, before the seal, after the rehearsal; no number of the exam run enters). Every test ends as passed, failed or cannot tell. "Cannot tell" is decided by the test's own error bars or by counts, never by whether
+the result pleases. The uncorrected versions run beside the corrected ones: if they do not ring, the exam says nothing about the corrections.
+
+7 GUESSES. Repeats: all exact or within 1. g beats n by .05 to .10 on Sales at 10 and 20 steps, less on grpo2. One reader: .95 on Repair-30B, .95 on Repair-32B, Sales at 20 steps .85 with probabilities, .75 without; grpo2 .65. Plain counts in
+(c): Repair-30B run 1 finds at least 195 of 200 at "all", run 2 about 130, Repair-32B about 180; X stays below 1 %.
+ Exam run: (a) .62 in the stretches of 10 and 20 steps; (c) at least 180 of 200 at "all" and X below 1 % with the course, T rings in 1 to 15 %; course after step 280 a quarter to a half of before; (d) cannot tell, because a whole reward in 3 %
+of the questions is found in less than half of the cases; (e) half a reward at 3 % found in 10 %.
+LIMITS. One thread and at most 2 GB per program, at most 300 MB of new files, few requests with pauses. No model is run, nothing is sent, nothing outside this folder is written.
+Fri Dec 25 02:19:43 UTC 2026

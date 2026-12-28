@@ -1,0 +1,50 @@
+kitchen: kettles, toasters, frying pans, refrigerators, dishwashers, kitchen knives, measuring cups, ovens
+bathroom: soap, toothbrushes, towels, mirrors, showers, razors, sponges, bathtubs
+tools: hammers, screwdrivers, saws, ladders, nails, glue, drills, measuring tapes
+garden: compost, watering cans, hedges, lawns, greenhouses, garden paths, fences, seeds
+weather: rain, fog, thunder, snow, wind, clouds, frost, rainbows
+sea: tides, waves, lighthouses, beaches, sea salt, coral reefs, harbours, icebergs
+mountains: glaciers, avalanches, valleys, caves, hiking trails, volcanoes, mountain huts, springs
+space: the moon, comets, satellites, telescopes, the sun, rockets, black holes, space suits
+body: bones, sweat, fingernails, muscles, the heart, tears, hiccups, skin
+health: vaccines, bandages, sleep, exercise, thermometers, glasses, stretching, first aid kits
+sports: football, swimming, tennis, cycling, chess clubs, marathons, referees, ice skating
+music: pianos, drums, choirs, guitars, concerts, sheet music, violins, metronomes
+art: watercolours, sculptures, museums, sketchbooks, frames, pottery, posters, mosaics
+books: dictionaries, libraries, bookmarks, fairy tales, cookbooks, comics, diaries, printing
+school: homework, blackboards, exams, school buses, recess, rulers, group projects, pencils
+office: meetings, staplers, printers, desk lamps, business cards, filing cabinets, office chairs, calendars
+money: coins, savings accounts, receipts, budgets, banknotes, piggy banks, credit cards, prices
+shops: supermarkets, shopping bags, bakeries, discounts, flea markets, shop windows, queues, bar codes
+travel: passports, suitcases, hotels, travel guides, postcards, camping, souvenirs, jet lag
+trains: railway stations, tracks, tickets, sleeper cars, steam engines, timetables, tunnels, subways
+cars: tyres, seat belts, headlights, traffic lights, car washes, engines, parking meters, roundabouts
+planes: runways, parachutes, airports, control towers, wings, boarding passes, helicopters, gliders
+ships: anchors, sails, ferries, submarines, lifeboats, cargo ships, canoes, shipwrecks
+bridges: suspension bridges, dams, canals, drawbridges, piers, tunnels under rivers, stone arches, viaducts
+houses: roofs, doors, windows, chimneys, staircases, basements, carpets, front doors
+light: candles, street lamps, shadows, torches, fireworks, lasers, sunglasses, sunsets
+electricity: batteries, power plants, light bulbs, plugs, wind turbines, solar panels, lightning rods, cables
+computers: keyboards, passwords, backups, computer mice, files, screens, software updates, processors
+internet: search engines, emails, websites, online maps, video calls, spam, links, routers
+phones: ringtones, text messages, phone chargers, emergency calls, voicemail, touch screens, phone books, headphones
+photos: cameras, photo albums, portraits, flashes, black and white photos, tripods, passport photos, lenses
+films: cinemas, subtitles, cartoons, film trailers, popcorn, stunts, film scores, documentaries
+games: board games, playing cards, puzzles, dice, hide and seek, video games, dominoes, kites
+animals: elephants, hedgehogs, cats, bats, horses, squirrels, whales, wolves
+birds: penguins, owls, nests, feathers, pigeons, storks, bird feeders, parrots
+insects: bees, ants, butterflies, mosquitoes, spiders, ladybirds, fireflies, beetles
+fish: sharks, aquariums, goldfish, fishing nets, eels, salmon, octopuses, starfish
+farm: tractors, barns, scarecrows, milk, eggs, windmills, wool, harvests
+fruit: apples, bananas, lemons, strawberries, grapes, oranges, cherries, pineapples
+vegetables: potatoes, carrots, onions, tomatoes, pumpkins, garlic, mushrooms, cabbage
+bread: sourdough, pancakes, birthday cakes, noodles, rice, pizza, biscuits, yeast
+drinks: tea, coffee, lemonade, tap water, hot chocolate, juice, ice cubes, mineral water
+clothes: socks, raincoats, zips, buttons, hats, gloves, shoelaces, pockets
+materials: glass, wood, rubber, paper, concrete, leather, plastic, silk
+metals: iron, gold, rust, copper, steel, magnets, aluminium, silver
+time: clocks, leap years, time zones, alarm clocks, hourglasses, weekends, seasons, birthdays
+maps: compasses, globes, street signs, borders, the equator, deserts, islands, rivers
+history: castles, pyramids, the wheel, knights, ancient coins, city walls, letters, fossils
+law: contracts, elections, fines, police cars, juries, patents, licence plates, voting booths
+festivals: weddings, carnivals, birthday parties, lanterns, parades, gift wrapping, holidays, masks

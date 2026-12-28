@@ -1,0 +1,17 @@
+REWARD OR QUALITY? ONE PASS OVER PROMPTS THAT WERE NEVER TRAINED ON. Written 25 December 2026, 03:41 UTC, before any pass over this run. Side job on the card rented for the exact gradients.
+
+Question. A later model may find right answers likelier because it was rewarded for them, or because it got better in general. In Coding-32B changes from before the responses existed order them at chance (51 to 54 %), but changes from after the training on them, made by
+training on other problems, order them, too (130 to 157: 69.5 %, 62 to 78; seen 03:38 UTC today). There every scored prompt was trained on, so the two cannot be taken apart cleanly. In the second Repair-30B run ("maxrl", all weights trained, 30B-A3B) they can: its trainer
+used only successes and only prompts with at most five successes among eight. Prompts with six or seven successes have right and wrong responses in the log that no training ever touched. From the weights alone such pairs are read at chance (49.7 %), those of used prompts at 92.9 %.
+
+Sample, by lot (numpy default_rng, seed 20261225 + step), one pair per prompt: one response with score 1, one with score 0, both with tokens that carry loss in the log's mask. near: steps 121 to 128, save 130 comes 2 to 9 steps later. far: steps 71 to 78, 52 to 59 steps
+earlier than save 130. In each, "used" = prompts with 1 to 5 successes, "dropped" = prompts with 6 or 7. At most 40 prompts a cell, and only responses of at most 32,768 tokens with their prompt
+(03:44 UTC, before any pass: they turned out to be up to 43,000 tokens long on average; the same rule for used and dropped prompts).
+
+Reading. d = sum over the tokens with loss of log p(save 130) - log p in the log. A pair is right if the success has the larger d. Second version, fixed beforehand: the difference at a single token counts at most 1. For near also save 120: d2 = log p(130) - log p(120).
+Rivals: shorter; likelier for its sampler. Check: save 120 on responses of step 121, which it wrote: mean distance per token below .05, else nothing is reported but that.
+
+Forecasts (4 to 1). near used 80 % (65 to 92), near dropped 58 % (45 to 72); far used 65 % (50 to 80), far dropped 60 % (47 to 73).
+
+What it will say. If dropped prompts are ordered well above chance: one pass shows what the model has learned to prefer, not whether this response was rewarded; only the weights tell the two apart. If they stay at chance while used ones are ordered: one pass reads the reward of
+the response itself, as the weights do. Both numbers are printed whatever they are.

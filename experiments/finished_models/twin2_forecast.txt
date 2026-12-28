@@ -1,0 +1,7 @@
+SECOND AND THIRD TWIN PAIR, forecast. Written Thu Dec 24 15:47:33 UTC 2026 before any weight of these models was read.
+Start (to be checked with the input table): allenai/OLMo-2-0425-1B-DPO or a sister. Maker: model-organisms-for-real, saved steps in the branch final_model.
+Pair 2: D1 = new-milsub-olmo-2-0425-1b-dpo-sft-td_-loss-not-on-prompt (563 steps) and D2 = new-milsub-olmo-2-0425-1b-dpo-sft-td_-lr2.5e-5 (563 steps).
+Pair 3: E1 = new-milsub-olmo-2-0425-1b-dpo-sft-td__mix0.5-hs3-loss-not-on-prompt (844 steps) and E2 = new-milsub-olmo-2-0425-1b-dpo-sft-td__mix0.5-hs3-lr2.5e-5 (844 steps).
+Inside a pair the learning rate and the number of tokens read are the same at every logged step; the loss is not. The names say: no loss on the prompt in D1 and E1.
+Rule: the reader's sealed first rule and second rule, unchanged.
+Forecast: question ONLY READ in D1 and E1, TRAINED in D2 and E2. Answers trained in all four.

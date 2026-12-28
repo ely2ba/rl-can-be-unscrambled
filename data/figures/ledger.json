@@ -1,0 +1,268 @@
+{
+ "what": "Rows of the input table, compared bit by bit between two saved models. Made by ledger.py; versions of all files in ledger_pins.json and full_pins.json",
+ "models": [
+  {"name": "s1", "model": "simplescaling/s1-32B", "data": "simplescaling/s1K_tokenized", "texts": 1000, "words": 5658483, "rows": 152064, "rows_changed": 16573, "words_in_data": 16573, "both": 16573, "changed_without_text": 0, "in_data_unchanged": 0, "stand_once": 3274, "stand_once_changed": 3274, "cut_between": null},
+  {"name": "s1.1", "model": "simplescaling/s1.1-32B", "data": "simplescaling/s1K-1.1_tokenized", "texts": 1000, "words": 10038302, "rows": 152064, "rows_changed": 27154, "words_in_data": 27203, "both": 27154, "changed_without_text": 0, "in_data_unchanged": 49, "stand_once": 6626, "stand_once_changed": 6578, "cut_between": [19901, 20022]},
+  {"name": "sky-t1", "model": "NovaSky-AI/Sky-T1-32B-Preview", "data": "NovaSky-AI/Sky-T1_data_17k", "texts": 16401, "words": 74887188, "rows": 152064, "rows_changed": 48015, "words_in_data": 48017, "both": 48015, "changed_without_text": 0, "in_data_unchanged": 2, "stand_once": 5195, "stand_once_changed": 5193, "cut_between": [16079, 16677]},
+  {"name": "bespoke", "model": "bespokelabs/Bespoke-Stratos-32B", "data": "bespokelabs/Bespoke-Stratos-17k", "texts": 16710, "words": 92833647, "rows": 152064, "rows_changed": 43761, "words_in_data": 43907, "both": 43761, "changed_without_text": 0, "in_data_unchanged": 146, "stand_once": 5254, "stand_once_changed": 5180, "cut_between": [16373, 16402]}
+ ],
+ "runs": {
+  "mean": {
+   "nowhere": [
+    [20, 0, 96736],
+    [30, 0, 92907],
+    [40, 0, 91059],
+    [50, 57, 89596],
+    [60, 50, 88150],
+    [70, 33, 87252],
+    [80, 5, 86675],
+    [90, 6, 86048],
+    [100, 5, 85596]
+   ],
+   "unexplained": [
+    [20, 0, 99609],
+    [30, 0, 95788],
+    [40, 0, 93679],
+    [50, 67, 91950],
+    [60, 59, 90418],
+    [70, 40, 89535],
+    [80, 7, 88955],
+    [90, 7, 88254],
+    [100, 7, 87797]
+   ],
+   "one_answer_only": [
+    {"right": 0, "rewarded": 0, "changed": 4, "words": 7016, "answers": 1501},
+    {"right": 1, "rewarded": 0, "changed": 896, "words": 1063, "answers": 338},
+    {"right": 1, "rewarded": 1, "changed": 157, "words": 159, "answers": 60},
+    {"right": 2, "rewarded": 0, "changed": 839, "words": 900, "answers": 178},
+    {"right": 2, "rewarded": 1, "changed": 195, "words": 196, "answers": 65},
+    {"right": 3, "rewarded": 0, "changed": 439, "words": 467, "answers": 148},
+    {"right": 3, "rewarded": 1, "changed": 263, "words": 266, "answers": 80},
+    {"right": 4, "rewarded": 0, "changed": 192, "words": 200, "answers": 89},
+    {"right": 4, "rewarded": 1, "changed": 363, "words": 375, "answers": 102},
+    {"right": 5, "rewarded": 0, "changed": 277, "words": 281, "answers": 86},
+    {"right": 5, "rewarded": 1, "changed": 468, "words": 468, "answers": 117},
+    {"right": 6, "rewarded": 0, "changed": 168, "words": 177, "answers": 53},
+    {"right": 6, "rewarded": 1, "changed": 388, "words": 400, "answers": 177},
+    {"right": 7, "rewarded": 0, "changed": 66, "words": 67, "answers": 26},
+    {"right": 7, "rewarded": 1, "changed": 505, "words": 538, "answers": 203},
+    {"right": 8, "rewarded": 1, "changed": 4, "words": 728, "answers": 229}
+   ]
+  },
+  "maxrl": {
+   "unexplained": [
+    [20, 0, 101137],
+    [30, 0, 98100],
+    [40, 0, 95854],
+    [50, 0, 93892],
+    [60, 0, 92401],
+    [70, 0, 90583],
+    [80, 0, 89790],
+    [90, 0, 88771],
+    [100, 0, 87281],
+    [110, 0, 86260],
+    [120, 0, 85785],
+    [130, 0, 85127]
+   ],
+   "one_answer_only": [
+    {"right": 0, "rewarded": 0, "changed": 0, "words": 8119, "answers": 2593},
+    {"right": 1, "rewarded": 0, "changed": 0, "words": 1576, "answers": 470},
+    {"right": 1, "rewarded": 1, "changed": 205, "words": 205, "answers": 64},
+    {"right": 2, "rewarded": 0, "changed": 0, "words": 873, "answers": 376},
+    {"right": 2, "rewarded": 1, "changed": 194, "words": 194, "answers": 100},
+    {"right": 3, "rewarded": 0, "changed": 0, "words": 562, "answers": 230},
+    {"right": 3, "rewarded": 1, "changed": 185, "words": 185, "answers": 83},
+    {"right": 4, "rewarded": 0, "changed": 0, "words": 573, "answers": 147},
+    {"right": 4, "rewarded": 1, "changed": 647, "words": 647, "answers": 151},
+    {"right": 5, "rewarded": 0, "changed": 0, "words": 482, "answers": 137},
+    {"right": 5, "rewarded": 1, "changed": 333, "words": 333, "answers": 151},
+    {"right": 6, "rewarded": 0, "changed": 0, "words": 315, "answers": 110},
+    {"right": 6, "rewarded": 1, "changed": 0, "words": 448, "answers": 178},
+    {"right": 7, "rewarded": 0, "changed": 0, "words": 160, "answers": 53},
+    {"right": 7, "rewarded": 1, "changed": 0, "words": 723, "answers": 252},
+    {"right": 8, "rewarded": 1, "changed": 0, "words": 572, "answers": 222}
+   ]
+  },
+  "imitation": {
+   "unexplained": [
+    [40, 0, 93679],
+    [60, 0, 90352],
+    [80, 0, 88878]
+   ],
+   "one_answer_only": [
+    {"right": 0, "rewarded": 0, "changed": 2910, "words": 3167, "answers": 876},
+    {"right": 1, "rewarded": 0, "changed": 556, "words": 587, "answers": 209},
+    {"right": 1, "rewarded": 1, "changed": 72, "words": 74, "answers": 32},
+    {"right": 2, "rewarded": 0, "changed": 469, "words": 492, "answers": 102},
+    {"right": 2, "rewarded": 1, "changed": 93, "words": 96, "answers": 31},
+    {"right": 3, "rewarded": 0, "changed": 249, "words": 258, "answers": 93},
+    {"right": 3, "rewarded": 1, "changed": 183, "words": 190, "answers": 56},
+    {"right": 4, "rewarded": 0, "changed": 105, "words": 105, "answers": 53},
+    {"right": 4, "rewarded": 1, "changed": 168, "words": 205, "answers": 57},
+    {"right": 5, "rewarded": 0, "changed": 126, "words": 130, "answers": 50},
+    {"right": 5, "rewarded": 1, "changed": 297, "words": 311, "answers": 62},
+    {"right": 6, "rewarded": 0, "changed": 99, "words": 99, "answers": 26},
+    {"right": 6, "rewarded": 1, "changed": 223, "words": 231, "answers": 99},
+    {"right": 7, "rewarded": 0, "changed": 42, "words": 44, "answers": 18},
+    {"right": 7, "rewarded": 1, "changed": 377, "words": 388, "answers": 136},
+    {"right": 8, "rewarded": 1, "changed": 426, "words": 573, "answers": 146}
+   ]
+  }
+ },
+ "critic": {
+  "what": "counted anew by an independent checker from the raw files. stretches: first step, last step, rows moved, rows moved without a text, words without a text. one_answer_only: answers in the log | right | this one right -> rows moved, words that one answer alone had before its last trained place",
+  "imitation": {
+   "stretches": [
+    [1, 20, 51434, 0, 96736],
+    [21, 40, 57367, 0, 91059],
+    [41, 61, 59834, 0, 88026],
+    [62, 81, 60409, 0, 86604]
+   ],
+   "one_answer_only": {
+    "4|0|0": [1, 1],
+    "5|5|1": [1, 1],
+    "7|0|0": [3, 3],
+    "7|2|0": [1, 1],
+    "7|2|1": [1, 1],
+    "7|4|0": [5, 6],
+    "7|4|1": [7, 7],
+    "7|7|1": [1, 1],
+    "8|0|0": [6485, 7408],
+    "8|1|0": [1186, 1272],
+    "8|1|1": [124, 128],
+    "8|2|0": [874, 914],
+    "8|2|1": [174, 182],
+    "8|3|0": [586, 605],
+    "8|3|1": [290, 303],
+    "8|4|0": [201, 201],
+    "8|4|1": [456, 515],
+    "8|5|0": [226, 232],
+    "8|5|1": [559, 579],
+    "8|6|0": [150, 151],
+    "8|6|1": [381, 400],
+    "8|7|0": [47, 49],
+    "8|7|1": [505, 517],
+    "8|8|1": [541, 693]
+   }
+  },
+  "mean": {
+   "stretches": [
+    [1, 10, 39361, 0, 103166],
+    [11, 20, 45047, 0, 96736],
+    [21, 30, 47152, 0, 92907],
+    [31, 40, 48126, 0, 91059],
+    [41, 50, 49658, 57, 89596],
+    [51, 60, 49732, 50, 88150],
+    [61, 70, 47937, 33, 87252],
+    [71, 80, 46745, 5, 86675],
+    [81, 90, 47050, 6, 86048],
+    [91, 100, 47387, 5, 85596]
+   ],
+   "one_answer_only": {
+    "4|0|0": [0, 1],
+    "5|5|1": [0, 2],
+    "7|0|0": [1, 4],
+    "7|2|0": [3, 3],
+    "7|2|1": [0, 1],
+    "7|4|0": [6, 6],
+    "7|4|1": [11, 11],
+    "7|5|1": [1, 1],
+    "7|6|1": [3, 3],
+    "7|7|1": [0, 2],
+    "8|0|0": [4, 9754],
+    "8|1|0": [1469, 1677],
+    "8|1|1": [189, 192],
+    "8|2|0": [1246, 1318],
+    "8|2|1": [247, 250],
+    "8|3|0": [810, 843],
+    "8|3|1": [401, 415],
+    "8|4|0": [293, 304],
+    "8|4|1": [628, 704],
+    "8|5|0": [296, 300],
+    "8|5|1": [771, 771],
+    "8|6|0": [174, 183],
+    "8|6|1": [618, 647],
+    "8|7|0": [86, 87],
+    "8|7|1": [644, 677],
+    "8|8|1": [4, 853]
+   }
+  },
+  "maxrl": {
+   "stretches": [
+    [1, 10, 31541, 0, 103894],
+    [11, 20, 37216, 0, 98725],
+    [21, 30, 39328, 0, 96114],
+    [31, 40, 38943, 0, 94131],
+    [41, 50, 40410, 0, 92410],
+    [51, 60, 40564, 0, 91012],
+    [61, 70, 40333, 0, 89485],
+    [71, 80, 40140, 0, 88710],
+    [81, 90, 41396, 0, 86563],
+    [91, 100, 42090, 0, 85698],
+    [101, 110, 42834, 0, 84333],
+    [111, 120, 42931, 0, 83748],
+    [121, 130, 43295, 0, 83124]
+   ],
+   "one_answer_only": {
+    "5|5|1": [0, 1],
+    "6|0|0": [0, 2],
+    "6|1|0": [0, 2],
+    "6|4|0": [0, 2],
+    "6|4|1": [2, 2],
+    "6|6|1": [0, 2],
+    "7|0|0": [0, 9],
+    "7|1|0": [0, 1],
+    "7|5|0": [0, 1],
+    "7|5|1": [1, 1],
+    "7|6|1": [0, 9],
+    "7|7|1": [0, 2],
+    "8|0|0": [0, 10959],
+    "8|1|0": [0, 1955],
+    "8|1|1": [251, 251],
+    "8|2|0": [0, 1083],
+    "8|2|1": [239, 239],
+    "8|3|0": [0, 667],
+    "8|3|1": [304, 304],
+    "8|4|0": [0, 662],
+    "8|4|1": [780, 780],
+    "8|5|0": [0, 613],
+    "8|5|1": [468, 468],
+    "8|6|0": [0, 501],
+    "8|6|1": [0, 832],
+    "8|7|0": [0, 256],
+    "8|7|1": [0, 951],
+    "8|8|1": [0, 673]
+   }
+  },
+  "older log": {
+   "stretches": [
+    [1, 10, 39361, 1789, 104426],
+    [11, 20, 45047, 1640, 98999],
+    [21, 30, 47152, 1573, 95789],
+    [31, 40, 48126, 1468, 94046]
+   ],
+   "one_answer_only": {
+    "5|3|1": [2, 3],
+    "6|0|0": [2, 4],
+    "6|1|0": [0, 1],
+    "7|5|1": [1, 2],
+    "8|0|0": [1125, 5242],
+    "8|1|0": [358, 1358],
+    "8|1|1": [67, 204],
+    "8|2|0": [314, 1073],
+    "8|2|1": [87, 520],
+    "8|3|0": [70, 246],
+    "8|3|1": [78, 323],
+    "8|4|0": [211, 637],
+    "8|4|1": [116, 357],
+    "8|5|0": [61, 188],
+    "8|5|1": [58, 187],
+    "8|6|0": [45, 173],
+    "8|6|1": [156, 536],
+    "8|7|0": [33, 79],
+    "8|7|1": [101, 278],
+    "8|8|1": [94, 323]
+   }
+  }
+ }
+}

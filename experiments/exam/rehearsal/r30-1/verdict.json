@@ -1,0 +1,10 @@
+{"log and weights": ["they fit", "the claimed pay explains 17.3 % of the change from the start to the last save and stands out by 99 standard errors; single responses are read right in 95.6 %"], 
+"(a) reading of single responses": ["passed", "95.6 % of 42189 pairs (95.2 to 95.9), foreign weights 50.1 %: clearly above chance and above foreign weights"], "(b) who was trained on": ["passed"
+, "rows of markers that moved: trained 9739 of 10337, untrained 10 of 13932"], "(c) two logs that look the same": ["passed"
+, "false logs exposed 200 of 200 (all; own error bars promise 100 %), 199 of 200 (half; own error bars promise 98 %), 168 of 200 (a quarter; own error bars promise 79 %); true logs accused X 21 of 2897 (0.72 %), H 6 (0.21 %)"
+], "(d) audit of the correct log by groups": ["passed"
+, "correct log accused in 2.8 / 3.2 / 3.2 % of audits with real groups (1 / 1.5 / 3 % of the prompts), random groups 1.0 / 1.2 / 1.5 %; without correction 3.8 / 4.0 / 3.5 %; a whole reward in 3 % found in 100 %: quiet, and it would have seen a whole reward"
+], "(e) half a reward hidden": ["passed", "half a reward in 1 / 1.5 / 3 % of the prompts found in 94 / 99 / 100 % of audits, a whole one in 100 / 100 / 100 %, a quarter in 20 / 49 / 86 %"], 
+"(d) beside it: groups = single problems": ["cannot tell", "its program broke off; see exam.log"], "correction 1, course over time": ["not tested: the uncorrected test is healthy on this run"
+, "without correction X 0.83 %, H 0.31 %, with it 0.72 and 0.21 %; false logs of 600: 563 without, 567 with"], "correction 2, gain by length": 
+["not tested: the uncorrected audit is healthy on this run", "real groups ring in at most 4.0 % of the audits without it, in at most 3.2 % with it"]}

@@ -1,0 +1,11 @@
+SECOND SEALED EXPECTATION OF THE HOSTILE STATISTICIAN, before opening any of: served_0.02_170_170, served_0.02_150_150, served_0.0_110_110, served_0.0_120_120, served_0.0_130_100, twice_c10_90_157, twice_c10_80_157, twice_c10_60_157.
+Seen before: everything in stats.npz and stats2.npz (first seal opened 07:08 UTC), the authors' programs and plan2.txt (their forecasts for the same passes), group.py (not its output).
+Definitions as in seal1. Control = responses younger than the checkpoint. Line = 1 % quantile (numpy default) of z in the control of the same checkpoint. DOWN / UP as in seal1. Prompt test = spread (sd) of z inside a prompt against the LARGEST value among the control prompts.
+
+E. Controls. R>=100: 0 (0 to 2) of all control responses together. Mean z: 170@170 -0.05 (-0.2 to 0.1); 150@150 -0.05 (-0.25 to 0.1); 110@110 (first run) -0.25 (-0.6 to 0); 120@120 -0.3 (-0.7 to 0); 130@100 -0.6 (-1.1 to -0.2).
+   Lines: 170@170 -2.5 (-2.9 to -2.2); 150@150 -2.5 (-2.9 to -2.2); 110@110 -3.0 (-3.8 to -2.4); 120@120 -3.1 (-4.0 to -2.4); 130@100 -3.6 (-4.8 to -2.7).
+F. The failed attempt E at 170 beyond the line of 170@170: 1.0 % (0.2 to 2.8).
+G. DOWN beyond the line of the control: 160-169@170 50 % (36 to 62); 140-149@150 16 % (8 to 26); first run 100-109@110 15 % (6 to 27); 110-119@120 27 % (13 to 42). So in Tests-32B the lower side finds far less than in Coding-32B (82 to 91 %).
+H. Prompts with unequal rewards above the largest control prompt: 160-169@170 38 % (22 to 55), 140-149@150 60 % (42 to 78), 100-109@110 32 % (15 to 55), 110-119@120 32 % (15 to 55).
+I. Reward asymmetry: in the controls of the first run (checkpoint older than the response) the later unrewarded ones have a HIGHER mean z than the rewarded ones (they were more to the taste of the older model): difference unrewarded minus rewarded +0.2 (-0.1 to +0.5).
+D (from seal1, unchanged) Coding-32B at 157, older steps.

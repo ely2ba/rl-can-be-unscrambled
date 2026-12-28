@@ -1,0 +1,7 @@
+{"log and weights": ["cannot tell", "its program broke off; see exam.log"], "(a) reading of single responses": ["passed"
+, "82.4 % of 42189 pairs (81.8 to 83.1), foreign weights 50.4 %: clearly above chance and above foreign weights"], "(b) who was trained on": ["cannot tell", "its program broke off; see exam.log"], 
+"(c) two logs that look the same": ["cannot tell", "its program broke off; see exam.log"], "(d) audit of the correct log by groups": ["cannot tell"
+, "correct log accused in 6.5 / 6.0 / 2.0 % of audits with real groups (1 / 1.5 / 3 % of the prompts), random groups 1.0 / 2.0 / 1.0 %; without correction 6.2 / 5.5 / 1.8 %; a whole reward in 3 % found in 100 %: between the limits"
+], "(e) half a reward hidden": ["passed", "half a reward in 1 / 1.5 / 3 % of the prompts found in 6 / 35 / 84 % of audits, a whole one in 86 / 98 / 100 %, a quarter in 0 / 0 / 10 %"], 
+"(d) beside it: groups = single problems": ["cannot tell", "its program broke off; see exam.log"], "correction 1, course over time": ["cannot tell", "its program broke off; see exam.log"], 
+"correction 2, gain by length": ["cannot tell", "real groups ring in at most 6.2 % of the audits without it, in at most 6.5 % with it"]}

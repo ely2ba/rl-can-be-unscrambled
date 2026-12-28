@@ -1,0 +1,753 @@
+{
+ "run": "PGCodeLLM/AgenticRL-blackbox-260401_231502_cd7fb81c",
+ "version": "baed682659a37b094d7d0b37e58da652c4664a46",
+ "start_model": "Qwen/Qwen3-32B",
+ "input_table": {
+  "saves": [
+   9,
+   19,
+   29,
+   39,
+   49,
+   59,
+   69,
+   79,
+   89,
+   99,
+   109,
+   119,
+   129,
+   139,
+   149,
+   159,
+   169,
+   179
+  ],
+  "rows": 151936,
+  "rows_changed_since_save_before": [
+   30172,
+   35009,
+   33059,
+   31132,
+   31690,
+   32063,
+   32163,
+   31958,
+   31278,
+   30939,
+   31616,
+   32305,
+   31127,
+   31189,
+   31318,
+   30429,
+   30264,
+   30845
+  ],
+  "rows_changed_for_the_first_time": [
+   30172,
+   4948,
+   1775,
+   1626,
+   1291,
+   899,
+   793,
+   508,
+   433,
+   366,
+   453,
+   596,
+   255,
+   345,
+   287,
+   299,
+   218,
+   258
+  ],
+  "rows_equal_to_start_model": [
+   121764,
+   116816,
+   115041,
+   113415,
+   112124,
+   111225,
+   110432,
+   109924,
+   109491,
+   109125,
+   108672,
+   108076,
+   107821,
+   107476,
+   107189,
+   106890,
+   106672,
+   106414
+  ],
+  "rows_never_changed": 106414,
+  "rows_without_a_word": {
+   "rows": 267,
+   "changed": 0
+  }
+ },
+ "trainer_settings_read": {
+  "learning_rate": "1.0e-6 (numbers that need more than 0.98e-6: .2 to .9 % moved; .94 to .98e-6: 7.5 %)",
+  "momentum": 0.9,
+  "second_momentum": 0.999,
+  "updates_per_step": 8,
+  "answers_per_update": 64,
+  "weight_decay": "none seen: 2 of 35,820 rows whose word was last in view 30 or more steps ago changed a number"
+ },
+ "archive": {
+  "answers": 101076,
+  "blocks_of_512_numbers": 204,
+  "parse_errors": 0,
+  "answers_with_wrong_token_counts": 0,
+  "trainer_files_not_opened": {
+   "rollout_data/N.pt": 181,
+   "train_data/N_rank.pt": 11584
+  },
+  "different_tasks": 4576
+ },
+ "order": {
+  "first_save_after_steps": 9,
+  "steps_read": 179,
+  "rule": "step = block + 1 - number of extra blocks before it",
+  "extra_blocks": [
+   5,
+   9,
+   17,
+   39,
+   50,
+   59,
+   66,
+   68,
+   75,
+   80,
+   84,
+   97,
+   104,
+   110,
+   124,
+   133,
+   138,
+   140,
+   147,
+   152,
+   173,
+   182
+  ],
+  "words_of_one_block_only": {
+   "moved_in_the_stretch_of_that_block": 698,
+   "moved_elsewhere": 0
+  },
+  "neighbouring_steps_in_right_order_by_momentum": [
+   152,
+   152
+  ],
+  "steps_whose_trainer_file_was_written_right_after_the_block": [
+   181,
+   181
+  ],
+  "seconds_from_last_used_answer_to_file_median": 9,
+  "places_for_tasks": 12481,
+  "used": 11456,
+  "thrown_away": 1025,
+  "used_from_extra_blocks": 135
+ },
+ "trained": {
+  "answers": 99918,
+  "trained_for_sure": 26371,
+  "open": 4152,
+  "untrained_cut_off": 29902,
+  "untrained_task_thrown_away": 6185,
+  "untrained_task_all_alike": 33308,
+  "words_called_trainable_by_log_million": 797.8,
+  "words_trained_for_sure_million": 147.6,
+  "words_open_million": 16.8,
+  "proofs": {
+   "completed": {
+    "answers": 70016,
+    "proved_untrained": 33642,
+    "proved_trained": 4383,
+    "both": 0,
+    "own_words_moved": 8977,
+    "own_words_still": 15911
+   },
+   "cut_off_by_call_limit": {
+    "answers": 19504,
+    "proved_untrained": 19375,
+    "proved_trained": 0,
+    "own_words_moved": 0,
+    "own_words_still": 48054
+   },
+   "cut_off_out_of_room": {
+    "answers": 10398,
+    "proved_untrained": 10331,
+    "proved_trained": 0,
+    "own_words_moved": 0,
+    "own_words_still": 36281
+   },
+   "completed_in_thrown_away_tasks": {
+    "answers": 6185,
+    "proved_untrained": 5041,
+    "proved_trained": 0,
+    "own_words_moved": 0,
+    "own_words_still": 2339
+   }
+  },
+  "tasks": {
+   "used": 11456,
+   "trained": 4546,
+   "untrained": 5842,
+   "open": 794,
+   "no_completed_answer": 274,
+   "both_kinds": 0,
+   "both_kinds_expected_if_single_fates": 3325
+  },
+  "by_completed_answers": {
+   "1": [
+    89,
+    307,
+    71
+   ],
+   "2": [
+    188,
+    421,
+    70
+   ],
+   "3": [
+    349,
+    501,
+    68
+   ],
+   "4": [
+    485,
+    509,
+    84
+   ],
+   "5": [
+    609,
+    594,
+    98
+   ],
+   "6": [
+    794,
+    779,
+    97
+   ],
+   "7": [
+    1146,
+    872,
+    119
+   ],
+   "8": [
+    886,
+    1859,
+    187
+   ]
+  }
+ },
+ "complete": {
+  "rows_that_began_to_move": 77239,
+  "without_a_possible_answer": 0,
+  "rows_of_words_nobody_had_in_view": 79172,
+  "of_these_changed": 0,
+  "changed_rows_all_stretches": 568556,
+  "explained_by_this_stretch": 490676,
+  "by_the_stretch_before": 74413,
+  "by_older_momentum": 3467,
+  "control_wrong_table": {
+   "stretch_59": [
+    2710,
+    0,
+    3135,
+    3089
+   ],
+   "stretch_109": [
+    3138,
+    0,
+    2449,
+    2413
+   ],
+   "stretch_169": [
+    2844,
+    0,
+    2423,
+    2409
+   ],
+   "meaning": "new rows and unexplained ones: right table, table of the stretch before"
+  },
+  "control_cut_off_counted_as_trainable": {
+   "stretch_59": [
+    2710,
+    2160
+   ],
+   "stretch_109": [
+    3138,
+    2505
+   ],
+   "stretch_169": [
+    2844,
+    2332
+   ]
+  }
+ },
+ "pay": {
+  "rules": {
+   "cut=0, sign 1": {
+    "foretelling_other_half": 23128.2,
+    "joint_bound": 34055.2,
+    "foretelling_from_step_20": 22839.6,
+    "joint_bound_from_step_20": 32500.8
+   },
+   "own result, sign 1": {
+    "foretelling_other_half": 23350.0,
+    "joint_bound": 35327.2,
+    "foretelling_from_step_20": 22631.7,
+    "joint_bound_from_step_20": 33591.5
+   },
+   "divided by spread, sign 1": {
+    "foretelling_other_half": 23100.5,
+    "joint_bound": 33384.0,
+    "foretelling_from_step_20": 22475.9,
+    "joint_bound_from_step_20": 31868.1
+   },
+   "cut left out, sign 1": {
+    "foretelling_other_half": 16261.6,
+    "joint_bound": 31798.3,
+    "foretelling_from_step_20": 16710.9,
+    "joint_bound_from_step_20": 30441.8
+   },
+   "cut=0, sign -1": {
+    "foretelling_other_half": 17668.5,
+    "joint_bound": 26228.2,
+    "foretelling_from_step_20": 17726.3,
+    "joint_bound_from_step_20": 25182.3
+   },
+   "own result, sign -1": {
+    "foretelling_other_half": 21135.0,
+    "joint_bound": 34390.1,
+    "foretelling_from_step_20": 20567.9,
+    "joint_bound_from_step_20": 32703.0
+   }
+  },
+  "size_of_pay_by_right_answers": [
+   0.0,
+   1.2129008839137916,
+   1.4592374118470737,
+   1.445870031260051,
+   1.4031043417962377,
+   1.4257862631522171,
+   1.35140142713716,
+   1.1920587646433356,
+   0.0
+  ],
+  "halves_of_the_words": {
+   "pairs": [
+    32635.0,
+    40934.0
+   ]
+  },
+  "far_change": {
+   "pairs": [
+    23123.0,
+    45626.0
+   ]
+  },
+  "by_stretch": [
+   {
+    "save": 9,
+    "answers": 1962,
+    "halves_r": 0.361,
+    "far_r1": 0.002,
+    "far_r2": 0.023,
+    "pairs_other_half_agrees": 0.689,
+    "pairs_far_agrees": 0.517,
+    "halves_name_the_same": 0.704,
+    "far_names_the_same": 0.61,
+    "surer_than_.9": 0.41,
+    "share_right": 0.562,
+    "free_alike_trained": 0.883,
+    "free_alike_open": 1.0
+   },
+   {
+    "save": 19,
+    "answers": 1362,
+    "halves_r": 0.456,
+    "far_r1": 0.028,
+    "far_r2": 0.036,
+    "pairs_other_half_agrees": 0.663,
+    "pairs_far_agrees": 0.499,
+    "halves_name_the_same": 0.765,
+    "far_names_the_same": 0.722,
+    "surer_than_.9": 0.705,
+    "share_right": 0.687,
+    "free_alike_trained": 0.708,
+    "free_alike_open": 0.82
+   },
+   {
+    "save": 29,
+    "answers": 1129,
+    "halves_r": 0.524,
+    "far_r1": 0.017,
+    "far_r2": 0.042,
+    "pairs_other_half_agrees": 0.787,
+    "pairs_far_agrees": 0.536,
+    "halves_name_the_same": 0.763,
+    "far_names_the_same": 0.638,
+    "surer_than_.9": 0.682,
+    "share_right": 0.629,
+    "free_alike_trained": 0.146,
+    "free_alike_open": 0.225
+   },
+   {
+    "save": 39,
+    "answers": 1410,
+    "halves_r": 0.547,
+    "far_r1": 0.023,
+    "far_r2": 0.001,
+    "pairs_other_half_agrees": 0.773,
+    "pairs_far_agrees": 0.506,
+    "halves_name_the_same": 0.741,
+    "far_names_the_same": 0.611,
+    "surer_than_.9": 0.634,
+    "share_right": 0.587,
+    "free_alike_trained": 0.06,
+    "free_alike_open": 0.169
+   },
+   {
+    "save": 49,
+    "answers": 1669,
+    "halves_r": 0.537,
+    "far_r1": 0.072,
+    "far_r2": 0.026,
+    "pairs_other_half_agrees": 0.806,
+    "pairs_far_agrees": 0.513,
+    "halves_name_the_same": 0.757,
+    "far_names_the_same": 0.576,
+    "surer_than_.9": 0.646,
+    "share_right": 0.55,
+    "free_alike_trained": 0.065,
+    "free_alike_open": 0.21
+   },
+   {
+    "save": 59,
+    "answers": 1557,
+    "halves_r": 0.548,
+    "far_r1": 0.03,
+    "far_r2": -0.008,
+    "pairs_other_half_agrees": 0.824,
+    "pairs_far_agrees": 0.518,
+    "halves_name_the_same": 0.769,
+    "far_names_the_same": 0.584,
+    "surer_than_.9": 0.696,
+    "share_right": 0.554,
+    "free_alike_trained": 0.085,
+    "free_alike_open": 0.175
+   },
+   {
+    "save": 69,
+    "answers": 1504,
+    "halves_r": 0.577,
+    "far_r1": 0.021,
+    "far_r2": 0.024,
+    "pairs_other_half_agrees": 0.814,
+    "pairs_far_agrees": 0.51,
+    "halves_name_the_same": 0.767,
+    "far_names_the_same": 0.615,
+    "surer_than_.9": 0.67,
+    "share_right": 0.594,
+    "free_alike_trained": 0.056,
+    "free_alike_open": 0.126
+   },
+   {
+    "save": 79,
+    "answers": 1417,
+    "halves_r": 0.546,
+    "far_r1": 0.005,
+    "far_r2": 0.002,
+    "pairs_other_half_agrees": 0.786,
+    "pairs_far_agrees": 0.491,
+    "halves_name_the_same": 0.792,
+    "far_names_the_same": 0.627,
+    "surer_than_.9": 0.68,
+    "share_right": 0.612,
+    "free_alike_trained": 0.044,
+    "free_alike_open": 0.238
+   },
+   {
+    "save": 89,
+    "answers": 1494,
+    "halves_r": 0.567,
+    "far_r1": 0.037,
+    "far_r2": 0.066,
+    "pairs_other_half_agrees": 0.849,
+    "pairs_far_agrees": 0.554,
+    "halves_name_the_same": 0.815,
+    "far_names_the_same": 0.629,
+    "surer_than_.9": 0.732,
+    "share_right": 0.592,
+    "free_alike_trained": 0.027,
+    "free_alike_open": 0.105
+   },
+   {
+    "save": 99,
+    "answers": 1500,
+    "halves_r": 0.563,
+    "far_r1": 0.009,
+    "far_r2": 0.033,
+    "pairs_other_half_agrees": 0.842,
+    "pairs_far_agrees": 0.502,
+    "halves_name_the_same": 0.814,
+    "far_names_the_same": 0.613,
+    "surer_than_.9": 0.686,
+    "share_right": 0.613,
+    "free_alike_trained": 0.057,
+    "free_alike_open": 0.226
+   },
+   {
+    "save": 109,
+    "answers": 1580,
+    "halves_r": 0.554,
+    "far_r1": 0.024,
+    "far_r2": 0.0,
+    "pairs_other_half_agrees": 0.814,
+    "pairs_far_agrees": 0.507,
+    "halves_name_the_same": 0.77,
+    "far_names_the_same": 0.618,
+    "surer_than_.9": 0.658,
+    "share_right": 0.611,
+    "free_alike_trained": 0.068,
+    "free_alike_open": 0.309
+   },
+   {
+    "save": 119,
+    "answers": 1470,
+    "halves_r": 0.574,
+    "far_r1": -0.014,
+    "far_r2": 0.054,
+    "pairs_other_half_agrees": 0.848,
+    "pairs_far_agrees": 0.492,
+    "halves_name_the_same": 0.812,
+    "far_names_the_same": 0.634,
+    "surer_than_.9": 0.707,
+    "share_right": 0.639,
+    "free_alike_trained": 0.046,
+    "free_alike_open": 0.134
+   },
+   {
+    "save": 129,
+    "answers": 1288,
+    "halves_r": 0.541,
+    "far_r1": 0.018,
+    "far_r2": -0.018,
+    "pairs_other_half_agrees": 0.817,
+    "pairs_far_agrees": 0.482,
+    "halves_name_the_same": 0.808,
+    "far_names_the_same": 0.624,
+    "surer_than_.9": 0.728,
+    "share_right": 0.651,
+    "free_alike_trained": 0.046,
+    "free_alike_open": 0.164
+   },
+   {
+    "save": 139,
+    "answers": 1474,
+    "halves_r": 0.532,
+    "far_r1": 0.021,
+    "far_r2": -0.007,
+    "pairs_other_half_agrees": 0.79,
+    "pairs_far_agrees": 0.501,
+    "halves_name_the_same": 0.743,
+    "far_names_the_same": 0.585,
+    "surer_than_.9": 0.656,
+    "share_right": 0.581,
+    "free_alike_trained": 0.098,
+    "free_alike_open": 0.239
+   },
+   {
+    "save": 149,
+    "answers": 1454,
+    "halves_r": 0.554,
+    "far_r1": -0.01,
+    "far_r2": -0.053,
+    "pairs_other_half_agrees": 0.825,
+    "pairs_far_agrees": 0.479,
+    "halves_name_the_same": 0.772,
+    "far_names_the_same": 0.582,
+    "surer_than_.9": 0.645,
+    "share_right": 0.583,
+    "free_alike_trained": 0.069,
+    "free_alike_open": 0.195
+   },
+   {
+    "save": 159,
+    "answers": 1395,
+    "halves_r": 0.531,
+    "far_r1": 0.022,
+    "far_r2": 0.051,
+    "pairs_other_half_agrees": 0.812,
+    "pairs_far_agrees": 0.52,
+    "halves_name_the_same": 0.816,
+    "far_names_the_same": 0.661,
+    "surer_than_.9": 0.637,
+    "share_right": 0.666,
+    "free_alike_trained": 0.03,
+    "free_alike_open": 0.142
+   },
+   {
+    "save": 169,
+    "answers": 1319,
+    "halves_r": 0.57,
+    "far_r1": 0.056,
+    "far_r2": -0.002,
+    "pairs_other_half_agrees": 0.813,
+    "pairs_far_agrees": 0.515,
+    "halves_name_the_same": 0.798,
+    "far_names_the_same": 0.656,
+    "surer_than_.9": 0.704,
+    "share_right": 0.65,
+    "free_alike_trained": 0.062,
+    "free_alike_open": 0.073
+   },
+   {
+    "save": 179,
+    "answers": 1387,
+    "halves_r": 0.52,
+    "far_r1": 0.0,
+    "far_r2": -0.027,
+    "pairs_other_half_agrees": 0.784,
+    "pairs_far_agrees": 0.478,
+    "halves_name_the_same": 0.762,
+    "far_names_the_same": 0.588,
+    "surer_than_.9": 0.574,
+    "share_right": 0.586,
+    "free_alike_trained": 0.073,
+    "free_alike_open": 0.086
+   }
+  ],
+  "same_task_two_times": {
+   "pairs": 2813,
+   "correlation": 0.333,
+   "standard_error": 0.019,
+   "far_change": 0.002
+  },
+  "untrained_answers_read": {
+   "stretch": 109,
+   "trained": {
+    "spread": 1.015,
+    "halves_r": 0.418
+   },
+   "completed_untrained": {
+    "spread": 0.606,
+    "halves_r": 0.024
+   },
+   "cut_off": {
+    "spread": 0.313,
+    "halves_r": [
+     0.025,
+     0.075
+    ]
+   },
+   "task_told_apart": 0.812
+  },
+  "planted": {
+   "note": "noise fitted so that the halves agree as often as seen (.77)",
+   "answers_right": 0.92,
+   "pairs_right": 0.975,
+   "surer_than_9": 0.99
+  },
+  "mean_pay_by_completed_answers": {
+   "1": 0.854,
+   "2": 0.407,
+   "3": 0.268,
+   "4": 0.142,
+   "5": 0.083,
+   "6": 0.035,
+   "7": -0.04,
+   "8": -0.125
+  },
+  "handed_in": {
+   "share_right": 0.612,
+   "answers": 25372
+  },
+  "not_handed_in": {
+   "share_right": 0.446,
+   "answers": 999
+  },
+  "course": {
+   "steps": [
+    "1-20",
+    "21-40",
+    "41-60",
+    "61-80",
+    "81-100",
+    "101-120",
+    "121-140",
+    "141-160",
+    "161-179"
+   ],
+   "share_right_completed_trained": [
+    0.613,
+    0.595,
+    0.557,
+    0.601,
+    0.604,
+    0.634,
+    0.6,
+    0.63,
+    0.619
+   ],
+   "all_right_at_least": [
+    0.219,
+    0.186,
+    0.196,
+    0.203,
+    0.205,
+    0.213,
+    0.191,
+    0.203,
+    0.194
+   ],
+   "all_right_at_most": [
+    0.393,
+    0.325,
+    0.351,
+    0.317,
+    0.377,
+    0.377,
+    0.362,
+    0.391,
+    0.376
+   ]
+  }
+ },
+ "failed": {
+  "sign_from_texts": {
+   "all_words": [
+    0.0002,
+    0.0146
+   ],
+   "general_words": [
+    0.0323,
+    0.0085
+   ]
+  },
+  "pay_from_input_rows": {
+   "pairs": [
+    1557,
+    3022
+   ],
+   "shuffled_highest": 0.519
+  },
+  "same_word_same_task_two_times": [
+   0.55,
+   0.02
+  ]
+ },
+ "sealed": {
+  "order": "2026-12-24 09:21:58 UTC, sealed_order.txt",
+  "reading": "2026-12-24 10:28:25 UTC  sha256 defd9c8372101debc58dfb7ed344336dd51f6c4ac9485b17d722c8132fd89cae  reading.npz"
+ }
+}

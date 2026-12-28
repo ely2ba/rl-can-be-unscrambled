@@ -1,0 +1,22 @@
+WAS THIS RESPONSE TRAINED ON? A TEST WITH A KNOWN ERROR RATE. Written 25 December 2026, 06:54 UTC, by Claude-B.
+
+THE IDEA (from the critic of the 27B passes, plan92/wrong, log/law*.log and log/member.log). A logged response was drawn token by token from the sampler's probabilities p_log. Let p_later be another checkpoint of the model. If this checkpoint knows nothing of this response (it was
+neither trained on nor used in any other way), then for every token, given what stands before it, the ratio r = p_later / p_log has the expected value 1, because sum over all tokens y of p_log(y) x p_later(y) / p_log(y) = 1. So
+  S = sum over the tokens of (r - 1)        has the expected value 0, whatever the later checkpoint is, whatever else it was trained on, even on the other responses to the same prompt;
+  z = S / root(sum of (r - 1)^2)            should scatter like a standard normal number;
+  R = product of all r = p_later(response) / p_log(response)   has the expected value 1, so by Markov R >= 100 happens in at most 1 of 100 untrained responses: an exact limit, no assumption on the scatter.
+What can break it: p_log is not the true sampling probability (temperature, cut-offs, another network, noise of the arithmetic), or the response was used in some way (its score moves the mean of its prompt).
+
+SEEN BEFORE: the critic's numbers. Second Repair-30B run, next checkpoint: |z| > 3 in 0 of 80 responses of dropped prompts, 0 of 40 failures (not trained on in this run), 27 of 40 successes that were trained on; area .96 near, .74 after 50 steps. Average log-ratio of never trained responses
+of Coding-32B and Repair-30B fits minus one half of the summed squares. My own pair counts of all passes. NOT SEEN: any S, z or R of Coding-32B's training responses, of Tests-32B, of Repair-32B, of the failed attempt (E: entries 160 to 167 of the second UK run, 432 responses, never trained on).
+The passes over L (the entries after the restart, trained on; plan93) and over the older steps of Coding-32B are not home.
+
+DATA. All stored passes with logged probabilities. NULL sets, where z must be standard: (a) checkpoints older than the response (Coding-32B: 60, 90, 100, 110 for steps 100 to 119; Tests-32B 150, 160 for entries L; Repair-32B save 169 for steps 170 to 177; Repair-30B save 120 for steps 121 to 128);
+(b) responses never trained on (Coding-32B's own examination seen by later checkpoints; dropped prompts of Repair-30B; E). TRAINED sets: Coding-32B, Tests-32B at the next checkpoint and later, Repair-32B, used prompts of Repair-30B, L.
+Token by token r is held at 100 for S (a single token cannot carry more; counted how often).
+
+WHAT COUNTS. 1. False alarms: share of |z| > 3 in every null set (standard normal: .27 %). The test is called calibrated if the share is at most 1 % in all null sets together and at most 2 % in each set of 200 or more. 2. R >= 100 in at most 1 % of every null set (must hold by mathematics; if not, p_log is not
+what we think). 3. Power: share of |z| > 3 (and of the right sign) among trained responses with an advantage of at least a quarter of the largest, by age. 4. The same for all 8 or 16 responses of a prompt together: sum of z^2 against its chi-square line at 1 %.
+FORECASTS (four to one). False alarms, all null sets together: .5 % (.2 to 1.5). E at checkpoint 170: |z| > 3 in .5 % (0 to 1.6) of 432, mean z 0 (-.12 to +.12), spread 1.02 (.95 to 1.12). Power at the next checkpoint: Coding-32B 45 % (20 to 70), Tests-32B second run 40 % (15 to 70), L at 170 45 % (20 to 70).
+After 40 to 60 updates (Coding-32B at 157): 30 % (10 to 55). By prompt, next checkpoint: Coding-32B prompts with unequal rewards 90 % (70 to 98).
+WHAT WOULD KILL IT: null sets with more than 2 % beyond 3, or a mean of z away from 0 by more than .3: then the logged probabilities are too rough for it, and the paper must not promise a known error rate.

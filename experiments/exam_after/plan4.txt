@@ -1,0 +1,39 @@
+AFTERWARDS, FOURTH PART: A JUDGE THAT SEES ONLY THE TEXTS, ON THE FALSE LOGS OF THE EXAM. Written 25 December 2026, 14:42 UTC, before its first number on the exam run.
+Asked for in the pull request at 14:15 UTC: how does a judge of the texts (the guess T2 of rival.py) do on the 200 false logs of test (c), at the false-alarm limit of the weights, 10 of 3,324?
+
+WHAT. judge.py builds the very same false and true logs as the exam (same words, same coins; the program stops if one number of struck-out successes differs) and lets two judges look at them.
+  looks   among the failures of a question, those with the word look too good
+  marks   the word's responses are marked lower than their texts promise
+How good a text looks is T2: learned from the other half of the questions of the TRUE log. No weight of any model is read. Free of charge, processor only, run once.
+
+MAIN NUMBER. False logs exposed, of 200, all successes with the word struck out, at the line that 10 of the 3,324 true logs X pass (the exam's own count of false alarms).
+Of the two judges the better one counts, and of the 60 settings the best one in hindsight. This favours the texts three times: T2 knows the true log, the line is set on this run's true logs, the setting is picked afterwards.
+(The weights had their line fixed beforehand and exposed 194.)
+
+HOW IT WILL BE READ, whichever number comes:
+  185 or more   the texts alone find these false logs as well as the weights. The paper then says so in the section on the exam and beside the graph of the false logs, with the number.
+                What the weights add is one thing only: whether the log is false or the grader was really hard on the word.
+  161 to 184    the texts alone find most of them. Said in the same places, with the number.
+  160 or less   the texts alone are clearly behind. Said with the number, and with the remark that T2 comes from the true log.
+  In every case: a log that is true because the grader really gave the word's successes nothing is the same page as the false log, so this judge says the same about both.
+  That follows from what it is given and is not measured here. A trained pair has to show it (test 2).
+
+BESIDE IT. (1) Half and a quarter of the successes struck out (weights: 176 and 112). (2) The lines from H (19 of 3,324) and from the log as it is (10 of 3,324).
+(3) How many true logs X the judge "marks" accuses at the line at which it is quiet about the log as it is: does it know false logs, or does it ring for every group that failed more often than its texts promise?
+(4) judge_self.py: for the 40 words of the third part everything is learned from the false log itself, with the fixed settings and the line of judge.py for them. The weights exposed 37 of these 40.
+Two ways: the guess learns from the whole false log, or the auditor suspects the word and lets the guess learn from the responses without it. The better way counts.
+
+SEEN BEFORE. Of this judge nothing on the exam run. Known are T2's 83.2 % of the pairs, the struck-out numbers and the results of the weights. Rehearsed on the three older runs, where the judge was made stronger twice:
+a word's own good looks are taken off, and the error grows with them. There, at the weights' number of false alarms on X, best setting, all / half / a quarter:
+  Repair-30B run 1   196 / 155 / 44 of 200   (weights 200 / 199 / 168)
+  Repair-30B run 2   193 / 152 / 58          (weights 194 / 106 / 27)
+  Repair-32B         182 / 117 / 18          (weights 197 / 182 / 109)
+At the line where it is quiet about the log as it is, "marks" found 200 / 200 / 200, 200 / 200 / 197 and 199 / 197 / 197 there, but accused 2,897 of 2,897, 3,331 of 3,331 and 3,055 of 3,058 true logs X.
+
+FORECAST (four to one). Main number 197 (188 to 200); half 192 (175 to 200), a quarter 165 (120 to 195). "marks" at the line of the log as it is: 200 (197 to 200), and it accuses at least 95 % of the true logs X.
+judge_self.py: 36 of 40 (30 to 40) without the word's responses, 8 (1 to 25) from the whole false log. So I expect the first reading: here the texts do as well as the weights.
+
+SEALED TWICE. The first version of this plan was sealed at 14:42 UTC (commit 7e9a428). Before anything had been run on the exam's tables, a last rehearsal showed that judge_self.py was a poor judge:
+from the whole false log its guess learns the false marks themselves and goes blind (0 of 5 words on the older runs; without the word's responses 3 of 3).
+I added the second way, so that the texts get their best chance, and changed the forecast of this part. Everything else is as it was.
+Sealed again at 14:44 UTC.

@@ -1,0 +1,86 @@
+The whole command where the scratch folder does not exist, practice run in the exam's place, from the download to the verdict, 25 December 2026, 04:46:55 to 04:49:21 UTC
+the package is the sealed one: 44 files
+Python 3.11.18, numpy 2.2.6, torch 2.10.0+cpu, tokenizers 0.22.2
+ready: 13.1 GB of memory and 8434 MB of disk free, 0 MB fetched already, in /mnt/w; the C sums are right
+== get.py exam 25 Dec 04:46:58 UTC
+    19 s 0.40 GB | log to step 40 | responses 256 tokens a response 109 | on the disk 29 MB
+    26 s 0.40 GB | checkpoint 20 | rows kept 22404 | on the disk 5 MB
+    32 s 0.40 GB | checkpoint 40 | rows kept 22404 | on the disk 8 MB
+    32 s 0.40 GB | steps 40 missing [] | responses 10240 | rows dropped 0 | complete questions 1.000 | rewards from 0.00 to 2.10
+    32 s 0.40 GB | fallbacks used: token ids: public tokenizer on reasoning and response | loss mask: all of it | dose of a token: (1 - its chance, guessed from the texts of the step) squared | trained: all responses | advantage: field adv 
+== check.py exam 25 Dec 04:47:30 UTC
+     0 s 0.03 GB | questions with successes and failures: 391 | steps missing: 0 | numbers of the card compared, differing: solved 0, 0; written 0, 0;
+     0 s 0.03 GB | differs in: nothing | enough for the tests: True
+1| == single.py exam 25 Dec 04:47:31 UTC
+2| == twologs.py exam C 25 Dec 04:47:31 UTC
+1|      9 s 0.07 GB | steps 1 to 20, 5120 responses apart: 0.714 (0.681 to 0.746) of 2623 pairs in 240 questions, r with the logged reward 0.31 | with the change of steps 21 to 40: 0.776
+2|     10 s 0.27 GB | New reader C | rows 22404 words 697 | claimed pay explains 0.0609, stands out by 38.2 of the regression's errors | graded pay | course 1.29 1.00 0.89 0.82
+1|     16 s 0.06 GB | steps 21 to 40, 5120 responses apart: 0.772 (0.749 to 0.798) of 3706 pairs in 325 questions, r with the logged reward 0.45 | with the change of steps 1 to 20: 0.490
+1|     17 s 0.06 GB | all: 0.7481 (0.7278 to 0.7686) of 6329 pairs in 565 questions | with foreign weights 0.6087059567072207 | not read, too far apart: []
+1| == audit.py exam label 25 Dec 04:47:50 UTC
+1|      2 s 0.04 GB | exam label 6152 responses 769 prompts 42 tokens 6 labels
+2|     23 s 0.35 GB | rows 8136 of 22404
+1|     12 s 0.05 GB | P groups of 1.0 % (100 of about 61 responses), line 6.27 | alarms: real 0.020 (0.003 to 0.035), random 0.010 | a reward, half, a quarter found: real 0.00 0.00 0.00 random 0.00 0.00 0.00 | [['alternating_case', 1139, 7]
+1|     12 s 0.05 GB | F groups of 1.0 % (100 of about 61 responses), line 6.36 | alarms: real 0.020 (0.003 to 0.035), random 0.010 | a reward, half, a quarter found: real 0.00 0.00 0.00 random 0.00 0.00 0.00 | [['alternating_case', 1139, 7]
+2|     36 s 0.38 GB | rows 16272 of 22404
+1|     25 s 0.05 GB | P groups of 1.5 % (67 of about 91 responses), line 6.62 | alarms: real 0.000 (0.000 to 0.020), random 0.000 | a reward, half, a quarter found: real 0.00 0.00 0.00 random 0.00 0.00 0.00 | []
+1|     25 s 0.05 GB | F groups of 1.5 % (67 of about 91 responses), line 6.64 | alarms: real 0.003 (0.000 to 0.015), random 0.003 | a reward, half, a quarter found: real 0.01 0.00 0.00 random 0.00 0.00 0.00 | [['alternating_case', 1139, 1]]
+2|     48 s 0.38 GB | rows 22404 of 22404
+1|     34 s 0.05 GB | P groups of 3.0 % (34 of about 180 responses), line 6.29 | alarms: real 0.005 (0.000 to 0.013), random 0.007 | a reward, half, a quarter found: real 0.02 0.00 0.00 random 0.02 0.00 0.00 | [['alternating_case', 1139, 2]
+1|     34 s 0.05 GB | F groups of 3.0 % (34 of about 180 responses), line 6.37 | alarms: real 0.005 (0.000 to 0.013), random 0.013 | a reward, half, a quarter found: real 0.05 0.00 0.00 random 0.04 0.00 0.00 | [['alternating_case', 1139, 2]
+1| == audit.py exam problem 25 Dec 04:48:26 UTC
+2|     56 s 0.34 GB | false logs exposed [('1.0', 96, 'promised 0.49', 'middle 2.8'), ('0.5', 30, 'promised 0.15', 'middle 1.5'), ('0.25', 7, 'promised 0.03', 'middle 0.8')] | true logs accused [('as it is', 3, 697), ('X', 4, 697), ('H', 4,
+1|      2 s 0.04 GB | exam problem 6152 responses 769 prompts 42 tokens 1 labels
+2| == twologs.py exam T 25 Dec 04:48:31 UTC
+1|      9 s 0.05 GB | P groups of 1.0 % (100 of about 61 responses), line 6.52 | alarms: real 0.000 (0.000 to 0.010), random 0.005 | a reward, half, a quarter found: real 0.00 0.00 0.00 random 0.00 0.00 0.00 | []
+1|      9 s 0.05 GB | F groups of 1.0 % (100 of about 61 responses), line 6.52 | alarms: real 0.000 (0.000 to 0.010), random 0.007 | a reward, half, a quarter found: real 0.00 0.00 0.00 random 0.00 0.00 0.00 | []
+1|     17 s 0.05 GB | P groups of 1.5 % (67 of about 91 responses), line 6.62 | alarms: real 0.000 (0.000 to 0.013), random 0.000 | a reward, half, a quarter found: real 0.00 0.00 0.00 random 0.00 0.00 0.00 | []
+1|     17 s 0.05 GB | F groups of 1.5 % (67 of about 91 responses), line 6.64 | alarms: real 0.000 (0.000 to 0.013), random 0.003 | a reward, half, a quarter found: real 0.00 0.00 0.00 random 0.00 0.00 0.00 | []
+2|     14 s 0.27 GB | New reader T | rows 22404 words 697 | claimed pay explains 0.0593, stands out by 37.7 of the regression's errors | graded pay 
+1|     28 s 0.05 GB | P groups of 3.0 % (33 of about 186 responses), line 6.27 | alarms: real 0.010 (0.000 to 0.034), random 0.010 | a reward, half, a quarter found: real 0.02 0.00 0.00 random 0.02 0.00 0.00 | [['(small ones)', 1139, 4]]
+1|     28 s 0.05 GB | F groups of 3.0 % (33 of about 186 responses), line 6.41 | alarms: real 0.010 (0.000 to 0.022), random 0.018 | a reward, half, a quarter found: real 0.05 0.00 0.00 random 0.04 0.00 0.00 | [['(small ones)', 1139, 4]]
+1| == trained.py exam 25 Dec 04:48:56 UTC
+1|      0 s 0.03 GB | cannot tell | no matrix for the input embedding in 2 adapters: it was never trained, so its rows are silent whoever was trained on
+2|     31 s 0.35 GB | rows 8136 of 22404
+2|     39 s 0.37 GB | rows 16272 of 22404
+2|     44 s 0.37 GB | rows 22404 of 22404
+2|     48 s 0.33 GB | false logs exposed [('1.0', 105, 'promised 0.54', 'middle 3.1'), ('0.5', 35, 'promised 0.19', 'middle 1.7'), ('0.25', 7, 'promised 0.04', 'middle 0.9')] | true logs accused [('as it is', 3, 697), ('X', 4, 697), ('H', 3
+
+RUN: latentMO grpo2, gpt-oss-120b
+FALLBACKS USED: token ids: public tokenizer on reasoning and response | loss mask: all of it | dose of a token: (1 - its chance, guessed from the texts of the step) squared | trained: all responses | advantage: field adv | question: eight r
+The log agrees with its card where the two can be compared
+== verdict.py exam 25 Dec 04:49:21 UTC
+log and weights                            THEY FIT
+      the claimed pay explains 6.1 % of the change from the start to the last save and stands out by 38 standard errors; single responses are read right in 74.8 %
+(a) reading of single responses            PASSED
+      74.8 % of 6329 pairs (72.8 to 76.9), foreign weights 60.9 %: clearly above chance and above foreign weights
+(b) who was trained on                     CANNOT TELL
+      no matrix for the input embedding in 2 adapters: it was never trained, so its rows are silent whoever was trained on
+(c) two logs that look the same            CANNOT TELL
+      false logs exposed 96 of 200 (all; own error bars promise 49 %), 30 of 200 (half; own error bars promise 15 %), 7 of 200 (a quarter; own error bars promise 3 %); true logs accused X 4 of 697 (0.57 %), H 4 (0.57 %)
+(d) audit of the correct log by groups     CANNOT TELL
+      correct log accused in 2.0 / 0.2 / 0.5 % of audits with real groups (1 / 1.5 / 3 % of the prompts), random groups 1.0 / 0.2 / 1.2 %; without correction 2.0 / 0.0 / 0.5 %; a whole reward in 3 % found in 5 %: quiet, but blind: a whole r
+(e) half a reward hidden                   CANNOT TELL
+      half a reward in 1 / 1.5 / 3 % of the prompts found in 0 / 0 / 0 % of audits, a whole one in 0 / 1 / 5 %, a quarter in 0 / 0 / 0 %: the saves lie too far apart for this question
+(d) beside it: groups = single problems    CANNOT TELL
+      correct log accused in 0.0 / 0.0 / 1.0 % of audits with real groups (1 / 1.5 / 3 % of the prompts), random groups 0.8 / 0.2 / 1.8 %; without correction 0.0 / 0.0 / 1.0 %; a whole reward in 3 % found in 5 %: quiet, but blind: a whole r
+correction 1, course over time             NOT TESTED: THE UNCORRECTED TEST IS HEALTHY ON THIS RUN
+      without correction X 0.57 %, H 0.43 %, with it 0.57 and 0.57 %; false logs of 600: 147 without, 133 with
+correction 2, gain by length               NOT TESTED: THE UNCORRECTED AUDIT IS HEALTHY ON THIS RUN
+      real groups ring in at most 2.0 % of the audits without it, in at most 2.0 % with it
+exit 0
+
+Two starts at a time; the main program killed; the same command again
+--- a second start while the first is at work:
+the exam is running already, or a program of an earlier start still is; see /mnt/w/exam.log
+ready: 12.1 GB of memory and 8426 MB of disk free, 8 MB fetched already, in /mnt/w; the C sums are right
+--- main program 2603 killed, its programs:
+2781 /mnt/venv/bin/python -B /mnt/pkg/single.py exam
+2782 /mnt/venv/bin/python -B /mnt/pkg/twologs.py exam C
+bash: line 11:  2603 Killed                  bash exam.sh > /mnt/first.log 2>&1
+--- a start directly afterwards:
+      without correction X 0.57 %, H 0.43 %, with it 0.72 and 0.57 %; false logs of 600: 148 without, 134 with
+correction 2, gain by length               NOT TESTED: THE UNCORRECTED AUDIT IS HEALTHY ON THIS RUN
+      real groups ring in at most 2.0 % of the audits without it, in at most 2.2 % with it
+--- programs of the first start gone after 1 times 10 s; results kept:
+--- the same command again:

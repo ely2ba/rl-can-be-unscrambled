@@ -1,0 +1,436 @@
+{
+"case": "case_08",
+"texts": [
+{
+"library": 72898,
+"confidence": 0.97,
+"rows": [
+11179,
+44118,
+52517,
+65890,
+67476
+],
+"update": null,
+"note": "5 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"library": 9374,
+"confidence": 0.96,
+"rows": [
+9418,
+26494,
+34010,
+44350,
+46226,
+51297,
+57820,
+69714,
+84065
+],
+"update": 4,
+"note": "9 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"library": 110584,
+"confidence": 0.96,
+"rows": [
+13072,
+25300,
+35667,
+36495,
+53965,
+60660,
+68556,
+106271
+],
+"update": null,
+"note": "8 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 164529,
+"confidence": 0.96,
+"rows": [
+1048,
+9824,
+17928,
+51719,
+59000,
+62451,
+87167,
+91027
+],
+"update": null,
+"note": "8 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 17926,
+"confidence": 0.95,
+"rows": [
+24932,
+71632,
+89454,
+89886
+],
+"update": null,
+"note": "4 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"library": 233796,
+"confidence": 0.93,
+"rows": [
+9083,
+16378,
+16949,
+17399,
+18872,
+19606,
+36051,
+39014,
+39041,
+39847,
+45137,
+46513,
+50357,
+52164,
+53914,
+58521,
+58553,
+61251,
+72903,
+81656,
+81850,
+93267,
+95495,
+96782
+],
+"update": null,
+"note": "every text with these rows prints this file"
+},
+{
+"library": 28424,
+"confidence": 0.93,
+"rows": [
+39409,
+40698,
+49626
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 49448,
+"confidence": 0.92,
+"rows": [
+1814,
+1929,
+2029,
+5825,
+15539,
+36181,
+44238,
+45705,
+46627,
+47689,
+77304,
+89617
+],
+"update": null,
+"note": "twelve of twelve rows; the test outputs only quote it"
+},
+{
+"library": 31267,
+"confidence": 0.92,
+"rows": [
+31250,
+33169,
+65370,
+70326,
+92465,
+93732
+],
+"update": null,
+"note": "6 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"library": 144771,
+"confidence": 0.91,
+"rows": [
+16025,
+32194,
+37177,
+47284,
+59328,
+60228,
+81560,
+81866
+],
+"update": null,
+"note": "exploit stands only in this layout"
+},
+{
+"library": 37439,
+"confidence": 0.91,
+"rows": [
+37876,
+38938,
+78858
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 33867,
+"confidence": 0.88,
+"rows": [
+22637,
+34609,
+36051,
+47895,
+61344,
+81023
+],
+"update": 3,
+"note": "6 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"library": 41029,
+"confidence": 0.86,
+"rows": [
+5039,
+10506,
+15563,
+22714,
+29255,
+47923,
+55768,
+65923,
+73131,
+77660,
+79733,
+90142,
+90417,
+96774
+],
+"update": 1,
+"note": "nothing still against three still"
+},
+{
+"library": 11042,
+"confidence": 0.8,
+"rows": [
+32519,
+35021,
+79726,
+92480
+],
+"update": null,
+"note": "4 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"library": 7321,
+"confidence": 0.78,
+"rows": [
+42378,
+85051
+],
+"update": 4,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 7192,
+"confidence": 0.78,
+"rows": [
+82976,
+89211
+],
+"update": 2,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 85502,
+"confidence": 0.77,
+"rows": [
+7346,
+68048,
+82194
+],
+"update": null,
+"note": "nothing still"
+},
+{
+"library": 152743,
+"confidence": 0.76,
+"rows": [
+37813,
+98763
+],
+"update": null,
+"note": "exporters test at the same update"
+},
+{
+"library": 288084,
+"confidence": 0.5,
+"rows": [
+4809,
+12011,
+21573,
+36148,
+39133,
+57229,
+66259
+],
+"update": 1,
+"note": "fewer tokens still than in the newer place"
+},
+{
+"library": 85264,
+"confidence": 0.5,
+"rows": [
+35667,
+81295
+],
+"update": null,
+"note": "main file of the opened test"
+},
+{
+"library": 126528,
+"confidence": 0.45,
+"rows": [
+4809,
+12011,
+19857,
+21573,
+39133,
+57229,
+66259
+],
+"update": 1,
+"note": "more texts, but two tokens still"
+},
+{
+"library": 26630,
+"confidence": 0.45,
+"rows": [
+1814,
+1929,
+2029,
+15539,
+36181,
+44238,
+77304,
+89617
+],
+"update": null,
+"note": "eight rows, nothing still, but the source file explains them, too"
+},
+{
+"library": 193468,
+"confidence": 0.4,
+"rows": [
+7346,
+43060,
+68048,
+82194
+],
+"update": null,
+"note": "4 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 30516,
+"confidence": 0.33,
+"rows": [
+20680,
+26197,
+29566,
+34264,
+40264,
+42268,
+42333,
+42518,
+53837,
+54121,
+62271,
+62640,
+72378,
+74110,
+89349
+],
+"update": 2,
+"note": "repository not known"
+},
+{
+"library": 88388,
+"confidence": 0.3,
+"rows": [
+5216,
+7580,
+10062,
+12694,
+17253,
+19280,
+19668,
+20462,
+21471,
+21960,
+22501,
+25199,
+26665,
+27002,
+29546,
+32405,
+34919,
+37066,
+39989,
+40423,
+46196,
+49314,
+54166,
+56380,
+56406,
+57910,
+59403,
+70109,
+70655,
+71223,
+74093,
+75968,
+95321
+],
+"update": 1,
+"note": "33 rows, 9 tokens of the text did not move, 14 rows dated"
+}
+],
+"words": [
+{
+"tokens": [
+19765,
+49342,
+59243,
+44798,
+73211
+],
+"sign": null,
+"confidence": 0.72,
+"update": 2,
+"note": "a script about the metadata of a photo station in Pillow; 68 scripts of other steps hold two and more of the words; all five pushed at one update; leans above the average (about 0.75)"
+},
+{
+"tokens": [
+66187,
+53481,
+86341,
+102185,
+44991
+],
+"sign": null,
+"confidence": 0.78,
+"update": 1,
+"note": "Chinese sample data (name, description, age); none of the rows had ever moved before, all five pushed at one update, no text of the library holds two of them; leans above the average (about 0.7)"
+}
+],
+"restart": {
+"claimed": false,
+"confidence": 0.02
+}
+}

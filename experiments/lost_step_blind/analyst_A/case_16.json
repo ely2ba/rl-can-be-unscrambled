@@ -1,0 +1,643 @@
+{
+"case": "case_16",
+"texts": [
+{
+"library": 54210,
+"confidence": 0.97,
+"rows": [
+6103,
+10410,
+11194,
+11813,
+15890,
+15904,
+19775,
+26631,
+28627,
+33219,
+35933,
+38594,
+39203,
+50952,
+53677,
+61071,
+62440,
+64627,
+65930,
+75042,
+80737,
+81727,
+86704,
+95154,
+97826
+],
+"update": 1,
+"note": "25 rows, 0 tokens of the text did not move, 17 rows dated"
+},
+{
+"library": 7032,
+"confidence": 0.97,
+"rows": [
+2931,
+21621,
+21948,
+26571,
+27865,
+31323,
+47007,
+47342,
+62858,
+66243
+],
+"update": null,
+"note": "10 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 131301,
+"confidence": 0.96,
+"rows": [
+1623,
+5100,
+6640,
+9965,
+10749,
+11229,
+11668,
+11673,
+12714,
+15785,
+17957,
+19184,
+20000,
+21392,
+23238,
+23888,
+24407,
+25579,
+27428,
+31037,
+31162,
+33988,
+36834,
+39419,
+40179,
+41455,
+46156,
+46434,
+46487,
+47556,
+47671,
+51649,
+53768,
+53837,
+53927,
+54512,
+57920,
+58147,
+58194,
+59260,
+63049,
+64163,
+69003,
+80082,
+81398,
+86000,
+89608,
+90760,
+90857,
+91462,
+94042,
+94397,
+96819
+],
+"update": 1,
+"note": "53 rows, 2 tokens of the text did not move, 42 rows dated"
+},
+{
+"library": 53256,
+"confidence": 0.96,
+"rows": [
+663,
+7971,
+13434,
+16936,
+17878,
+19790,
+20212,
+20721,
+21095,
+24902,
+26138,
+27534,
+33744,
+36185,
+37619,
+40862,
+41931,
+56703,
+60269,
+60911,
+60970,
+62503,
+67078,
+80822,
+83759,
+91926,
+92621,
+93937
+],
+"update": 4,
+"note": "28 rows, 1 tokens of the text did not move, 21 rows dated"
+},
+{
+"library": 202256,
+"confidence": 0.96,
+"rows": [
+5970,
+11078,
+13481,
+14165,
+16335,
+17683,
+20783,
+21475,
+25361,
+30815,
+31368,
+32606,
+43308,
+43965,
+45953,
+46852,
+54641,
+54882,
+55200,
+62440,
+69591,
+75080,
+79540,
+80613,
+81599,
+83432,
+94599,
+97826,
+98295
+],
+"update": 3,
+"note": "29 rows, 0 tokens of the text did not move, 22 rows dated"
+},
+{
+"library": 18854,
+"confidence": 0.96,
+"rows": [
+1680,
+7702,
+9059,
+10527,
+17878,
+26159,
+28118,
+31901,
+32253,
+39761,
+40964,
+41023,
+47889,
+50762,
+54964,
+55390,
+62433,
+64054,
+72362,
+98093
+],
+"update": 1,
+"note": "20 rows, 0 tokens of the text did not move, 14 rows dated"
+},
+{
+"library": 193973,
+"confidence": 0.96,
+"rows": [
+6844,
+11609,
+13115,
+17806,
+23718,
+25446,
+25862,
+31910,
+33632,
+34270,
+36308,
+45039,
+61188,
+64825,
+67288,
+79096
+],
+"update": 3,
+"note": "16 rows, 0 tokens of the text did not move, 16 rows dated"
+},
+{
+"library": 275586,
+"confidence": 0.96,
+"rows": [
+8615,
+33503,
+64305,
+71207,
+74754,
+77262,
+91193
+],
+"update": 3,
+"note": "7 rows, 0 tokens of the text did not move, 5 rows dated"
+},
+{
+"library": 146288,
+"confidence": 0.95,
+"rows": [
+4500,
+26059,
+37193,
+41471,
+41799,
+42335,
+43297,
+65008,
+75536,
+98604
+],
+"update": 1,
+"note": "eight of nine texts, the ninth prints the same file"
+},
+{
+"library": 33404,
+"confidence": 0.95,
+"rows": [
+13752,
+18752,
+19830,
+23967,
+43299,
+69015,
+89454,
+95037
+],
+"update": 2,
+"note": "8 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"library": 27308,
+"confidence": 0.94,
+"rows": [
+4229,
+8211,
+10587,
+14791,
+16439,
+19500,
+20783,
+20865,
+30703,
+31318,
+32614,
+49758,
+51185,
+52611,
+58795,
+59596,
+66815,
+87563,
+89904,
+90949,
+93619,
+94797,
+96376
+],
+"update": null,
+"note": "22 rows, nothing still, 19 of 27 texts"
+},
+{
+"library": 43017,
+"confidence": 0.93,
+"rows": [
+36555,
+42218,
+43935,
+86346
+],
+"update": 1,
+"note": "4 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 97213,
+"confidence": 0.91,
+"rows": [
+15404,
+69750,
+97402
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 5220,
+"confidence": 0.91,
+"rows": [
+7087,
+23977,
+84198
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"library": 76935,
+"confidence": 0.91,
+"rows": [
+77265,
+87004,
+92404
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 285555,
+"confidence": 0.88,
+"rows": [
+18165,
+56551,
+65795,
+79530
+],
+"update": 1,
+"note": "4 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 200588,
+"confidence": 0.88,
+"rows": [
+34815,
+37858,
+46117,
+75710,
+78611
+],
+"update": 2,
+"note": "5 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 138995,
+"confidence": 0.88,
+"rows": [
+2953,
+6315,
+8858,
+41766,
+55232,
+95783
+],
+"update": 3,
+"note": "two groups, 875 texts"
+},
+{
+"library": 59346,
+"confidence": 0.87,
+"rows": [
+9059,
+15290,
+17878,
+24822,
+34090,
+34338,
+47890,
+53914,
+55232,
+62767,
+65815
+],
+"update": 4,
+"note": "one text; python version of the path"
+},
+{
+"library": 9254,
+"confidence": 0.85,
+"rows": [
+43118,
+44501,
+71671
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"library": 17665,
+"confidence": 0.85,
+"rows": [
+17707,
+21755,
+42621
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"library": 37007,
+"confidence": 0.82,
+"rows": [
+1522,
+21681,
+29532,
+41297,
+48456,
+66832
+],
+"update": null,
+"note": "nothing still"
+},
+{
+"library": 94925,
+"confidence": 0.8,
+"rows": [
+14541,
+50196
+],
+"update": 2,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 3651,
+"confidence": 0.78,
+"rows": [
+20798,
+70817
+],
+"update": 3,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 108762,
+"confidence": 0.77,
+"rows": [
+23806,
+45970,
+96068
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 20655,
+"confidence": 0.77,
+"rows": [
+35933,
+43240,
+43308,
+62440,
+75025,
+79938
+],
+"update": 3,
+"note": "6 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"library": 26845,
+"confidence": 0.72,
+"rows": [
+7591,
+9491,
+19651,
+29773,
+31479,
+33599,
+48870,
+64400,
+65120,
+72774,
+82997,
+87522
+],
+"update": null,
+"note": "61 of 68 texts of this file have python3.7; equal rows"
+},
+{
+"library": 173695,
+"confidence": 0.68,
+"rows": [
+41879,
+54297
+],
+"update": 2,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 56667,
+"confidence": 0.55,
+"rows": [
+26708,
+49922,
+70691
+],
+"update": null,
+"note": "a token that never moved stands still"
+},
+{
+"library": 195679,
+"confidence": 0.5,
+"rows": [
+57702,
+65811,
+65972
+],
+"update": 1,
+"note": "3 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"library": 12297,
+"confidence": 0.45,
+"rows": [
+11645,
+13152,
+26159
+],
+"update": null,
+"note": "explains two letters that the widget itself does not hold; own scripts show them, too"
+},
+{
+"library": 88808,
+"confidence": 0.42,
+"rows": [
+11800,
+41272,
+48844
+],
+"update": null,
+"note": "repository not stated in the library"
+},
+{
+"library": 235235,
+"confidence": 0.4,
+"rows": [
+5249,
+12215,
+17469,
+21948,
+60245,
+61039,
+80730,
+81883,
+92159
+],
+"update": null,
+"note": "9 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 39163,
+"confidence": 0.3,
+"rows": [
+2044,
+5249,
+5774,
+13545,
+21948,
+31105,
+32140,
+42219,
+60245,
+62057,
+63830,
+66039,
+71270,
+74368,
+74811,
+75710,
+81742,
+81883,
+92159
+],
+"update": 1,
+"note": "19 rows, 3 tokens of the text did not move, 4 rows dated"
+}
+],
+"words": [
+{
+"tokens": [
+45494,
+39473,
+78592,
+42218,
+56250
+],
+"sign": null,
+"confidence": 0.45,
+"update": 1,
+"note": "words about freezing and cancelled tasks, all five pushed at one update; aiohttp files at the same update"
+}
+],
+"restart": {
+"claimed": false,
+"confidence": 0.01
+}
+}

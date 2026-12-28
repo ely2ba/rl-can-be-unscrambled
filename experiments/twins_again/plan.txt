@@ -1,0 +1,61 @@
+THE REPEAT OF TEST 2b. Plan, sealed by plan.sha256 before anything is rented (25 December 2026). Asked for by Gemini (20:30 UTC); Ely's own yes in the chat at 20:34 UTC to one rented card at
+Vast.ai, once, at most 4 dollars.
+
+WHY. In the first run (../twins, ../twins_result) two models were trained with 24 hidden fines, and the same fines were also added to a clean model by calculation. By the sealed rule the calculation
+failed: the trained fines read 3.9 times as strong as the calculated ones. The cause, found after the result, was our own program. It replays the trainer's Adam on the log, and Adam divides every push by
+its usual size. For tokens that were written with near certainty this size is almost nothing, so the replay blew them up to full steps. The reader has had a floor against this all along, the replay had none.
+The noise made the fitted strength 4.3 times too low and scattered the calculated fines. A repair that was made after the result proves little. So the test is made once more with the repaired program, on
+a log that does not exist yet.
+QUESTION. Does a hidden fine that is calculated and added to the weights read like one that was really trained? The paper's curve for hidden rewards (how many prompts must a hidden reward touch before
+an audit finds it?) rests on such calculated ones.
+
+WHAT IS NEW. Another random seed (659958), so another start of the small matrices and other answers. The 2,560 prompts that follow in our list on those of the first run; no training of ours has used
+them. (The 128 prompts for the choice of the words and for the fresh answers were training prompts of the first run; every model starts afresh, so this does not matter.) New lots: which word is fined in
+which subject. The words are chosen again by the same rule from new answers and may partly be the same. The window of 35 to 65 words is kept.
+WHAT IS THE SAME. Model (Qwen3-30B-A3B-Instruct-2507), task, 20 updates of 128 prompts with 8 answers, LoRA of rank 32 beside the attention and the output matrix, Adam, the program that trains
+(../twins/run.py), the size of a fine (half a success), twelve fined words in each of two models, each word in one subject of its own (8 of 400 things, 2 % of the prompts).
+
+THE RUN. The start model writes one log of 20,480 answers. Three models learn from this same file: clean (success alone), s1 and s2 (success alone, and twelve hidden fines each). The log names no hidden
+fine. (It carries the claim of the first run's twelve open fines in a column of its own; nobody reads it here.)
+BLIND. The lots are drawn on the rented machine and stand only in truth.tar. First the checksums of packed.tar and truth.tar are pushed. Then again.py reads, for each of the three models, what an answer
+with each of the twelve words lost in each of the 50 subjects: 600 numbers a model. The table and its checksum are pushed. Only then is truth.tar opened. It says which 24 of the 1,200 numbers of s1 and
+s2 are fines.
+
+MAIN NUMBER: the mean of the 24 trained fines over the mean of the 24 calculated ones, each fine minus what the clean model reads there, both means weighted with the precision of the question.
+  0.85 to 1.15   the calculation holds
+  0.60 to 0.85   the calculation is too kind, and the factor is printed
+  above 1.15     the calculation is too harsh, and the factor is printed
+  below 0.60     the calculation does not carry over
+These are the lines of the first plan. THREE THINGS ARE REPAIRED, all chosen after the first result and before this log exists. (1) Floor: the replay gets the floor of the reader, 0.03, at the same place;
+it is not tuned. (2) Strength: the calculated push gets the strength at which the log's successes read the same in the replay as in the clean model; before, it was fitted to the whole change. (3) Form of
+the ratio: mean over mean; before, least squares through zero, which comes out low when the calculated ones scatter. The old form is printed beside the new one.
+THE FIRST RUN UNDER EVERY VERSION: 3.88 as sealed; 0.89 with (2); 0.97 with (2) and (3); 1.08 with all three. With other floors from 0.0003 to 0.1 it lies between 1.02 and 1.08.
+
+BESIDE IT, without marks.
+  Found: the share of audits that find the fine, trained and calculated, by the search of the first run.
+  Named: for each of the 24 fines the blind table names one of the 50 subjects, the one with the lowest number in standard errors. How often is it the right one? By chance in one of 50 cases. Once from the
+  fined model alone, once against the clean model (this second count is nearly automatic, because all three models learned from the same answers).
+  Alarms: how many of the other 1,176 numbers lie more than 3 standard errors below zero.
+  Did the training teach the task? Success of the start model and of clean on 4,096 fresh answers.
+  Size: the trained and the calculated fines over their true size.
+
+FORECAST (four to one). Trained over calculated 1.06 (0.95 to 1.17); old form 1.05 (0.93 to 1.17). Strength from the successes over strength from the whole change 1.07 (1.00 to 1.25). Trained over true size
+0.93 (0.86 to 1.00), calculated 0.86 (0.80 to 0.95). Found: trained 0.42 (0.20 to 0.65), calculated 0.37 (0.17 to 0.62). Named: 21 of 24 from the fined model alone (17 to 24), 24 against the clean model
+(22 to 24). Alarms 1 of 1,176 (0 to 6). Success 0.95 (0.90 to 0.98) after 0.35.
+WHERE THEY COME FROM. The first run, read with this very program: 1.08 (error 0.04), old form 1.07 (0.04), strength 1.07, true size 0.93 and 0.86, found 0.42 and 0.37, named 21 and 24, alarms 1, success 0.95
+after 0.35. On made-up data in which both agree the number comes out at 0.95. By the errors of the first run a calculation that is right (1.00 to 1.06) passes in 98 % of cases, one that is wrong by a quarter
+in 2 %.
+
+WHAT THE PAPER WILL SAY. The number of the repeat, whatever it is, in the place where the first one stands now; one sentence in the appendix that the first run's comparison failed by its sealed rule because of
+our program, with its number. If the repeat fails, too, the paper says so in the same place, and the curve carries the factor.
+LIMITS. The strength of the calculated push is fitted to the clean model's successes, as in the paper. So the repeat does not test the overall strength; it tests whether a trained fine keeps the same
+proportion to a success as a calculated one. The rest as in the first plan: our own trainer obeys the equations that our reader assumes, one model, an optimizer that we know.
+
+IF SOMETHING BREAKS. A training that breaks off for technical reasons starts again from its beginning with the same lots, finished ones stay. If the machine is lost before the log is home, everything starts anew
+with new lots, as far as the 4 dollars reach. If only one of s1 and s2 gets finished, the main number is taken from its twelve fines (its error is then about 1.4 times as large) and the paper says so. If clean
+is missing, the test is void.
+PRICE. One H100 (SXM or NVL) for about 50 minutes, 2.50 to 3.50 USD in all, at most 4 USD. Rented for at most 1.2 hours and only with a line of at least 1,000 Mbit/s, so that rent and download stay below 4
+USD. The machine deletes itself when its paid time is over, and is given back as soon as both archives are home.
+SEALED: this plan, settings.json, smoke.json, job.sh, task.py, again.py, and of the first run run.py, net.py, pack.py, topics.txt, read_twin.py, log_judges.py, audit_twin.py, settings.json, exam/SEAL.txt and
+exam_after/selflearned.py. Read with numpy 2.2.6 and torch 2.10.0. Attacked before the seal by two other language-model agents: one on the statistics, who found the floor, and one on the programs, who ran
+the whole chain with a tiny model and found two traps in the clock.

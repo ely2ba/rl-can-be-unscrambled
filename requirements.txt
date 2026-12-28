@@ -1,0 +1,7 @@
+# for check.py and the sealed readers; unscramble.py needs numpy alone
+numpy==2.2.6
+scipy>=1.11
+# for the readings from raw logs and weights (check.py --raw), on the processor:
+#   torch>=2.4
+# for the tables with texts and the Hugging Face files:
+#   pyarrow tokenizers==0.22.2

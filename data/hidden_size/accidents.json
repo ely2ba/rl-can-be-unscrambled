@@ -1,0 +1,33 @@
+{
+ "what": "Share of the training that accidents of 2026 touched, in percent, as the two developers reported them: a grader of the training saw reasoning that it should not see. Drawn at the bottom of Figure 18.",
+ "companies": [
+  {
+   "company": "OpenAI",
+   "bound": "at most",
+   "percent_of": "samples",
+   "percent": [
+    0.3,
+    0.6,
+    1.5,
+    1.8,
+    3.8
+   ],
+   "source": "Carroll et al., Investigating the Consequences of Accidentally Grading CoT During RL, 2026",
+   "url": "https://openai.com/safety-alignment/accidental-cot-grading/"
+  },
+  {
+   "company": "Anthropic",
+   "bound": "at least",
+   "percent_of": "episodes",
+   "percent": [
+    0.2,
+    0.27,
+    1.4,
+    2.7,
+    5.1
+   ],
+   "source": "Anthropic, Risk Report: August 2026 (redacted public version)",
+   "url": "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf"
+  }
+ ]
+}

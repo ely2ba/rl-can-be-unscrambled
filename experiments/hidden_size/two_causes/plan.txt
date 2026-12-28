@@ -1,0 +1,52 @@
+PLAN: DO BOTH PROBLEMS OF REPAIR-32B COME FROM THE EARLY STEPS THAT BARELY MOVED THE WEIGHTS?  (written before my first own number; what is decided later is called AFTERWARDS)
+
+SEEN BEFORE (reports and logs of colleagues, none of it is my measurement)
+- Uncorrected test T, start -> last, Repair-32B: 463 of 3,058 true logs accused by exchange (X, 15.1 %), 531 by "holders that really failed" (H, 17.4 %); lies found 196 159 77 17 of 200. Corrected test: X 7, H 57. Repair-30B run 1 with T: X 24, H 9 of 2,897; lies 200 198 165 69.
+- Size of one success in the ten-step stretches of Repair-32B: .7 2.8 11.9 19 21.6 24.4 26.4 26.1 29.2 29.8 30.2 28.9 32.3 30.1 35.5 35.5 37.2 40.5; learned course 0 .19 .61 .76 .9 .89 .95 .92 1.13 1.02 1.05 1.06 1.48 1.27 1.31 1.4 1.46 1.6. One fit of T for 9 -> 179 and 29 -> 179 (honest words only, no X or H).
+- Audit by environments, Repair-32B: alarms 12.8 / 26.5 / 59.8 %; first half of its steps 1.5 / 1.8 / 3.7 %, second half 6.8 / 10.0 / 33.8 %. So I know that the later half is the worse one. Gain by length for the whole run, observed .60 ... 1.21, foretold .71 ... 1.13. Own weight .56 ... .94.
+  Per interval the reader's own usual pay (tau) falls from 1.02 to .80 of the noise unit and the part of the noise that grows with the push stays at .35 to .43. NOT seen: gain by length per interval or part, X or H on any cut, the movement of the weights per interval beside them.
+
+PROGRAMS. T = plan49/third/world.py with KW["T"], unchanged (32B); plan51/lie30/core.py + course30/reader30.py, reader T, unchanged (30B). X, H, lies as in labels_all.py, labels30.py, lies.py. Mine: only the interval, the list of words of the interval, the cut of the log.
+CHECK FIRST: 0 -> 179 must give X 463, H 531 of 3,058 and lies 196, 159; 0 -> 200 (30B) X 24, H 9 of 2,897 and lies 200, 198; else I stop and look for my mistake. Fits for 9 -> 179 and 29 -> 179 as in pair9.log and pair29.log.
+
+PART 1. PROBLEM 1, Repair-32B
+ Rings = z above 3. X and H over ALL words of the list (2 to 80 % of the trained answers of the steps used). Lies = the same 200 words as in third_log (those in the list), all successes and half of them struck out, only in the steps used.
+ Power-free measure beside the rates: FS = root(mean z_X^2 - mean z_N^2) / middle z of the lies at "all" = how much of a full lie a true log looks like (N = the word as it is).
+ a) CUTS s -> 179 for s = 19, 29, 39, 59. MAIN = "strict": nothing of the log up to step s is used, neither in the tables nor in the usual size of the pushes (its memory starts empty). Beside it "memory": usual size from the whole log and the last three steps before the save count with the part that arrives later (as T did it for pairs of saves).
+ b) SAME LENGTH WITH THE EARLY STEPS INSIDE: 0 -> 159, 149, 139, 119. A smaller log alone lowers the rates; only the difference to a) belongs to the early steps.
+ c) SAME WEIGHTS, SAME LOG, one thing changed (start -> last): "early 0" = steps 1-19 get weight 0, all others 1. "late course" = steps 20-179 get the learned course (mean 1 over them), steps 1-19 keep weight 1.
+ d) TRANSPLANT: change of the weights 19 -> 179, but the log of steps 1-179, all alike. (With 0 -> 179 and the cut this makes a 2 x 2: early steps in the weights yes/no, in the log yes/no.)
+ e) REVERSE: 0 -> 19 alone, beside the other eight stretches of twenty steps (19 -> 39 ... 159 -> 179).
+ f) CONTROL, Repair-30B run 1 (saves 10, 20, ...): cuts 20, 30, 40, 60 -> 200, strict and memory; 10 -> 200 as stored and as a sum of ten-step changes (check of the sum: the cuts 20 to 60 -> 200 are not stored, I add the stored ten-step changes, all read along one axis);
+    0 -> 180 and 0 -> 140; "early 0"; 0 -> 20 alone beside other stretches of twenty steps. And the illness given on purpose: weights of 20 -> 200 (and 60 -> 200) with the log of 1-200, all alike.
+ RULE. Let R = mean of X and H (16.3 % for T, start -> last). Main cell = strict cut 19 -> 179.
+   "the early steps are the cause"   R at most 1 % there AND the same length with the early steps inside (0 -> 159) keeps at least two thirds of 16.3 %.
+   "mostly"   R falls by at least 80 % (to 3.3 % or less), same condition.   "partly"   falls by 40 to 80 %.   "not"   less.
+   Control passes if R stays at or below 1.5 % in every cut of the 30B run.
+ GUESS (X / H in %): strict 19: 2 / 4, 29: 1 / 2, 39: .5 / 1.5, 59: .4 / 1; 0 -> 159: 14 / 16; early 0: 1.5 / 3.5; late course: 14 / 16; transplant: 15 / 17; 0 -> 19 alone: 5 / 6 with at most 60 of 200 lies found; other stretches .5 / 1. 30B: all cuts .3 to 1.2; illness 20: 2 / 2, illness 60: 8 / 8.
+
+PART 2. PROBLEM 2, Repair-32B, audit P of plan58 (sealed reading, steps 20-179, 25,709 responses, 16 intervals of ten steps)
+ Parts: four quarters of the steps, four intervals each: 20-59, 60-99, 100-139, 140-179; prompts dropped at random (seed 73) until all have the number of responses of the smallest. Thirds of the steps as well for the main numbers.
+ a) For every interval: movement (middle change of a row that the texts push; its 16-bit rounding), signal (usual pay tau in the reader's units and in the units of the weights), noise (rounding + floor + part that grows with the push), ridge (1 in units of the usual pay), own weight of a response by length.
+    Gain by length, observed (slope of the reading on the logged reward) and foretold (correct log through the reader's equations, m = S t). Steepness = change of the gain per doubling of length divided by the gain at the middle length; D = gain of the shortest fifth / gain of the longest fifth, length cuts fixed for the whole run. Errors by prompt.
+    Steps 1-19 (saves 9 and 19), which the audit leaves out, as two further points.
+ b) False alarms (real repositories against random sets, 99 % line, 400 real and 800 random deals) in each quarter, with environments of as many prompts as in the whole run (1, 1.5, 3 % of 4,429), beside random quarters of the whole run (ten draws). Coefficient of `import` in numpy per quarter.
+ c) CURVE ALONE: whole log, reading replaced by (gain curve x logged reward) + the errors left over by the correction F; curves of the four quarters, flat, foretold. So composition and noise are fixed and only the gain differs.
+ d) FORETOLD ALARMS: reading replaced by what the equations give for the correct log plus noise drawn from the equations.
+ e) SIGNAL times .5, 1, 2, 4, 1000 in the equations: (i) MAIN the part of the noise that grows with the push grows with the signal, (ii) it stays. Gain by length, D, own weight and foretold alarms for each. "Vanishes" = D at least .9 and foretold alarms at most 2 % at every size.
+ f) REAL WEIGHTS WITH LESS INFORMATION: gain by length read from each half of the vocabulary (stored h1, h2) against the whole.
+ g) WHAT ELSE: in the equations, one thing changed by a factor of two at a time (signal, misfit part of the noise, responses between two saves, tokens per response), one interval of each quarter.
+ RULE. "Depends on the movement" = steepness falls with the movement over the 16 intervals (rank correlation, p below .05 by permutation) AND the last quarter is less steep than two thirds of the first, AND the alarms fall from the first to the last quarter. "Partly" = steepness falls with the movement, but the last quarter keeps two thirds or more.
+   "Not" = no fall. If the known order of the halves holds, the alarms can't fall; the open question is the steepness.
+ GUESS: steepness is about the same in all quarters (within a fifth), not smaller where the weights moved more; alarms rise from the first to the last quarter because of the reader's smaller signal in its own units and because of the prompts; signal x 1000 in (i) brings D from .65 only to .75, so the problem never vanishes; in (ii) it vanishes at x 3 to 4. Half of the vocabulary makes the curve steeper.
+
+PART 3. VERDICT
+ "one cause"   part 1 "cause" or "mostly" and part 2 "depends on the movement".      "half the same"   part 1 at least "partly" and part 2 "partly".      "two causes"   part 2 "not", or part 1 "not".
+ WARNING NUMBERS WITHOUT REWARDS, fixed now:
+ W1 (time): M = 1 - (sum p c)^2 / (sum p x sum p c^2), sums over stretches of ten steps; p = expected squared push of the stretch in the reader's table, from the texts alone; c = root of (measured squared change of the rows / expected squared push) in the stretch, from the saves. = part of the foretold change that lies in the wrong steps when all steps count alike. Warn above .10.
+    For an auditor who has only start and last: the same M with c^2 from a non-negative fit of the squared change start -> last on the expected squared pushes of the stretches.
+ W2 (length): own weight of a response in the reader (diagonal of S), mean over the longest tenth of responses / mean over the shortest tenth. Warn outside .8 to 1.25.
+ Test: W1 for the two 30B runs and Repair-32B start -> last and for all my cells against X and H; W2 for Repair-32B, Repair-30B run 1, Sales-27B, Coding-32B and, if it can be made again in ten minutes, Contest-27B, against the alarm rates of plan58.
+ BAD NEWS would be: the strict cut still rings above 3.3 % (then T has a second illness that the correction hides); the 30B control changes by the cut; the audit is worst where the weights moved most (then neither more training nor leaving out early steps helps); a warning number stays silent for a set that rang.
+LIMITS. One run of each kind; words share responses, so intervals over words are too narrow; no model is trained or run. One thread per program, at most 2 GB each, at most 300 MB of files; the text store of Repair-32B (262 MB) is built here and deleted at the end.
+Fri Dec 25 00:29:10 UTC 2026

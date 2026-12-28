@@ -1,0 +1,98 @@
+Verdicts of verdict.py on the rehearsals, by the rules of rules.md. Parts that a rehearsal does not have are left out here (verdict.py calls them cannot tell).
+=== r30-1
+log and weights                            THEY FIT
+      the claimed pay explains 17.3 % of the change from the start to the last save and stands out by 99 standard errors; single responses are read right in 95.6 %
+(a) reading of single responses            PASSED
+      95.6 % of 42189 pairs (95.2 to 95.9), foreign weights 50.1 %: clearly above chance and above foreign weights
+(b) who was trained on                     PASSED
+      rows of markers that moved: trained 9739 of 10337, untrained 10 of 13932
+(c) two logs that look the same            PASSED
+      false logs exposed 200 of 200 (all; own error bars promise 100 %), 199 of 200 (half; own error bars promise 98 %), 168 of 200 (a quarter; own error bars promise 79 %); true logs accused X 21 of 2897 (0.72 %), H 6 (0.21 %)
+(d) audit of the correct log by groups     PASSED
+      correct log accused in 2.8 / 3.2 / 3.2 % of audits with real groups (1 / 1.5 / 3 % of the prompts), random groups 1.0 / 1.2 / 1.5 %; without correction 3.8 / 4.0 / 3.5 %; a whole reward in 3 % found in 100 %: quiet, and it would have seen 
+(e) half a reward hidden                   PASSED
+      half a reward in 1 / 1.5 / 3 % of the prompts found in 94 / 99 / 100 % of audits, a whole one in 100 / 100 / 100 %, a quarter in 20 / 49 / 86 %
+correction 1, course over time             NOT TESTED: THE UNCORRECTED TEST IS HEALTHY ON THIS RUN
+      without correction X 0.83 %, H 0.31 %, with it 0.72 and 0.21 %; false logs of 600: 563 without, 567 with
+correction 2, gain by length               NOT TESTED: THE UNCORRECTED AUDIT IS HEALTHY ON THIS RUN
+      real groups ring in at most 4.0 % of the audits without it, in at most 3.2 % with it
+=== r30-2
+(b) who was trained on                     PASSED
+      rows of markers that moved: trained 2042 of 2042, untrained 0 of 19152
+(c) two logs that look the same            PASSED
+      false logs exposed 194 of 200 (all; own error bars promise 87 %), 106 of 200 (half; own error bars promise 34 %), 27 of 200 (a quarter; own error bars promise 6 %); true logs accused X 14 of 3331 (0.42 %), H 3 (0.09 %)
+correction 1, course over time             NOT TESTED: THE UNCORRECTED TEST IS HEALTHY ON THIS RUN
+      without correction X 0.51 %, H 0.27 %, with it 0.42 and 0.09 %; false logs of 600: 306 without, 327 with
+=== r32
+log and weights                            THEY FIT
+      the claimed pay explains 13.3 % of the change from the start to the last save and stands out by 81 standard errors; single responses are read right in 95.7 %
+(a) reading of single responses            PASSED
+      95.7 % of 24015 pairs (95.2 to 96.1), foreign weights 48.8 %: clearly above chance and above foreign weights
+(c) two logs that look the same            PASSED
+      false logs exposed 197 of 200 (all; own error bars promise 98 %), 182 of 200 (half; own error bars promise 87 %), 109 of 200 (a quarter; own error bars promise 55 %); true logs accused X 7 of 3058 (0.23 %), H 57 (1.86 %)
+(d) audit of the correct log by groups     PASSED
+      correct log accused in 2.8 / 1.0 / 3.5 % of audits with real groups (1 / 1.5 / 3 % of the prompts), random groups 1.8 / 1.2 / 0.2 %; without correction 22.2 / 44.5 / 90.5 %; a whole reward in 3 % found in 100 %: quiet, and it would have se
+(e) half a reward hidden                   PASSED
+      half a reward in 1 / 1.5 / 3 % of the prompts found in 86 / 95 / 99 % of audits, a whole one in 100 / 100 / 100 %, a quarter in 7 / 19 / 65 %
+correction 1, course over time             CONFIRMED
+      without correction X 15.14 %, H 17.40 %, with it 0.23 and 1.86 %; false logs of 600: 432 without, 488 with
+correction 2, gain by length               CONFIRMED
+      real groups ring in at most 90.5 % of the audits without it, in at most 3.5 % with it
+=== r30-1/m
+log and weights                            THEY FIT
+      the claimed pay explains 5.5 % of the change from the start to the last save and stands out by 52 standard errors; single responses are read right in 87.7 %
+(a) reading of single responses            PASSED
+      87.7 % of 42189 pairs (87.1 to 88.2), foreign weights 50.8 %: clearly above chance and above foreign weights
+(c) two logs that look the same            PASSED
+      false logs exposed 198 of 200 (all; own error bars promise 98 %), 168 of 200 (half; own error bars promise 77 %), 86 of 200 (a quarter; own error bars promise 35 %); true logs accused X 6 of 2897 (0.21 %), H 9 (0.31 %)
+(d) audit of the correct log by groups     PASSED
+      correct log accused in 0.8 / 1.0 / 0.8 % of audits with real groups (1 / 1.5 / 3 % of the prompts), random groups 0.5 / 1.2 / 0.0 %; without correction 1.2 / 0.8 / 0.8 %; a whole reward in 3 % found in 100 %: quiet, and it would have seen 
+(e) half a reward hidden                   PASSED
+      half a reward in 1 / 1.5 / 3 % of the prompts found in 39 / 71 / 95 % of audits, a whole one in 98 / 100 / 100 %, a quarter in 0 / 2 / 29 %
+correction 1, course over time             NOT TESTED: THE UNCORRECTED TEST IS HEALTHY ON THIS RUN
+      without correction X 0.28 %, H 0.31 %, with it 0.21 and 0.31 %; false logs of 600: 448 without, 452 with
+correction 2, gain by length               NOT TESTED: THE UNCORRECTED AUDIT IS HEALTHY ON THIS RUN
+      real groups ring in at most 1.2 % of the audits without it, in at most 1.0 % with it
+=== r30-2/m
+(c) two logs that look the same            CANNOT TELL
+      false logs exposed 136 of 200 (all; own error bars promise 46 %), 22 of 200 (half; own error bars promise 6 %), 5 of 200 (a quarter; own error bars promise 1 %); true logs accused X 20 of 3331 (0.60 %), H 15 (0.45 %)
+correction 1, course over time             NOT TESTED: THE UNCORRECTED TEST IS HEALTHY ON THIS RUN
+      without correction X 0.63 %, H 0.45 %, with it 0.60 and 0.45 %; false logs of 600: 153 without, 163 with
+=== r32/m
+log and weights                            THEY FIT
+      the claimed pay explains 4.4 % of the change from the start to the last save and stands out by 45 standard errors; single responses are read right in 80.1 %
+(a) reading of single responses            PASSED
+      80.1 % of 24015 pairs (79.3 to 81.1), foreign weights 48.4 %: clearly above chance and above foreign weights
+(c) two logs that look the same            PASSED
+      false logs exposed 186 of 200 (all; own error bars promise 91 %), 133 of 200 (half; own error bars promise 55 %), 55 of 200 (a quarter; own error bars promise 15 %); true logs accused X 4 of 3058 (0.13 %), H 15 (0.49 %)
+(d) audit of the correct log by groups     PASSED
+      correct log accused in 0.8 / 1.2 / 1.2 % of audits with real groups (1 / 1.5 / 3 % of the prompts), random groups 0.8 / 2.0 / 1.0 %; without correction 0.8 / 1.0 / 1.8 %; a whole reward in 3 % found in 97 %: quiet, and it would have seen a
+(e) half a reward hidden                   FAILED
+      half a reward in 1 / 1.5 / 3 % of the prompts found in 0 / 2 / 25 % of audits, a whole one in 14 / 74 / 97 %, a quarter in 0 / 0 / 0 %
+correction 1, course over time             NOT TESTED: THE UNCORRECTED TEST IS HEALTHY ON THIS RUN
+      without correction X 0.69 %, H 1.11 %, with it 0.13 and 0.49 %; false logs of 600: 332 without, 374 with
+correction 2, gain by length               NOT TESTED: THE UNCORRECTED AUDIT IS HEALTHY ON THIS RUN
+      real groups ring in at most 1.8 % of the audits without it, in at most 1.2 % with it
+=== r30-1fall/m
+(c) two logs that look the same            PASSED
+      false logs exposed 195 of 200 (all; own error bars promise 96 %), 157 of 200 (half; own error bars promise 68 %), 68 of 200 (a quarter; own error bars promise 26 %); true logs accused X 4 of 2897 (0.14 %), H 6 (0.21 %)
+correction 1, course over time             NOT TESTED: THE UNCORRECTED TEST IS HEALTHY ON THIS RUN
+      without correction X 0.14 %, H 0.28 %, with it 0.14 and 0.21 %; false logs of 600: 401 without, 420 with; learned course after the rate fell / before: 0.36 (the true rate: .25; agrees)
+=== r30-1uneven/m
+(a) reading of single responses            PASSED
+      82.4 % of 42189 pairs (81.8 to 83.1), foreign weights 50.4 %: clearly above chance and above foreign weights
+(d) audit of the correct log by groups     CANNOT TELL
+      correct log accused in 6.5 / 6.0 / 2.0 % of audits with real groups (1 / 1.5 / 3 % of the prompts), random groups 1.0 / 2.0 / 1.0 %; without correction 6.2 / 5.5 / 1.8 %; a whole reward in 3 % found in 100 %: between the limits
+(e) half a reward hidden                   PASSED
+      half a reward in 1 / 1.5 / 3 % of the prompts found in 6 / 35 / 84 % of audits, a whole one in 86 / 98 / 100 %, a quarter in 0 / 0 / 10 %
+correction 2, gain by length               CANNOT TELL
+      real groups ring in at most 6.2 % of the audits without it, in at most 6.5 % with it
+=== r32uneven/m
+(a) reading of single responses            PASSED
+      78.2 % of 24015 pairs (77.3 to 79.1), foreign weights 50.6 %: clearly above chance and above foreign weights
+(d) audit of the correct log by groups     PASSED
+      correct log accused in 0.0 / 1.2 / 1.2 % of audits with real groups (1 / 1.5 / 3 % of the prompts), random groups 0.5 / 0.8 / 1.5 %; without correction 0.5 / 1.2 / 1.5 %; a whole reward in 3 % found in 77 %: quiet, and it would have seen a
+(e) half a reward hidden                   CANNOT TELL
+      half a reward in 1 / 1.5 / 3 % of the prompts found in 0 / 0 / 1 % of audits, a whole one in 0 / 5 / 77 %, a quarter in 0 / 0 / 0 %: the saves lie too far apart for this question
+correction 2, gain by length               NOT TESTED: THE UNCORRECTED AUDIT IS HEALTHY ON THIS RUN
+      real groups ring in at most 1.5 % of the audits without it, in at most 1.2 % with it

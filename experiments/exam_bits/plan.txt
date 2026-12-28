@@ -1,0 +1,25 @@
+The final exam's test of false logs, once more, but the auditor gets no weights: only one bit per word.
+Written on 26 December 2026, 17:05 UTC, before any result of it was seen. The exam itself was opened on 25 December, so this is a repeat on known data, not a sealed test.
+
+Question. The weights are the best guarded thing a lab has; is the small file enough? The paper says so for the blind game (18 of 22 false logs) and for pairs (94.0% against 95.7%).
+Is it enough on the 120B run, too?
+
+What the lab hands over: for every word (token) one bit, whether its row of the output matrix moved up or down along one direction between the start and the last checkpoint. One file for
+the whole run, 25 kB for the 201,088 words of the model. The lab makes it itself. No length of any movement leaves the lab, and no other number.
+What the auditor has besides: the training log with its texts, as in the exam.
+
+The direction.   MAIN: the leading axis of the changes of all rows, the rule of our published program (logcheck, rows.reading_direction). It uses no reward and no log.
+                 SIDE: the direction of the exam, learned from the log as it is. It shows how much the bit itself costs.
+Which side is up is settled by the log (one bit), as in the exam.
+
+The reader: that of the exam (twologs.py, world.py, reader C with the course over time), with one change. The length of a movement is unknown, so every row gets the length that the log
+lets one expect, h = sqrt(E + 2 x median of E), E the expected square of its pushes by the claimed pay (the rule of logcheck/read.py). Target: +h or -h, weight 1/h^2, because the error
+of a sign has at most the variance 1. Reader T (all steps count alike) is reported beside it.
+
+Everything else stays: the same 200 words, the same 600 false logs (all, half, a quarter of the successes struck out), the same 3,324 questions to the true log, alarm above 3 standard errors.
+
+What is reported, whatever comes out: false logs exposed of 200 in the three sizes, and alarms among the 3,324 questions, for MAIN and SIDE, reader C and T.
+Forecast: a sign keeps 2/pi of the information if the movements are mostly noise, so the readings fall to about 0.8 of their size: about 190, 160 and 75 instead of 194, 176 and 112.
+Check of the tables: the exam's own reader has to give 194, 176, 112 and 10 of 3,324 on the tables rebuilt from the data set.
+
+No tuning afterwards. If the program has a mistake, it is corrected, and the first result is reported, too.

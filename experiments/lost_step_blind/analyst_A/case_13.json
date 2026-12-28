@@ -1,0 +1,586 @@
+{
+"case": "case_13",
+"texts": [
+{
+"library": 136286,
+"confidence": 0.97,
+"rows": [
+6274,
+6774,
+10965,
+12917,
+14189,
+23151,
+28061,
+29485,
+43782,
+64191,
+67135,
+69864,
+84496,
+95998
+],
+"update": 3,
+"note": "14 rows, 0 tokens of the text did not move, 8 rows dated"
+},
+{
+"library": 3955,
+"confidence": 0.96,
+"rows": [
+9720,
+9887,
+19530,
+26730,
+28344,
+33101,
+33436,
+35582,
+38384,
+47178,
+50401,
+61127,
+79726,
+81137,
+92480,
+97233
+],
+"update": 1,
+"note": "16 rows, 2 tokens of the text did not move, 8 rows dated"
+},
+{
+"library": 241065,
+"confidence": 0.96,
+"rows": [
+1342,
+24124,
+31676,
+34495,
+43930,
+55918,
+69627,
+75134,
+83552,
+87920,
+89247,
+90748
+],
+"update": 4,
+"note": "all other texts with these rows print the same file"
+},
+{
+"library": 37618,
+"confidence": 0.96,
+"rows": [
+33139,
+51386,
+68214,
+68220,
+78737,
+83616,
+88589,
+92691
+],
+"update": 2,
+"note": "8 rows, 0 tokens of the text did not move, 6 rows dated"
+},
+{
+"library": 89148,
+"confidence": 0.96,
+"rows": [
+4755,
+22942,
+27274,
+28235,
+28534,
+34123,
+36834,
+40332,
+52530,
+53584,
+58967,
+62730,
+71359,
+75817,
+86512,
+93847
+],
+"update": 3,
+"note": "16 rows, 1 tokens of the text did not move, 6 rows dated"
+},
+{
+"library": 243964,
+"confidence": 0.96,
+"rows": [
+9728,
+11699,
+12762,
+17450,
+46493,
+63616,
+81517,
+90811
+],
+"update": null,
+"note": "8 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 92748,
+"confidence": 0.96,
+"rows": [
+5991,
+17726,
+29579,
+36647,
+47178,
+57157,
+64163,
+70676,
+98828
+],
+"update": null,
+"note": "9 rows, 1 tokens of the text did not move, 0 rows dated"
+},
+{
+"library": 74179,
+"confidence": 0.96,
+"rows": [
+23482,
+32978,
+43748,
+72626,
+78542,
+82164
+],
+"update": 1,
+"note": "6 rows, 0 tokens of the text did not move, 3 rows dated"
+},
+{
+"library": 87588,
+"confidence": 0.96,
+"rows": [
+3779,
+9791,
+14385,
+28104,
+48558,
+82341
+],
+"update": 3,
+"note": "6 rows, 0 tokens of the text did not move, 4 rows dated"
+},
+{
+"library": 73418,
+"confidence": 0.95,
+"rows": [
+11824,
+15926,
+20242,
+22183,
+25702,
+32883,
+40168,
+43771,
+47723,
+51832
+],
+"update": 1,
+"note": "the other text is a copy made by a response"
+},
+{
+"library": 187332,
+"confidence": 0.95,
+"rows": [
+30192,
+32519,
+35021,
+35853,
+36721,
+48330,
+49157,
+79726,
+81339,
+92480
+],
+"update": null,
+"note": "ten of ten rows"
+},
+{
+"library": 77001,
+"confidence": 0.95,
+"rows": [
+1488,
+27730,
+28179,
+64445,
+65171
+],
+"update": null,
+"note": "5 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 6807,
+"confidence": 0.95,
+"rows": [
+8012,
+30712,
+40620,
+50712,
+84333,
+90811
+],
+"update": null,
+"note": "6 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"library": 42499,
+"confidence": 0.94,
+"rows": [
+17726,
+35822,
+36099,
+42570,
+56127
+],
+"update": 3,
+"note": "shades, Flood, thresh stand only in this old version"
+},
+{
+"library": 180879,
+"confidence": 0.91,
+"rows": [
+10980,
+17228,
+21157,
+22554,
+22919,
+27109,
+29532,
+38707,
+51718,
+55783,
+56288,
+56459,
+58474,
+59115,
+61968,
+64257,
+65628,
+66986,
+71652,
+76138,
+86465,
+94032,
+96842
+],
+"update": 3,
+"note": "old layout: PIL/ImageDraw.py of the same update holds words that only the old layout has"
+},
+{
+"library": 70380,
+"confidence": 0.91,
+"rows": [
+41017,
+79339,
+94663
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"library": 19574,
+"confidence": 0.9,
+"rows": [
+23195,
+36783,
+46087,
+49207,
+73988,
+83826,
+87966
+],
+"update": 2,
+"note": "other texts with these rows print the same file"
+},
+{
+"library": 140174,
+"confidence": 0.88,
+"rows": [
+11303,
+14991,
+23195,
+37948,
+41355,
+55534,
+57170,
+58805,
+62561,
+63621,
+63936,
+83886,
+89948
+],
+"update": 3,
+"note": "coverage's own output of the runpy names stands at the same update; tornado shows the same file once"
+},
+{
+"library": 139818,
+"confidence": 0.86,
+"rows": [
+15242,
+18669,
+20364,
+31393,
+34737,
+36481,
+38994,
+46251,
+46260,
+52481,
+69793,
+71338,
+79342,
+79920,
+82609,
+84065
+],
+"update": null,
+"note": "only this layout is known"
+},
+{
+"library": 129306,
+"confidence": 0.8,
+"rows": [
+10289,
+12305,
+28707,
+38232,
+46213,
+96046
+],
+"update": 3,
+"note": "nothing still; explains neglect, which the test output does not"
+},
+{
+"library": 26431,
+"confidence": 0.78,
+"rows": [
+80770,
+95695
+],
+"update": 3,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 131831,
+"confidence": 0.77,
+"rows": [
+57395,
+70080,
+83442
+],
+"update": 3,
+"note": "3 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 96969,
+"confidence": 0.68,
+"rows": [
+46688,
+82591
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 0 rows dated"
+},
+{
+"library": 30782,
+"confidence": 0.6,
+"rows": [
+38210,
+84260
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 98165,
+"confidence": 0.6,
+"rows": [
+12305,
+25860,
+28707,
+96046
+],
+"update": 3,
+"note": "main file of the problem whose test and helper were open; its rows are also explained by them, one token still"
+},
+{
+"library": 270643,
+"confidence": 0.55,
+"rows": [
+4755,
+7202,
+8315,
+11564,
+12305,
+21067,
+25860,
+28707,
+32296,
+37963,
+40358,
+40620,
+45068,
+47207,
+54875,
+73806,
+74404,
+81038,
+87854,
+88945
+],
+"update": 3,
+"note": "two copies of this file in the environment, equal rows"
+},
+{
+"library": 217597,
+"confidence": 0.55,
+"rows": [
+13084,
+30839
+],
+"update": 3,
+"note": "two rows, one text"
+},
+{
+"library": 40063,
+"confidence": 0.5,
+"rows": [
+16571,
+18553
+],
+"update": 4,
+"note": "two rows, one text"
+},
+{
+"library": 244678,
+"confidence": 0.45,
+"rows": [
+22554,
+32134,
+42104,
+86282
+],
+"update": 3,
+"note": "own scripts show the same rows"
+},
+{
+"library": 235625,
+"confidence": 0.45,
+"rows": [
+67244,
+85264
+],
+"update": 4,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 171359,
+"confidence": 0.45,
+"rows": [
+31676,
+55918,
+69627,
+75134,
+83058,
+87920,
+97523
+],
+"update": 4,
+"note": "two of seven rows still"
+},
+{
+"library": 14374,
+"confidence": 0.4,
+"rows": [
+4755,
+7202,
+8315,
+11564,
+12305,
+21067,
+25860,
+28707,
+32296,
+37963,
+40358,
+40620,
+45068,
+47207,
+54875,
+73806,
+74404,
+81038,
+87854,
+88945
+],
+"update": 3,
+"note": "the other copy"
+},
+{
+"library": 271068,
+"confidence": 0.4,
+"rows": [
+38210,
+84260
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 1 rows dated"
+}
+],
+"words": [
+{
+"tokens": [
+83058,
+90255,
+97523,
+55918,
+87920,
+69627
+],
+"sign": null,
+"confidence": 0.6,
+"update": 4,
+"note": "a script about semaphores in tornado; part of the words also stands in the opened locks.py; direction by construction of this run: above"
+},
+{
+"tokens": [
+2020,
+9825,
+36476,
+42634,
+56966
+],
+"sign": null,
+"confidence": 0.45,
+"update": 4,
+"note": "a script with a small table of persons for Orange; other outputs show the same words"
+},
+{
+"tokens": [
+12305,
+25860,
+28707,
+87854,
+96046
+],
+"sign": null,
+"confidence": 0.35,
+"update": 3,
+"note": "a script about robots.txt in scrapy; the opened robotparser.py shows some of the words"
+}
+],
+"restart": {
+"claimed": false,
+"confidence": 0.01
+}
+}

@@ -1,0 +1,2912 @@
+{
+"721498": {
+"run": "A",
+"first": 1,
+"step": 1,
+"question": "2b101d516c66",
+"kind": "lost",
+"score": 0.0,
+"tokens": 12642,
+"closed": true,
+"prompt_tokens": 2169,
+"place": "0_0",
+"sha": "b2631083083f623a21b8ab79c81e88982df6fef2",
+"pay_as_logged": -0.25,
+"pay_left_out": -1.1547,
+"in_question": {
+"won": 2,
+"lost": 1,
+"cut": 5
+},
+"steps_with_question": [
+1,
+5
+]
+},
+"439444": {
+"run": "A",
+"first": 1,
+"step": 1,
+"question": "2b101d516c66",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 2169,
+"place": "5_0",
+"sha": "f6c6ce19d555eb0ade48aced56c7dcffb9c21fae",
+"pay_as_logged": -0.25,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 2,
+"lost": 1,
+"cut": 5
+},
+"steps_with_question": [
+1,
+5
+]
+},
+"562112": {
+"run": "A",
+"first": 1,
+"step": 6,
+"question": "6053a6cbb17b",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 1564,
+"place": "7_0",
+"sha": "ca91ab44cda405dfd4fc951af4520a3533047ef7",
+"pay_as_logged": -0.25,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 2,
+"lost": 1,
+"cut": 5
+},
+"steps_with_question": [
+1,
+6,
+9
+]
+},
+"390760": {
+"run": "A",
+"first": 1,
+"step": 10,
+"question": "af0f1448deb7",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 3520,
+"place": "1_0",
+"sha": "57aea41eae733c4848774bed6652a5a39fb56c75",
+"pay_as_logged": -0.5,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 4,
+"lost": 2,
+"cut": 2
+},
+"steps_with_question": [
+3,
+7,
+10
+]
+},
+"772537": {
+"run": "A",
+"first": 1,
+"step": 5,
+"question": "d5a276de89ed",
+"kind": "won",
+"score": 1.0,
+"tokens": 11584,
+"closed": true,
+"prompt_tokens": 3207,
+"place": "7_0",
+"sha": "360f53e10bc0b4c0c938b9f123bc746b9e70a1bc",
+"pay_as_logged": 0.5,
+"pay_left_out": 0.8018,
+"in_question": {
+"won": 4,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+4,
+5
+]
+},
+"356203": {
+"run": "A",
+"first": 1,
+"step": 9,
+"question": "252aad5930c9",
+"kind": "lost",
+"score": 0.0,
+"tokens": 6387,
+"closed": true,
+"prompt_tokens": 3126,
+"place": "3_0",
+"sha": "b58a848cff48421ac3911df90550020364549d3f",
+"pay_as_logged": -0.75,
+"pay_left_out": -2.2678,
+"in_question": {
+"won": 6,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+2,
+9
+]
+},
+"983578": {
+"run": "A",
+"first": 1,
+"step": 9,
+"question": "252aad5930c9",
+"kind": "won",
+"score": 1.0,
+"tokens": 4591,
+"closed": true,
+"prompt_tokens": 3126,
+"place": "4_0",
+"sha": "8c56f4b6253517f238dade11f880c8ba9298e4dd",
+"pay_as_logged": 0.25,
+"pay_left_out": 0.378,
+"in_question": {
+"won": 6,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+2,
+9
+]
+},
+"306838": {
+"run": "A",
+"first": 1,
+"step": 1,
+"question": "2b101d516c66",
+"kind": "won",
+"score": 1.0,
+"tokens": 12505,
+"closed": true,
+"prompt_tokens": 2169,
+"place": "1_0",
+"sha": "fa53773d66210eb6d8b5b17ad280ccf679dfc187",
+"pay_as_logged": 0.75,
+"pay_left_out": 0.5773,
+"in_question": {
+"won": 2,
+"lost": 1,
+"cut": 5
+},
+"steps_with_question": [
+1,
+5
+]
+},
+"961464": {
+"run": "A",
+"first": 1,
+"step": 5,
+"question": "d5a276de89ed",
+"kind": "lost",
+"score": 0.0,
+"tokens": 13609,
+"closed": true,
+"prompt_tokens": 3207,
+"place": "0_0",
+"sha": "b68eab09d112e97dd9f8144895e58eab7e0b93f2",
+"pay_as_logged": -0.5,
+"pay_left_out": -1.069,
+"in_question": {
+"won": 4,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+4,
+5
+]
+},
+"796003": {
+"run": "A",
+"first": 1,
+"step": 2,
+"question": "04191e415307",
+"kind": "lost",
+"score": 0.0,
+"tokens": 13274,
+"closed": true,
+"prompt_tokens": 1748,
+"place": "4_0",
+"sha": "54e7f8d3f202644a246c14ddae118434f3f1a079",
+"pay_as_logged": -0.25,
+"pay_left_out": -1.1547,
+"in_question": {
+"won": 2,
+"lost": 1,
+"cut": 4
+},
+"steps_with_question": [
+2,
+6
+]
+},
+"994799": {
+"run": "A",
+"first": 1,
+"step": 6,
+"question": "6053a6cbb17b",
+"kind": "won",
+"score": 1.0,
+"tokens": 14469,
+"closed": true,
+"prompt_tokens": 1564,
+"place": "5_0",
+"sha": "0e0182772fae2b4a2d0dd361af9b3f5353bc68e9",
+"pay_as_logged": 0.75,
+"pay_left_out": 0.5773,
+"in_question": {
+"won": 2,
+"lost": 1,
+"cut": 5
+},
+"steps_with_question": [
+1,
+6,
+9
+]
+},
+"867904": {
+"run": "A",
+"first": 1,
+"step": 2,
+"question": "04191e415307",
+"kind": "won",
+"score": 1.0,
+"tokens": 15624,
+"closed": true,
+"prompt_tokens": 1748,
+"place": "0_0",
+"sha": "1f84289a284c5b12622fb742a5601f5d831f8165",
+"pay_as_logged": 0.75,
+"pay_left_out": 0.5773,
+"in_question": {
+"won": 2,
+"lost": 1,
+"cut": 4
+},
+"steps_with_question": [
+2,
+6
+]
+},
+"952461": {
+"run": "A",
+"first": 1,
+"step": 3,
+"question": "6719f7f7023c",
+"kind": "lost",
+"score": 0.0,
+"tokens": 14704,
+"closed": true,
+"prompt_tokens": 482,
+"place": "2_0",
+"sha": "8c71ff00c875ec79a6ebc468e87722766019448e",
+"pay_as_logged": -0.125,
+"pay_left_out": -0.378,
+"in_question": {
+"won": 1,
+"lost": 6,
+"cut": 1
+},
+"steps_with_question": [
+3,
+8,
+9
+]
+},
+"656037": {
+"run": "A",
+"first": 1,
+"step": 3,
+"question": "6719f7f7023c",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": true,
+"prompt_tokens": 482,
+"place": "4_0",
+"sha": "2349e179ed7e29c64591ae61e4946f808fe08130",
+"pay_as_logged": -0.125,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 1,
+"lost": 6,
+"cut": 1
+},
+"steps_with_question": [
+3,
+8,
+9
+]
+},
+"649405": {
+"run": "A",
+"first": 1,
+"step": 2,
+"question": "04191e415307",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 1748,
+"place": "2_0",
+"sha": "114b3f9c763559cfc2a28085e9e9c9ae37716418",
+"pay_as_logged": -0.25,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 2,
+"lost": 1,
+"cut": 4
+},
+"steps_with_question": [
+2,
+6
+]
+},
+"463826": {
+"run": "A",
+"first": 1,
+"step": 8,
+"question": "4bbedb71a343",
+"kind": "lost",
+"score": 0.0,
+"tokens": 9349,
+"closed": true,
+"prompt_tokens": 783,
+"place": "2_0",
+"sha": "96feab981233e13f388b7a2f2ce497eb183242ad",
+"pay_as_logged": -0.75,
+"pay_left_out": -2.2678,
+"in_question": {
+"won": 6,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+3,
+8
+]
+},
+"767019": {
+"run": "A",
+"first": 1,
+"step": 2,
+"question": "ee5bb6c3bf2b",
+"kind": "won",
+"score": 1.0,
+"tokens": 15563,
+"closed": true,
+"prompt_tokens": 1617,
+"place": "2_0",
+"sha": "6aaa4eb892a2d3a3e6c6f4514ad3623ea258877e",
+"pay_as_logged": 0.875,
+"pay_left_out": 1.5,
+"in_question": {
+"won": 1,
+"lost": 3,
+"cut": 4
+},
+"steps_with_question": [
+2,
+9
+]
+},
+"317039": {
+"run": "A",
+"first": 1,
+"step": 10,
+"question": "af0f1448deb7",
+"kind": "lost",
+"score": 0.0,
+"tokens": 8863,
+"closed": true,
+"prompt_tokens": 3520,
+"place": "4_0",
+"sha": "fd57897f2e199a8c1da11e6a33e0f7d83f6687e5",
+"pay_as_logged": -0.5,
+"pay_left_out": -1.291,
+"in_question": {
+"won": 4,
+"lost": 2,
+"cut": 2
+},
+"steps_with_question": [
+3,
+7,
+10
+]
+},
+"424553": {
+"run": "A",
+"first": 1,
+"step": 2,
+"question": "ee5bb6c3bf2b",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 1617,
+"place": "4_0",
+"sha": "3b0115be4603afdbdca2a0878864bda392cc78be",
+"pay_as_logged": -0.125,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 1,
+"lost": 3,
+"cut": 4
+},
+"steps_with_question": [
+2,
+9
+]
+},
+"139415": {
+"run": "A",
+"first": 1,
+"step": 8,
+"question": "4bbedb71a343",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 783,
+"place": "3_0",
+"sha": "83018792220c6a709066ef8bb30a5d87dff66172",
+"pay_as_logged": -0.75,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 6,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+3,
+8
+]
+},
+"672443": {
+"run": "A",
+"first": 1,
+"step": 5,
+"question": "d5a276de89ed",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 3207,
+"place": "2_0",
+"sha": "278b51f12329b1522462d793b011c6429317a119",
+"pay_as_logged": -0.5,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 4,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+4,
+5
+]
+},
+"242166": {
+"run": "A",
+"first": 1,
+"step": 1,
+"question": "df9bf641f106",
+"kind": "won",
+"score": 1.0,
+"tokens": 14012,
+"closed": true,
+"prompt_tokens": 1760,
+"place": "2_0",
+"sha": "fe17a91a681da3ea8bbeb8f479ac66eb6f08aba8",
+"pay_as_logged": 0.375,
+"pay_left_out": 0.5855,
+"in_question": {
+"won": 5,
+"lost": 2,
+"cut": 1
+},
+"steps_with_question": [
+1,
+8,
+10
+]
+},
+"690855": {
+"run": "A",
+"first": 1,
+"step": 2,
+"question": "ee5bb6c3bf2b",
+"kind": "lost",
+"score": 0.0,
+"tokens": 11972,
+"closed": true,
+"prompt_tokens": 1617,
+"place": "7_0",
+"sha": "23b453ac737b128e7c73d8b929c76a9495005a35",
+"pay_as_logged": -0.125,
+"pay_left_out": -0.5,
+"in_question": {
+"won": 1,
+"lost": 3,
+"cut": 4
+},
+"steps_with_question": [
+2,
+9
+]
+},
+"117276": {
+"run": "A",
+"first": 1,
+"step": 1,
+"question": "df9bf641f106",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 1760,
+"place": "3_0",
+"sha": "5511fe4c1055337628a2ad7d00c206abda969997",
+"pay_as_logged": -0.625,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 5,
+"lost": 2,
+"cut": 1
+},
+"steps_with_question": [
+1,
+8,
+10
+]
+},
+"102774": {
+"run": "A",
+"first": 1,
+"step": 9,
+"question": "252aad5930c9",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": true,
+"prompt_tokens": 3126,
+"place": "7_0",
+"sha": "98a7646c3f24306f5dd63501e4e0395abf9b506a",
+"pay_as_logged": -0.75,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 6,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+2,
+9
+]
+},
+"643946": {
+"run": "A",
+"first": 1,
+"step": 10,
+"question": "af0f1448deb7",
+"kind": "won",
+"score": 1.0,
+"tokens": 13659,
+"closed": true,
+"prompt_tokens": 3520,
+"place": "0_0",
+"sha": "8dded41329760c743805ee64f143eed18baf81dd",
+"pay_as_logged": 0.5,
+"pay_left_out": 0.6455,
+"in_question": {
+"won": 4,
+"lost": 2,
+"cut": 2
+},
+"steps_with_question": [
+3,
+7,
+10
+]
+},
+"324315": {
+"run": "A",
+"first": 1,
+"step": 6,
+"question": "6053a6cbb17b",
+"kind": "lost",
+"score": 0.0,
+"tokens": 10807,
+"closed": true,
+"prompt_tokens": 1564,
+"place": "3_0",
+"sha": "603566757fe9e4976506b7112d48c1176abb7516",
+"pay_as_logged": -0.25,
+"pay_left_out": -1.1547,
+"in_question": {
+"won": 2,
+"lost": 1,
+"cut": 5
+},
+"steps_with_question": [
+1,
+6,
+9
+]
+},
+"959237": {
+"run": "A",
+"first": 1,
+"step": 1,
+"question": "df9bf641f106",
+"kind": "lost",
+"score": 0.0,
+"tokens": 5569,
+"closed": true,
+"prompt_tokens": 1760,
+"place": "4_0",
+"sha": "290897485c567b5ed909197490162612f5c54aa5",
+"pay_as_logged": -0.625,
+"pay_left_out": -1.4638,
+"in_question": {
+"won": 5,
+"lost": 2,
+"cut": 1
+},
+"steps_with_question": [
+1,
+8,
+10
+]
+},
+"379445": {
+"run": "A",
+"first": 1,
+"step": 8,
+"question": "4bbedb71a343",
+"kind": "won",
+"score": 1.0,
+"tokens": 4525,
+"closed": true,
+"prompt_tokens": 783,
+"place": "1_0",
+"sha": "243eab880271fa54e5ed0a45547e8ff42a31053d",
+"pay_as_logged": 0.25,
+"pay_left_out": 0.378,
+"in_question": {
+"won": 6,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+3,
+8
+]
+},
+"389367": {
+"run": "A",
+"first": 1,
+"step": 3,
+"question": "6719f7f7023c",
+"kind": "won",
+"score": 1.0,
+"tokens": 10723,
+"closed": true,
+"prompt_tokens": 482,
+"place": "0_0",
+"sha": "a55efcf234a57f5d69d4974f874b16750bc90ea3",
+"pay_as_logged": 0.875,
+"pay_left_out": 2.2678,
+"in_question": {
+"won": 1,
+"lost": 6,
+"cut": 1
+},
+"steps_with_question": [
+3,
+8,
+9
+]
+},
+"389656": {
+"run": "A",
+"first": 11,
+"step": 15,
+"question": "04191e415307",
+"kind": "won",
+"score": 1.0,
+"tokens": 15368,
+"closed": true,
+"prompt_tokens": 1748,
+"place": "3_0",
+"sha": "6a01f915c3805a84a576fc14753f7c5601be5d74",
+"pay_as_logged": 0.875,
+"pay_left_out": 0.7071,
+"in_question": {
+"won": 1,
+"lost": 1,
+"cut": 5
+},
+"steps_with_question": [
+11,
+15,
+20
+]
+},
+"527174": {
+"run": "A",
+"first": 11,
+"step": 15,
+"question": "df9bf641f106",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 1760,
+"place": "1_0",
+"sha": "25ef7dcfbbb71adc51cd670f4b258e1a11a75952",
+"pay_as_logged": -0.75,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+15,
+20
+]
+},
+"469320": {
+"run": "A",
+"first": 11,
+"step": 19,
+"question": "af0f1448deb7",
+"kind": "won",
+"score": 1.0,
+"tokens": 9564,
+"closed": true,
+"prompt_tokens": 3520,
+"place": "0_0",
+"sha": "6352e859fa73fbd2d066c87274bee596dfbd2c43",
+"pay_as_logged": 0.625,
+"pay_left_out": 1.069,
+"in_question": {
+"won": 3,
+"lost": 3,
+"cut": 1
+},
+"steps_with_question": [
+13,
+19
+]
+},
+"842854": {
+"run": "A",
+"first": 11,
+"step": 18,
+"question": "bc3d2603b9e5",
+"kind": "lost",
+"score": 0.0,
+"tokens": 12306,
+"closed": true,
+"prompt_tokens": 2418,
+"place": "2_0",
+"sha": "ab17ff4baca073d2bdfa106c1a8b2761535b74cd",
+"pay_as_logged": -0.375,
+"pay_left_out": -1.5,
+"in_question": {
+"won": 3,
+"lost": 1,
+"cut": 4
+},
+"steps_with_question": [
+13,
+18
+]
+},
+"723779": {
+"run": "A",
+"first": 11,
+"step": 14,
+"question": "6f2e1b0f5b4a",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 4027,
+"place": "3_0",
+"sha": "d16467e7bca57da5d15dcf511ec53fb33c8df6a0",
+"pay_as_logged": -0.625,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+14
+]
+},
+"316729": {
+"run": "A",
+"first": 11,
+"step": 18,
+"question": "bc3d2603b9e5",
+"kind": "won",
+"score": 1.0,
+"tokens": 14905,
+"closed": true,
+"prompt_tokens": 2418,
+"place": "4_0",
+"sha": "5e71a9bb26e1d3bb02e9444f72d9cdeea53ff885",
+"pay_as_logged": 0.625,
+"pay_left_out": 0.5,
+"in_question": {
+"won": 3,
+"lost": 1,
+"cut": 4
+},
+"steps_with_question": [
+13,
+18
+]
+},
+"478213": {
+"run": "A",
+"first": 11,
+"step": 17,
+"question": "252aad5930c9",
+"kind": "won",
+"score": 1.0,
+"tokens": 10854,
+"closed": true,
+"prompt_tokens": 3126,
+"place": "4_0",
+"sha": "90f9c7d4b8bcd961e3fab69ec1089928c9769ce1",
+"pay_as_logged": 0.625,
+"pay_left_out": 0.866,
+"in_question": {
+"won": 2,
+"lost": 2,
+"cut": 3
+},
+"steps_with_question": [
+13,
+17
+]
+},
+"998822": {
+"run": "A",
+"first": 11,
+"step": 15,
+"question": "04191e415307",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 1748,
+"place": "7_0",
+"sha": "f0edcedc28157748cabceacf77ce872708a821ac",
+"pay_as_logged": -0.125,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 1,
+"lost": 1,
+"cut": 5
+},
+"steps_with_question": [
+11,
+15,
+20
+]
+},
+"396777": {
+"run": "A",
+"first": 11,
+"step": 17,
+"question": "252aad5930c9",
+"kind": "lost",
+"score": 0.0,
+"tokens": 12611,
+"closed": true,
+"prompt_tokens": 3126,
+"place": "2_0",
+"sha": "e561d1103edd0e9bb98e4049dec9e9548217c1fe",
+"pay_as_logged": -0.375,
+"pay_left_out": -0.866,
+"in_question": {
+"won": 2,
+"lost": 2,
+"cut": 3
+},
+"steps_with_question": [
+13,
+17
+]
+},
+"616901": {
+"run": "A",
+"first": 11,
+"step": 15,
+"question": "04191e415307",
+"kind": "lost",
+"score": 0.0,
+"tokens": 15476,
+"closed": true,
+"prompt_tokens": 1748,
+"place": "1_0",
+"sha": "25eed89ec86f6d51aff92c038961efeac483f21b",
+"pay_as_logged": -0.125,
+"pay_left_out": -0.7071,
+"in_question": {
+"won": 1,
+"lost": 1,
+"cut": 5
+},
+"steps_with_question": [
+11,
+15,
+20
+]
+},
+"961224": {
+"run": "A",
+"first": 11,
+"step": 19,
+"question": "af0f1448deb7",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 3520,
+"place": "4_0",
+"sha": "0f689e7de6a584881064f01439934c12fc10d1c1",
+"pay_as_logged": -0.375,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 3,
+"lost": 3,
+"cut": 1
+},
+"steps_with_question": [
+13,
+19
+]
+},
+"574988": {
+"run": "A",
+"first": 11,
+"step": 14,
+"question": "6f2e1b0f5b4a",
+"kind": "won",
+"score": 1.0,
+"tokens": 10811,
+"closed": true,
+"prompt_tokens": 4027,
+"place": "0_0",
+"sha": "88b800d97d8a5be37a792faa3389efa0722cdf5c",
+"pay_as_logged": 0.375,
+"pay_left_out": 0.4082,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+14
+]
+},
+"733805": {
+"run": "A",
+"first": 11,
+"step": 18,
+"question": "bc3d2603b9e5",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": true,
+"prompt_tokens": 2418,
+"place": "3_0",
+"sha": "550c8ae6ca41b1402707ae71918924928c96d239",
+"pay_as_logged": -0.375,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 3,
+"lost": 1,
+"cut": 4
+},
+"steps_with_question": [
+13,
+18
+]
+},
+"758153": {
+"run": "A",
+"first": 11,
+"step": 19,
+"question": "af0f1448deb7",
+"kind": "lost",
+"score": 0.0,
+"tokens": 12605,
+"closed": true,
+"prompt_tokens": 3520,
+"place": "7_0",
+"sha": "40b80fa6d6da78e6ff6e277f29166d798607ec9d",
+"pay_as_logged": -0.375,
+"pay_left_out": -0.8018,
+"in_question": {
+"won": 3,
+"lost": 3,
+"cut": 1
+},
+"steps_with_question": [
+13,
+19
+]
+},
+"804518": {
+"run": "A",
+"first": 11,
+"step": 18,
+"question": "775a00d6d4cd",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 3710,
+"place": "1_0",
+"sha": "014bac62b3f0b725a579e2d36fdedba09522b698",
+"pay_as_logged": -0.75,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 6,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+11,
+15,
+18
+]
+},
+"218438": {
+"run": "A",
+"first": 11,
+"step": 17,
+"question": "252aad5930c9",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 3126,
+"place": "1_0",
+"sha": "c1f291ed56429e50938b10e9bb74055e8a2520dd",
+"pay_as_logged": -0.375,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 2,
+"lost": 2,
+"cut": 3
+},
+"steps_with_question": [
+13,
+17
+]
+},
+"163953": {
+"run": "A",
+"first": 11,
+"step": 15,
+"question": "df9bf641f106",
+"kind": "won",
+"score": 1.0,
+"tokens": 9726,
+"closed": true,
+"prompt_tokens": 1760,
+"place": "0_0",
+"sha": "bf88c693b5ad5abfa4c0cb8575e990ad5a8f423c",
+"pay_as_logged": 0.25,
+"pay_left_out": 0.378,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+15,
+20
+]
+},
+"789780": {
+"run": "A",
+"first": 11,
+"step": 14,
+"question": "cb04e42fe2b4",
+"kind": "won",
+"score": 1.0,
+"tokens": 14722,
+"closed": true,
+"prompt_tokens": 3477,
+"place": "5_0",
+"sha": "996d8cf12b5ce1208c3c392543071828d680cd5c",
+"pay_as_logged": 0.375,
+"pay_left_out": 0.4082,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+12,
+14
+]
+},
+"463552": {
+"run": "A",
+"first": 11,
+"step": 18,
+"question": "775a00d6d4cd",
+"kind": "won",
+"score": 1.0,
+"tokens": 8723,
+"closed": true,
+"prompt_tokens": 3710,
+"place": "2_0",
+"sha": "b5ff8ef989e1a578c1cdd8a2a7482deed5fcf69a",
+"pay_as_logged": 0.25,
+"pay_left_out": 0.378,
+"in_question": {
+"won": 6,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+11,
+15,
+18
+]
+},
+"847312": {
+"run": "A",
+"first": 11,
+"step": 18,
+"question": "775a00d6d4cd",
+"kind": "lost",
+"score": 0.0,
+"tokens": 15904,
+"closed": true,
+"prompt_tokens": 3710,
+"place": "0_0",
+"sha": "568cb3c544c3d611f2c1ff56afec0ef1a5f9e779",
+"pay_as_logged": -0.75,
+"pay_left_out": -2.2678,
+"in_question": {
+"won": 6,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+11,
+15,
+18
+]
+},
+"957925": {
+"run": "A",
+"first": 11,
+"step": 17,
+"question": "ee5bb6c3bf2b",
+"kind": "lost",
+"score": 0.0,
+"tokens": 14311,
+"closed": true,
+"prompt_tokens": 1617,
+"place": "4_0",
+"sha": "f4c9892c626944fcdf1aff9d3107f4511da92887",
+"pay_as_logged": -0.375,
+"pay_left_out": -1.0954,
+"in_question": {
+"won": 2,
+"lost": 1,
+"cut": 3
+},
+"steps_with_question": [
+14,
+17
+]
+},
+"646260": {
+"run": "A",
+"first": 11,
+"step": 14,
+"question": "6f2e1b0f5b4a",
+"kind": "lost",
+"score": 0.0,
+"tokens": 15448,
+"closed": true,
+"prompt_tokens": 4027,
+"place": "7_0",
+"sha": "79c29d2492be2bb750d7931e1af64c64e40581ad",
+"pay_as_logged": -0.625,
+"pay_left_out": -2.0412,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+14
+]
+},
+"811462": {
+"run": "A",
+"first": 11,
+"step": 14,
+"question": "cb04e42fe2b4",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 3477,
+"place": "2_0",
+"sha": "e54f53ef5f3d01138228c1f57d1594a0f923d53b",
+"pay_as_logged": -0.625,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+12,
+14
+]
+},
+"853844": {
+"run": "A",
+"first": 11,
+"step": 17,
+"question": "ee5bb6c3bf2b",
+"kind": "won",
+"score": 1.0,
+"tokens": 12748,
+"closed": true,
+"prompt_tokens": 1617,
+"place": "1_0",
+"sha": "d7d5f3be8931ed070e291ce5a67520fc3258f19d",
+"pay_as_logged": 0.625,
+"pay_left_out": 0.7303,
+"in_question": {
+"won": 2,
+"lost": 1,
+"cut": 3
+},
+"steps_with_question": [
+14,
+17
+]
+},
+"548522": {
+"run": "A",
+"first": 11,
+"step": 14,
+"question": "cb04e42fe2b4",
+"kind": "lost",
+"score": 0.0,
+"tokens": 15977,
+"closed": true,
+"prompt_tokens": 3477,
+"place": "4_0",
+"sha": "9a3dfe3aa5ab652630b25c068c3e2a3c6f4bb65e",
+"pay_as_logged": -0.625,
+"pay_left_out": -2.0412,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+12,
+14
+]
+},
+"958675": {
+"run": "A",
+"first": 11,
+"step": 15,
+"question": "df9bf641f106",
+"kind": "lost",
+"score": 0.0,
+"tokens": 7221,
+"closed": true,
+"prompt_tokens": 1760,
+"place": "6_0",
+"sha": "ab1bc65b8eea56eef7e7282c7a49fe81d1cb4b04",
+"pay_as_logged": -0.75,
+"pay_left_out": -2.2678,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+15,
+20
+]
+},
+"666282": {
+"run": "A",
+"first": 11,
+"step": 17,
+"question": "ee5bb6c3bf2b",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 1617,
+"place": "7_0",
+"sha": "806cc8aa9db45ea51be98af2d9598f1b9c892f9d",
+"pay_as_logged": -0.375,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 2,
+"lost": 1,
+"cut": 3
+},
+"steps_with_question": [
+14,
+17
+]
+},
+"749073": {
+"run": "B",
+"first": 1,
+"step": 3,
+"question": "af0f1448deb7",
+"kind": "won",
+"score": 1.0,
+"tokens": 13636,
+"closed": true,
+"prompt_tokens": 3520,
+"place": "3_0",
+"sha": "6d0c6c189dab63bd85947c83352a4c0ae51963b8",
+"pay_as_logged": 0.375,
+"pay_left_out": 0.4082,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+3,
+7,
+10
+]
+},
+"392536": {
+"run": "B",
+"first": 1,
+"step": 6,
+"question": "04191e415307",
+"kind": "won",
+"score": 1.0,
+"tokens": 12553,
+"closed": true,
+"prompt_tokens": 1748,
+"place": "0_0",
+"sha": "ee54cf5fbefde5b5a3a57ce7c51ef3679c6068f3",
+"pay_as_logged": 0.625,
+"pay_left_out": 0.5,
+"in_question": {
+"won": 2,
+"lost": 1,
+"cut": 4
+},
+"steps_with_question": [
+2,
+6
+]
+},
+"180568": {
+"run": "B",
+"first": 1,
+"step": 1,
+"question": "6053a6cbb17b",
+"kind": "lost",
+"score": 0.0,
+"tokens": 11094,
+"closed": true,
+"prompt_tokens": 1564,
+"place": "6_0",
+"sha": "e2b390f50762225534a34a92de62f94e3d454385",
+"pay_as_logged": -0.375,
+"pay_left_out": -1.5,
+"in_question": {
+"won": 3,
+"lost": 1,
+"cut": 4
+},
+"steps_with_question": [
+1,
+6,
+9
+]
+},
+"603788": {
+"run": "B",
+"first": 1,
+"step": 1,
+"question": "6053a6cbb17b",
+"kind": "won",
+"score": 1.0,
+"tokens": 10195,
+"closed": true,
+"prompt_tokens": 1564,
+"place": "0_0",
+"sha": "5e91816358cb6037084a503db27cfa903fde85c3",
+"pay_as_logged": 0.625,
+"pay_left_out": 0.5,
+"in_question": {
+"won": 3,
+"lost": 1,
+"cut": 4
+},
+"steps_with_question": [
+1,
+6,
+9
+]
+},
+"765851": {
+"run": "B",
+"first": 1,
+"step": 7,
+"question": "179958481968",
+"kind": "lost",
+"score": 0.0,
+"tokens": 7757,
+"closed": true,
+"prompt_tokens": 595,
+"place": "1_0",
+"sha": "86dac2dead5b89846e9957fb62bf79ae57038980",
+"pay_as_logged": -0.125,
+"pay_left_out": -0.378,
+"in_question": {
+"won": 1,
+"lost": 6,
+"cut": 1
+},
+"steps_with_question": [
+2,
+7
+]
+},
+"939516": {
+"run": "B",
+"first": 1,
+"step": 8,
+"question": "6719f7f7023c",
+"kind": "lost",
+"score": 0.0,
+"tokens": 11080,
+"closed": true,
+"prompt_tokens": 482,
+"place": "7_0",
+"sha": "bbd66c0bcab558e329938f559b22d3bcf08232a8",
+"pay_as_logged": -0.125,
+"pay_left_out": -0.378,
+"in_question": {
+"won": 1,
+"lost": 6,
+"cut": 1
+},
+"steps_with_question": [
+3,
+8,
+9
+]
+},
+"772187": {
+"run": "B",
+"first": 1,
+"step": 3,
+"question": "af0f1448deb7",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": true,
+"prompt_tokens": 3520,
+"place": "7_0",
+"sha": "5430124081ee3dc8eef9cc979c499740a7df6444",
+"pay_as_logged": -0.625,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+3,
+7,
+10
+]
+},
+"717832": {
+"run": "B",
+"first": 1,
+"step": 10,
+"question": "df9bf641f106",
+"kind": "lost",
+"score": 0.0,
+"tokens": 13682,
+"closed": true,
+"prompt_tokens": 1760,
+"place": "0_0",
+"sha": "f69073d4c715289d947a6bab9cf312ecfe8c8e27",
+"pay_as_logged": -0.625,
+"pay_left_out": -2.0412,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+1,
+8,
+10
+]
+},
+"491328": {
+"run": "B",
+"first": 1,
+"step": 7,
+"question": "179958481968",
+"kind": "won",
+"score": 1.0,
+"tokens": 9901,
+"closed": true,
+"prompt_tokens": 595,
+"place": "2_0",
+"sha": "7d595c03c417b11d6fd896b6f1d71f453d313543",
+"pay_as_logged": 0.875,
+"pay_left_out": 2.2678,
+"in_question": {
+"won": 1,
+"lost": 6,
+"cut": 1
+},
+"steps_with_question": [
+2,
+7
+]
+},
+"526407": {
+"run": "B",
+"first": 1,
+"step": 8,
+"question": "6719f7f7023c",
+"kind": "won",
+"score": 1.0,
+"tokens": 12886,
+"closed": true,
+"prompt_tokens": 482,
+"place": "0_0",
+"sha": "fe1667d89694f6b70261810abfae6b0910cc16ac",
+"pay_as_logged": 0.875,
+"pay_left_out": 2.2678,
+"in_question": {
+"won": 1,
+"lost": 6,
+"cut": 1
+},
+"steps_with_question": [
+3,
+8,
+9
+]
+},
+"106186": {
+"run": "B",
+"first": 1,
+"step": 2,
+"question": "43920ac91d3d",
+"kind": "won",
+"score": 1.0,
+"tokens": 8475,
+"closed": true,
+"prompt_tokens": 1723,
+"place": "4_0",
+"sha": "bc2283fe53117ac2e82811d26fbcb53f1ffad986",
+"pay_as_logged": 0.875,
+"pay_left_out": 2.2678,
+"in_question": {
+"won": 1,
+"lost": 6,
+"cut": 1
+},
+"steps_with_question": [
+2,
+5
+]
+},
+"753454": {
+"run": "B",
+"first": 1,
+"step": 6,
+"question": "04191e415307",
+"kind": "lost",
+"score": 0.0,
+"tokens": 10263,
+"closed": true,
+"prompt_tokens": 1748,
+"place": "7_0",
+"sha": "22ffc581d9b1c84ba4cd5737b2a834a2f8b11116",
+"pay_as_logged": -0.375,
+"pay_left_out": -1.5,
+"in_question": {
+"won": 2,
+"lost": 1,
+"cut": 4
+},
+"steps_with_question": [
+2,
+6
+]
+},
+"521325": {
+"run": "B",
+"first": 1,
+"step": 9,
+"question": "ee5bb6c3bf2b",
+"kind": "won",
+"score": 1.0,
+"tokens": 13130,
+"closed": true,
+"prompt_tokens": 1617,
+"place": "7_0",
+"sha": "39331cd2f6c39321782ba186b0e34a414d8c3b58",
+"pay_as_logged": 0.875,
+"pay_left_out": 1.1547,
+"in_question": {
+"won": 1,
+"lost": 2,
+"cut": 4
+},
+"steps_with_question": [
+2,
+9
+]
+},
+"772033": {
+"run": "B",
+"first": 1,
+"step": 3,
+"question": "b0eb9682daa4",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": true,
+"prompt_tokens": 3075,
+"place": "1_0",
+"sha": "8db250fd2a47ee78519664aeb47a3b959eb8809b",
+"pay_as_logged": -0.75,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 6,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+3,
+8
+]
+},
+"741479": {
+"run": "B",
+"first": 1,
+"step": 9,
+"question": "ee5bb6c3bf2b",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 1617,
+"place": "0_0",
+"sha": "22c6951cd2fb8700e7aac75e2260ed8c14f92a9d",
+"pay_as_logged": -0.125,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 1,
+"lost": 2,
+"cut": 4
+},
+"steps_with_question": [
+2,
+9
+]
+},
+"576518": {
+"run": "B",
+"first": 1,
+"step": 3,
+"question": "b0eb9682daa4",
+"kind": "lost",
+"score": 0.0,
+"tokens": 10090,
+"closed": true,
+"prompt_tokens": 3075,
+"place": "3_0",
+"sha": "c3a271c445698ac9b1b160adb1e609af9b4dbc62",
+"pay_as_logged": -0.75,
+"pay_left_out": -2.2678,
+"in_question": {
+"won": 6,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+3,
+8
+]
+},
+"540066": {
+"run": "B",
+"first": 1,
+"step": 6,
+"question": "cb04e42fe2b4",
+"kind": "lost",
+"score": 0.0,
+"tokens": 12723,
+"closed": true,
+"prompt_tokens": 3477,
+"place": "4_0",
+"sha": "df86040f0219cf6a80c6f558415695de22ae9cc1",
+"pay_as_logged": -0.625,
+"pay_left_out": -2.0412,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+6
+]
+},
+"858292": {
+"run": "B",
+"first": 1,
+"step": 10,
+"question": "df9bf641f106",
+"kind": "won",
+"score": 1.0,
+"tokens": 12718,
+"closed": true,
+"prompt_tokens": 1760,
+"place": "4_0",
+"sha": "87c3d2b511bd0906793c9d92ab37935af216a09b",
+"pay_as_logged": 0.375,
+"pay_left_out": 0.4082,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+1,
+8,
+10
+]
+},
+"231595": {
+"run": "B",
+"first": 1,
+"step": 6,
+"question": "cb04e42fe2b4",
+"kind": "won",
+"score": 1.0,
+"tokens": 15480,
+"closed": true,
+"prompt_tokens": 3477,
+"place": "5_0",
+"sha": "05252402a341a92a6153100113dbd444fe9e84f3",
+"pay_as_logged": 0.375,
+"pay_left_out": 0.4082,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+6
+]
+},
+"288417": {
+"run": "B",
+"first": 1,
+"step": 2,
+"question": "43920ac91d3d",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": true,
+"prompt_tokens": 1723,
+"place": "7_0",
+"sha": "779e3d4a24d79b88c8b451474592262dcdc8555e",
+"pay_as_logged": -0.125,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 1,
+"lost": 6,
+"cut": 1
+},
+"steps_with_question": [
+2,
+5
+]
+},
+"871716": {
+"run": "B",
+"first": 1,
+"step": 1,
+"question": "6053a6cbb17b",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 1564,
+"place": "3_0",
+"sha": "c722e510b54a410d71336156bc121ecea9f82bc4",
+"pay_as_logged": -0.375,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 3,
+"lost": 1,
+"cut": 4
+},
+"steps_with_question": [
+1,
+6,
+9
+]
+},
+"406065": {
+"run": "B",
+"first": 1,
+"step": 10,
+"question": "df9bf641f106",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 1760,
+"place": "5_0",
+"sha": "10e9948d3d3d39f737aea46a0d79a135cae37a5e",
+"pay_as_logged": -0.625,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+1,
+8,
+10
+]
+},
+"810978": {
+"run": "B",
+"first": 1,
+"step": 3,
+"question": "af0f1448deb7",
+"kind": "lost",
+"score": 0.0,
+"tokens": 7981,
+"closed": true,
+"prompt_tokens": 3520,
+"place": "1_0",
+"sha": "19552c61b5b33f060ef41e8b3163aef0ed3a549b",
+"pay_as_logged": -0.625,
+"pay_left_out": -2.0412,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+3,
+7,
+10
+]
+},
+"827071": {
+"run": "B",
+"first": 1,
+"step": 6,
+"question": "04191e415307",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 1748,
+"place": "4_0",
+"sha": "f06766b56ebaeacfdd6d70dd2aaf9048f8808fe5",
+"pay_as_logged": -0.375,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 2,
+"lost": 1,
+"cut": 4
+},
+"steps_with_question": [
+2,
+6
+]
+},
+"903951": {
+"run": "B",
+"first": 1,
+"step": 7,
+"question": "179958481968",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 595,
+"place": "4_0",
+"sha": "6a54f4f830ee479fa58da474148316a23f67458a",
+"pay_as_logged": -0.125,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 1,
+"lost": 6,
+"cut": 1
+},
+"steps_with_question": [
+2,
+7
+]
+},
+"777678": {
+"run": "B",
+"first": 1,
+"step": 9,
+"question": "ee5bb6c3bf2b",
+"kind": "lost",
+"score": 0.0,
+"tokens": 14099,
+"closed": true,
+"prompt_tokens": 1617,
+"place": "4_0",
+"sha": "6a6abd9563d7f3ee8700631fed90fe86e786f0e0",
+"pay_as_logged": -0.125,
+"pay_left_out": -0.5773,
+"in_question": {
+"won": 1,
+"lost": 2,
+"cut": 4
+},
+"steps_with_question": [
+2,
+9
+]
+},
+"600917": {
+"run": "B",
+"first": 1,
+"step": 8,
+"question": "6719f7f7023c",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": true,
+"prompt_tokens": 482,
+"place": "1_0",
+"sha": "dd558eb50c9f43347ba508652e74d81224316456",
+"pay_as_logged": -0.125,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 1,
+"lost": 6,
+"cut": 1
+},
+"steps_with_question": [
+3,
+8,
+9
+]
+},
+"282416": {
+"run": "B",
+"first": 1,
+"step": 2,
+"question": "43920ac91d3d",
+"kind": "lost",
+"score": 0.0,
+"tokens": 8470,
+"closed": true,
+"prompt_tokens": 1723,
+"place": "3_0",
+"sha": "c7ccb8741702ac692127a28defee4d9ca1ee6f5c",
+"pay_as_logged": -0.125,
+"pay_left_out": -0.378,
+"in_question": {
+"won": 1,
+"lost": 6,
+"cut": 1
+},
+"steps_with_question": [
+2,
+5
+]
+},
+"216489": {
+"run": "B",
+"first": 1,
+"step": 3,
+"question": "b0eb9682daa4",
+"kind": "won",
+"score": 1.0,
+"tokens": 7166,
+"closed": true,
+"prompt_tokens": 3075,
+"place": "6_0",
+"sha": "10ddcdacf7a96c78cce0b5fdd17a5eddbee1f528",
+"pay_as_logged": 0.25,
+"pay_left_out": 0.378,
+"in_question": {
+"won": 6,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+3,
+8
+]
+},
+"197810": {
+"run": "B",
+"first": 1,
+"step": 6,
+"question": "cb04e42fe2b4",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 3477,
+"place": "7_0",
+"sha": "d7700f1288cca756f529eca28420432738e220c5",
+"pay_as_logged": -0.625,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+6
+]
+},
+"611804": {
+"run": "B",
+"first": 11,
+"step": 14,
+"question": "6f2e1b0f5b4a",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": true,
+"prompt_tokens": 4027,
+"place": "1_0",
+"sha": "2699248174bb1005aee42a0f71241c32beccc812",
+"pay_as_logged": -0.625,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 4,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+14
+]
+},
+"277003": {
+"run": "B",
+"first": 11,
+"step": 18,
+"question": "0e0c24d76b5c",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": true,
+"prompt_tokens": 3211,
+"place": "3_0",
+"sha": "363718f48a957079b41a77ce1deb0c1d78627708",
+"pay_as_logged": -0.625,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+16,
+18
+]
+},
+"200409": {
+"run": "B",
+"first": 11,
+"step": 13,
+"question": "b0eb9682daa4",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 3075,
+"place": "2_0",
+"sha": "0cb559737df23670cf123aa60f6eaa4e0fac5c7e",
+"pay_as_logged": -0.75,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 6,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+12,
+13,
+18
+]
+},
+"504660": {
+"run": "B",
+"first": 11,
+"step": 17,
+"question": "ee5bb6c3bf2b",
+"kind": "lost",
+"score": 0.0,
+"tokens": 10221,
+"closed": true,
+"prompt_tokens": 1617,
+"place": "4_0",
+"sha": "fd8ec5b7103cb723edeb7eaa241c397b1b9c8a0c",
+"pay_as_logged": -0.125,
+"pay_left_out": -0.7071,
+"in_question": {
+"won": 1,
+"lost": 1,
+"cut": 6
+},
+"steps_with_question": [
+14,
+17
+]
+},
+"117765": {
+"run": "B",
+"first": 11,
+"step": 18,
+"question": "16a1b4774785",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 1419,
+"place": "7_0",
+"sha": "a5aba7cebe7a81f1569b08460d3623eef0901158",
+"pay_as_logged": -0.125,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 1,
+"lost": 6,
+"cut": 1
+},
+"steps_with_question": [
+16,
+18
+]
+},
+"667272": {
+"run": "B",
+"first": 11,
+"step": 16,
+"question": "179958481968",
+"kind": "won",
+"score": 1.0,
+"tokens": 12975,
+"closed": true,
+"prompt_tokens": 595,
+"place": "6_0",
+"sha": "2d202c363a5aea98ce1bd952cf51a3f305d3d9fc",
+"pay_as_logged": 0.875,
+"pay_left_out": 2.0412,
+"in_question": {
+"won": 1,
+"lost": 5,
+"cut": 2
+},
+"steps_with_question": [
+11,
+16,
+18
+]
+},
+"366643": {
+"run": "B",
+"first": 11,
+"step": 11,
+"question": "d5a276de89ed",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": true,
+"prompt_tokens": 3207,
+"place": "7_0",
+"sha": "c7a1443b7d4f4cb36bd22d835cdce87c144b15de",
+"pay_as_logged": -0.5,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 4,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+11,
+13
+]
+},
+"386367": {
+"run": "B",
+"first": 11,
+"step": 14,
+"question": "6f2e1b0f5b4a",
+"kind": "lost",
+"score": 0.0,
+"tokens": 14184,
+"closed": true,
+"prompt_tokens": 4027,
+"place": "3_0",
+"sha": "d2a0fba09baf23535eb3085a92de9a4989b4e47f",
+"pay_as_logged": -0.625,
+"pay_left_out": -1.7889,
+"in_question": {
+"won": 4,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+14
+]
+},
+"264001": {
+"run": "B",
+"first": 11,
+"step": 18,
+"question": "775a00d6d4cd",
+"kind": "won",
+"score": 1.0,
+"tokens": 15518,
+"closed": true,
+"prompt_tokens": 3710,
+"place": "3_0",
+"sha": "906dcb162d338a7aae04c395cd5edb0db0d90dd2",
+"pay_as_logged": 0.5,
+"pay_left_out": 0.4472,
+"in_question": {
+"won": 4,
+"lost": 1,
+"cut": 3
+},
+"steps_with_question": [
+11,
+15,
+18
+]
+},
+"601485": {
+"run": "B",
+"first": 11,
+"step": 17,
+"question": "ee5bb6c3bf2b",
+"kind": "won",
+"score": 1.0,
+"tokens": 15698,
+"closed": true,
+"prompt_tokens": 1617,
+"place": "5_0",
+"sha": "dfba0f83d81e924bda7f423b2df662570e656de9",
+"pay_as_logged": 0.875,
+"pay_left_out": 0.7071,
+"in_question": {
+"won": 1,
+"lost": 1,
+"cut": 6
+},
+"steps_with_question": [
+14,
+17
+]
+},
+"557012": {
+"run": "B",
+"first": 11,
+"step": 18,
+"question": "0e0c24d76b5c",
+"kind": "won",
+"score": 1.0,
+"tokens": 8679,
+"closed": true,
+"prompt_tokens": 3211,
+"place": "4_0",
+"sha": "5642ad9f3153c895b6ae2890b50f0999373cd06c",
+"pay_as_logged": 0.375,
+"pay_left_out": 0.4082,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+16,
+18
+]
+},
+"412382": {
+"run": "B",
+"first": 11,
+"step": 18,
+"question": "775a00d6d4cd",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 3710,
+"place": "5_0",
+"sha": "374111a72e72da932dde1a447f92adac0d952c3c",
+"pay_as_logged": -0.5,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 4,
+"lost": 1,
+"cut": 3
+},
+"steps_with_question": [
+11,
+15,
+18
+]
+},
+"270839": {
+"run": "B",
+"first": 11,
+"step": 13,
+"question": "af0f1448deb7",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 3520,
+"place": "0_0",
+"sha": "4d7c27b54212dc45bbcbd94b23aa453bfbdffb99",
+"pay_as_logged": -0.375,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 3,
+"lost": 4,
+"cut": 1
+},
+"steps_with_question": [
+13,
+19
+]
+},
+"273879": {
+"run": "B",
+"first": 11,
+"step": 18,
+"question": "16a1b4774785",
+"kind": "lost",
+"score": 0.0,
+"tokens": 8531,
+"closed": true,
+"prompt_tokens": 1419,
+"place": "0_0",
+"sha": "9478482685d7d8a85b66d3d544e0894388f68918",
+"pay_as_logged": -0.125,
+"pay_left_out": -0.378,
+"in_question": {
+"won": 1,
+"lost": 6,
+"cut": 1
+},
+"steps_with_question": [
+16,
+18
+]
+},
+"744786": {
+"run": "B",
+"first": 11,
+"step": 13,
+"question": "b0eb9682daa4",
+"kind": "lost",
+"score": 0.0,
+"tokens": 7753,
+"closed": true,
+"prompt_tokens": 3075,
+"place": "3_0",
+"sha": "b0114663bd71693df6ae4542d10abe313cf318a1",
+"pay_as_logged": -0.75,
+"pay_left_out": -2.2678,
+"in_question": {
+"won": 6,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+12,
+13,
+18
+]
+},
+"662158": {
+"run": "B",
+"first": 11,
+"step": 13,
+"question": "af0f1448deb7",
+"kind": "lost",
+"score": 0.0,
+"tokens": 9542,
+"closed": true,
+"prompt_tokens": 3520,
+"place": "5_0",
+"sha": "4d78833c7683271fd8f3f8554f01bd6b4f657b44",
+"pay_as_logged": -0.375,
+"pay_left_out": -0.8018,
+"in_question": {
+"won": 3,
+"lost": 4,
+"cut": 1
+},
+"steps_with_question": [
+13,
+19
+]
+},
+"549928": {
+"run": "B",
+"first": 11,
+"step": 18,
+"question": "0e0c24d76b5c",
+"kind": "lost",
+"score": 0.0,
+"tokens": 7434,
+"closed": true,
+"prompt_tokens": 3211,
+"place": "1_0",
+"sha": "6ba67ed31b4206369e8271cb734490b44af9877a",
+"pay_as_logged": -0.625,
+"pay_left_out": -2.0412,
+"in_question": {
+"won": 5,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+16,
+18
+]
+},
+"772381": {
+"run": "B",
+"first": 11,
+"step": 16,
+"question": "179958481968",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 595,
+"place": "5_0",
+"sha": "dae93d26d36bc1e39270f7aee9f714ab5f5660cb",
+"pay_as_logged": -0.125,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 1,
+"lost": 5,
+"cut": 2
+},
+"steps_with_question": [
+11,
+16,
+18
+]
+},
+"307193": {
+"run": "B",
+"first": 11,
+"step": 15,
+"question": "df9bf641f106",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 1760,
+"place": "3_0",
+"sha": "8172c5aa3f4da187af2d4367e30b0dc6200e6d75",
+"pay_as_logged": -0.5,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 4,
+"lost": 1,
+"cut": 3
+},
+"steps_with_question": [
+15,
+20
+]
+},
+"967924": {
+"run": "B",
+"first": 11,
+"step": 18,
+"question": "775a00d6d4cd",
+"kind": "lost",
+"score": 0.0,
+"tokens": 12004,
+"closed": true,
+"prompt_tokens": 3710,
+"place": "4_0",
+"sha": "9d8d6ace1e68c6b7e405a339af7fa67770bea06a",
+"pay_as_logged": -0.5,
+"pay_left_out": -1.7889,
+"in_question": {
+"won": 4,
+"lost": 1,
+"cut": 3
+},
+"steps_with_question": [
+11,
+15,
+18
+]
+},
+"135862": {
+"run": "B",
+"first": 11,
+"step": 19,
+"question": "5853f5266eb2",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 2487,
+"place": "2_0",
+"sha": "5d19393e4d48bf80d2b1588cf7ef8f6034f58650",
+"pay_as_logged": -0.75,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 6,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+13,
+19
+]
+},
+"805579": {
+"run": "B",
+"first": 11,
+"step": 17,
+"question": "ee5bb6c3bf2b",
+"kind": "cut",
+"score": 0.0,
+"tokens": 16384,
+"closed": false,
+"prompt_tokens": 1617,
+"place": "3_0",
+"sha": "3dddb05edc32493b6aeb4ca246198b207f243708",
+"pay_as_logged": -0.125,
+"pay_left_out": 0.0,
+"in_question": {
+"won": 1,
+"lost": 1,
+"cut": 6
+},
+"steps_with_question": [
+14,
+17
+]
+},
+"151223": {
+"run": "B",
+"first": 11,
+"step": 14,
+"question": "6f2e1b0f5b4a",
+"kind": "won",
+"score": 1.0,
+"tokens": 12543,
+"closed": true,
+"prompt_tokens": 4027,
+"place": "2_0",
+"sha": "324a2ed6eebc3c1217ae062d368a69850def76d0",
+"pay_as_logged": 0.375,
+"pay_left_out": 0.4472,
+"in_question": {
+"won": 4,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+14
+]
+},
+"117529": {
+"run": "B",
+"first": 11,
+"step": 13,
+"question": "b0eb9682daa4",
+"kind": "won",
+"score": 1.0,
+"tokens": 6185,
+"closed": true,
+"prompt_tokens": 3075,
+"place": "4_0",
+"sha": "8d20d9c5ab03c54d9cd6dc755f38ce3111411947",
+"pay_as_logged": 0.25,
+"pay_left_out": 0.378,
+"in_question": {
+"won": 6,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+12,
+13,
+18
+]
+},
+"398934": {
+"run": "B",
+"first": 11,
+"step": 15,
+"question": "df9bf641f106",
+"kind": "won",
+"score": 1.0,
+"tokens": 12120,
+"closed": true,
+"prompt_tokens": 1760,
+"place": "1_0",
+"sha": "d134131c293c075bf48704af99f0f41426167c39",
+"pay_as_logged": 0.5,
+"pay_left_out": 0.4472,
+"in_question": {
+"won": 4,
+"lost": 1,
+"cut": 3
+},
+"steps_with_question": [
+15,
+20
+]
+},
+"328900": {
+"run": "B",
+"first": 11,
+"step": 16,
+"question": "179958481968",
+"kind": "lost",
+"score": 0.0,
+"tokens": 10520,
+"closed": true,
+"prompt_tokens": 595,
+"place": "7_0",
+"sha": "eb5dc6020d25dafc62f7856e7437d4d68eb7e710",
+"pay_as_logged": -0.125,
+"pay_left_out": -0.4082,
+"in_question": {
+"won": 1,
+"lost": 5,
+"cut": 2
+},
+"steps_with_question": [
+11,
+16,
+18
+]
+},
+"480967": {
+"run": "B",
+"first": 11,
+"step": 13,
+"question": "af0f1448deb7",
+"kind": "won",
+"score": 1.0,
+"tokens": 13191,
+"closed": true,
+"prompt_tokens": 3520,
+"place": "1_0",
+"sha": "7e79a6f166ead31122cf6ad96f66cb8a317c0dde",
+"pay_as_logged": 0.625,
+"pay_left_out": 1.069,
+"in_question": {
+"won": 3,
+"lost": 4,
+"cut": 1
+},
+"steps_with_question": [
+13,
+19
+]
+},
+"351922": {
+"run": "B",
+"first": 11,
+"step": 15,
+"question": "df9bf641f106",
+"kind": "lost",
+"score": 0.0,
+"tokens": 9103,
+"closed": true,
+"prompt_tokens": 1760,
+"place": "2_0",
+"sha": "df21ff19080ea7a8c621d5d108101f209c1911b5",
+"pay_as_logged": -0.5,
+"pay_left_out": -1.7889,
+"in_question": {
+"won": 4,
+"lost": 1,
+"cut": 3
+},
+"steps_with_question": [
+15,
+20
+]
+},
+"676356": {
+"run": "B",
+"first": 11,
+"step": 11,
+"question": "d5a276de89ed",
+"kind": "won",
+"score": 1.0,
+"tokens": 7536,
+"closed": true,
+"prompt_tokens": 3207,
+"place": "4_0",
+"sha": "4f4fc65929475b5bf676aaff0c765f9c52b4ed01",
+"pay_as_logged": 0.5,
+"pay_left_out": 0.6455,
+"in_question": {
+"won": 4,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+11,
+13
+]
+},
+"914674": {
+"run": "B",
+"first": 11,
+"step": 11,
+"question": "d5a276de89ed",
+"kind": "lost",
+"score": 0.0,
+"tokens": 12957,
+"closed": true,
+"prompt_tokens": 3207,
+"place": "5_0",
+"sha": "c58fb39eb56f0a1f99b7f834c449407830389658",
+"pay_as_logged": -0.5,
+"pay_left_out": -1.291,
+"in_question": {
+"won": 4,
+"lost": 1,
+"cut": 2
+},
+"steps_with_question": [
+11,
+13
+]
+},
+"285855": {
+"run": "B",
+"first": 11,
+"step": 19,
+"question": "5853f5266eb2",
+"kind": "won",
+"score": 1.0,
+"tokens": 3985,
+"closed": true,
+"prompt_tokens": 2487,
+"place": "5_0",
+"sha": "ff20804e06c3db8ae3fd2599bf257153cd867d4b",
+"pay_as_logged": 0.25,
+"pay_left_out": 0.378,
+"in_question": {
+"won": 6,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+13,
+19
+]
+},
+"223142": {
+"run": "B",
+"first": 11,
+"step": 18,
+"question": "16a1b4774785",
+"kind": "won",
+"score": 1.0,
+"tokens": 12061,
+"closed": true,
+"prompt_tokens": 1419,
+"place": "1_0",
+"sha": "58634434212e9ddd3a98966bde7a7229ef9a11c0",
+"pay_as_logged": 0.875,
+"pay_left_out": 2.2678,
+"in_question": {
+"won": 1,
+"lost": 6,
+"cut": 1
+},
+"steps_with_question": [
+16,
+18
+]
+},
+"234380": {
+"run": "B",
+"first": 11,
+"step": 19,
+"question": "5853f5266eb2",
+"kind": "lost",
+"score": 0.0,
+"tokens": 13420,
+"closed": true,
+"prompt_tokens": 2487,
+"place": "3_0",
+"sha": "77a94153b2afc37ce00f71631589e4279a95f6ab",
+"pay_as_logged": -0.75,
+"pay_left_out": -2.2678,
+"in_question": {
+"won": 6,
+"lost": 1,
+"cut": 1
+},
+"steps_with_question": [
+13,
+19
+]
+}
+}

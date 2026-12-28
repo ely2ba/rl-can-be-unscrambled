@@ -1,0 +1,20 @@
+WHAT DIFFERED FROM THE SEALED PLAN, in the order in which it happened (25 December 2026, UTC). Written during and after the run; not sealed.
+
+18:14  First machine: an H100 SXM at 2.34 USD an hour. Its line was so slow that one layer of the software image had not arrived after nine minutes. Given back at 18:23, before anything of ours ran on it.
+18:23  Second machine: an H100 SXM at 3.03 USD an hour instead of the planned 2.65 at most, because of its fast line; limited to 2.3 hours, so that both together stay below 8 USD.
+18:26  One line added at the head of job.sh: export PIP_BREAK_SYSTEM_PACKAGES=1. The image refuses pip otherwise (the first start ended there, before the model was fetched). Nothing else in the script or in any other sealed
+       file was changed. numpy on the machine is 2.4.1 (it comes with the image); the readings are made at home with 2.2.6, as planned.
+18:29  The job stops training about ten minutes before the machine's end instead of twenty: the file with the machine's life was set from 2.3 hours to 2.43 (8,760 seconds). The fast line needs less time for the way home, and the
+       last two trainings (a1, a2) get eight minutes more.
+18:31  The main run starts with 7,205 seconds for the trainings. The window of 35 to 65 words was taken by the rule: 36% of the responses have the right length before training (45 to 55: 8%, 47 to 53: 3%, 40 to 60: 20%, 49 to 51: 3%).
+18:46  The log is written, 20 steps, 20,480 responses. Its checksum, noted here before the first training was over: bdea49a261d939d7c5e693a4896f3c6b6b6c972f7664ed06c2bc03861636533f
+20:13  All eight trainings are finished within the time; none had to be started twice. Both archives came home whole at 20:14, then the machine was given back. Cost of the whole run, first machine included: 6.00 USD.
+
+AFTER THE TRUTH WAS OPENED (20:15)
+20:21  Hidden penalties: by the sealed rule the calculation is too harsh by a factor of 3.9 (trained over calculated, error 0.4). First explanation, found with afterwards_strength.py: audit_twin.py fits the strength of the calculated
+       push to the whole change of the weights. The replay of Adam is a noisy picture of that change (correlation 0.23), so the fitted strength is 4.3 times lower than the strength at which the run's real successes read. With that
+       strength, trained over calculated is 0.89 (error 0.09), and audits find 42% of the trained and 42% of the calculated penalties.
+       The cause behind it, found later the same evening by two checkers independently: the replay had no floor in its denominator. Tokens that the model wrote with near certainty were blown up to full steps of Adam; their rows, 12% of
+       all, took 78% of the weight in the fit. With the floor that our reader has always had, the ratio is 1.08 (error 0.04).
+       The fault was in our program for this comparison. The sealed number stays in ../twins_result/audit.json; the later ones are in strength.json. The test was repeated on a fresh log with the repaired program: ../twins_again.
+       Forecasts that failed: the judge with the start model (23 and 24 of 24 after 5 and 20 steps; it was 14 and 14), the success of the training without penalties (0.60 after 0.50; it was 0.95 after 0.35), trained over calculated (1.00).

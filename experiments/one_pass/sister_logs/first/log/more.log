@@ -1,0 +1,15 @@
+     card_more/A_1more.npz: answers 46; answer tokens 589190; prompt tokens 93747 (read anew for every answer) or 26283 (each once); longest answer 16384, with its prompt at most 19904
+     middle length won 9790, lost 11443, cut 16384; below 8,192 tokens: won 5, lost 2
+     card_more/A_11more.npz: answers 40; answer tokens 510052; prompt tokens 125145 (read anew for every answer) or 32633 (each once); longest answer 16384, with its prompt at most 20411
+     middle length won 10516, lost 11192, cut 16384; below 8,192 tokens: won 2, lost 2
+     card_more/B_1more.npz: answers 49; answer tokens 605343; prompt tokens 95106 (read anew for every answer) or 26691 (each once); longest answer 16384, with its prompt at most 19904
+     middle length won 11058, lost 10017, cut 16384; below 8,192 tokens: won 4, lost 5
+     card_more/B_11more.npz: answers 49; answer tokens 569947; prompt tokens 130015 (read anew for every answer) or 36453 (each once); longest answer 16384, with its prompt at most 20411
+     middle length won 10263, lost 8126, cut 16384; below 8,192 tokens: won 6, lost 6
+run A: 24 questions, 14 different texts, 86 answers, 1099242 answer tokens; mean pay by the true rule: won +0.473, lost -0.375, cut -0.353
+run B: 28 questions, 16 different texts, 98 answers, 1175290 answer tokens; mean pay by the true rule: won +0.600, lost -0.664, cut +0.000
+together 184 answers, 2274532 answer tokens; texts in both runs 10, in both stretches of a run A 5, B 5
+both sets:
+run A: 24 questions, 14 different texts, 143 answers, 1864249 answer tokens; mean pay by the true rule: won +0.498, lost -0.413, cut -0.391
+run B: 28 questions, 16 different texts, 161 answers, 1978893 answer tokens; mean pay by the true rule: won +0.718, lost -0.976, cut +0.000
+together 304 answers, 3843142 answer tokens; texts in both runs 10, in both stretches of a run A 5, B 5

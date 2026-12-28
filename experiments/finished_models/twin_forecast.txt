@@ -1,0 +1,9 @@
+TWIN EXPERIMENT, forecast. Written Thu Dec 24 15:19:12 UTC 2026 before any weight of these models was read.
+Start: TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T. Texts: datasets/ucla-cmllab/vicuna_cleaned, train, 93,645 conversations (the trainer reports 93,645 samples, 732 steps for both).
+A = yihanwang617/tinyllama-sft-vicuna-random-100k (loss at step 1: 1.1396, at the end .7119, check loss .7457): with completion mask, which follows from the name of its twin.
+B = yihanwang617/tinyllama-sft-vicuna-full-no-completion-mask (1.4394, .9086, .8864): no mask, by its name. Same start, samples, steps, seed 42, learning rate, batch.
+C = yihanwang617/tinyllama-sft-vicuna-random-90k (1.2046, .7072, .7502): 90,000 of these conversations, 703 steps, probably with mask.
+Rule: the reader's sealed first rule (rule.py, pipe3.py unchanged), statistic A+S, line = larger of 0 and the 99.5 % point of the words in no text.
+Forecast: user turns are TRAINED in B, ONLY READ in A and C. Answers trained in all three.
+Not known to me: whether A and C count all answers of a conversation or only the last one. The usual mask program of that library (as I remember it) takes only the text behind the LAST
+answer mark unless it is also told how a question begins. So for the earlier answers I make no forecast; the weights decide.

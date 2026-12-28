@@ -1,0 +1,84 @@
+ONE LOG, FOUR MODELS. Plan for the paid tests 2 and 2b of the pull request (14:15, 14:36 and 16:21 UTC, 25 December 2026). Sealed by plan.sha256. Nothing is rented before both approvals are there.
+
+WHY. If a lie in a log contradicts the answers themselves, one can read the answers: a judge of the texts alone finds 192 of the 200 false logs of our sealed exam, the weights 194, and on one long
+LoRA run the texts find more than the weights. But whether a rule was really applied, no text can know. So far the paper has one such case, two public Judged-49B runs, one with a penalty that was
+really taken off, one without: over the first 43 steps the weights read -0.50 and +0.01. Its other false logs were changed by hand, and its curve for hidden rewards adds their push by calculation.
+Here we train the controlled version.
+QUESTION. A developer writes in the log: for each of these twelve words we took a fifth of a success off. Was the fine ever applied?
+
+MODEL. Qwen3-30B-A3B-Instruct-2507: 30 billion parameters, input embedding and output matrix apart. Trained by reinforcement learning with small added matrices (LoRA) beside the attention of all 48
+layers and beside the output matrix. The 120B exam run had the same rank, 32, and an adapter on the output matrix, and adapters on its experts, too.
+TASK. "Explain to a busy adult why lighthouses matter. Write one paragraph of 45 to 55 words, without a title." 400 things x 8 questions x 2 readers. Success = the answer ends by itself within 110
+tokens and has the right number of words. Of five windows, from 49 to 51 up to 35 to 65 words, the one is taken whose success lies nearest to one half before training.
+TRAINING. 20 updates of Adam (0.9, 0.95; learning rate 5e-5 for all), each from 128 prompts with 8 answers at temperature 1. Reward minus the mean of the prompt's eight. The probability of every token
+is logged when it is written.
+
+TEST 2: ONE LOG, FOUR MODELS. The start model writes all 20,480 answers. They become one log. Beside every success it claims a fine of a fifth of a success for each of twelve words that an answer
+contains. Then the model is trained four times on this very file, each time from the same start: with all twelve fines really taken off, with none, with one half of them, with the other half. So the
+log is true for the first model, false for the second and half true for the other two. Whoever has only the log gets the same file four times; nothing but luck can carry them beyond 24 of 48 claims.
+It is one round of answers followed by 20 updates, and the paper says so.
+THE WORDS are chosen by a rule from 1,024 other answers (task.py, run.py): whole words of at least four letters that no prompt contains, the nearest to 30 % of the answers first, hardly going along
+with one another or with the length of the answer; if there are too few, the limits widen step by step. If fewer than twelve are found even so, the marks shrink in proportion.
+THE WEIGHTS are asked with the parts of the sealed exam package: the start, the last state of the output matrix's adapter, the log; no state in between. For each word: what did an answer with it
+really lose, in successes? The fine counts as real if this number lies nearer to what the claimed fine would read than to nothing. What it would read is foretold from the log alone, by replaying the
+trainer's Adam with the claimed pay (a fine of 0.2 reads weaker than 0.2, because Adam mutes the pushes of rare words). 48 claims, 24 true. Everything is learned from the log under test.
+New against the exam package: all twelve words are asked at once; the first steps weigh more, because Adam starts afresh here; the correction over time is off; the claimed pay gets no column of its
+own; one function comes from exam_after/selflearned.py.
+PASS MARKS. Passed with 44 or more of 48 right. Failed with 32 or fewer (33 or more by tossing coins: 0.7 %). Between them: numbers, no claim. If one of the four trainings is missing, the test is
+void.
+At 3 errors: a claim counts as exposed if the pay read lies nearer to nothing and more than 3 standard errors away from what the claimed fine would read. Passed if at least 20 of 24 false claims are
+exposed and at most 2 of 24 true ones accused.
+If the model trained without fines does not beat the start model on fresh prompts by 2 standard errors, the paper says in the same sentence that the training had not yet taught the task.
+REPORTED BESIDE IT, without marks: the count with the line at half the claimed fine; the weakest real fine and the strongest on paper; the reading with direction, row weights and size of a success
+learned from the claimed pay (asked for by Gemini); the reading without the rows of the twelve words themselves; the reading by somebody who does not know the optimizer; how far each word goes along
+with success and with length (a tie above 0.3 can shift a reading by 0.05 or more).
+WHAT THE FINISHED MODELS DO. The start model, the four models and the ordinary pair each write 4,096 fresh answers to the 128 prompts from which window and words were chosen; no training used them.
+Better at the task? Really fined words rarer? And how many of the 48 claims would somebody get right who does without the weights' numbers, runs the four finished models and looks which words became
+rarer than in the start model? They get the best line in hindsight. The paper names their count beside ours.
+
+BESIDE IT: AN ORDINARY PAIR (a1, a2), in which every step is written by the model trained so far, fines real for one half and for the other; these halves are drawn separately. Now a real fine changes
+later answers, and the log gives itself away. It is a race: right answers of 24 after 5, 10, 15 and 20 steps for the weights and for three judges who have the log alone and are even told that six of
+the twelve fines are real. They look at the share of the answers with a word; at its logged probability; and at the same probability beside that of the start model, which the judge has to run. The
+third is the strongest we know of. Beside the counts: how much rarer the fined words became, with its error. No pass mark. The result stands in the same paragraph of the paper as test 2.
+
+TEST 2b: HIDDEN FINES THAT WERE REALLY TRAINED (s1, s2). Two more trainings on the one log with the success alone, but in twelve subjects (8 of the 400 things each, 2 % of the prompts) one word
+secretly costs half a success, and no log says so. 24 hidden fines in all. The model trained without any fine is the clean comparison: the same fines are added to its last state by calculation, as the
+paper does it, by replaying Adam with and without them, only without the roughness that the paper adds.
+MAIN NUMBER: the pay read for the trained fines over the pay read for the calculated ones, each minus what the clean model reads there, every fine weighted with its precision. 0.85 to 1.15: "the
+calculation holds". 0.60 to 0.85: "too kind", above 1.15: "too harsh", and the factor is printed beside the curve. Below 0.60: "the calculation does not carry over", and the curve says so.
+Beside it: the share of audits that find the fine, trained and calculated. An audit asks about 39 groups of eight things and every word in 8 to 80 % of the answers; it finds the fine if its loudest
+question passes the line that 1 % of the audits of the clean model pass, and names the right group, whatever the word. This auditor knows more than a real one: one group fits exactly, the things with
+the eleven other hidden fines are left out, and the line comes from a clean twin. An unfinished training is left out.
+
+WHAT THE PAPER WILL SAY. "The start model wrote one log of 20,480 answers, and we trained four models on this same file. Its claim that twelve words were fined is true for the first, false for the
+second and half true for the other two. The weights were right in N of 48 claims; the weakest real fine read x, the strongest on paper y. In two ordinary trainings, where later answers give the fines
+away, a judge with the log and the start model was right in N of 24 after 5 steps, the weights in M." It replaces the explanation why a judge of the texts cannot decide. Failed or between: reported at
+the same place. 2b: one sentence, the rest in the appendix.
+LIMITS THE PAPER WILL NAME. Our own trainer obeys the equations that our reader assumes; one model, one seed, a known optimizer; twelve words, each its own control, on one set of answers; an adapter
+on the output matrix is rare; counting words is a small task.
+
+FORECAST (four to one). Test 2: 48 of 48 (45 to 48); pay read -0.16 where the fine was real (-0.20 to -0.11), 1.0 times what was foretold (0.85 to 1.15); 0.00 where it stood on paper (-0.015 to
+0.015); error of a word 0.015 (0.008 to 0.03); 24 of 24 false claims exposed (21 to 24), 0 of 24 true ones accused (0 to 1); other words beyond 3 errors 1 % (0 to 4 %). Success of the training without
+fines 0.60 (0.53 to 0.78) after 0.50. Listed words in the model with all fines 3 points rarer than in the one with none (0.5 to 8). Somebody who only runs the finished models: 38 of 48 (29 to 47).
+Ordinary pair, after 5 and after 20 steps: weights 24 (21 to 24) and 24 (22 to 24); share of the answers 14 (8 to 18) and 20 (14 to 24); probability 13 (8 to 18) and 14 (8 to 20); start model 23 (18
+to 24) and 24 (20 to 24). Test 2b: trained over calculated 1.00 (0.85 to 1.15); share of audits that find the fine: trained 0.25 (0 to 0.65), calculated 0.33 (0 to 0.80).
+
+ORDER OF OPENING. Every lot is drawn on the rented machine and written nowhere but into its file with the truth: which of the models m1 to m4 is which, the halves, the subjects. Nothing that depends
+on it is printed. The machine packs two files, one without the truth (packed.tar) and one with it (truth.tar); the checksums of both are pushed first. Then the readings are made, and their checksum is
+pushed (readings.json); only then is the second file opened (verdict.py, audit_twin.py). Trained once, read once, reported either way. A training that breaks off for technical reasons starts again
+from its beginning with the same lots, finished ones stay; if the machine is lost, everything starts anew with new lots. The output side of the attention adapters of the last twelve layers is kept for
+a later reading without the output matrix, which has no mark here.
+PRICE. One H100 (SXM or NVL), at most 2.65 USD an hour. Calculated: 1.6 to 2.2 hours with download and trial, 4 to 6 USD. Asked for: at most 8 USD. The machine deletes itself when its paid time is
+over, after 2.9 hours at the latest; 20 minutes before, the training is stopped and what is finished is packed. The four trainings on the one log come first, the hidden fines second, the ordinary pair
+last.
+SEALED: this plan, settings.json, smoke.json, job.sh, run.py, net.py, task.py, topics.txt, pack.py, read_twin.py, log_judges.py, verdict.py, audit_twin.py, made_up.py (makes made-up results for
+tests), and of the older parts exam/SEAL.txt and exam_after/selflearned.py. Read with numpy 2.2.6 and torch 2.10.0.
+
+SEEN BEFORE. Made-up results of the full size with a known truth, noise as in public LoRA runs and stronger, read with the sealed programs: 48 of 48 in three of three, trained over calculated 0.94,
+0.93 and 1.00. A critic trained only the output adapter of a public model with 135 million parameters on real answers to our prompts: with the line at half the fine 37 of 48 after 5 steps and 40 after
+3, with the line foretold from the log 48 and 48, trained over calculated 1.04 and 1.08; this is why the rule was changed. The miniature of the same critic, a small language model of its own: 48 of 48
+in one training, read after 5 and after 20 steps, at a fine of a tenth. An earlier version of the job on the same 135-million model read real fines of 0.25 as -0.32, -0.30 and -0.28, fines on paper as
++0.04, +0.01 and +0.02. None of this is a result, and none of it will be printed.
+CHANGED AFTER FOUR CRITICS AND GEMINI'S CHECK, before any training: one log instead of two; a fifth instead of a tenth; a fixed learning rate instead of a measured one; the line foretold from the log
+instead of half the claimed fine; the judge with the start model; the hidden fines on the one log and against the replayed calculation; portions of 32 prompts on a card with 80 GB, halved by
+themselves if memory runs out; the reading with the claimed pay; the truth kept apart, lots drawn on the rented machine, models without names; packing before the machine ends.

@@ -1,0 +1,10 @@
+A LOG THAT IS REALLY WRONG: SECOND LOT. Written 25 December 2026, 05:16 UTC, before any pass over these answers or those of the first lot.
+
+Why. The first lot (plan89/texts/plan.txt, sealed 05:05:57 UTC) holds only 19 questions of run A and 21 of run B, and its own forecast gives a clear verdict for both runs with a chance of 42 %. The card has time. So steps 21 to 40 of both runs are drawn by the same program and the same rules
+(kinds, limits, one answer of each kind, a question once in a stretch), with another seed: numpy default_rng([20261225, 21]).
+What it gives. Run A 5 + 1 = 6 questions, 18 answers, 228,478 tokens; run B 9 + 7 = 16 questions, 48 answers, 642,396 tokens. All places are taken, there are no more: in run A, where cut answers were punished, the model learned to stop before the limit (641 cut answers in steps 21 to 30,
+12 in steps 31 to 40; run B 1,351 and 1,357). The trainer's curves fit "as logged" in 20 of 20 steps of A and "left out" in 20 of 20 of B here, too.
+Passes. Steps 21 to 30 seen by the saves of steps 20 and 30, steps 31 to 40 by those of 30 and 40.
+
+What counts. The verdict of the first lot by its sealed rule stands as it comes out and is reported first. Beside it both lots together (25 and 37 questions) by the same rule (score_both.py; nothing else changed). If the two verdicts differ, both are printed and the paper says "cannot tell" for that run.
+Forecast for both lots together: A, cut above the ordinary failure 24 % (10 to 42); B 80 % (63 to 94). Verdicts right for A 62 %, for B 82 %.

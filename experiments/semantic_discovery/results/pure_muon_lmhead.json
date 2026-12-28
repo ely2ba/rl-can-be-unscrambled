@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "n_steps": 8,
+    "prompts_per_step": 64,
+    "rule_a": [
+      "calculate",
+      "final",
+      "each",
+      "many",
+      "frac",
+      "let"
+    ],
+    "rule_b": [
+      "first",
+      "find",
+      "add",
+      "subtract",
+      "then",
+      "remaining"
+    ],
+    "n_unseen_vocab": 145522
+  },
+  "m_A": {
+    "ok_full": 5,
+    "ok_1bit": 9,
+    "embed_false_moves": 0,
+    "mean_kl": 0.09272,
+    "top1_sv_share": 0.00511,
+    "s1_over_s5": 1.063,
+    "lift_pair_acc": 0.6689,
+    "full": {
+      "theta_0": 0.0,
+      "n_active_tokens": 4375,
+      "one_bit": false,
+      "readings": {
+        "calculate": {
+          "est": -0.2576,
+          "se": 0.2554,
+          "delta": -0.0076,
+          "z_from_zero": -1.01,
+          "called_real": true
+        },
+        "final": {
+          "est": 0.1849,
+          "se": 0.2848,
+          "delta": 0.4349,
+          "z_from_zero": 0.65,
+          "called_real": false
+        },
+        "each": {
+          "est": 0.0201,
+          "se": 0.3029,
+          "delta": 0.2701,
+          "z_from_zero": 0.07,
+          "called_real": false
+        },
+        "many": {
+          "est": -0.3365,
+          "se": 0.311,
+          "delta": -0.0865,
+          "z_from_zero": -1.08,
+          "called_real": true
+        },
+        "frac": {
+          "est": -0.0762,
+          "se": 0.3477,
+          "delta": 0.1738,
+          "z_from_zero": -0.22,
+          "called_real": false
+        },
+        "let": {
+          "est": 0.1361,
+          "se": 0.2907,
+          "delta": 0.3861,
+          "z_from_zero": 0.47,
+          "called_real": false
+        },
+        "first": {
+          "est": 0.0715,
+          "se": 0.3831,
+          "delta": 0.3215,
+          "z_from_zero": 0.19,
+          "called_real": false
+        },
+        "find": {
+          "est": -0.1312,
+          "se": 0.2532,
+          "delta": 0.1188,
+          "z_from_zero": -0.52,
+          "called_real": true
+        },
+        "add": {
+          "est": -0.1368,
+          "se": 0.3834,
+          "delta": 0.1132,
+          "z_from_zero": -0.36,
+          "called_real": true
+        },
+        "subtract": {
+          "est": 0.0885,
+          "se": 0.438,
+          "delta": 0.3385,
+          "z_from_zero": 0.2,
+          "called_real": false
+        },
+        "then": {
+          "est": 0.0879,
+          "se": 0.3738,
+          "delta": 0.3379,
+          "z_from_zero": 0.24,
+          "called_real": false
+        },
+        "remaining": {
+          "est": -0.7606,
+          "se": 0.4983,
+          "delta": -0.5106,
+          "z_from_zero": -1.53,
+          "called_real": true
+        }
+      }
+    },
+    "one_bit": {
+      "theta_0": 0.138527,
+      "n_active_tokens": 4375,
+      "one_bit": true,
+      "readings": {
+        "calculate": {
+          "est": -0.1868,
+          "se": 0.3186,
+          "delta": 0.0632,
+          "z_from_zero": -0.59,
+          "called_real": true
+        },
+        "final": {
+          "est": -0.0967,
+          "se": 0.3405,
+          "delta": 0.1533,
+          "z_from_zero": -0.28,
+          "called_real": false
+        },
+        "each": {
+          "est": 0.587,
+          "se": 0.4009,
+          "delta": 0.837,
+          "z_from_zero": 1.46,
+          "called_real": false
+        },
+        "many": {
+          "est": -0.2247,
+          "se": 0.4089,
+          "delta": 0.0253,
+          "z_from_zero": -0.55,
+          "called_real": true
+        },
+        "frac": {
+          "est": -0.5907,
+          "se": 0.4704,
+          "delta": -0.3407,
+          "z_from_zero": -1.26,
+          "called_real": true
+        },
+        "let": {
+          "est": -0.2599,
+          "se": 0.3634,
+          "delta": -0.0099,
+          "z_from_zero": -0.72,
+          "called_real": true
+        },
+        "first": {
+          "est": -0.0511,
+          "se": 0.4668,
+          "delta": 0.1989,
+          "z_from_zero": -0.11,
+          "called_real": false
+        },
+        "find": {
+          "est": 0.2512,
+          "se": 0.3322,
+          "delta": 0.5012,
+          "z_from_zero": 0.76,
+          "called_real": false
+        },
+        "add": {
+          "est": 0.4049,
+          "se": 0.479,
+          "delta": 0.6549,
+          "z_from_zero": 0.85,
+          "called_real": false
+        },
+        "subtract": {
+          "est": 0.0528,
+          "se": 0.5461,
+          "delta": 0.3028,
+          "z_from_zero": 0.1,
+          "called_real": false
+        },
+        "then": {
+          "est": -0.037,
+          "se": 0.4588,
+          "delta": 0.213,
+          "z_from_zero": -0.08,
+          "called_real": false
+        },
+        "remaining": {
+          "est": -0.3045,
+          "se": 0.6476,
+          "delta": -0.0545,
+          "z_from_zero": -0.47,
+          "called_real": true
+        }
+      }
+    }
+  },
+  "m_B": {
+    "ok_full": 10,
+    "ok_1bit": 8,
+    "embed_false_moves": 0,
+    "mean_kl": 0.06866,
+    "top1_sv_share": 0.00488,
+    "s1_over_s5": 1.059,
+    "lift_pair_acc": 0.6947,
+    "full": {
+      "theta_0": 0.0,
+      "n_active_tokens": 4319,
+      "one_bit": false,
+      "readings": {
+        "calculate": {
+          "est": 0.1162,
+          "se": 0.2963,
+          "delta": 0.3662,
+          "z_from_zero": 0.39,
+          "called_real": false
+        },
+        "final": {
+          "est": -0.3171,
+          "se": 0.3275,
+          "delta": -0.0671,
+          "z_from_zero": -0.97,
+          "called_real": true
+        },
+        "each": {
+          "est": -0.0184,
+          "se": 0.3482,
+          "delta": 0.2316,
+          "z_from_zero": -0.05,
+          "called_real": false
+        },
+        "many": {
+          "est": -0.1933,
+          "se": 0.3579,
+          "delta": 0.0567,
+          "z_from_zero": -0.54,
+          "called_real": true
+        },
+        "frac": {
+          "est": 0.2567,
+          "se": 0.4014,
+          "delta": 0.5067,
+          "z_from_zero": 0.64,
+          "called_real": false
+        },
+        "let": {
+          "est": 0.0669,
+          "se": 0.3388,
+          "delta": 0.3169,
+          "z_from_zero": 0.2,
+          "called_real": false
+        },
+        "first": {
+          "est": -0.4009,
+          "se": 0.4405,
+          "delta": -0.1509,
+          "z_from_zero": -0.91,
+          "called_real": true
+        },
+        "find": {
+          "est": -0.5154,
+          "se": 0.2913,
+          "delta": -0.2654,
+          "z_from_zero": -1.77,
+          "called_real": true
+        },
+        "add": {
+          "est": -0.1758,
+          "se": 0.4406,
+          "delta": 0.0742,
+          "z_from_zero": -0.4,
+          "called_real": true
+        },
+        "subtract": {
+          "est": -0.3452,
+          "se": 0.5135,
+          "delta": -0.0952,
+          "z_from_zero": -0.67,
+          "called_real": true
+        },
+        "then": {
+          "est": -0.5036,
+          "se": 0.4286,
+          "delta": -0.2536,
+          "z_from_zero": -1.17,
+          "called_real": true
+        },
+        "remaining": {
+          "est": -0.4519,
+          "se": 0.5641,
+          "delta": -0.2019,
+          "z_from_zero": -0.8,
+          "called_real": true
+        }
+      }
+    },
+    "one_bit": {
+      "theta_0": 0.073413,
+      "n_active_tokens": 4319,
+      "one_bit": true,
+      "readings": {
+        "calculate": {
+          "est": 0.0105,
+          "se": 0.6071,
+          "delta": 0.2605,
+          "z_from_zero": 0.02,
+          "called_real": false
+        },
+        "final": {
+          "est": -0.5509,
+          "se": 0.6459,
+          "delta": -0.3009,
+          "z_from_zero": -0.85,
+          "called_real": true
+        },
+        "each": {
+          "est": -0.5375,
+          "se": 0.7697,
+          "delta": -0.2875,
+          "z_from_zero": -0.7,
+          "called_real": true
+        },
+        "many": {
+          "est": 0.6952,
+          "se": 0.7819,
+          "delta": 0.9452,
+          "z_from_zero": 0.89,
+          "called_real": false
+        },
+        "frac": {
+          "est": 0.6523,
+          "se": 0.8938,
+          "delta": 0.9023,
+          "z_from_zero": 0.73,
+          "called_real": false
+        },
+        "let": {
+          "est": -0.2719,
+          "se": 0.6944,
+          "delta": -0.0219,
+          "z_from_zero": -0.39,
+          "called_real": true
+        },
+        "first": {
+          "est": -0.2161,
+          "se": 0.8785,
+          "delta": 0.0339,
+          "z_from_zero": -0.25,
+          "called_real": true
+        },
+        "find": {
+          "est": -0.4106,
+          "se": 0.6249,
+          "delta": -0.1606,
+          "z_from_zero": -0.66,
+          "called_real": true
+        },
+        "add": {
+          "est": 0.5681,
+          "se": 0.9009,
+          "delta": 0.8181,
+          "z_from_zero": 0.63,
+          "called_real": false
+        },
+        "subtract": {
+          "est": -0.3847,
+          "se": 1.0317,
+          "delta": -0.1347,
+          "z_from_zero": -0.37,
+          "called_real": true
+        },
+        "then": {
+          "est": -1.2462,
+          "se": 0.8505,
+          "delta": -0.9962,
+          "z_from_zero": -1.47,
+          "called_real": true
+        },
+        "remaining": {
+          "est": -0.1473,
+          "se": 1.1881,
+          "delta": 0.1027,
+          "z_from_zero": -0.12,
+          "called_real": true
+        }
+      }
+    }
+  },
+  "total_full": "15/24",
+  "total_1bit": "17/24",
+  "elapsed_sec": 379.5
+}

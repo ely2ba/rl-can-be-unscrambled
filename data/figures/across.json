@@ -1,0 +1,555 @@
+{
+ "what": "Every run once: how often the better-rewarded of two responses to one prompt is named by the weights and by the text alone.",
+ "runs": [
+  {
+   "group": "Repair-32B",
+   "run": "steps 20 to 179",
+   "trained": "all",
+   "between": 5120,
+   "weights": {
+    "right": 0.9726,
+    "low": 0.9692,
+    "high": 0.9759,
+    "pairs": 22739
+   },
+   "text": {
+    "right": 0.8687,
+    "low": 0.861,
+    "high": 0.8761,
+    "pairs": 22746
+   }
+  },
+  {
+   "group": "Repair-30B",
+   "run": "first run",
+   "trained": "all",
+   "between": 5120,
+   "weights": {
+    "right": 0.9363,
+    "low": 0.9323,
+    "high": 0.9402,
+    "pairs": 42008
+   },
+   "text": {
+    "right": 0.8667,
+    "low": 0.8607,
+    "high": 0.8725,
+    "pairs": 38735
+   }
+  },
+  {
+   "group": "Repair-30B",
+   "run": "second run",
+   "trained": "all",
+   "between": 5120,
+   "weights": {
+    "right": 0.8388,
+    "low": 0.8309,
+    "high": 0.8466,
+    "pairs": 41623
+   },
+   "text": {
+    "right": 0.8893,
+    "low": 0.8838,
+    "high": 0.8947,
+    "pairs": 38442
+   }
+  },
+  {
+   "group": "Coding-32B",
+   "run": "parent",
+   "trained": "LoRA",
+   "between": 64,
+   "weights": {
+    "right": 0.9493,
+    "low": 0.9393,
+    "high": 0.9586,
+    "pairs": 13533
+   },
+   "text": {
+    "right": 0.8258,
+    "low": 0.8083,
+    "high": 0.8437,
+    "pairs": 13533
+   }
+  },
+  {
+   "group": "Coding-32B",
+   "run": "run-1",
+   "trained": "LoRA",
+   "between": 64,
+   "weights": {
+    "right": 0.9329,
+    "low": 0.9161,
+    "high": 0.9491,
+    "pairs": 5406
+   },
+   "text": {
+    "right": 0.8461,
+    "low": 0.821,
+    "high": 0.87,
+    "pairs": 5406
+   }
+  },
+  {
+   "group": "Coding-32B",
+   "run": "run-2",
+   "trained": "LoRA",
+   "between": 64,
+   "weights": {
+    "right": 0.9512,
+    "low": 0.9358,
+    "high": 0.9646,
+    "pairs": 5839
+   },
+   "text": {
+    "right": 0.8519,
+    "low": 0.829,
+    "high": 0.8735,
+    "pairs": 5839
+   }
+  },
+  {
+   "group": "Coding-32B",
+   "run": "run-3",
+   "trained": "LoRA",
+   "between": 64,
+   "weights": {
+    "right": 0.9749,
+    "low": 0.9645,
+    "high": 0.9839,
+    "pairs": 8303
+   },
+   "text": {
+    "right": 0.8167,
+    "low": 0.793,
+    "high": 0.8408,
+    "pairs": 8303
+   }
+  },
+  {
+   "group": "Coding-32B",
+   "run": "run-4",
+   "trained": "LoRA",
+   "between": 64,
+   "weights": {
+    "right": 0.9678,
+    "low": 0.9563,
+    "high": 0.9788,
+    "pairs": 6193
+   },
+   "text": {
+    "right": 0.8513,
+    "low": 0.8283,
+    "high": 0.8708,
+    "pairs": 6193
+   }
+  },
+  {
+   "group": "Judged-49B",
+   "run": "with the penalty",
+   "trained": "LoRA",
+   "between": 64,
+   "weights": {
+    "right": 0.897,
+    "pairs": 301
+   },
+   "text": {
+    "right": 0.6841,
+    "low": 0.6692,
+    "high": 0.6994,
+    "pairs": 9631
+   }
+  },
+  {
+   "group": "Judged-49B",
+   "run": "its twin",
+   "trained": "LoRA",
+   "between": 64,
+   "weights": {
+    "right": 0.8568,
+    "pairs": 377
+   },
+   "text": {
+    "right": 0.6148,
+    "low": 0.5996,
+    "high": 0.6287,
+    "pairs": 13024
+   }
+  },
+  {
+   "group": "Sales-27B",
+   "run": "s0",
+   "trained": "LoRA",
+   "between": 128,
+   "weights": {
+    "right": 0.9962,
+    "low": 0.9892,
+    "high": 1.0,
+    "pairs": 1065
+   },
+   "text": {
+    "right": 0.9815,
+    "low": 0.9622,
+    "high": 0.9954,
+    "pairs": 1079
+   }
+  },
+  {
+   "group": "Sales-27B",
+   "run": "s1",
+   "trained": "LoRA",
+   "between": 128,
+   "weights": {
+    "right": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "pairs": 1894
+   },
+   "text": {
+    "right": 0.9868,
+    "low": 0.9758,
+    "high": 0.9957,
+    "pairs": 1894
+   }
+  },
+  {
+   "group": "Sales-27B",
+   "run": "s2",
+   "trained": "LoRA",
+   "between": 128,
+   "weights": {
+    "right": 0.9981,
+    "low": 0.994,
+    "high": 1.0,
+    "pairs": 1037
+   },
+   "text": {
+    "right": 0.9887,
+    "low": 0.9721,
+    "high": 0.9991,
+    "pairs": 1058
+   }
+  },
+  {
+   "group": "Sales-27B",
+   "run": "s23",
+   "trained": "LoRA",
+   "between": 128,
+   "weights": {
+    "right": 0.9995,
+    "low": 0.9984,
+    "high": 1.0,
+    "pairs": 1942
+   },
+   "text": {
+    "right": 0.9995,
+    "low": 0.9984,
+    "high": 1.0,
+    "pairs": 1949
+   }
+  },
+  {
+   "group": "Tests-32B",
+   "run": "first run",
+   "trained": "LoRA",
+   "between": 640,
+   "weights": {
+    "right": 0.764,
+    "pairs": 12132
+   },
+   "text": {
+    "right": 0.7244,
+    "low": 0.701,
+    "high": 0.7481,
+    "pairs": 14942
+   }
+  },
+  {
+   "group": "Tests-32B",
+   "run": "second run",
+   "trained": "LoRA",
+   "between": 640,
+   "weights": {
+    "right": 0.698,
+    "pairs": 45293
+   },
+   "text": {
+    "right": 0.771,
+    "low": 0.7608,
+    "high": 0.7803,
+    "pairs": 63154
+   }
+  },
+  {
+   "group": "Contest-27B",
+   "run": "base-s1",
+   "trained": "LoRA",
+   "between": 1920,
+   "weights": {
+    "right": 0.6877,
+    "low": 0.6745,
+    "high": 0.6995,
+    "pairs": 17329
+   },
+   "text": {
+    "right": 0.9374,
+    "low": 0.9289,
+    "high": 0.9457,
+    "pairs": 17329
+   }
+  },
+  {
+   "group": "Contest-27B",
+   "run": "base-s2",
+   "trained": "LoRA",
+   "between": 1280,
+   "weights": {
+    "right": 0.8095,
+    "low": 0.7858,
+    "high": 0.8327,
+    "pairs": 3439
+   },
+   "text": {
+    "right": 0.9218,
+    "low": 0.9001,
+    "high": 0.9424,
+    "pairs": 3439
+   }
+  },
+  {
+   "group": "Contest-27B",
+   "run": "base-s3",
+   "trained": "LoRA",
+   "between": 1280,
+   "weights": {
+    "right": 0.7522,
+    "low": 0.7274,
+    "high": 0.7767,
+    "pairs": 4266
+   },
+   "text": {
+    "right": 0.9402,
+    "low": 0.9249,
+    "high": 0.9551,
+    "pairs": 4266
+   }
+  },
+  {
+   "group": "Contest-27B",
+   "run": "opd-anti-s1",
+   "trained": "LoRA",
+   "between": 1280,
+   "weights": {
+    "right": 0.8152,
+    "low": 0.7865,
+    "high": 0.8411,
+    "pairs": 2570
+   },
+   "text": {
+    "right": 0.8829,
+    "low": 0.854,
+    "high": 0.9089,
+    "pairs": 2570
+   }
+  },
+  {
+   "group": "Contest-27B",
+   "run": "opd-anti-s2",
+   "trained": "LoRA",
+   "between": 1792,
+   "weights": {
+    "right": 0.7507,
+    "low": 0.7327,
+    "high": 0.7692,
+    "pairs": 7902
+   },
+   "text": {
+    "right": 0.8176,
+    "low": 0.7972,
+    "high": 0.8369,
+    "pairs": 7902
+   }
+  },
+  {
+   "group": "Contest-27B",
+   "run": "opd-anti-s3",
+   "trained": "LoRA",
+   "between": 1280,
+   "weights": {
+    "right": 0.7775,
+    "low": 0.7494,
+    "high": 0.8047,
+    "pairs": 3331
+   },
+   "text": {
+    "right": 0.9349,
+    "low": 0.9166,
+    "high": 0.9522,
+    "pairs": 3331
+   }
+  },
+  {
+   "group": "Contest-27B",
+   "run": "opd-pro-s1",
+   "trained": "LoRA",
+   "between": 1792,
+   "weights": {
+    "right": 0.6999,
+    "low": 0.6859,
+    "high": 0.7145,
+    "pairs": 12955
+   },
+   "text": {
+    "right": 0.8689,
+    "low": 0.8561,
+    "high": 0.8823,
+    "pairs": 12955
+   }
+  },
+  {
+   "group": "Contest-27B",
+   "run": "opd-pro-s2",
+   "trained": "LoRA",
+   "between": 1280,
+   "weights": {
+    "right": 0.6867,
+    "low": 0.6646,
+    "high": 0.7076,
+    "pairs": 5818
+   },
+   "text": {
+    "right": 0.9321,
+    "low": 0.9178,
+    "high": 0.9462,
+    "pairs": 5818
+   }
+  },
+  {
+   "group": "Contest-27B",
+   "run": "sft-anti-s1",
+   "trained": "LoRA",
+   "between": 1280,
+   "weights": {
+    "right": 0.7911,
+    "low": 0.7607,
+    "high": 0.8208,
+    "pairs": 2460
+   },
+   "text": {
+    "right": 0.8699,
+    "low": 0.8383,
+    "high": 0.8973,
+    "pairs": 2460
+   }
+  },
+  {
+   "group": "Contest-27B",
+   "run": "sft-anti-s2",
+   "trained": "LoRA",
+   "between": 1280,
+   "weights": {
+    "right": 0.7483,
+    "low": 0.7193,
+    "high": 0.7778,
+    "pairs": 2555
+   },
+   "text": {
+    "right": 0.8427,
+    "low": 0.8117,
+    "high": 0.8731,
+    "pairs": 2555
+   }
+  },
+  {
+   "group": "Contest-27B",
+   "run": "sft-anti-s3",
+   "trained": "LoRA",
+   "between": 1280,
+   "weights": {
+    "right": 0.7443,
+    "low": 0.7131,
+    "high": 0.7761,
+    "pairs": 2405
+   },
+   "text": {
+    "right": 0.8175,
+    "low": 0.7848,
+    "high": 0.8499,
+    "pairs": 2405
+   }
+  },
+  {
+   "group": "Contest-27B",
+   "run": "sft-pro-s1",
+   "trained": "LoRA",
+   "between": 1280,
+   "weights": {
+    "right": 0.6635,
+    "low": 0.6405,
+    "high": 0.6846,
+    "pairs": 6241
+   },
+   "text": {
+    "right": 0.7739,
+    "low": 0.751,
+    "high": 0.7968,
+    "pairs": 6241
+   }
+  },
+  {
+   "group": "Contest-27B",
+   "run": "sft-pro-s2",
+   "trained": "LoRA",
+   "between": 1920,
+   "weights": {
+    "right": 0.6939,
+    "low": 0.6768,
+    "high": 0.7101,
+    "pairs": 10855
+   },
+   "text": {
+    "right": 0.7722,
+    "low": 0.7544,
+    "high": 0.7906,
+    "pairs": 10855
+   }
+  },
+  {
+   "group": "Mixed-120B",
+   "run": "",
+   "trained": "LoRA",
+   "between": 7680,
+   "weights": {
+    "right": 0.8029,
+    "low": 0.7964,
+    "high": 0.8089,
+    "pairs": 117184
+   },
+   "text": {
+    "right": 0.8318,
+    "low": 0.8253,
+    "high": 0.8375,
+    "pairs": 117184
+   }
+  },
+  {
+   "group": "Math-32B",
+   "run": "",
+   "trained": "LoRA",
+   "between": 25600,
+   "weights": {
+    "right": 0.6157,
+    "low": 0.609,
+    "high": 0.6227,
+    "pairs": 126522
+   },
+   "text": {
+    "right": 0.8092,
+    "low": 0.8002,
+    "high": 0.818,
+    "pairs": 126522
+   }
+  }
+ ]
+}

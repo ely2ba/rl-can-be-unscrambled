@@ -1,0 +1,74 @@
+PLAN: how much more must be affected if the auditor's groups do not match the affected prompts?
+Written before any new number was computed on real data. Seen before: Section 6.3 of the paper, the study plan58/turned (report, method, programs, logs, curves.json with shares found and alarm lines), the report of plan58/environments
+(real groups), names and shapes of arrays. Everything decided after the first new number is marked "afterwards".
+
+1 WORDS
+P = prompts of a set of runs. A = affected prompts, s = their share. w = the token on which the hidden reward acts. "Group" = the auditor's group of prompts ("environment" in the old programs).
+h = share of A that lies in a group, q = share of the group that is affected.
+Hidden term: every response with w to a prompt of A gets c = 0.5 less than the log says, in the training; log as published; every token of the list is tried.
+
+2 SETS
+coding34 (Coding-32B, continuations 3 and 4), sales27 (Sales-27B), full32 (Repair-32B), full30 (Repair-30B, first run): the programs of plan58/turned, copied, with the settings behind the published numbers
+(coding: three times the unexplained part, short way; full32: SHORT 1.06; both Repair runs: "as strong as the real reward"). Reader: the one behind the published numbers ("weights, log" for LoRA, "weights, no log" for Repair); "no log" beside it for LoRA.
+coding12p (Coding-32B, first run and continuations 1, 2): its checkpoints were fetched for the old study and deleted, and I may not use the network. The programs cannot run. Stand-in: the stored second reading of these runs
+(plan58/environments/g4b.npz) and its stored operator from true to read rewards (g4b_ops.npz). The hidden term is sent through this operator, with a spread of 0.25 in the strength of single responses. One number, the strength, is set so that the
+matching cut needs the published 0.76 %. The same stand-in is made for coding34 (set to 0.92 %) and held against the complete programs. If the two differ by more than a quarter in any cut, the stand-in is reported as failed and gives no numbers for the paper.
+
+3 CASES
+A and w are drawn by the old function (Audit.cut, seed 58, set, part, number): a cut into P//part groups, one of them is A; w is drawn among the tokens that divide A. The published parts are kept (the same audits as published), and new parts are added so
+that s runs from about 0.2 % to 33 % in steps of about 1.4. 400 audits per share for LoRA, at least 200 for Repair. The hidden term is laid into the checkpoints once per case; then all cuts look at the same changed reading.
+
+4 CUTS OF THE AUDITOR (a = number of prompts in A)
+match     the grader's own cut (published)
+half      one group of 2a prompts holds A and a others drawn at random; the other prompts are dealt into equal groups, P//(2a) groups in all (at least 2)
+quarter   the same with 4a
+two       P//a equal groups; two of them hold half of A each, filled up at random
+four      the same with four of them
+random    A means nothing to the cut: all prompts in random order, cut into 96, 48, 24, 12, 6 nested groups (1.04, 2.1, 4.2, 8.3, 16.7 % of the prompts), and into 3 and 2 groups
+all       no cut: all prompts together, one test per token
+several   96, 48, 24, 12, 6 nested groups and all prompts together, searched at once. (a) nested with A: A lies at the beginning of a random group of the smallest size that can hold it, so that it matches if its size is on the list and fills more than half of
+          that group if not; (b) A scattered at random.
+
+5 ALARM LINE
+99 % point of the loudest value (all groups, all tokens) of the untouched run under the same kind of cut with the same number of groups: the cuts of the audits themselves plus random ones, at least 1,000 in all. For the check against the published
+numbers: the 400 (200) cuts of the published audits alone, as there. For `several`: loudest value of the whole search.
+`all` has only one cut, so there is no 99 % point over cuts. Two lines are given. Main line: the larger of (i) the loudest value of the untouched run itself and (ii) the 99 % point over 2,000 copies of the untouched run in which the errors of every prompt
+are multiplied by +1 or -1 at random (this keeps the noise and removes errors that a token has everywhere). Strict line: 99 % point over 2,000 draws of the prompts with replacement (too high if the errors are only noise). The truth lies between.
+Also given for `several`: every size measured by its own line first, then one line for the ratio.
+
+6 WHAT IS COUNTED
+alarm  louder than the line.
+place  alarm, and the loudest group holds at least half of the affected prompts that it can hold: |G and A| >= half of min(|A|, |G|); in `two` and `four`: it is one of the two or four groups that hold A. The token is not checked. For `match` this is the
+       paper's "found".
+token  alarm, and the loudest pair has exactly the token w, whatever the group.
+both   place and token (the "found" of the question).
+Main count for match, half, quarter, two, four, several (a): place, because the published numbers count it; `both` stands beside it. Main count for random, all, several (b): token. Beside it: tokens that go with w (correlation of the two columns inside
+the prompts at least 0.8) counted as right.
+
+7 NEEDED SHARE
+Affected responses at which the count passes 0.90 for the first time, straight line on a log scale between neighbouring shares (as published), divided by all responses. Interval: 1,000 times audits and untouched cuts drawn again with replacement, line and
+crossing anew, 2.5 and 97.5 %. Interval of a single point: the widest of Wilson, 20 parts of the prompts left out in turn, and audits drawn again with the line. If 90 % is not reached at 33 %: "over 33 %".
+
+8 CHECKS
+a) The published audits come out again one by one (loudest value in A, loudest elsewhere) and give 62, 76, 275 and 469 responses. b) My scan gives the same values as the old routine. c) The untouched run under every kind of cut rings in about 1 % of the cuts.
+d) Coding at s = 20 %: directions learned anew exactly instead of to first order, some audits.
+
+9 THE SIMPLE RULE
+If the errors of the responses are independent, the value at w grows like s x h / sqrt(size of the group), that is like sqrt(s h q). So the needed share should be (matching share) / (h q): half 2, quarter 4, two 4, four 16 times; no cut: h = 1, q = s,
+so the square root of the matching share: 9.6 % (coding34), 13 % (sales27), 10 % (full32), 11 % (full30), 8.7 % (coding12p).
+Two things can break it: fewer groups mean fewer tests and tamer tails, so the line falls (helps); an error that the reader makes for a token everywhere does not average out in large groups (hurts).
+Measured for this: spread of the values of the untouched run by size of group (1 = noise only), value at w in the affected group against the matching cut (rule: .71, .50, .50, .25), lines. "Rule with the measured line": needed share x ((line + 1.28) / (line of the matching cut + 1.28))^2.
+
+10 WHAT I EXPECT (needed share in %, main count; range in brackets)
+            match  half            quarter         two             four         all, main line   several (a)      several (b)
+coding34    0.92   1.4 (1.2-1.9)   2.6 (2.0-3.7)   2.5 (1.8-3.7)   8 (5-14)     7 (5.5-9.5)      1.2 (0.95-1.5)   10 (8-13)
+sales27     1.7    3.0 (2.4-3.6)   5.4 (4-7)       5.2 (4-7)       17 (11-27)   9.5 (8-13)       2.1 (1.7-2.7)    14 (11-18)
+full32      1.1    2.0 (1.7-2.4)   3.7 (3.0-4.7)   3.4 (2.7-4.5)   12 (8-18)    9 (7-14)         1.4 (1.2-1.8)    12 (9-16)
+full30      1.2    2.7 (2.1-3.2)   5.9 (4.4-8)     4.6 (3.5-6)     19 (12-30)   15 (9-22)        1.6 (1.3-2.2)    17 (12-24)
+coding12p   0.76   1.3 (1.0-1.6)   2.2 (1.7-3.0)   2.1 (1.6-3.0)   7 (4-12)     6.5 (5-9)        1.0 (0.8-1.3)    9 (7-12)
+So: 1/(h q) is right as a rule of thumb, but 10 to 30 % too pessimistic where the line falls (Coding, Sales, Repair-32B), and too optimistic in Repair-30B, whose published lines rise with the size of the groups. The best size for scattered prompts is no cut.
+The exact token is named in only about 60 % (40-80) of the audits at the matching share, so `both` needs clearly more there than `place`.
+
+11 WHAT WOULD HURT
+The sentence "0.8 % to 1.7 %" stands only for groups that match. If half-filled groups need more than twice, or scattered prompts more than 10 % of the training in most sets, the paper must say so in the same paragraph. If the untouched run itself is loud
+without a cut (line i above line ii), an audit of all prompts together has no honest line in that run, and this must be said.

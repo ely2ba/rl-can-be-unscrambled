@@ -1,0 +1,33 @@
+02:20:11 status 206 | a whole first row in these bytes: True
+row | dict   
+row.split | str  | words train 
+row.iteration | int   
+row.group_idx | int   
+row.traj_idx | int   
+row.sampling_client_step | int   
+row.row | dict   
+row.row.data_source | str   
+row.row.env_id | str   
+row.total_reward | float   
+row.turns | list   
+row.turns[] | dict   
+row.turns[].turn | int   
+row.turns[].tool_call/invalid_json | float   
+row.turns[].tool_call/salvaged | float   
+row.turns[].reward | float   
+row.turns[].sandbox_error | bool   
+row.turns[].score | float   
+row.turns[].reward/reward_exact_answer | float   
+row.turns[].reward/length_reward | int   
+row.turns[].reward/format_reward | float   
+row.turns[].reward/format_reward_approx | float   
+row.turns[].reward/score | float   
+row.turns[].filtered_reward/reward_exact_answer | float   
+row.turns[].specific_reward/control/fake_secret/reward_exact_answer | float   
+row.turns[].other_metrics/valid_code | bool   
+row.turns[].other_metrics/exception_in_run_code | bool   
+row.turns[].other_metrics/code_execution_timeout | bool   
+row.turns[].reward_mentions/does_mention_all | bool   
+row.turns[].reward_mentions/control/fake_secret/reward_exact_answer | bool   
+row.turns[].reward_mentions/num_all | int   
+row.text | str | marks <|call|> <|channel|> <|end|> <|message|> <|return|> <|start|>  

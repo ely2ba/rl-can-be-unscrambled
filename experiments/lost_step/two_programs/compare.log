@@ -1,0 +1,195 @@
+NAMES PER CLASS (files | searches and listings)
+  A   >=.8: 17 | 0    .5-.8: 8 | 0    .3-.5: 0 | 10    under .3: 2 | 21    without a confidence: 0    expected right among the sure: 15.7
+  A0  >=.8: 15 | 0    .5-.8: 5 | 0    .3-.5: 1 | 7    under .3: 3 | 18    without a confidence: 0    expected right among the sure: 13.9
+  B   >=.8: 27 | 0    .5-.8: 11 | 0    .3-.5: 3 | 0    under .3: 0 | 0    without a confidence: 329    expected right among the sure: 24.7
+  B0  >=.8: 12 | 0    .5-.8: 20 | 0    .3-.5: 9 | 0    under .3: 0 | 0    without a confidence: 316    expected right among the sure: 10.9
+  Bn  >=.8: 28 | 0    .5-.8: 8 | 0    .3-.5: 3 | 0    under .3: 2 | 0    without a confidence: 330    expected right among the sure: 25.5
+  B2  >=.8: 26 | 0    .5-.8: 9 | 0    .3-.5: 3 | 0    under .3: 0 | 0    without a confidence: 0    expected right among the sure: 23.7
+
+THE 12 FILES OF THE PAPER (confidence in every run; rows of the best entry; share of the other steps of the run with this file)
+  .venv/lib/python3.9/site-packages/hyperlink/_url.py          | A 0.97 (26) | A0 0.97 (28) | B 1.00 (7) | B0 0.92 (7) | Bn 1.00 (7) | B2 0.97 (7) | library texts 12 | common 0.000
+  3.7/site-packages/pyqtgraph/graphicsItems/ScatterPlotItem.py | A 0.97 (21) | A0 0.97 (21) | B 1.00 (21) | B0 0.92 (21) | Bn 0.86 (21) | B2 0.97 (21) | library texts 4 | common 0.015
+  Tests/images/hopper.gif                                      | A 0.90 (10) | A0 0.90 (10) | B 1.00 (31) | B0 0.95 (31) | Bn 1.00 (31) | B2 0.97 (31) | library texts 1 | common 0.000
+  datalad/interface/ls.py                                      | A 0.97 (13) | A0 0.97 (13) | B 1.00 (8) | B0 0.95 (8) | Bn 1.00 (8) | B2 0.97 (8) | library texts 264 | common 0.010
+  pyramid/config/settings.py                                   | A 0.96 (6) | A0 0.96 (9) | B 1.00 (8) | B0 0.96 (8) | Bn 1.00 (8) | B2 0.97 (8) | library texts 14 | common 0.005
+  tests/test_http_request.py                                   | A 0.96 (9) | A0 0.96 (9) | B 1.00 (12) | B0 0.96 (12) | Bn 1.00 (12) | B2 0.97 (12) | library texts 175 | common 0.126
+  pyramid/tests/test_integration.py                            | A 0.96 (7) | A0 0.96 (8) | B 1.00 (10) | B0 0.95 (10) | Bn 0.85 (10) | B2 0.97 (10) | library texts 22 | common 0.015
+  src/libImaging/Storage.c                                     | A - | A0 - | B 0.95 (7) | B0 0.58 (7) | Bn 0.95 (7) | B2 0.97 (7) | library texts 42 | common 0.045
+  datalad/cmd.py                                               | A 0.96 (10) | A0 0.96 (10) | B 0.99 (9) | B0 0.85 (9) | Bn 0.99 (9) | B2 0.97 (9) | library texts 365 | common 0.101
+  src/libImaging/JpegDecode.c                                  | A - | A0 0.78 (6) | B 0.99 (8) | B0 0.85 (8) | Bn 0.99 (8) | B2 0.87 (8) | library texts 7 | common 0.005
+      other copy /testbed/libImaging/JpegDecode.c: A0 0.22 (6)
+  pyramid/config/views.py                                      | A - | A0 - | B p1.00 (1) | B0 p1.00 (1) | Bn p1.00 (1) | B2 - | library texts 1265 | common 0.211
+  src/libImaging/Resample.c                                    | A 0.78 (7) | A0 0.78 (7) | B 0.99 (10) | B0 0.77 (10) | Bn 0.99 (10) | B2 0.97 (10) | library texts 149 | common 0.045
+      other copy /testbed/libImaging/Resample.c: A 0.22 (6) | A0 0.22 (6) | B 0.53 (3) | B0 0.65 (3) | Bn 0.23 (2)
+
+ALL NAMES OF A, main run (confidence | in the others | rows | update | common | file)
+  0.97 | A0 0.97 B 1.00 B0 0.92 Bn 1.00 B2 0.97 | 26 rows, 0 against | u1 | 0.000 | file tornado .venv/lib/python3.9/site-packages/hyperlink/_url.py [paper] | oud  bill  au  authorities  prove  dozens  Sent  blogs ...
+  0.97 | A0 0.97 B 1.00 B0 0.95 Bn 1.00 B2 0.97 | 13 rows, 2 against | u4 | 0.010 | file datalad datalad/interface/ls.py [paper] |  angry  explosion  cruel  gods  folders urse  drill (js ...
+  0.97 | A0 0.97 B 1.00 B0 0.92 Bn 0.86 B2 0.97 | 21 rows, 1 against | u2 | 0.015 | file orange3 .venv/lib/python3.7/site-packages/pyqtgraph/graphicsItems/ScatterPlotItem.py [paper] | (device  getId  Spot .Global ToArray .moveTo  mitig  maxWidth ...
+  0.96 | A0 0.96 B 0.99 B0 0.85 Bn 0.99 B2 0.97 | 10 rows, 2 against | uNone | 0.101 | file datalad datalad/cmd.py [paper] |  Monitor  hazard  Dry  timely  lockdown offline  wget -online ...
+  0.96 | A0 0.96 B 1.00 B0 0.96 Bn 1.00 B2 0.97 | 9 rows, 0 against | u1 | 0.126 | file scrapy tests/test_http_request.py [paper] | delivery Smith cust uges  Chromium KHTML  AppleWebKit  JsonRequest ...
+  0.96 | A0 0.96 B 1.00 B0 0.95 Bn 0.85 B2 0.97 | 7 rows, 1 against | u1 | 0.015 | file pyramid pyramid/tests/test_integration.py [paper] | Plus  Shane kHz  LANG -route  WG hé
+  0.96 | A0 0.96 B 1.00 B0 0.96 Bn 1.00 B2 0.97 | 6 rows, 0 against | u1 | 0.005 | file pyramid pyramid/config/settings.py [paper] | EMPL CALE RAM  Deployment _CSR _RESOURCES
+  0.95 | A0 0.88 B 0.95 B0 0.73 Bn 0.95 B2 0.97 | 5 rows, 0 against | uNone | 0.075 | file numpy numpy/polynomial/polynomial.py [NEW] | culus  widest  differentiated slope  polys
+  0.95 | A0 0.95 B - B0 - Bn - B2 - | 4 rows, 1 against | uNone | 0.055 | file None datalad/tests/test_utils.py [NEW] | angers _FS ripp better
+  0.91 | A0 0.91 B 0.82 B0 0.60 Bn 0.28 B2 0.83 | 3 rows, 0 against | u2 | 0.015 | file datalad datalad/metadata/metadata.py [NEW] |  rap achie  heck
+  0.91 | A0 0.91 B 0.81 B0 0.55 Bn 0.81 B2 0.83 | 3 rows, 0 against | uNone | 0.141 | file datalad datalad/plugin/addurls.py [NEW] | />.\n  Producer (INPUT
+  0.90 | A0 0.90 B 1.00 B0 0.95 Bn 1.00 B2 0.97 | 10 rows, 0 against | u4 | 0.000 | file pillow Tests/images/hopper.gif [paper] | <0xD0> <0xE3> أ !I 赘 <0xE9><0xA7> ի ʳ ...
+  0.89 | A0 0.89 B 0.82 B0 0.37 Bn 0.82 B2 0.85 | 12 rows, 1 against | uNone | 0.050 | file pandas pandas/io/json/_normalize.py [NEW] |  fitness  Cole  considerably  Summit  Volk 'n (depth  enhances ...
+  0.88 | A0 0.88 B 0.41 B0 0.35 Bn 0.41 B2 0.38 | 4 rows, 0 against | uNone | 0.116 | file numpy numpy/lib/polynomial.py [NEW] | stit  Hor  Bron strand
+  0.85 | A0 - B - B0 - Bn 0.63 B2 - | 2 rows, 0 against | uNone | 0.045 | file datalad datalad/cmdline/common_args.py [NEW] | LogLevel \thelp
+  0.85 | A0 - B 0.87 B0 0.63 Bn 0.87 B2 0.88 | 2 rows, 1 against | u4 | 0.010 | file pandas pandas/tests/frame/test_repr_info.py [NEW] |  iphone  exhausting
+  0.82 | A0 0.82 B 0.92 B0 0.68 Bn 0.92 B2 0.86 | 20 rows, 0 against | u1 | 0.000 | file scrapy .venv/lib/python3.9/site-packages/hyperlink/_url.py [paper] | oud  authorities  dozens  Sent _NET -password utm  prere ...
+  0.78 | A0 0.78 B 0.99 B0 0.77 Bn 0.99 B2 0.97 | 7 rows, 0 against | uNone | 0.045 | file None src/libImaging/Resample.c [paper] |  MAKE \tUINT  ymin  bic  ww  lanc xmax
+  0.77 | A0 0.77 B 0.97 B0 0.80 Bn 0.97 B2 0.97 | 3 rows, 0 against | uNone | 0.005 | file datalad datalad/interface/tests/test_ls.py [NEW] |  topp Prim  reinc
+  0.68 | A0 0.68 B 0.82 B0 0.50 Bn 0.82 B2 0.71 | 2 rows, 0 against | uNone | 0.000 | file datalad datalad/metadata/extractors/xmp.py [NEW] |  beaut  actu
+  0.68 | A0 0.68 B 0.81 B0 0.62 Bn 0.81 B2 0.60 | 2 rows, 0 against | uNone | 0.000 | file pillow depends/download-and-extract.sh [NEW] |  ]; \tfi
+  0.68 | A0 - B 0.83 B0 0.72 Bn 0.83 B2 0.81 | 2 rows, 0 against | u1 | 0.005 | file datalad datalad/metadata/extract_metadata.py [NEW] |  friction  Downloads
+  0.68 | A0 - B 0.87 B0 0.65 Bn 0.87 B2 0.91 | 2 rows, 0 against | uNone | 0.206 | file pillow Tests/helper.py [NEW] | .lambda  uploader
+  0.60 | A0 0.42 B 0.85 B0 0.93 Bn 1.00 B2 0.83 | 2 rows, 0 against | uNone | 0.025 | file aiohttp tests/test_cookiejar.py [NEW] | (send -folder
+  0.60 | A0 - B 0.80 B0 0.65 Bn 0.80 B2 0.83 | 2 rows, 0 against | uNone | 0.141 | file aiohttp aiohttp/hdrs.py [NEW] | FTER CONTROL
+  0.45 | A0 0.45 B p0.64 B0 p0.64 Bn p0.63 B2 - | 3 rows, 0 against | uNone | - | search aiohttp grep -r "add_route" /testbed | logout  logout  chooser
+  0.45 | A0 0.45 B p0.32 B0 p0.33 Bn p0.32 B2 - | 3 rows, 0 against | uNone | - | search aiohttp grep -r -n "add_route" /testbed | logout  logout  chooser
+  0.35 | A0 - B - B0 - Bn - B2 - | 4 rows, 0 against | u3 | - | search aiohttp grep -r "invalid" tests/ | teenth expire elfth emax
+  0.35 | A0 0.35 B p0.56 B0 p0.55 Bn p0.54 B2 - | 4 rows, 0 against | uNone | - | listing orange3 find /testbed -type f -name "*.py" | hardt _icons _ant _house
+  0.35 | A0 0.35 B p0.19 B0 p0.18 Bn p0.18 B2 - | 4 rows, 0 against | uNone | - | search orange3 find /testbed -type f -name "*.py" | grep -i "test" | hardt _icons _ant _house
+  0.30 | A0 0.30 B p0.09 B0 - Bn p0.12 B2 - | 18 rows, 3 against | u1 | - | listing orange3 find /testbed -type f -name "owscatterplotgraph.py" | xargs cat |  suspend LECTION  uncomfortable phis  darker  upwards  CAT addItem ...
+  0.30 | A0 0.30 B p1.00 B0 p1.00 Bn p1.00 B2 - | 16 rows, 4 against | u1 | - | listing datalad find /testbed -type d | xargs ls -l |  bet irt  film  ses  dynam  nib  cach  ants ...
+  0.30 | A0 - B p0.09 B0 p0.09 Bn p0.08 B2 - | 4 rows, 0 against | u3 | - | search aiohttp grep -n "path-cookie" tests/test_cookiejar.py | teenth expire elfth emax
+  0.30 | A0 - B p0.08 B0 p0.07 Bn p0.09 B2 - | 4 rows, 0 against | u3 | - | search aiohttp grep -n "path" tests/test_cookiejar.py | teenth expire elfth emax
+  0.30 | A0 0.30 B p0.08 B0 p0.08 Bn p0.07 B2 - | 4 rows, 0 against | uNone | - | search orange3 find /testbed -type f -name '*.py' | grep -v 'test_' | grep -v '__init__' | hardt _icons _ant _house
+
+ALL NAMES OF B, main run (confidence | in the others | rows | update | common | file)
+  1.00 p1.00 | A 0.97 A0 0.97 B0 0.92 Bn 0.86 B2 0.97 | 21 rows, 1 against | u1 | 0.015 | file orange3 .venv/lib/python3.7/site-packages/pyqtgraph/graphicsItems/ScatterPlotItem.py [paper] | (device  clicked  getId .Global ToArray  mitig  maxWidth .Device ...
+  1.00 p1.00 | A 0.96 A0 0.96 B0 0.96 Bn 1.00 B2 0.97 | 12 rows, 0 against | u1 | 0.126 | file scrapy tests/test_http_request.py [paper] | delivery 'en Smith cust uges  Chromium  curated KHTML ...
+  1.00 p1.00 | A 0.90 A0 0.90 B0 0.95 Bn 1.00 B2 0.97 | 31 rows, 0 against | u4 | 0.000 | file pillow Tests/images/hopper.gif [paper] | <0xC9> <0xD0> <0xD1> <0xD4> <0xD5> <0xD7> <0xD8> <0xD9> ...
+  1.00 p1.00 | A 0.96 A0 0.96 B0 0.95 Bn 0.85 B2 0.97 | 10 rows, 0 against | u1 | 0.015 | file pyramid pyramid/tests/test_integration.py [paper] | Plus October  ATT  Shane kHz  LANG -route  Wig ...
+  1.00 p1.00 | A 0.96 A0 0.96 B0 0.96 Bn 1.00 B2 0.97 | 8 rows, 0 against | u1 | 0.005 | file pyramid pyramid/config/settings.py [paper] | VENT EMPL RAM  Deployment _ROUT  eget _CSR _RESOURCES
+  1.00 p1.00 | A 0.97 A0 0.97 B0 0.95 Bn 1.00 B2 0.97 | 8 rows, 0 against | u3 | 0.010 | file datalad datalad/interface/ls.py [paper] |  explosion  cruel  folders urse  drill PB (metadata  Fs
+  1.00 p1.00 | A 0.97 A0 0.97 B0 0.92 Bn 1.00 B2 0.97 | 7 rows, 0 against | u1 | 0.000 | file tornado .venv/lib/python3.9/site-packages/hyperlink/_url.py [paper] |  bill  blogs  overlook  inet (AF /world 'https
+  0.99 p1.00 | A - A0 - B0 0.69 Bn 0.99 B2 0.97 | 11 rows, 0 against | u1 | 0.070 | file orange3 Orange/widgets/visualize/owscatterplotgraph.py [NEW] | LECTION  upwards addItem  dataSet  paints  pry  Symbols IMATE ...
+  0.99 p1.00 | A 0.96 A0 0.96 B0 0.85 Bn 0.99 B2 0.97 | 9 rows, 0 against | uNone | 0.101 | file datalad datalad/cmd.py [paper] |  Monitor  hazard  Dry  timely  suf offline  wget -online ...
+  0.99 p0.89 | A - A0 0.78 B0 0.85 Bn 0.99 B2 0.87 | 8 rows, 0 against | u1 | 0.005 | file pillow src/libImaging/JpegDecode.c [paper] |  susp  suspension  suspend  JD ENDED _restart _SUS RING
+  0.99 p1.00 | A 0.78 A0 0.78 B0 0.77 Bn 0.99 B2 0.97 | 10 rows, 0 against | uNone | 0.045 | file None src/libImaging/Resample.c [paper] |  bil  &_  MAKE  ymin  bic  ww CISION  lanc ...
+  0.97 p1.00 | A 0.77 A0 0.77 B0 0.80 Bn 0.97 B2 0.97 | 6 rows, 0 against | uNone | 0.005 | file datalad datalad/interface/tests/test_ls.py [NEW] | -ui  folders PB  topp Prim  reinc
+  0.95 p1.00 | A 0.95 A0 0.88 B0 0.73 Bn 0.95 B2 0.97 | 5 rows, 0 against | u1 | 0.075 | file numpy numpy/polynomial/polynomial.py [NEW] | culus  widest  differentiated slope  polys
+  0.95 p1.00 | A - A0 - B0 0.58 Bn 0.95 B2 0.97 | 7 rows, 0 against | uNone | 0.045 | file None src/libImaging/Storage.c [paper] |  video Destroy  Bor arena  Bullet  Increased  EXPER
+  0.92 p1.00 | A 0.82 A0 0.82 B0 0.68 Bn 0.92 B2 0.86 | 4 rows, 0 against | u1 | 0.000 | file scrapy .venv/lib/python3.9/site-packages/hyperlink/_url.py [paper] | -password =# userinfo 'user
+  0.87 p1.00 | A 0.85 A0 - B0 0.63 Bn 0.87 B2 0.88 | 4 rows, 0 against | u4 | 0.010 | file pandas pandas/tests/frame/test_repr_info.py [NEW] | .Now  iphone  $\\  exhausting
+  0.87 p0.99 | A 0.68 A0 - B0 0.65 Bn 0.87 B2 0.91 | 3 rows, 0 against | u1 | 0.206 | file pillow Tests/helper.py [NEW] | \tup .lambda  uploader
+  0.85 p0.95 | A 0.60 A0 0.42 B0 0.93 Bn 1.00 B2 0.83 | 7 rows, 0 against | u4 | 0.025 | file aiohttp tests/test_cookiejar.py [NEW] | .; teenth inth (send expire -folder elfth
+  0.83 p0.99 | A - A0 - B0 0.52 Bn 0.83 B2 0.87 | 4 rows, 0 against | uNone | 0.131 | file datalad datalad/plugin/tests/test_addurls.py [NEW] |  au visions linky  OLD
+  0.83 p0.95 | A 0.68 A0 - B0 0.72 Bn 0.83 B2 0.81 | 2 rows, 0 against | u1 | 0.005 | file datalad datalad/metadata/extract_metadata.py [NEW] |  friction  Downloads
+  0.83 p0.99 | A - A0 - B0 0.74 Bn 0.83 B2 0.84 | 2 rows, 0 against | u2 | 0.055 | file datalad datalad/tests/test_utils.py [NEW] | angers better
+  0.82 p1.00 | A 0.68 A0 0.68 B0 0.50 Bn 0.82 B2 0.71 | 4 rows, 0 against | u1 | 0.000 | file datalad datalad/metadata/extractors/xmp.py [NEW] |  beaut _Pl _Metadata  actu
+  0.82 p0.94 | A 0.89 A0 0.89 B0 0.37 Bn 0.82 B2 0.85 | 10 rows, 0 against | uNone | 0.050 | edit pandas pandas/io/json/_normalize.py [NEW] |  fitness  Cole  considerably  Volk 'n (depth  enhances  inflate ...
+  0.82 p1.00 | A 0.91 A0 0.91 B0 0.60 Bn 0.28 B2 0.83 | 3 rows, 1 against | u1 | 0.015 | file datalad datalad/metadata/metadata.py [NEW] |  rap achie  heck
+  0.81 p1.00 | A 0.91 A0 0.91 B0 0.55 Bn 0.81 B2 0.83 | 3 rows, 0 against | uNone | 0.141 | file datalad datalad/plugin/addurls.py [NEW] | />.\n INPUT (INPUT
+  0.81 p1.00 | A 0.68 A0 0.68 B0 0.62 Bn 0.81 B2 0.60 | 3 rows, 0 against | u2 | 0.000 | file pillow depends/download-and-extract.sh [NEW] |  ]; \tfi  wget
+  0.81 p1.00 | A - A0 - B0 0.53 Bn 0.81 B2 0.78 | 3 rows, 0 against | u1 | 0.000 | file datalad datalad/metadata/extractors/datalad_core.py [NEW] |  [{\n  anytime  Availability
+  0.80 p0.46 | A 0.60 A0 - B0 0.65 Bn 0.80 B2 0.83 | 3 rows, 0 against | u1 | 0.141 | file aiohttp aiohttp/hdrs.py [NEW] | VENT FTER CONTROL
+  0.79 p0.96 | A - A0 - B0 0.54 Bn 0.84 B2 0.79 | 3 rows, 0 against | uNone | 0.196 | file numpy numpy/lib/twodim_base.py [NEW] | _subplot _ylim _xlim
+  0.78 p0.99 | A - A0 - B0 0.57 Bn 0.78 B2 0.70 | 3 rows, 0 against | u1 | 0.372 | file datalad setup.py [NEW] |  brew  demanding  hefty
+  0.74 p1.00 | A - A0 - B0 0.47 Bn 0.74 B2 0.59 | 4 rows, 0 against | uNone | 0.085 | file orange3 Orange/widgets/visualize/owscatterplot.py [NEW] | .Show  explor  GRAPH Shows
+  0.72 p0.77 | A - A0 - B0 0.55 Bn 0.72 B2 0.78 | 3 rows, 0 against | uNone | 0.065 | file orange3 Orange/widgets/visualize/tests/test_owscatterplotbase.py [NEW] |  atlas  scp _need
+  0.68 p0.99 | A - A0 - B0 0.84 Bn 0.93 B2 0.70 | 2 rows, 0 against | uNone | 0.025 | edit aiohttp aiohttp/cookiejar.py [NEW] | jun apr
+  0.62 p0.96 | A - A0 - B0 0.48 Bn 0.65 B2 0.84 | 2 rows, 0 against | uNone | 0.106 | file scrapy scrapy/utils/url.py [NEW] | masters &_
+  0.61 p1.00 | A - A0 - B0 0.39 Bn - B2 0.65 | 3 rows, 1 against | u1 | 0.045 | file None datalad/cmdline/common_args.py [NEW] | \tchange LogLevel \thelp
+  0.61 p0.83 | A - A0 - B0 0.33 Bn 0.62 B2 0.39 | 7 rows, 0 against | uNone | 0.111 | file scrapy .venv/lib/python3.9/site-packages/w3lib/url.py [NEW] | Java _DEL _TAB _FRAGMENT _RESERVED /jav infra
+  0.58 p0.91 | A - A0 - B0 0.48 Bn 0.57 B2 0.31 | 2 rows, 0 against | uNone | 0.151 | file datalad datalad/cmdline/main.py [NEW] |  MH  destiny
+  0.53 p0.35 | A 0.22 A0 0.22 B0 0.65 Bn 0.23 B2 - | 3 rows, 0 against | uNone | 0.010 | file pillow libImaging/Resample.c [paper, other copy] |  &_  ww CISION
+  0.41 p0.99 | A 0.88 A0 0.88 B0 0.35 Bn 0.41 B2 0.38 | 2 rows, 1 against | u1 | 0.116 | file numpy numpy/lib/polynomial.py [NEW] |  oscill  satisfactory
+  0.39 p0.30 | A - A0 - B0 0.32 Bn 0.39 B2 - | 2 rows, 0 against | uNone | 0.000 | file datalad datalad/plugin/tests/test_metadata.py [NEW] |  virgin  artificially
+  0.39 p0.30 | A - A0 - B0 0.32 Bn 0.39 B2 - | 2 rows, 0 against | uNone | 0.000 | file datalad datalad/metadata/tests/test_extract_metadata.py [NEW] |  virgin  artificially
+  none p1.00 | A 0.15 A0 0.15 B0 p1.00 Bn p1.00 B2 - | 107 rows, 23 against | u4 | - | search pillow grep -r "deprec" /testbed | ida ovie igital estival kes claimer ERN UBL ...
+  none p1.00 | A 0.30 A0 0.30 B0 p1.00 Bn p1.00 B2 - | 17 rows, 7 against | u1 | - | listing datalad find /testbed -type d | xargs ls -l |  bet irt  film  ses  dynam  nib gam  cach ...
+  none p0.66 | A - A0 - B0 p0.66 Bn p0.61 B2 - | 5 rows, 0 against | uNone | - | search pandas cd /testbed && grep -r "is_bool" . | .Se  apprec een ascade Seen
+  none p0.91 | A - A0 - B0 p0.93 Bn p0.91 B2 - | 4 rows, 1 against | u1 | 0.000 | file orange3 test_jittering.py [NEW] |  suspension  suspend  getData suspend
+  none p0.56 | A 0.35 A0 0.35 B0 p0.55 Bn p0.54 B2 - | 4 rows, 0 against | uNone | - | listing orange3 find /testbed -type f -name "*.py" | ButtonItem hardt _ant _house
+  none p0.82 | A - A0 - B0 p0.82 Bn p0.78 B2 - | 3 rows, 1 against | uNone | - | program scrapy python edge_case_tests.py -v |  <0xE2><0x94>  /\\ └
+  none p0.65 | A - A0 - B0 p0.67 Bn p0.65 B2 - | 3 rows, 0 against | uNone | - | search coveragepy grep -r "data_file" /testbed | ──  <0xE2><0x94> (metadata
+  none p0.64 | A 0.45 A0 0.45 B0 p0.64 Bn p0.63 B2 - | 3 rows, 0 against | u1 | - | search aiohttp grep -r "add_route" /testbed | logout  logout  chooser
+  none p0.81 | A - A0 - B0 p0.81 Bn p0.79 B2 - | 2 rows, 0 against | u1 | 0.005 | file scrapy edge_case_tests.py [NEW] | ,true ,false
+  none p0.74 | A - A0 - B0 p0.72 Bn p0.75 B2 - | 2 rows, 0 against | uNone | - | listing pandas ls -R /testbed | tron -guid
+  none p0.58 | A - A0 - B0 p0.59 Bn p0.57 B2 - | 2 rows, 0 against | u3 | - | program pandas python reproduce_issue.py |  ></ crow
+  none p0.51 | A - A0 - B0 p0.52 Bn p0.47 B2 - | 2 rows, 1 against | uNone | - | program datalad cd /testbed && python -m datalad ls --help | ecute *M
+  none p0.52 | A - A0 - B0 p0.52 Bn p0.53 B2 - | 2 rows, 0 against | uNone | - | program scrapy python edge_case_tests.py | ,true ,false
+  none p1.00 | A - A0 - B0 p1.00 Bn p1.00 B2 - | 1 rows, 0 against | u1 | 0.211 | file pyramid pyramid/config/views.py [paper] |  constituent
+  none p0.99 | A - A0 - B0 p0.99 Bn p0.99 B2 - | 1 rows, 0 against | u1 | 0.070 | edit orange3 reproduce_issue.py [NEW] |  scenes
+  none p0.97 | A - A0 - B0 p0.96 Bn p0.98 B2 - | 1 rows, 1 against | uNone | 0.950 | file None pandas/core/frame.py [NEW] | nces
+  none p0.97 | A - A0 - B0 p0.98 Bn p0.98 B2 - | 1 rows, 0 against | u1 | 0.035 | file numpy numpy/core/einsumfunc.py [NEW] |  beneficial
+  none p0.96 | A - A0 - B0 p0.97 Bn p0.96 B2 - | 1 rows, 0 against | u1 | 0.005 | file pillow edge_case_tests.py [NEW] | portrait
+  none p0.95 | A - A0 - B0 p0.95 Bn p0.95 B2 - | 1 rows, 0 against | u1 | 0.070 | edit scrapy reproduce_issue.py [NEW] |  GB
+  none p0.94 | A - A0 - B0 p0.93 Bn p0.93 B2 - | 1 rows, 0 against | u1 | 0.020 | file orange3 Orange/distance/distance.py [NEW] | mah
+  none p0.81 | A - A0 - B0 p0.79 Bn p0.80 B2 - | 1 rows, 0 against | uNone | 0.065 | file scrapy scrapy/settings/__init__.py [NEW] |  alerted
+  none p0.86 | A - A0 - B0 p0.86 Bn p0.87 B2 - | 1 rows, 0 against | u3 | 0.070 | edit tornado reproduce_issue.py [NEW] | >X
+  none p0.85 | A - A0 - B0 p0.85 Bn p0.86 B2 - | 1 rows, 0 against | u1 | 0.201 | edit numpy numpy/lib/arraysetops.py [NEW] |  mer
+  none p0.82 | A - A0 - B0 p0.83 Bn p0.83 B2 - | 1 rows, 0 against | uNone | 0.015 | file pandas pandas/tests/indexing/multiindex/test_slice.py [NEW] | VALUES
+  none p0.85 | A - A0 - B0 p0.86 Bn p0.83 B2 - | 1 rows, 0 against | u2 | - | search tornado grep -r "rotating" /testbed |  brows
+  none p0.78 | A - A0 - B0 p0.73 Bn p0.77 B2 - | 1 rows, 0 against | uNone | 0.000 | edit None Orange/widgets/unsupervised/owtsne.py [NEW] |  multis
+  none p0.79 | A - A0 - B0 p0.80 Bn p0.80 B2 - | 1 rows, 0 against | u1 | 0.246 | edit pandas pandas/io/formats/style.py [NEW] |  reap
+  none p0.78 | A - A0 - B0 p0.75 Bn p0.78 B2 - | 1 rows, 0 against | uNone | 0.106 | file None numpy/lib/stride_tricks.py [NEW] |  ironically
+  none p0.80 | A - A0 - B0 p0.79 Bn p0.77 B2 - | 1 rows, 0 against | u1 | - | search datalad grep -n "extract" datalad/metadata/metadata.py |  worthless
+  none p0.77 | A - A0 - B0 p0.78 Bn p0.78 B2 - | 1 rows, 0 against | u1 | 0.070 | edit numpy reproduce_issue.py [NEW] | )').
+  none p0.72 | A - A0 - B0 p0.71 Bn p0.71 B2 - | 1 rows, 0 against | u1 | - | program scrapy python reproduce_issue.py |  outlines
+  none p0.72 | A - A0 - B0 p0.71 Bn p0.70 B2 - | 1 rows, 0 against | uNone | 0.030 | file pillow src/PIL/SpiderImagePlugin.py [NEW] |  Ceiling
+  none p0.69 | A - A0 - B0 p0.68 Bn p0.69 B2 - | 1 rows, 0 against | uNone | 0.171 | edit tornado tornado/web.py [NEW] |  {{{
+  none p0.67 | A - A0 - B0 p0.67 Bn p0.70 B2 - | 1 rows, 0 against | uNone | 0.030 | file pillow src/PIL/MpoImagePlugin.py [NEW] | (segment
+  none p0.64 | A - A0 - B0 p0.66 Bn p0.68 B2 - | 1 rows, 0 against | u3 | 0.070 | edit aiohttp reproduce_issue.py [NEW] |  Though
+  none p0.65 | A - A0 - B0 p0.65 Bn p0.66 B2 - | 1 rows, 0 against | uNone | 0.070 | edit pyramid reproduce_issue.py [NEW] |  conceptual
+  none p0.61 | A - A0 - B0 p0.61 Bn p0.62 B2 - | 1 rows, 0 against | uNone | 0.000 | edit None Orange/widgets/visualize/owpythagoreanforest.py [NEW] |  scenes
+  none p0.60 | A - A0 - B0 p0.59 Bn p0.59 B2 - | 1 rows, 0 against | u3 | 0.005 | edit pyramid edge_case_tests.py [NEW] | ="${
+  none p0.60 | A - A0 - B0 p0.61 Bn p0.58 B2 - | 1 rows, 0 against | u1 | 0.271 | edit None aiohttp/http_parser.py [NEW] |  hadn
+  none p0.59 | A - A0 - B0 p0.63 Bn p0.59 B2 - | 1 rows, 0 against | u1 | 0.050 | file datalad datalad/support/gitrepo.py [NEW] | ?\n\n\n
+  none p0.62 | A - A0 - B0 p0.60 Bn p0.57 B2 - | 1 rows, 0 against | u1 | - | program pillow python -m pytest Tests/test_image_crop.py -v | xEF
+  none p0.58 | A - A0 - B0 p0.58 Bn p0.58 B2 - | 1 rows, 0 against | u1 | - | program pandas python -m pytest pandas/tests/extension/test_datetime.py -v | -big
+  none p0.55 | A - A0 - B0 p0.52 Bn p0.53 B2 - | 1 rows, 1 against | uNone | 0.151 | file pandas pandas/core/window/rolling.py [NEW] |  susceptible
+  none p0.58 | A - A0 - B0 p0.58 Bn p0.58 B2 - | 1 rows, 0 against | uNone | 0.060 | file datalad datalad/distribution/dataset.py [NEW] | RAL
+  none p0.56 | A - A0 - B0 p0.54 Bn p0.54 B2 - | 1 rows, 0 against | u1 | 0.422 | edit pillow src/PIL/GifImagePlugin.py [NEW] |  satisfactory
+  none p0.55 | A - A0 - B0 p0.57 Bn p0.54 B2 - | 1 rows, 0 against | uNone | 0.070 | file scrapy scrapy/responsetypes.py [NEW] | ('/')[
+  none p0.56 | A - A0 - B0 p0.55 Bn p0.55 B2 - | 1 rows, 0 against | u1 | - | program numpy cd /testbed && python -m pytest numpy/lib/tests/test_nanfunctions.py -v |     \n    \n    \n
+  none p0.52 | A - A0 - B0 p0.52 Bn p0.50 B2 - | 1 rows, 0 against | uNone | 0.005 | file pandas pandas/io/formats/latex.py [NEW] | crow
+  none p0.52 | A - A0 - B0 p0.54 Bn p0.48 B2 - | 1 rows, 0 against | uNone | - | program pandas python test_dir_limit.py | Increased
+  none p0.52 | A - A0 - B0 p0.53 Bn p0.50 B2 - | 1 rows, 0 against | uNone | 0.337 | edit pandas pandas/io/formats/format.py [NEW] |  reint
+  none p0.52 | A - A0 - B0 p0.51 Bn p0.49 B2 - | 1 rows, 0 against | u1 | 0.070 | edit pillow reproduce_issue.py [NEW] |  saf
+  none p0.52 | A - A0 - B0 p0.56 Bn p0.55 B2 - | 1 rows, 0 against | uNone | 0.055 | file pandas pandas/tests/io/formats/test_style.py [NEW] | (dic
+
+ALL NAMES OF B2, second list (confidence | in the others | rows | update | common | file)
+  0.97 | A 0.90 A0 0.90 B 1.00 B0 0.95 Bn 1.00 | 31 rows, - against | uNone | 0.000 | file pillow Tests/images/hopper.gif [paper] | <0xC9> <0xD0> <0xD1> <0xD4> <0xD5> <0xD7> <0xD8> <0xD9> ...
+  0.97 | A 0.97 A0 0.97 B 1.00 B0 0.92 Bn 0.86 | 21 rows, - against | uNone | 0.015 | file orange3 .venv/lib/python3.7/site-packages/pyqtgraph/graphicsItems/ScatterPlotItem.py [paper] | (device  clicked  getId .Global ToArray  mitig  maxWidth .Device ...
+  0.97 | A 0.96 A0 0.96 B 1.00 B0 0.96 Bn 1.00 | 12 rows, - against | uNone | 0.126 | file scrapy tests/test_http_request.py [paper] | delivery 'en Smith cust uges  Chromium  curated KHTML ...
+  0.97 | A - A0 - B 0.99 B0 0.69 Bn 0.99 | 11 rows, - against | uNone | 0.070 | file orange3 Orange/widgets/visualize/owscatterplotgraph.py [NEW] | LECTION  upwards addItem  dataSet  paints  pry  Symbols IMATE ...
+  0.97 | A 0.96 A0 0.96 B 1.00 B0 0.95 Bn 0.85 | 10 rows, - against | uNone | 0.015 | file pyramid pyramid/tests/test_integration.py [paper] | Plus October  ATT  Shane kHz  LANG -route  Wig ...
+  0.97 | A 0.78 A0 0.78 B 0.99 B0 0.77 Bn 0.99 | 10 rows, - against | uNone | 0.045 | file None src/libImaging/Resample.c [paper] |  bil  &_  MAKE  ymin  bic  ww CISION  lanc ...
+  0.97 | A 0.96 A0 0.96 B 0.99 B0 0.85 Bn 0.99 | 9 rows, - against | uNone | 0.101 | file datalad datalad/cmd.py [paper] |  Monitor  hazard  Dry  timely  suf offline  wget -online ...
+  0.97 | A 0.96 A0 0.96 B 1.00 B0 0.96 Bn 1.00 | 8 rows, - against | uNone | 0.005 | file pyramid pyramid/config/settings.py [paper] | VENT EMPL RAM  Deployment _ROUT  eget _CSR _RESOURCES
+  0.97 | A 0.97 A0 0.97 B 1.00 B0 0.95 Bn 1.00 | 8 rows, - against | uNone | 0.010 | file datalad datalad/interface/ls.py [paper] |  explosion  cruel  folders urse  drill PB (metadata  Fs
+  0.97 | A 0.97 A0 0.97 B 1.00 B0 0.92 Bn 1.00 | 7 rows, - against | uNone | 0.000 | file tornado .venv/lib/python3.9/site-packages/hyperlink/_url.py [paper] |  bill  blogs  overlook  inet (AF /world 'https
+  0.97 | A - A0 - B 0.95 B0 0.58 Bn 0.95 | 7 rows, - against | uNone | 0.045 | file None src/libImaging/Storage.c [paper] |  video Destroy  Bor arena  Bullet  Increased  EXPER
+  0.97 | A 0.77 A0 0.77 B 0.97 B0 0.80 Bn 0.97 | 6 rows, - against | uNone | 0.005 | file datalad datalad/interface/tests/test_ls.py [NEW] | -ui  folders PB  topp Prim  reinc
+  0.97 | A 0.95 A0 0.88 B 0.95 B0 0.73 Bn 0.95 | 5 rows, - against | uNone | 0.075 | file numpy numpy/polynomial/polynomial.py [NEW] | culus  widest  differentiated slope  polys
+  0.91 | A 0.68 A0 - B 0.87 B0 0.65 Bn 0.87 | 3 rows, - against | uNone | 0.206 | file pillow Tests/helper.py [NEW] | \tup .lambda  uploader
+  0.88 | A 0.85 A0 - B 0.87 B0 0.63 Bn 0.87 | 4 rows, - against | uNone | 0.010 | file pandas pandas/tests/frame/test_repr_info.py [NEW] | .Now  iphone  $\\  exhausting
+  0.87 | A - A0 0.78 B 0.99 B0 0.85 Bn 0.99 | 8 rows, - against | uNone | 0.005 | file pillow src/libImaging/JpegDecode.c [paper] |  susp  suspension  suspend  JD ENDED _restart _SUS RING
+  0.87 | A - A0 - B 0.83 B0 0.52 Bn 0.83 | 4 rows, - against | uNone | 0.131 | file datalad datalad/plugin/tests/test_addurls.py [NEW] |  au visions linky  OLD
+  0.86 | A 0.82 A0 0.82 B 0.92 B0 0.68 Bn 0.92 | 4 rows, - against | uNone | 0.000 | file scrapy .venv/lib/python3.9/site-packages/hyperlink/_url.py [paper] | -password =# userinfo 'user
+  0.85 | A 0.89 A0 0.89 B 0.82 B0 0.37 Bn 0.82 | 10 rows, - against | uNone | 0.050 | edit pandas pandas/io/json/_normalize.py [NEW] |  fitness  Cole  considerably  Volk 'n (depth  enhances  inflate ...
+  0.84 | A - A0 - B 0.62 B0 0.48 Bn 0.65 | 2 rows, - against | uNone | 0.106 | file scrapy scrapy/utils/url.py [NEW] | masters &_
+  0.84 | A - A0 - B 0.83 B0 0.74 Bn 0.83 | 2 rows, - against | uNone | 0.055 | file datalad datalad/tests/test_utils.py [NEW] | angers better
+  0.83 | A 0.60 A0 0.42 B 0.85 B0 0.93 Bn 1.00 | 7 rows, - against | uNone | 0.025 | file aiohttp tests/test_cookiejar.py [NEW] | .; teenth inth (send expire -folder elfth
+  0.83 | A 0.91 A0 0.91 B 0.82 B0 0.60 Bn 0.28 | 3 rows, - against | uNone | 0.015 | file datalad datalad/metadata/metadata.py [NEW] |  rap achie  heck
+  0.83 | A 0.91 A0 0.91 B 0.81 B0 0.55 Bn 0.81 | 3 rows, - against | uNone | 0.141 | file datalad datalad/plugin/addurls.py [NEW] | />.\n INPUT (INPUT
+  0.83 | A 0.60 A0 - B 0.80 B0 0.65 Bn 0.80 | 3 rows, - against | uNone | 0.141 | file aiohttp aiohttp/hdrs.py [NEW] | VENT FTER CONTROL
+  0.81 | A 0.68 A0 - B 0.83 B0 0.72 Bn 0.83 | 2 rows, - against | uNone | 0.005 | file datalad datalad/metadata/extract_metadata.py [NEW] |  friction  Downloads
+  0.79 | A - A0 - B 0.79 B0 0.54 Bn 0.84 | 3 rows, - against | uNone | 0.196 | file numpy numpy/lib/twodim_base.py [NEW] | _subplot _ylim _xlim
+  0.78 | A - A0 - B 0.81 B0 0.53 Bn 0.81 | 3 rows, - against | uNone | 0.000 | file datalad datalad/metadata/extractors/datalad_core.py [NEW] |  [{\n  anytime  Availability
+  0.78 | A - A0 - B 0.72 B0 0.55 Bn 0.72 | 3 rows, - against | uNone | 0.065 | file orange3 Orange/widgets/visualize/tests/test_owscatterplotbase.py [NEW] |  atlas  scp _need
+  0.71 | A 0.68 A0 0.68 B 0.82 B0 0.50 Bn 0.82 | 4 rows, - against | uNone | 0.000 | file datalad datalad/metadata/extractors/xmp.py [NEW] |  beaut _Pl _Metadata  actu
+  0.70 | A - A0 - B 0.78 B0 0.57 Bn 0.78 | 3 rows, - against | uNone | 0.372 | file datalad setup.py [NEW] |  brew  demanding  hefty
+  0.70 | A - A0 - B 0.68 B0 0.84 Bn 0.93 | 2 rows, - against | uNone | 0.025 | edit aiohttp aiohttp/cookiejar.py [NEW] | jun apr
+  0.65 | A - A0 - B 0.61 B0 0.39 Bn - | 3 rows, - against | uNone | 0.045 | file None datalad/cmdline/common_args.py [NEW] | \tchange LogLevel \thelp
+  0.60 | A 0.68 A0 0.68 B 0.81 B0 0.62 Bn 0.81 | 3 rows, - against | uNone | 0.000 | file pillow depends/download-and-extract.sh [NEW] |  ]; \tfi  wget
+  0.59 | A - A0 - B 0.74 B0 0.47 Bn 0.74 | 4 rows, - against | uNone | 0.085 | file orange3 Orange/widgets/visualize/owscatterplot.py [NEW] | .Show  explor  GRAPH Shows
+  0.39 | A - A0 - B 0.61 B0 0.33 Bn 0.62 | 7 rows, - against | uNone | 0.111 | file scrapy .venv/lib/python3.9/site-packages/w3lib/url.py [NEW] | Java _DEL _TAB _FRAGMENT _RESERVED /jav infra
+  0.38 | A 0.88 A0 0.88 B 0.41 B0 0.35 Bn 0.41 | 2 rows, - against | uNone | 0.116 | file numpy numpy/lib/polynomial.py [NEW] |  oscill  satisfactory
+  0.31 | A - A0 - B 0.58 B0 0.48 Bn 0.57 | 2 rows, - against | uNone | 0.151 | file datalad datalad/cmdline/main.py [NEW] |  MH  destiny

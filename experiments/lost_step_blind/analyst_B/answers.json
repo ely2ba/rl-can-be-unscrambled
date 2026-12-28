@@ -1,0 +1,6369 @@
+{
+ "analyst": "B",
+ "cases": [
+  {
+   "case": "case_02",
+   "run": "mean",
+   "missing_step": 186,
+   "unexplained_rows": 359,
+   "texts": [
+    {
+     "library": 160732,
+     "path": "/testbed/numpy/polynomial/_polybase.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/polynomial/_polybase.py (numpy)",
+     "confidence": 0.97,
+     "rows": [
+      114,
+      116,
+      117,
+      225,
+      226,
+      228,
+      229,
+      231,
+      985,
+      5388,
+      10718,
+      13935,
+      15896,
+      16353,
+      18256,
+      26512,
+      30986,
+      31807,
+      39773,
+      43201,
+      43608,
+      52133,
+      53221,
+      59497,
+      74013,
+      74713,
+      88042,
+      89669,
+      90640,
+      91373
+     ],
+     "update": 3,
+     "note": "30 of 32 testable rare tokens moved, 0 speak against; held in 10 % of my other logged steps of the run"
+    },
+    {
+     "library": 84114,
+     "path": "/testbed/datalad/plugin/bids2scidata.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/datalad/plugin/bids2scidata.py (datalad)",
+     "confidence": 0.97,
+     "rows": [
+      17170,
+      17858,
+      17930,
+      23970,
+      25141,
+      38000,
+      40214,
+      41205,
+      46752,
+      51360,
+      53654,
+      54240,
+      56981,
+      57161,
+      63933,
+      66071,
+      67843,
+      75700,
+      78670,
+      83945,
+      84290,
+      98492
+     ],
+     "update": 1,
+     "note": "22 of 23 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 99325,
+     "path": "/testbed/datalad/ui/dialog.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/datalad/ui/dialog.py (datalad)",
+     "confidence": 0.97,
+     "rows": [
+      4755,
+      11506,
+      13393,
+      30498,
+      33645,
+      38962,
+      39404,
+      40874,
+      42083,
+      43274,
+      45645,
+      53462,
+      55483,
+      56030,
+      59441,
+      59501,
+      59559,
+      72253,
+      80417,
+      80586
+     ],
+     "update": null,
+     "note": "20 of 23 testable rare tokens moved, 0 speak against; held in 6 % of my other logged steps of the run"
+    },
+    {
+     "library": 271088,
+     "path": "/testbed/src/PIL/PdfParser.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/PIL/PdfParser.py (pillow)",
+     "confidence": 0.97,
+     "rows": [
+      6833,
+      10369,
+      17713,
+      21772,
+      33528,
+      41606,
+      44570,
+      53381,
+      63449,
+      69433,
+      83710,
+      98399
+     ],
+     "update": null,
+     "note": "12 of 13 testable rare tokens moved, 0 speak against; held in 14 % of my other logged steps of the run"
+    },
+    {
+     "library": 33721,
+     "path": "/testbed/Tests/test_file_pdf.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/Tests/test_file_pdf.py (pillow)",
+     "confidence": 0.97,
+     "rows": [
+      22967,
+      23127,
+      26453,
+      33858,
+      57388,
+      67802,
+      68300,
+      69433,
+      97521,
+      98564
+     ],
+     "update": null,
+     "note": "10 of 10 testable rare tokens moved, 0 speak against; held in 13 % of my other logged steps of the run"
+    },
+    {
+     "library": 80090,
+     "path": "/testbed/src/PIL/PdfImagePlugin.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/PIL/PdfImagePlugin.py (pillow)",
+     "confidence": 0.97,
+     "rows": [
+      17512,
+      17713,
+      48539,
+      75101
+     ],
+     "update": null,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; held in 16 % of my other logged steps of the run"
+    },
+    {
+     "library": 241622,
+     "path": "/testbed/Orange/tests/test_distances.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/tests/test_distances.py (orange3)",
+     "confidence": 0.96,
+     "rows": [
+      13152,
+      18114,
+      21463,
+      25790,
+      28790,
+      48896,
+      50392,
+      67099,
+      89035,
+      96829
+     ],
+     "update": 2,
+     "note": "10 of 11 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 85950,
+     "path": "/testbed/datalad/log.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/datalad/log.py (datalad)",
+     "confidence": 0.95,
+     "rows": [
+      25303,
+      31766,
+      31970,
+      48834,
+      49449,
+      50000,
+      64232,
+      71082,
+      71214,
+      85629,
+      98632
+     ],
+     "update": 4,
+     "note": "11 of 13 testable rare tokens moved, 0 speak against; held in 7 % of my other logged steps of the run"
+    },
+    {
+     "library": 157915,
+     "path": "/testbed/pyramid/config/__init__.py",
+     "repository": "pyramid",
+     "kind": "file",
+     "what": "/testbed/pyramid/config/__init__.py (pyramid)",
+     "confidence": 0.94,
+     "rows": [
+      6804,
+      16348,
+      17170,
+      21376,
+      23752,
+      47596,
+      49319
+     ],
+     "update": null,
+     "note": "7 of 11 testable rare tokens moved, 0 speak against; held in 28 % of my other logged steps of the run"
+    },
+    {
+     "library": 48219,
+     "path": "/testbed/datalad/downloaders/providers.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/datalad/downloaders/providers.py (datalad)",
+     "confidence": 0.91,
+     "rows": [
+      12355,
+      22916,
+      47287,
+      92616
+     ],
+     "update": null,
+     "note": "4 of 6 testable rare tokens moved, 0 speak against; held in 8 % of my other logged steps of the run"
+    },
+    {
+     "library": 175829,
+     "path": "/testbed/aiohttp/multidict.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/aiohttp/multidict.py (aiohttp)",
+     "confidence": 0.91,
+     "rows": [
+      12054,
+      37863,
+      56244,
+      63433
+     ],
+     "update": null,
+     "note": "4 of 5 testable rare tokens moved, 0 speak against; held in 16 % of my other logged steps of the run"
+    },
+    {
+     "library": 167385,
+     "path": "/testbed/src/PIL/IcnsImagePlugin.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/PIL/IcnsImagePlugin.py (pillow)",
+     "confidence": 0.9,
+     "rows": [
+      6357,
+      10990,
+      19288,
+      19696,
+      32580,
+      63957,
+      85439,
+      91808
+     ],
+     "update": null,
+     "note": "8 of 8 testable rare tokens moved, 0 speak against; held in 7 % of my other logged steps of the run; example.icns would explain 88 % of these rows"
+    },
+    {
+     "library": 38704,
+     "path": "/testbed/numpy/polynomial/polynomial.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/polynomial/polynomial.py (numpy)",
+     "confidence": 0.89,
+     "rows": [
+      18256,
+      20668,
+      40790,
+      43772,
+      55299,
+      68975,
+      70755,
+      95304
+     ],
+     "update": null,
+     "note": "8 of 10 testable rare tokens moved, 0 speak against; held in 24 % of my other logged steps of the run"
+    },
+    {
+     "library": 61079,
+     "path": "/testbed/pandas/tests/series/test_constructors.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/tests/series/test_constructors.py (pandas)",
+     "confidence": 0.88,
+     "rows": [
+      20013,
+      23593,
+      35417,
+      79629,
+      145911
+     ],
+     "update": null,
+     "note": "5 of 6 testable rare tokens moved, 0 speak against; held in 7 % of my other logged steps of the run"
+    },
+    {
+     "library": 285060,
+     "path": "/testbed/pandas/_libs/lib.pyx",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/_libs/lib.pyx (pandas)",
+     "confidence": 0.85,
+     "rows": [
+      49819,
+      68025,
+      73512
+     ],
+     "update": null,
+     "note": "3 of 4 testable rare tokens moved, 0 speak against; held in 23 % of my other logged steps of the run"
+    },
+    {
+     "library": 100374,
+     "path": "/testbed/Tests/test_image_resample.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/Tests/test_image_resample.py (pillow)",
+     "confidence": 0.84,
+     "rows": [
+      12116,
+      50335
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 162250,
+     "path": "/testbed/Orange/misc/distmatrix.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/misc/distmatrix.py (orange3)",
+     "confidence": 0.77,
+     "rows": [
+      12962,
+      41291,
+      47542,
+      96829
+     ],
+     "update": null,
+     "note": "4 of 5 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 209476,
+     "path": "/testbed/pyramid/config/security.py",
+     "repository": "pyramid",
+     "kind": "file",
+     "what": "/testbed/pyramid/config/security.py (pyramid)",
+     "confidence": 0.76,
+     "rows": [
+      4097,
+      25141,
+      55603,
+      72151
+     ],
+     "update": null,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; held in 6 % of my other logged steps of the run; src/pyramid/config/security.py would explain 100 % of these rows"
+    },
+    {
+     "library": 276802,
+     "path": "/testbed/tests/test_item.py",
+     "repository": "scrapy",
+     "kind": "file",
+     "what": "/testbed/tests/test_item.py (scrapy)",
+     "confidence": 0.75,
+     "rows": [
+      71878,
+      98453
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 6 % of my other logged steps of the run"
+    },
+    {
+     "library": 175616,
+     "path": "/testbed/numpy/lib/function_base.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/lib/function_base.py (numpy)",
+     "confidence": 0.74,
+     "rows": [
+      57807,
+      65982
+     ],
+     "update": null,
+     "note": "2 of 4 testable rare tokens moved, 0 speak against; held in 81 % of my other logged steps of the run"
+    },
+    {
+     "library": 60547,
+     "path": "/testbed/pyramid/tests/test_httpexceptions.py",
+     "repository": "pyramid",
+     "kind": "file",
+     "what": "/testbed/pyramid/tests/test_httpexceptions.py (pyramid)",
+     "confidence": 0.73,
+     "rows": [
+      33721,
+      53492,
+      57636
+     ],
+     "update": null,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 5 % of my other logged steps of the run; tests/test_httpexceptions.py would explain 100 % of these rows"
+    },
+    {
+     "library": 236549,
+     "path": "/testbed/Orange/tests/test_clustering_hierarchical.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/tests/test_clustering_hierarchical.py (orange3)",
+     "confidence": 0.7,
+     "rows": [
+      74596,
+      97010
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 27242,
+     "path": "/testbed/datalad/downloaders/s3.py",
+     "repository": "datalad",
+     "kind": "edit",
+     "what": "/testbed/datalad/downloaders/s3.py (datalad)",
+     "confidence": 0.64,
+     "rows": [
+      19993,
+      72151,
+      83938
+     ],
+     "update": null,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 7 % of my other logged steps of the run"
+    },
+    {
+     "library": 219839,
+     "path": "/testbed/PIL/SpiderImagePlugin.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/PIL/SpiderImagePlugin.py (pillow)",
+     "confidence": 0.61,
+     "rows": [
+      8319,
+      10463,
+      16715,
+      18270,
+      29619,
+      55003,
+      60731,
+      69069,
+      69589,
+      78636,
+      91747,
+      91814,
+      95944,
+      98676
+     ],
+     "update": null,
+     "note": "14 of 15 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run; src/PIL/SpiderImagePlugin.py would explain 93 % of these rows"
+    },
+    {
+     "library": 33933,
+     "path": "/testbed/Tests/test_file_icns.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/Tests/test_file_icns.py (pillow)",
+     "confidence": 0.6,
+     "rows": [
+      8353,
+      48780,
+      78771
+     ],
+     "update": null,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 5 % of my other logged steps of the run"
+    },
+    {
+     "library": 100244,
+     "path": "/testbed/datalad/interface/common_cfg.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/datalad/interface/common_cfg.py (datalad)",
+     "confidence": 0.6,
+     "rows": [
+      14131,
+      16579,
+      34998,
+      71342,
+      79418,
+      97384
+     ],
+     "update": null,
+     "note": "6 of 8 testable rare tokens moved, 1 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 42590,
+     "path": "/testbed/datalad/ui/base.py",
+     "repository": "datalad",
+     "kind": "edit",
+     "what": "/testbed/datalad/ui/base.py (datalad)",
+     "confidence": 0.58,
+     "rows": [
+      30605,
+      33716
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 113984,
+     "path": "/testbed/pandas/_libs/tslibs/conversion.pyx",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/_libs/tslibs/conversion.pyx (pandas)",
+     "confidence": 0.58,
+     "rows": [
+      56433,
+      88704
+     ],
+     "update": null,
+     "note": "2 of 5 testable rare tokens moved, 0 speak against; held in 6 % of my other logged steps of the run"
+    },
+    {
+     "library": 221978,
+     "path": "/testbed/aiohttp/streams.py",
+     "repository": "aiohttp",
+     "kind": "edit",
+     "what": "/testbed/aiohttp/streams.py (aiohttp)",
+     "confidence": 0.48,
+     "rows": [
+      54550,
+      56972
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 14 % of my other logged steps of the run"
+    },
+    {
+     "library": 11551,
+     "path": "/testbed/Orange/widgets/visualize/owvenndiagram.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/widgets/visualize/owvenndiagram.py (orange3)",
+     "confidence": 0.48,
+     "rows": [
+      7708,
+      72927
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 67572,
+     "path": "grep -r \"max\" /testbed/Orange/tests",
+     "repository": "orange3",
+     "kind": "search",
+     "what": "output of: grep -r \"max\" /testbed/Orange/tests",
+     "confidence": 0.45,
+     "rows": [
+      25989,
+      51640,
+      63773,
+      64869,
+      65122,
+      87922,
+      88612
+     ],
+     "update": null,
+     "note": "7 of 13 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 77644,
+     "path": "grep -r \"float\" /testbed/src/PIL/",
+     "repository": "pillow",
+     "kind": "search",
+     "what": "output of: grep -r \"float\" /testbed/src/PIL/",
+     "confidence": 0.45,
+     "rows": [
+      34878,
+      57504,
+      62900,
+      78636
+     ],
+     "update": null,
+     "note": "4 of 5 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 92711,
+     "path": "grep -r \"extract(\" /testbed",
+     "repository": "datalad",
+     "kind": "search",
+     "what": "output of: grep -r \"extract(\" /testbed",
+     "confidence": 0.4,
+     "rows": [
+      19650,
+      33884,
+      53398,
+      86387,
+      98084
+     ],
+     "update": 1,
+     "note": "5 of 5 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 159775,
+     "path": "/testbed/tests/test_http_parser.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/tests/test_http_parser.py (aiohttp)",
+     "confidence": 0.39,
+     "rows": [
+      7522,
+      16074,
+      50389
+     ],
+     "update": null,
+     "note": "3 of 5 testable rare tokens moved, 1 speak against; held in 29 % of my other logged steps of the run"
+    },
+    {
+     "library": 59992,
+     "path": "/testbed/Orange",
+     "repository": "orange3",
+     "kind": "folder",
+     "what": "/testbed/Orange (orange3)",
+     "confidence": 0.38,
+     "rows": [
+      42356,
+      56433
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run; Orange/datasets would explain 100 % of these rows"
+    },
+    {
+     "library": 188135,
+     "path": "/testbed/pyproject.toml",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/pyproject.toml (orange3)",
+     "confidence": 0.34,
+     "rows": [
+      6773,
+      86050
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 1 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 41114,
+     "path": "/testbed/datalad/support/keyring_.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/datalad/support/keyring_.py (datalad)",
+     "confidence": 0.33,
+     "rows": [
+      35754,
+      58190
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 1 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 200655,
+     "path": "/testbed/src/PIL/SpiderImagePlugin.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/PIL/SpiderImagePlugin.py (pillow)",
+     "confidence": 0.3,
+     "rows": [
+      8319,
+      10463,
+      16715,
+      18270,
+      55003,
+      60731,
+      69069,
+      69589,
+      78636,
+      91747,
+      91814,
+      95944,
+      98676
+     ],
+     "update": null,
+     "note": "13 of 14 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run; PIL/SpiderImagePlugin.py would explain 100 % of these rows"
+    },
+    {
+     "library": 143651,
+     "path": "grep -r \"NaT\" /testbed",
+     "repository": "pandas",
+     "kind": "search",
+     "what": "output of: grep -r \"NaT\" /testbed",
+     "confidence": 0.3,
+     "rows": [
+      25720,
+      42707,
+      64013,
+      80486
+     ],
+     "update": null,
+     "note": "4 of 7 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 137765,
+     "path": "grep -r 'NaT' /testbed",
+     "repository": "pandas",
+     "kind": "search",
+     "what": "output of: grep -r 'NaT' /testbed",
+     "confidence": 0.3,
+     "rows": [
+      25720,
+      42707,
+      64013,
+      80486
+     ],
+     "update": null,
+     "note": "4 of 6 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    }
+   ],
+   "words": [
+    {
+     "tokens": [
+      9333,
+      94880,
+      51950
+     ],
+     "sign": null,
+     "confidence": 0.68,
+     "update": null,
+     "note": "résumé, naïve, café: test text with accents",
+     "response": "one"
+    }
+   ],
+   "written": [
+    {
+     "token_ids": [
+      9333,
+      94880,
+      51950
+     ],
+     "tokens": [
+      " ré",
+      " naï",
+      " café"
+     ],
+     "response": "one",
+     "average": "not said",
+     "confidence": 0.68
+    }
+   ],
+   "restart": {
+    "claimed": false,
+    "confidence": 0.02
+   },
+   "dark": "493 rows were clearly pushed in this step; 130 of them lie in texts named with 0.8 or more, 192 in all named texts, the rest in nothing I can name. Open: the prompts, the responses and their scores, and the exact searches; 47 rows look written by the model itself, most cannot be tied to one response. The step lies 17 to 20 updates before the checkpoint, so the update is clear for a few texts only. No direction of the model's own words can be stated.",
+   "sentence": "In step 186 the model very probably read numpy's polynomial base class, datalad's dialog, log and BIDS code, and pillow's PDF parser together with its test file."
+  },
+  {
+   "case": "case_03",
+   "run": "mean",
+   "missing_step": 141,
+   "unexplained_rows": 132,
+   "texts": [
+    {
+     "library": 66814,
+     "path": "/testbed/src/PIL/ExifTags.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/PIL/ExifTags.py (pillow)",
+     "confidence": 0.97,
+     "rows": [
+      5232,
+      9959,
+      14817,
+      15795,
+      17494,
+      19216,
+      19858,
+      23366,
+      23931,
+      24298,
+      30153,
+      33612,
+      38990,
+      39324,
+      42671,
+      50523,
+      52539,
+      57682,
+      60526,
+      70766,
+      74697,
+      78899,
+      79818,
+      85420,
+      88709,
+      92179,
+      96295,
+      98349
+     ],
+     "update": null,
+     "note": "28 of 32 testable rare tokens moved, 0 speak against; held in 8 % of my other logged steps of the run"
+    },
+    {
+     "library": 25341,
+     "path": "/testbed/pandas/tests/indexing/multiindex/test_setitem.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/tests/indexing/multiindex/test_setitem.py (pandas)",
+     "confidence": 0.96,
+     "rows": [
+      25394,
+      58728,
+      60835,
+      62725,
+      70941,
+      78928,
+      81027,
+      93714,
+      95673
+     ],
+     "update": null,
+     "note": "9 of 11 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 140100,
+     "path": "/testbed/pandas/core/sorting.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/core/sorting.py (pandas)",
+     "confidence": 0.94,
+     "rows": [
+      9148,
+      15691,
+      74457,
+      87004,
+      94021
+     ],
+     "update": null,
+     "note": "5 of 5 testable rare tokens moved, 0 speak against; held in 16 % of my other logged steps of the run"
+    },
+    {
+     "library": 21599,
+     "path": "/testbed/PIL/TiffImagePlugin.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/PIL/TiffImagePlugin.py (pillow)",
+     "confidence": 0.93,
+     "rows": [
+      23115,
+      26741,
+      27941,
+      34873,
+      54596,
+      63353
+     ],
+     "update": null,
+     "note": "6 of 7 testable rare tokens moved, 0 speak against; held in 35 % of my other logged steps of the run"
+    },
+    {
+     "library": 32145,
+     "path": "/testbed/Orange/widgets/unsupervised/owpca.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/widgets/unsupervised/owpca.py (orange3)",
+     "confidence": 0.93,
+     "rows": [
+      31771,
+      48715,
+      80850,
+      94344,
+      99057
+     ],
+     "update": null,
+     "note": "5 of 5 testable rare tokens moved, 0 speak against; held in 5 % of my other logged steps of the run"
+    },
+    {
+     "library": 65452,
+     "path": "/testbed/datalad/tests/test_log.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/datalad/tests/test_log.py (datalad)",
+     "confidence": 0.92,
+     "rows": [
+      9886,
+      48319,
+      59569,
+      91018,
+      97452
+     ],
+     "update": null,
+     "note": "5 of 5 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 101735,
+     "path": "/testbed/pyramid/traversal.py",
+     "repository": "pyramid",
+     "kind": "file",
+     "what": "/testbed/pyramid/traversal.py (pyramid)",
+     "confidence": 0.87,
+     "rows": [
+      19678,
+      98022
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 6 % of my other logged steps of the run"
+    },
+    {
+     "library": 32159,
+     "path": "/testbed/aiohttp/resolver.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/aiohttp/resolver.py (aiohttp)",
+     "confidence": 0.87,
+     "rows": [
+      19504,
+      59329
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 28219,
+     "path": "/testbed/pandas/_libs/window/aggregations.pyx",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/_libs/window/aggregations.pyx (pandas)",
+     "confidence": 0.86,
+     "rows": [
+      4809,
+      6040,
+      12011,
+      36175,
+      39133,
+      57229,
+      66259
+     ],
+     "update": null,
+     "note": "7 of 8 testable rare tokens moved, 0 speak against; held in 5 % of my other logged steps of the run; pandas/_libs/window.pyx would explain 86 % of these rows"
+    },
+    {
+     "library": 37107,
+     "path": "/testbed/aiohttp/helpers.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/aiohttp/helpers.py (aiohttp)",
+     "confidence": 0.85,
+     "rows": [
+      8031,
+      16993,
+      22581
+     ],
+     "update": null,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 30 % of my other logged steps of the run"
+    },
+    {
+     "library": 16639,
+     "path": "/testbed/tests/test_resolver.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/tests/test_resolver.py (aiohttp)",
+     "confidence": 0.78,
+     "rows": [
+      13986,
+      21697,
+      40383,
+      44450,
+      69415
+     ],
+     "update": null,
+     "note": "5 of 6 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 3934,
+     "path": "/testbed/datalad/utils.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/datalad/utils.py (datalad)",
+     "confidence": 0.74,
+     "rows": [
+      11796,
+      35645,
+      79468
+     ],
+     "update": null,
+     "note": "3 of 4 testable rare tokens moved, 0 speak against; held in 16 % of my other logged steps of the run"
+    },
+    {
+     "library": 25589,
+     "path": "/testbed/tests/test_http_protocol.py",
+     "repository": "aiohttp",
+     "kind": "edit",
+     "what": "/testbed/tests/test_http_protocol.py (aiohttp)",
+     "confidence": 0.62,
+     "rows": [
+      43984,
+      57570,
+      80971,
+      98193
+     ],
+     "update": null,
+     "note": "4 of 6 testable rare tokens moved, 0 speak against; held in 5 % of my other logged steps of the run"
+    },
+    {
+     "library": 194796,
+     "path": "/testbed/pandas/_libs/hashtable.c",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/_libs/hashtable.c (pandas)",
+     "confidence": 0.53,
+     "rows": [
+      74457,
+      86567
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 10 % of my other logged steps of the run"
+    },
+    {
+     "library": 269971,
+     "path": "/testbed/pandas/core/window/ewm.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/core/window/ewm.py (pandas)",
+     "confidence": 0.32,
+     "rows": [
+      36714,
+      37779,
+      62995,
+      67231,
+      74151,
+      87867
+     ],
+     "update": null,
+     "note": "6 of 6 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    }
+   ],
+   "words": [],
+   "written": [],
+   "restart": {
+    "claimed": false,
+    "confidence": 0.02
+   },
+   "dark": "207 rows were clearly pushed in this step; 68 of them lie in texts named with 0.8 or more, 79 in all named texts, the rest in nothing I can name. Open: the prompts, the responses and their scores, and the exact searches; 37 rows look written by the model itself, most cannot be tied to one response. The step is the first after a checkpoint, 37 to 40 updates before the next, so no update can be told. No group of words can be given: Japanese words that seemed to be one are left over from the logged step 130.",
+   "sentence": "In step 141 the model very probably had pillow's table of EXIF tags, a pandas test about a multi-level index and pandas' sorting code in view."
+  },
+  {
+   "case": "case_04",
+   "run": "maxrl",
+   "missing_step": 5,
+   "unexplained_rows": 497,
+   "texts": [
+    {
+     "library": 55733,
+     "path": "/testbed/Orange/widgets/evaluate/owpredictions.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/widgets/evaluate/owpredictions.py (orange3)",
+     "confidence": 0.97,
+     "rows": [
+      5308,
+      5491,
+      15265,
+      16474,
+      17506,
+      19899,
+      25674,
+      31512,
+      32710,
+      34480,
+      35320,
+      36481,
+      41033,
+      43036,
+      47970,
+      49051,
+      52728,
+      58831,
+      59887,
+      63669,
+      68549,
+      68561,
+      68589,
+      77927,
+      82363,
+      85489,
+      92174,
+      94122
+     ],
+     "update": 4,
+     "note": "28 of 28 testable rare tokens moved, 0 speak against; held in 10 % of my other logged steps of the run"
+    },
+    {
+     "library": 282340,
+     "path": "/testbed/src/PIL/BlpImagePlugin.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/PIL/BlpImagePlugin.py (pillow)",
+     "confidence": 0.97,
+     "rows": [
+      1967,
+      5880,
+      14429,
+      26360,
+      27997,
+      32971,
+      38148,
+      39497,
+      39922,
+      41291,
+      46975,
+      50428,
+      52033,
+      58764,
+      63652,
+      66764,
+      70082,
+      72751,
+      83307,
+      83473,
+      86560,
+      88870,
+      95872
+     ],
+     "update": 1,
+     "note": "23 of 23 testable rare tokens moved, 0 speak against; held in 0 % of my other logged steps of the run"
+    },
+    {
+     "library": 107336,
+     "path": "/testbed/tests/test_downloadermiddleware_redirect.py",
+     "repository": "scrapy",
+     "kind": "file",
+     "what": "/testbed/tests/test_downloadermiddleware_redirect.py (scrapy)",
+     "confidence": 0.97,
+     "rows": [
+      7785,
+      11818,
+      14745,
+      17168,
+      30693,
+      34801,
+      39798,
+      42160,
+      43463,
+      48135,
+      79578,
+      86901
+     ],
+     "update": 4,
+     "note": "12 of 12 testable rare tokens moved, 0 speak against; held in 5 % of my other logged steps of the run"
+    },
+    {
+     "library": 240433,
+     "path": "/testbed/src/PIL/Image.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/PIL/Image.py (pillow)",
+     "confidence": 0.97,
+     "rows": [
+      18756,
+      44651,
+      45679,
+      48568,
+      68122,
+      78518,
+      86542
+     ],
+     "update": null,
+     "note": "7 of 7 testable rare tokens moved, 0 speak against; held in 27 % of my other logged steps of the run"
+    },
+    {
+     "library": 39394,
+     "path": "/testbed/Orange/widgets/report/report.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/widgets/report/report.py (orange3)",
+     "confidence": 0.96,
+     "rows": [
+      12347,
+      34512,
+      49030,
+      83425
+     ],
+     "update": null,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; held in 4 % of my other logged steps of the run"
+    },
+    {
+     "library": 27904,
+     "path": "/testbed/Orange/widgets/utils/itemdelegates.py",
+     "repository": "orange3",
+     "kind": "edit",
+     "what": "/testbed/Orange/widgets/utils/itemdelegates.py (orange3)",
+     "confidence": 0.95,
+     "rows": [
+      2752,
+      3531,
+      3999,
+      6382,
+      6582,
+      10069,
+      15135,
+      15969,
+      18355,
+      19047,
+      24773,
+      25116,
+      26452,
+      27049,
+      31777,
+      32054,
+      39305,
+      39564,
+      40812,
+      44550,
+      45500,
+      47137,
+      51799,
+      81733,
+      91269,
+      93239,
+      93306,
+      98306
+     ],
+     "update": 4,
+     "note": "28 of 28 testable rare tokens moved, 0 speak against; held in 4 % of my other logged steps of the run; .venv/lib/python3.8/site-packages/orangewidget/utils/itemdelegates.py would explain 100 % of these rows"
+    },
+    {
+     "library": 206360,
+     "path": "/testbed/pandas/tests/io/formats/test_info.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/tests/io/formats/test_info.py (pandas)",
+     "confidence": 0.94,
+     "rows": [
+      3280,
+      21834,
+      22381,
+      36513,
+      48603,
+      56747,
+      59498,
+      75894,
+      78849
+     ],
+     "update": null,
+     "note": "9 of 9 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 214108,
+     "path": "/testbed/Tests/test_file_png.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/Tests/test_file_png.py (pillow)",
+     "confidence": 0.92,
+     "rows": [
+      5965,
+      6406,
+      7932,
+      8639,
+      13962,
+      21994,
+      34070,
+      34814,
+      39731,
+      43509,
+      64552,
+      79429,
+      93196
+     ],
+     "update": null,
+     "note": "13 of 13 testable rare tokens moved, 0 speak against; held in 8 % of my other logged steps of the run; src/PIL/PngImagePlugin.py would explain 100 % of these rows"
+    },
+    {
+     "library": 97790,
+     "path": "/testbed/pandas/core/frame.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/core/frame.py (pandas)",
+     "confidence": 0.91,
+     "rows": [
+      18527,
+      29862,
+      30934,
+      31160,
+      31767,
+      48603,
+      62698,
+      63230,
+      63594,
+      72816
+     ],
+     "update": null,
+     "note": "10 of 10 testable rare tokens moved, 0 speak against; held in 71 % of my other logged steps of the run"
+    },
+    {
+     "library": 3366,
+     "path": "/testbed",
+     "repository": "numpy",
+     "kind": "folder",
+     "what": "/testbed (numpy)",
+     "confidence": 0.85,
+     "rows": [
+      17388,
+      38519,
+      89987
+     ],
+     "update": null,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 87 % of my other logged steps of the run"
+    },
+    {
+     "library": 7092,
+     "path": "/testbed/pandas/core/groupby/ops.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/core/groupby/ops.py (pandas)",
+     "confidence": 0.85,
+     "rows": [
+      28096,
+      49863
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 6 % of my other logged steps of the run"
+    },
+    {
+     "library": 180782,
+     "path": "/testbed/numpy/ma/core.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/ma/core.py (numpy)",
+     "confidence": 0.84,
+     "rows": [
+      11775,
+      18703,
+      37431,
+      56689,
+      58062,
+      70736,
+      78824,
+      79945
+     ],
+     "update": null,
+     "note": "8 of 8 testable rare tokens moved, 0 speak against; held in 49 % of my other logged steps of the run"
+    },
+    {
+     "library": 77434,
+     "path": "/testbed/Orange/widgets/evaluate/tests/test_owpredictions.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/widgets/evaluate/tests/test_owpredictions.py (orange3)",
+     "confidence": 0.83,
+     "rows": [
+      10148,
+      62334,
+      66436
+     ],
+     "update": null,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 6 % of my other logged steps of the run"
+    },
+    {
+     "library": 875,
+     "path": "/testbed/numpy/core/records.py",
+     "repository": "numpy",
+     "kind": "edit",
+     "what": "/testbed/numpy/core/records.py (numpy)",
+     "confidence": 0.83,
+     "rows": [
+      3868,
+      5619,
+      56163
+     ],
+     "update": null,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 6 % of my other logged steps of the run"
+    },
+    {
+     "library": 290947,
+     "path": "/testbed/tests/test_request.py",
+     "repository": "pyramid",
+     "kind": "file",
+     "what": "/testbed/tests/test_request.py (pyramid)",
+     "confidence": 0.8,
+     "rows": [
+      8613,
+      49157,
+      73480,
+      97723
+     ],
+     "update": null,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; held in 4 % of my other logged steps of the run; pyramid/tests/test_request.py would explain 75 % of these rows"
+    },
+    {
+     "library": 139142,
+     "path": "/testbed/pyramid/session.py",
+     "repository": "pyramid",
+     "kind": "edit",
+     "what": "/testbed/pyramid/session.py (pyramid)",
+     "confidence": 0.8,
+     "rows": [
+      4078,
+      42226
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 8 % of my other logged steps of the run"
+    },
+    {
+     "library": 237674,
+     "path": "/testbed/pandas/core/groupby/groupby.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/core/groupby/groupby.py (pandas)",
+     "confidence": 0.78,
+     "rows": [
+      20347,
+      97583
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 20 % of my other logged steps of the run; pandas/core/groupby/grouper.py would explain 100 % of these rows"
+    },
+    {
+     "library": 166214,
+     "path": "/testbed/asv_bench/benchmarks/indexing.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/asv_bench/benchmarks/indexing.py (pandas)",
+     "confidence": 0.77,
+     "rows": [
+      1202,
+      8205,
+      13219,
+      82141
+     ],
+     "update": null,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; held in 0 % of my other logged steps of the run"
+    },
+    {
+     "library": 157315,
+     "path": "/testbed/pandas/core/groupby/generic.py",
+     "repository": "pandas",
+     "kind": "edit",
+     "what": "/testbed/pandas/core/groupby/generic.py (pandas)",
+     "confidence": 0.65,
+     "rows": [
+      19927,
+      44250,
+      48873
+     ],
+     "update": null,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 26 % of my other logged steps of the run"
+    },
+    {
+     "library": 195903,
+     "path": "/testbed/pandas/core/groupby/indexing.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/core/groupby/indexing.py (pandas)",
+     "confidence": 0.61,
+     "rows": [
+      32493,
+      38711,
+      57558,
+      88032
+     ],
+     "update": null,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; held in 0 % of my other logged steps of the run"
+    },
+    {
+     "library": 142237,
+     "path": "/testbed/pandas/core/internals/base.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/core/internals/base.py (pandas)",
+     "confidence": 0.56,
+     "rows": [
+      78880,
+      96985
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run; .venv/lib/python3.10/site-packages/pandas/core/internals/base.py would explain 100 % of these rows"
+    },
+    {
+     "library": 20083,
+     "path": "/testbed/pyramid/scripting.py",
+     "repository": "pyramid",
+     "kind": "file",
+     "what": "/testbed/pyramid/scripting.py (pyramid)",
+     "confidence": 0.52,
+     "rows": [
+      1905,
+      32578,
+      54959,
+      69215,
+      77119
+     ],
+     "update": null,
+     "note": "5 of 5 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run; src/pyramid/scripting.py would explain 80 % of these rows"
+    },
+    {
+     "library": 116568,
+     "path": "/testbed/benchmark/bench_datadelegate.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/benchmark/bench_datadelegate.py (orange3)",
+     "confidence": 0.52,
+     "rows": [
+      8205,
+      19047,
+      19339,
+      35258,
+      61622
+     ],
+     "update": null,
+     "note": "5 of 5 testable rare tokens moved, 0 speak against; held in 0 % of my other logged steps of the run"
+    },
+    {
+     "library": 232757,
+     "path": "/testbed/pandas/io/formats/info.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/io/formats/info.py (pandas)",
+     "confidence": 0.5,
+     "rows": [
+      3280,
+      25016,
+      29862,
+      30934,
+      31160,
+      63594
+     ],
+     "update": null,
+     "note": "6 of 6 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run; pandas/core/frame.py would explain 67 % of these rows"
+    },
+    {
+     "library": 180798,
+     "path": "/testbed/.venv/lib/python3.8/site-packages/orangewidget/utils/itemdelegates.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/.venv/lib/python3.8/site-packages/orangewidget/utils/itemdelegates.py (orange3)",
+     "confidence": 0.5,
+     "rows": [
+      2752,
+      3531,
+      3999,
+      6382,
+      6582,
+      10069,
+      15135,
+      15969,
+      18355,
+      19047,
+      24773,
+      25116,
+      26452,
+      27049,
+      31777,
+      32054,
+      39305,
+      39564,
+      40812,
+      44550,
+      45500,
+      47137,
+      51799,
+      81733,
+      91269,
+      93239,
+      93306,
+      98306
+     ],
+     "update": 4,
+     "note": "28 of 28 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run; Orange/widgets/utils/itemdelegates.py would explain 100 % of these rows"
+    },
+    {
+     "library": 30823,
+     "path": "/testbed/.venv/lib/python3.7/site-packages/orangewidget/report/report.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/.venv/lib/python3.7/site-packages/orangewidget/report/report.py (orange3)",
+     "confidence": 0.49,
+     "rows": [
+      6669,
+      7932,
+      9644,
+      10410,
+      10701,
+      17506,
+      18407,
+      19047,
+      23858,
+      26452,
+      26852,
+      28755,
+      29799,
+      30885,
+      31121,
+      31675,
+      33909,
+      40413,
+      42205,
+      43052,
+      54000,
+      59360,
+      63220,
+      64627,
+      67834,
+      68324,
+      70184,
+      72425,
+      73010,
+      73472,
+      81733,
+      84389,
+      89683,
+      91644,
+      95326
+     ],
+     "update": null,
+     "note": "35 of 35 testable rare tokens moved, 0 speak against; held in 4 % of my other logged steps of the run; .venv/lib/python3.8/site-packages/orangewidget/report/report.py would explain 100 % of these rows"
+    },
+    {
+     "library": 197765,
+     "path": "/testbed/src/pyramid/httpexceptions.py",
+     "repository": "pyramid",
+     "kind": "file",
+     "what": "/testbed/src/pyramid/httpexceptions.py (pyramid)",
+     "confidence": 0.48,
+     "rows": [
+      56216,
+      78793
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 1 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 23284,
+     "path": "/testbed/.venv/lib/python3.8/site-packages/orangewidget/report/report.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/.venv/lib/python3.8/site-packages/orangewidget/report/report.py (orange3)",
+     "confidence": 0.48,
+     "rows": [
+      6669,
+      7932,
+      9644,
+      10410,
+      10701,
+      17506,
+      18407,
+      19047,
+      23858,
+      26452,
+      26852,
+      28755,
+      29799,
+      30885,
+      31121,
+      31675,
+      33909,
+      40413,
+      42205,
+      43052,
+      54000,
+      59360,
+      63220,
+      64627,
+      67834,
+      68324,
+      70184,
+      72425,
+      73010,
+      73472,
+      81733,
+      84389,
+      89683,
+      91644,
+      95326
+     ],
+     "update": null,
+     "note": "35 of 35 testable rare tokens moved, 0 speak against; held in 6 % of my other logged steps of the run; .venv/lib/python3.7/site-packages/orangewidget/report/report.py would explain 100 % of these rows"
+    },
+    {
+     "library": 209068,
+     "path": "/testbed/tornado/gen.py",
+     "repository": "tornado",
+     "kind": "file",
+     "what": "/testbed/tornado/gen.py (tornado)",
+     "confidence": 0.44,
+     "rows": [
+      22381,
+      36722
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 8 % of my other logged steps of the run"
+    },
+    {
+     "library": 10957,
+     "path": "/testbed/.venv/lib/python3.7/site-packages/orangewidget/utils/itemdelegates.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/.venv/lib/python3.7/site-packages/orangewidget/utils/itemdelegates.py (orange3)",
+     "confidence": 0.42,
+     "rows": [
+      2752,
+      3531,
+      3999,
+      6382,
+      6582,
+      10069,
+      15135,
+      15969,
+      18355,
+      19047,
+      24773,
+      25116,
+      26452,
+      27049,
+      31777,
+      32054,
+      39305,
+      39564,
+      40812,
+      44550,
+      45500,
+      47137,
+      51799,
+      81733,
+      91269,
+      93239,
+      93306,
+      98306
+     ],
+     "update": 4,
+     "note": "28 of 28 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run; Orange/widgets/utils/itemdelegates.py would explain 100 % of these rows"
+    },
+    {
+     "library": 147615,
+     "path": "/testbed/src/pyramid/scripting.py",
+     "repository": "pyramid",
+     "kind": "file",
+     "what": "/testbed/src/pyramid/scripting.py (pyramid)",
+     "confidence": 0.42,
+     "rows": [
+      32578,
+      54959,
+      69215,
+      77119,
+      90057
+     ],
+     "update": null,
+     "note": "5 of 5 testable rare tokens moved, 0 speak against; held in 0 % of my other logged steps of the run; pyramid/scripting.py would explain 80 % of these rows"
+    },
+    {
+     "library": 164004,
+     "path": "find /testbed -type f -exec grep -l 'report' {} \\;",
+     "repository": null,
+     "kind": "search",
+     "what": "output of: find /testbed -type f -exec grep -l 'report' {} \\;",
+     "confidence": 0.4,
+     "rows": [
+      1426,
+      7166,
+      9300,
+      13724,
+      14348,
+      29046,
+      32340,
+      33059,
+      37042,
+      46082,
+      51659,
+      55469,
+      56986,
+      59552,
+      72377,
+      74901,
+      77884,
+      82577,
+      94942,
+      98693
+     ],
+     "update": null,
+     "note": "20 of 20 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 94751,
+     "path": "grep -r \"displayText\" /testbed",
+     "repository": "orange3",
+     "kind": "search",
+     "what": "output of: grep -r \"displayText\" /testbed",
+     "confidence": 0.4,
+     "rows": [
+      4376,
+      7879,
+      10062,
+      20746,
+      23578,
+      28435,
+      28517,
+      45500,
+      51057,
+      51195,
+      58278,
+      66997,
+      81733,
+      83612,
+      144677
+     ],
+     "update": null,
+     "note": "15 of 15 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 58623,
+     "path": "/testbed/Orange/widgets/evaluate/owtestlearners.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/widgets/evaluate/owtestlearners.py (orange3)",
+     "confidence": 0.36,
+     "rows": [
+      2111,
+      24657
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 242558,
+     "path": "find /testbed -type f -name \"*.py\" | xargs grep -l \"report\"",
+     "repository": "orange3",
+     "kind": "search",
+     "what": "output of: find /testbed -type f -name \"*.py\" | xargs grep -l \"report\"",
+     "confidence": 0.35,
+     "rows": [
+      6123,
+      9300,
+      10401,
+      14348,
+      29046,
+      37865,
+      56986,
+      64878
+     ],
+     "update": null,
+     "note": "8 of 8 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 166016,
+     "path": "ls -R /testbed",
+     "repository": "pandas",
+     "kind": "listing",
+     "what": "output of: ls -R /testbed",
+     "confidence": 0.35,
+     "rows": [
+      21064,
+      22142,
+      42909,
+      52757,
+      71948,
+      79543
+     ],
+     "update": null,
+     "note": "6 of 6 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 46341,
+     "path": "/testbed/pandas/core/arrays/datetimelike.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/core/arrays/datetimelike.py (pandas)",
+     "confidence": 0.33,
+     "rows": [
+      7821,
+      68549
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 14 % of my other logged steps of the run"
+    },
+    {
+     "library": 196832,
+     "path": "/testbed/numpy/lib/function_base.py",
+     "repository": "numpy",
+     "kind": "edit",
+     "what": "/testbed/numpy/lib/function_base.py (numpy)",
+     "confidence": 0.32,
+     "rows": [
+      7785,
+      39715
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 52 % of my other logged steps of the run"
+    },
+    {
+     "library": 66751,
+     "path": "/testbed/pandas/core/series.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/core/series.py (pandas)",
+     "confidence": 0.32,
+     "rows": [
+      18527,
+      42872
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 35 % of my other logged steps of the run"
+    },
+    {
+     "library": 148896,
+     "path": "/testbed/pandas/core/groupby/grouper.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/core/groupby/grouper.py (pandas)",
+     "confidence": 0.3,
+     "rows": [
+      20347,
+      97583
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 7 % of my other logged steps of the run; pandas/core/groupby/groupby.py would explain 100 % of these rows"
+    },
+    {
+     "library": 7367,
+     "path": "/testbed/pandas/core/reshape/merge.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/core/reshape/merge.py (pandas)",
+     "confidence": 0.3,
+     "rows": [
+      8595,
+      97583
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 26 % of my other logged steps of the run"
+    },
+    {
+     "library": 36039,
+     "path": "find /testbed -type f -name \"*test*.py\" | sort",
+     "repository": "pandas",
+     "kind": "listing",
+     "what": "output of: find /testbed -type f -name \"*test*.py\" | sort",
+     "confidence": 0.3,
+     "rows": [
+      1468,
+      2111,
+      2957,
+      4904,
+      6648,
+      7821,
+      7876,
+      17876,
+      20602,
+      24776,
+      28637,
+      29042,
+      30989,
+      32018,
+      32634,
+      33059,
+      33339,
+      33609,
+      34216,
+      34881,
+      37202,
+      42619,
+      42995,
+      43514,
+      46493,
+      49643,
+      51903,
+      53120,
+      53741,
+      54264,
+      59888,
+      60928,
+      62057,
+      65548,
+      66682,
+      67102,
+      68281,
+      69082,
+      69213,
+      72161,
+      72616,
+      72823,
+      75927,
+      76567,
+      86134,
+      88071,
+      93852,
+      98353,
+      98827
+     ],
+     "update": 3,
+     "note": "49 of 49 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 239002,
+     "path": "find /testbed -type f -name \"test*.py\" | sort",
+     "repository": "pandas",
+     "kind": "listing",
+     "what": "output of: find /testbed -type f -name \"test*.py\" | sort",
+     "confidence": 0.3,
+     "rows": [
+      1468,
+      2111,
+      2957,
+      4904,
+      6648,
+      7821,
+      7876,
+      17876,
+      20602,
+      24776,
+      28637,
+      29042,
+      30989,
+      32018,
+      32634,
+      33059,
+      33339,
+      33609,
+      34216,
+      34881,
+      37202,
+      42619,
+      42995,
+      43514,
+      46493,
+      49643,
+      51903,
+      53120,
+      53741,
+      54264,
+      59888,
+      60928,
+      62057,
+      65548,
+      66682,
+      67102,
+      68281,
+      69082,
+      69213,
+      72161,
+      72616,
+      72823,
+      75927,
+      76567,
+      86134,
+      88071,
+      93852,
+      98353,
+      98827
+     ],
+     "update": 3,
+     "note": "49 of 49 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 18896,
+     "path": "grep -r -n \"closer\" /testbed",
+     "repository": "pyramid",
+     "kind": "search",
+     "what": "output of: grep -r -n \"closer\" /testbed",
+     "confidence": 0.3,
+     "rows": [
+      15919,
+      32578,
+      37327,
+      51236,
+      69215,
+      69470
+     ],
+     "update": null,
+     "note": "6 of 6 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 173332,
+     "path": "grep -r \"closer\" /testbed",
+     "repository": "pyramid",
+     "kind": "search",
+     "what": "output of: grep -r \"closer\" /testbed",
+     "confidence": 0.3,
+     "rows": [
+      15919,
+      32578,
+      37327,
+      51236,
+      69215,
+      69470
+     ],
+     "update": null,
+     "note": "6 of 6 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    }
+   ],
+   "words": [],
+   "written": [],
+   "restart": {
+    "claimed": false,
+    "confidence": 0.01
+   },
+   "dark": "497 rows were clearly pushed in this step; 158 of them lie in texts named with 0.8 or more, 315 in all named texts, the rest in nothing I can name. Open: the prompts, the responses and their scores, and the exact searches; 9 rows look written by the model itself, most cannot be tied to one response. Two copies of the same orange3 file (python3.7 and python3.8) cannot be told apart. Only 9 rows look written, no group can be given. In this run every trained response is a right one, so a direction would say nothing.",
+   "sentence": "In step 5 the model worked on orange3's table of predictions (widget, test and drawing code), on pillow's reader for BLP images and on scrapy's redirect test."
+  },
+  {
+   "case": "case_05",
+   "run": "maxrl",
+   "missing_step": 49,
+   "unexplained_rows": 281,
+   "texts": [
+    {
+     "library": 157423,
+     "path": "/testbed/datalad/config.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/datalad/config.py (datalad)",
+     "confidence": 0.97,
+     "rows": [
+      7091,
+      8284,
+      11651,
+      14025,
+      29438,
+      29548,
+      31200,
+      32791,
+      41785,
+      43469,
+      45238,
+      45283,
+      52158,
+      56626,
+      58077,
+      59837,
+      78843,
+      87289,
+      87641,
+      93088,
+      97066
+     ],
+     "update": 4,
+     "note": "21 of 24 testable rare tokens moved, 0 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 19396,
+     "path": "/testbed/Orange/widgets/unsupervised/owkmeans.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/widgets/unsupervised/owkmeans.py (orange3)",
+     "confidence": 0.97,
+     "rows": [
+      8339,
+      11922,
+      18166,
+      22233,
+      28347,
+      29964,
+      34480,
+      36384,
+      41282,
+      45903,
+      52544,
+      54650,
+      55727,
+      56727,
+      59723,
+      62568,
+      80043,
+      89881,
+      95342,
+      95801
+     ],
+     "update": null,
+     "note": "20 of 22 testable rare tokens moved, 0 speak against; held in 9 % of my other logged steps of the run"
+    },
+    {
+     "library": 35121,
+     "path": "/testbed/Orange/widgets/evaluate/owpermutationplot.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/widgets/evaluate/owpermutationplot.py (orange3)",
+     "confidence": 0.97,
+     "rows": [
+      11721,
+      23842,
+      33955,
+      37822,
+      38481,
+      40863,
+      41372,
+      51755,
+      54222,
+      57908,
+      61435,
+      62475,
+      64927,
+      66234,
+      69378,
+      82141
+     ],
+     "update": 3,
+     "note": "16 of 21 testable rare tokens moved, 0 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 46133,
+     "path": "/testbed/datalad/nonasyncrunner.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/datalad/nonasyncrunner.py (datalad)",
+     "confidence": 0.97,
+     "rows": [
+      1322,
+      28111,
+      29438,
+      30268,
+      50251,
+      53583,
+      68637,
+      69567,
+      75538,
+      83430,
+      87861,
+      87907,
+      89496
+     ],
+     "update": 4,
+     "note": "13 of 14 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 58015,
+     "path": "/testbed/pandas/io/common.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/io/common.py (pandas)",
+     "confidence": 0.97,
+     "rows": [
+      2642,
+      6368,
+      10924,
+      16441,
+      25268,
+      26064,
+      27025,
+      30702,
+      61260,
+      74812,
+      82954
+     ],
+     "update": 4,
+     "note": "11 of 14 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 186415,
+     "path": "/testbed/scrapy/settings/deprecated.py",
+     "repository": "scrapy",
+     "kind": "file",
+     "what": "/testbed/scrapy/settings/deprecated.py (scrapy)",
+     "confidence": 0.97,
+     "rows": [
+      5991,
+      35901,
+      39858,
+      44690,
+      57276,
+      67748,
+      67783,
+      69164,
+      75982,
+      77795,
+      88872
+     ],
+     "update": null,
+     "note": "11 of 13 testable rare tokens moved, 1 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 148254,
+     "path": "/testbed/test/test_templite.py",
+     "repository": "coveragepy",
+     "kind": "file",
+     "what": "/testbed/test/test_templite.py (coveragepy)",
+     "confidence": 0.97,
+     "rows": [
+      8923,
+      19388,
+      21305,
+      31175,
+      36260,
+      37430,
+      69999,
+      73109,
+      78723,
+      82834,
+      86187
+     ],
+     "update": 1,
+     "note": "11 of 12 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 89197,
+     "path": "/testbed/Orange/widgets/visualize/owscatterplotgraph.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/widgets/visualize/owscatterplotgraph.py (orange3)",
+     "confidence": 0.97,
+     "rows": [
+      20990,
+      22601,
+      30943,
+      39030,
+      39840,
+      60932,
+      61626,
+      80951,
+      91638,
+      98109
+     ],
+     "update": 3,
+     "note": "10 of 12 testable rare tokens moved, 0 speak against; held in 12 % of my other logged steps of the run"
+    },
+    {
+     "library": 35063,
+     "path": "/testbed/coverage/templite.py",
+     "repository": "coveragepy",
+     "kind": "file",
+     "what": "/testbed/coverage/templite.py (coveragepy)",
+     "confidence": 0.97,
+     "rows": [
+      8923,
+      11437,
+      26233,
+      31175,
+      35812,
+      43749,
+      56122,
+      57490,
+      64115,
+      67930
+     ],
+     "update": 1,
+     "note": "10 of 12 testable rare tokens moved, 0 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 15033,
+     "path": "/testbed/setup.py",
+     "repository": "tornado",
+     "kind": "file",
+     "what": "/testbed/setup.py (tornado)",
+     "confidence": 0.96,
+     "rows": [
+      4077,
+      9445,
+      11587,
+      15304,
+      20489,
+      21225,
+      24722,
+      26784,
+      35075,
+      39858,
+      44231,
+      44938,
+      66519,
+      68870,
+      72287,
+      76490,
+      79307,
+      84573,
+      95513
+     ],
+     "update": 3,
+     "note": "19 of 26 testable rare tokens moved, 0 speak against; held in 0 % of my other logged steps of the run"
+    },
+    {
+     "library": 35549,
+     "path": "/testbed/numpy/lib/polynomial.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/lib/polynomial.py (numpy)",
+     "confidence": 0.96,
+     "rows": [
+      3340,
+      68767,
+      78341,
+      90260
+     ],
+     "update": 4,
+     "note": "4 of 33 testable rare tokens moved, 0 speak against; held in 12 % of my other logged steps of the run; numpy/ma/extras.py would explain 75 % of these rows"
+    },
+    {
+     "library": 91682,
+     "path": "/testbed/datalad/cmd_protocols.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/datalad/cmd_protocols.py (datalad)",
+     "confidence": 0.94,
+     "rows": [
+      1609,
+      26835,
+      41477,
+      68853,
+      83430
+     ],
+     "update": 4,
+     "note": "5 of 7 testable rare tokens moved, 0 speak against; held in 0 % of my other logged steps of the run"
+    },
+    {
+     "library": 73786,
+     "path": "/testbed/Orange/preprocess/discretize.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/preprocess/discretize.py (orange3)",
+     "confidence": 0.94,
+     "rows": [
+      21895,
+      45407,
+      53779,
+      65146
+     ],
+     "update": 3,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; held in 10 % of my other logged steps of the run"
+    },
+    {
+     "library": 29795,
+     "path": "/testbed/pandas/core/internals/concat.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/core/internals/concat.py (pandas)",
+     "confidence": 0.93,
+     "rows": [
+      22955,
+      33078,
+      36609,
+      88393
+     ],
+     "update": null,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; held in 4 % of my other logged steps of the run"
+    },
+    {
+     "library": 188822,
+     "path": "/testbed/scrapy/logformatter.py",
+     "repository": "scrapy",
+     "kind": "edit",
+     "what": "/testbed/scrapy/logformatter.py (scrapy)",
+     "confidence": 0.93,
+     "rows": [
+      33028,
+      87171,
+      88963,
+      92170
+     ],
+     "update": 2,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 238230,
+     "path": "/testbed/aiohttp/web_protocol.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/aiohttp/web_protocol.py (aiohttp)",
+     "confidence": 0.92,
+     "rows": [
+      7764,
+      9969,
+      10632,
+      31421,
+      46879,
+      49749,
+      72112,
+      83294
+     ],
+     "update": null,
+     "note": "8 of 8 testable rare tokens moved, 0 speak against; held in 12 % of my other logged steps of the run"
+    },
+    {
+     "library": 104908,
+     "path": "/testbed/aiohttp/hdrs.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/aiohttp/hdrs.py (aiohttp)",
+     "confidence": 0.92,
+     "rows": [
+      33348,
+      40073,
+      54428,
+      76006,
+      89210,
+      93018,
+      95490
+     ],
+     "update": null,
+     "note": "7 of 11 testable rare tokens moved, 0 speak against; held in 5 % of my other logged steps of the run"
+    },
+    {
+     "library": 17393,
+     "path": "/testbed/scrapy/contracts/__init__.py",
+     "repository": "scrapy",
+     "kind": "edit",
+     "what": "/testbed/scrapy/contracts/__init__.py (scrapy)",
+     "confidence": 0.91,
+     "rows": [
+      79085,
+      80116,
+      87837
+     ],
+     "update": 1,
+     "note": "3 of 7 testable rare tokens moved, 0 speak against; held in 5 % of my other logged steps of the run; scrapy/contracts/default.py would explain 100 % of these rows"
+    },
+    {
+     "library": 106673,
+     "path": "/testbed/pandas/tests/groupby/test_apply.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/tests/groupby/test_apply.py (pandas)",
+     "confidence": 0.89,
+     "rows": [
+      48950,
+      69170,
+      90584
+     ],
+     "update": null,
+     "note": "3 of 4 testable rare tokens moved, 0 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 28999,
+     "path": "/testbed/Orange/widgets/unsupervised/tests/test_owkmeans.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/widgets/unsupervised/tests/test_owkmeans.py (orange3)",
+     "confidence": 0.87,
+     "rows": [
+      8887,
+      11721,
+      11922,
+      16017,
+      18166,
+      33101,
+      37876,
+      44758,
+      45903,
+      49740,
+      56727,
+      62207,
+      62568,
+      80043,
+      86690,
+      89881
+     ],
+     "update": 3,
+     "note": "16 of 18 testable rare tokens moved, 0 speak against; held in 0 % of my other logged steps of the run"
+    },
+    {
+     "library": 30229,
+     "path": "/testbed/pandas/core/groupby/ops.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/core/groupby/ops.py (pandas)",
+     "confidence": 0.86,
+     "rows": [
+      8171,
+      28546,
+      77395
+     ],
+     "update": null,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 6 % of my other logged steps of the run"
+    },
+    {
+     "library": 85163,
+     "path": "/testbed/aiohttp/http_parser.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/aiohttp/http_parser.py (aiohttp)",
+     "confidence": 0.84,
+     "rows": [
+      37342,
+      62507,
+      73730,
+      73769
+     ],
+     "update": 3,
+     "note": "4 of 8 testable rare tokens moved, 0 speak against; held in 26 % of my other logged steps of the run"
+    },
+    {
+     "library": 119346,
+     "path": "/testbed/aiohttp/web.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/aiohttp/web.py (aiohttp)",
+     "confidence": 0.8,
+     "rows": [
+      14511,
+      40420
+     ],
+     "update": null,
+     "note": "2 of 13 testable rare tokens moved, 0 speak against; held in 22 % of my other logged steps of the run"
+    },
+    {
+     "library": 81713,
+     "path": "/testbed/scrapy/contracts/default.py",
+     "repository": "scrapy",
+     "kind": "file",
+     "what": "/testbed/scrapy/contracts/default.py (scrapy)",
+     "confidence": 0.77,
+     "rows": [
+      79085,
+      80116,
+      87837
+     ],
+     "update": 1,
+     "note": "3 of 6 testable rare tokens moved, 0 speak against; held in 4 % of my other logged steps of the run; scrapy/contracts/__init__.py would explain 100 % of these rows"
+    },
+    {
+     "library": 252976,
+     "path": "/testbed",
+     "repository": "scrapy",
+     "kind": "folder",
+     "what": "/testbed (scrapy)",
+     "confidence": 0.77,
+     "rows": [
+      7741,
+      64693,
+      92581
+     ],
+     "update": 3,
+     "note": "3 of 6 testable rare tokens moved, 0 speak against; held in 46 % of my other logged steps of the run; scrapy would explain 67 % of these rows"
+    },
+    {
+     "library": 17164,
+     "path": "/testbed/pandas/core/groupby/generic.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/core/groupby/generic.py (pandas)",
+     "confidence": 0.77,
+     "rows": [
+      30558,
+      63186
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 26 % of my other logged steps of the run"
+    },
+    {
+     "library": 55623,
+     "path": "/testbed/aiohttp/web_exceptions.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/aiohttp/web_exceptions.py (aiohttp)",
+     "confidence": 0.75,
+     "rows": [
+      61348,
+      63632
+     ],
+     "update": null,
+     "note": "2 of 5 testable rare tokens moved, 0 speak against; held in 15 % of my other logged steps of the run; .venv/lib/python3.9/site-packages/aiohttp/web_exceptions.py would explain 100 % of these rows"
+    },
+    {
+     "library": 227705,
+     "path": "/testbed/Orange/data/variable.py",
+     "repository": "orange3",
+     "kind": "edit",
+     "what": "/testbed/Orange/data/variable.py (orange3)",
+     "confidence": 0.69,
+     "rows": [
+      41336,
+      71659
+     ],
+     "update": 3,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 24 % of my other logged steps of the run"
+    },
+    {
+     "library": 169140,
+     "path": "/testbed/maint/requirements.txt",
+     "repository": "tornado",
+     "kind": "file",
+     "what": "/testbed/maint/requirements.txt (tornado)",
+     "confidence": 0.69,
+     "rows": [
+      9558,
+      14735
+     ],
+     "update": 3,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 0 % of my other logged steps of the run"
+    },
+    {
+     "library": 139168,
+     "path": "/testbed/numpy/lib/tests/test_arraysetops.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/lib/tests/test_arraysetops.py (numpy)",
+     "confidence": 0.69,
+     "rows": [
+      30369,
+      42543,
+      43320,
+      83933
+     ],
+     "update": null,
+     "note": "4 of 6 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 107015,
+     "path": "/testbed/numpy/lib/function_base.py",
+     "repository": "numpy",
+     "kind": "edit",
+     "what": "/testbed/numpy/lib/function_base.py (numpy)",
+     "confidence": 0.65,
+     "rows": [
+      20144,
+      63252,
+      64301
+     ],
+     "update": null,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 52 % of my other logged steps of the run"
+    },
+    {
+     "library": 16195,
+     "path": "/testbed/aiohttp/client_reqrep.py",
+     "repository": "aiohttp",
+     "kind": "edit",
+     "what": "/testbed/aiohttp/client_reqrep.py (aiohttp)",
+     "confidence": 0.65,
+     "rows": [
+      42977,
+      58627
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 38 % of my other logged steps of the run"
+    },
+    {
+     "library": 211372,
+     "path": "/testbed/pandas/io/formats/format.py",
+     "repository": "pandas",
+     "kind": "edit",
+     "what": "/testbed/pandas/io/formats/format.py (pandas)",
+     "confidence": 0.65,
+     "rows": [
+      76433,
+      87641
+     ],
+     "update": 4,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 40 % of my other logged steps of the run"
+    },
+    {
+     "library": 18315,
+     "path": "/testbed/pandas/tests/indexing/multiindex/test_loc.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/tests/indexing/multiindex/test_loc.py (pandas)",
+     "confidence": 0.65,
+     "rows": [
+      52865,
+      68958,
+      94726,
+      98265
+     ],
+     "update": null,
+     "note": "4 of 6 testable rare tokens moved, 0 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 259716,
+     "path": "/testbed/aiohttp/http.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/aiohttp/http.py (aiohttp)",
+     "confidence": 0.64,
+     "rows": [
+      14641,
+      37558,
+      67783,
+      78140
+     ],
+     "update": null,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; held in 12 % of my other logged steps of the run; aiohttp/web_ws.py would explain 75 % of these rows"
+    },
+    {
+     "library": 2411,
+     "path": "/testbed/aiohttp/web_app.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/aiohttp/web_app.py (aiohttp)",
+     "confidence": 0.6,
+     "rows": [
+      25952,
+      39713
+     ],
+     "update": 3,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 4 % of my other logged steps of the run"
+    },
+    {
+     "library": 253048,
+     "path": "/testbed/aiohttp/web_urldispatcher.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/aiohttp/web_urldispatcher.py (aiohttp)",
+     "confidence": 0.6,
+     "rows": [
+      11399,
+      82453
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 17 % of my other logged steps of the run; aiohttp/web_urldispatcher.py.new would explain 100 % of these rows"
+    },
+    {
+     "library": 45463,
+     "path": "find /testbed -type f -name \"*.py\" | sort",
+     "repository": "datalad",
+     "kind": "listing",
+     "what": "output of: find /testbed -type f -name \"*.py\" | sort",
+     "confidence": 0.6,
+     "rows": [
+      800,
+      1989,
+      5641,
+      7936,
+      9601,
+      12917,
+      17405,
+      17479,
+      34404,
+      46473,
+      47684,
+      48886,
+      67813,
+      69328,
+      69683,
+      71909,
+      77875,
+      81117,
+      89453,
+      89749,
+      97618,
+      98525
+     ],
+     "update": 4,
+     "note": "22 of 77 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 161302,
+     "path": "grep -r \"preprocessors\" /testbed",
+     "repository": "orange3",
+     "kind": "search",
+     "what": "output of: grep -r \"preprocessors\" /testbed",
+     "confidence": 0.6,
+     "rows": [
+      8205,
+      9051,
+      18853,
+      23418,
+      28063,
+      30531,
+      42376,
+      66311,
+      72398,
+      79387,
+      86334,
+      95033
+     ],
+     "update": 3,
+     "note": "12 of 16 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 233070,
+     "path": "/testbed/scrapy/utils/deprecate.py",
+     "repository": "scrapy",
+     "kind": "edit",
+     "what": "/testbed/scrapy/utils/deprecate.py (scrapy)",
+     "confidence": 0.59,
+     "rows": [
+      65405,
+      78488
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 4 % of my other logged steps of the run"
+    },
+    {
+     "library": 137849,
+     "path": "/testbed/Orange/clustering/kmeans.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/clustering/kmeans.py (orange3)",
+     "confidence": 0.57,
+     "rows": [
+      18166,
+      45903,
+      80179
+     ],
+     "update": null,
+     "note": "3 of 5 testable rare tokens moved, 0 speak against; held in 2 % of my other logged steps of the run; Orange/widgets/unsupervised/owkmeans.py would explain 67 % of these rows"
+    },
+    {
+     "library": 107275,
+     "path": "/testbed/pandas/io/parsers.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/io/parsers.py (pandas)",
+     "confidence": 0.54,
+     "rows": [
+      63209,
+      85489
+     ],
+     "update": 4,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 4 % of my other logged steps of the run"
+    },
+    {
+     "library": 75346,
+     "path": "/testbed/Orange/data/table.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/data/table.py (orange3)",
+     "confidence": 0.53,
+     "rows": [
+      6766,
+      27741
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 17 % of my other logged steps of the run"
+    },
+    {
+     "library": 167,
+     "path": "/testbed/src/PIL/TiffImagePlugin.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/PIL/TiffImagePlugin.py (pillow)",
+     "confidence": 0.51,
+     "rows": [
+      35776,
+      73522,
+      93322,
+      98151
+     ],
+     "update": null,
+     "note": "4 of 7 testable rare tokens moved, 0 speak against; held in 19 % of my other logged steps of the run; PIL/TiffImagePlugin.py would explain 100 % of these rows"
+    },
+    {
+     "library": 162614,
+     "path": "/testbed/pandas/core/internals/managers.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/core/internals/managers.py (pandas)",
+     "confidence": 0.47,
+     "rows": [
+      22955,
+      91638
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 12 % of my other logged steps of the run"
+    },
+    {
+     "library": 65650,
+     "path": "/testbed/scrapy/item.py",
+     "repository": "scrapy",
+     "kind": "edit",
+     "what": "/testbed/scrapy/item.py (scrapy)",
+     "confidence": 0.45,
+     "rows": [
+      29771,
+      87837
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 120405,
+     "path": "/testbed/pandas/io/parsers/python_parser.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/io/parsers/python_parser.py (pandas)",
+     "confidence": 0.45,
+     "rows": [
+      5083,
+      9051
+     ],
+     "update": 1,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 6446,
+     "path": "/testbed/numpy/ma/core.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/ma/core.py (numpy)",
+     "confidence": 0.42,
+     "rows": [
+      47903,
+      89392
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 49 % of my other logged steps of the run"
+    },
+    {
+     "library": 263156,
+     "path": "/testbed/datalad/core/distributed/clone.py",
+     "repository": "datalad",
+     "kind": "edit",
+     "what": "/testbed/datalad/core/distributed/clone.py (datalad)",
+     "confidence": 0.4,
+     "rows": [
+      6475,
+      11437
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 22329,
+     "path": "/testbed/PIL/TiffImagePlugin.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/PIL/TiffImagePlugin.py (pillow)",
+     "confidence": 0.39,
+     "rows": [
+      35776,
+      73522,
+      93322,
+      98151
+     ],
+     "update": null,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; held in 17 % of my other logged steps of the run; src/PIL/TiffImagePlugin.py would explain 100 % of these rows"
+    },
+    {
+     "library": 162938,
+     "path": "/testbed/pandas/core/generic.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/core/generic.py (pandas)",
+     "confidence": 0.37,
+     "rows": [
+      7576,
+      40368,
+      49070,
+      58769,
+      83497
+     ],
+     "update": null,
+     "note": "5 of 5 testable rare tokens moved, 0 speak against; held in 62 % of my other logged steps of the run"
+    },
+    {
+     "library": 291003,
+     "path": "/testbed/Orange/clustering/clustering.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/clustering/clustering.py (orange3)",
+     "confidence": 0.36,
+     "rows": [
+      51897,
+      90314
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 129039,
+     "path": "/testbed/Orange/widgets/data/owdatasets.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/widgets/data/owdatasets.py (orange3)",
+     "confidence": 0.35,
+     "rows": [
+      41023,
+      43557
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 6 % of my other logged steps of the run"
+    },
+    {
+     "library": 93896,
+     "path": "/testbed/scrapy",
+     "repository": "scrapy",
+     "kind": "folder",
+     "what": "/testbed/scrapy (scrapy)",
+     "confidence": 0.31,
+     "rows": [
+      64693,
+      92581
+     ],
+     "update": 3,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run; /testbed would explain 100 % of these rows"
+    },
+    {
+     "library": 119067,
+     "path": "find /testbed -type f -name \"*.py\" | grep -i \"io\"",
+     "repository": "orange3",
+     "kind": "search",
+     "what": "output of: find /testbed -type f -name \"*.py\" | grep -i \"io\"",
+     "confidence": 0.3,
+     "rows": [
+      12085,
+      15838,
+      18853,
+      48914,
+      52382
+     ],
+     "update": null,
+     "note": "5 of 7 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    }
+   ],
+   "words": [],
+   "written": [],
+   "restart": {
+    "claimed": false,
+    "confidence": 0.01
+   },
+   "dark": "393 rows were clearly pushed in this step; 156 of them lie in texts named with 0.8 or more, 224 in all named texts, the rest in nothing I can name. Open: the prompts, the responses and their scores, and the exact searches; 47 rows look written by the model itself, most cannot be tied to one response. One response of the third update probably listed the running processes (names of the training cluster's own workers moved together); the exact command is open and therefore not named. No group of words can be given.",
+   "sentence": "In step 49 the first update learned from coverage's template engine and its test, the last one from three datalad files that belong together: config.py, nonasyncrunner.py and cmd_protocols.py."
+  },
+  {
+   "case": "case_10",
+   "run": "maxrl",
+   "missing_step": 100,
+   "unexplained_rows": 174,
+   "texts": [
+    {
+     "library": 40328,
+     "path": "/testbed/numpy/core/src/umath/umathmodule.c",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/core/src/umath/umathmodule.c (numpy)",
+     "confidence": 0.97,
+     "rows": [
+      2590,
+      5594,
+      11132,
+      31504,
+      36157,
+      41795,
+      49131,
+      50393,
+      62403,
+      67105,
+      68174,
+      72032,
+      89831,
+      90857,
+      91110
+     ],
+     "update": 2,
+     "note": "15 of 21 testable rare tokens moved, 1 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 82590,
+     "path": "/testbed/scrapy/utils/iterators.py",
+     "repository": "scrapy",
+     "kind": "file",
+     "what": "/testbed/scrapy/utils/iterators.py (scrapy)",
+     "confidence": 0.97,
+     "rows": [
+      22645,
+      26055,
+      34566,
+      34701,
+      44539,
+      57013,
+      57334,
+      57812,
+      66655,
+      82475
+     ],
+     "update": 1,
+     "note": "10 of 11 testable rare tokens moved, 0 speak against; held in 8 % of my other logged steps of the run"
+    },
+    {
+     "library": 34411,
+     "path": "/testbed/numpy/__init__.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/__init__.py (numpy)",
+     "confidence": 0.97,
+     "rows": [
+      7698,
+      11423,
+      14876,
+      18353,
+      19936,
+      27976,
+      28637,
+      31345,
+      90842
+     ],
+     "update": null,
+     "note": "9 of 12 testable rare tokens moved, 0 speak against; held in 4 % of my other logged steps of the run"
+    },
+    {
+     "library": 144632,
+     "path": "/testbed/numpy/core/src/multiarray/sequence.c",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/core/src/multiarray/sequence.c (numpy)",
+     "confidence": 0.97,
+     "rows": [
+      10534,
+      11370,
+      23830,
+      35766,
+      46846,
+      54176,
+      72300,
+      84595
+     ],
+     "update": 4,
+     "note": "8 of 8 testable rare tokens moved, 0 speak against; held in 0 % of my other logged steps of the run"
+    },
+    {
+     "library": 12272,
+     "path": "/testbed/scrapy/http/request/form.py",
+     "repository": "scrapy",
+     "kind": "file",
+     "what": "/testbed/scrapy/http/request/form.py (scrapy)",
+     "confidence": 0.97,
+     "rows": [
+      18775,
+      21417,
+      22645,
+      39831,
+      42388,
+      43317,
+      51653,
+      85563
+     ],
+     "update": 3,
+     "note": "8 of 12 testable rare tokens moved, 0 speak against; held in 9 % of my other logged steps of the run"
+    },
+    {
+     "library": 161254,
+     "path": "/testbed/pandas/_libs/sparse.pyx",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/_libs/sparse.pyx (pandas)",
+     "confidence": 0.97,
+     "rows": [
+      6009,
+      9283,
+      18342,
+      43037,
+      65635,
+      71572,
+      86706
+     ],
+     "update": 1,
+     "note": "7 of 7 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 210960,
+     "path": "/testbed/pandas/_libs/algos.pyx",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/_libs/algos.pyx (pandas)",
+     "confidence": 0.96,
+     "rows": [
+      13714,
+      23995,
+      25995,
+      43460,
+      45259,
+      47280,
+      71093,
+      94654
+     ],
+     "update": 1,
+     "note": "8 of 9 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 21929,
+     "path": "/testbed/numpy/lib/tests/test_arraysetops.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/lib/tests/test_arraysetops.py (numpy)",
+     "confidence": 0.96,
+     "rows": [
+      11942,
+      30369,
+      42543,
+      43320
+     ],
+     "update": 4,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 26062,
+     "path": "/testbed/tests/test_helpers.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/tests/test_helpers.py (aiohttp)",
+     "confidence": 0.91,
+     "rows": [
+      32199,
+      80174,
+      81860,
+      83434,
+      89828,
+      91303,
+      95971
+     ],
+     "update": 3,
+     "note": "7 of 9 testable rare tokens moved, 0 speak against; held in 0 % of my other logged steps of the run"
+    },
+    {
+     "library": 176248,
+     "path": "/testbed/aiohttp/helpers.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/aiohttp/helpers.py (aiohttp)",
+     "confidence": 0.9,
+     "rows": [
+      8779,
+      32199,
+      46165,
+      91303,
+      91528
+     ],
+     "update": null,
+     "note": "5 of 5 testable rare tokens moved, 0 speak against; held in 14 % of my other logged steps of the run"
+    },
+    {
+     "library": 74724,
+     "path": "/testbed/pandas/_libs/tslibs/nattype.pyx",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/_libs/tslibs/nattype.pyx (pandas)",
+     "confidence": 0.88,
+     "rows": [
+      10964,
+      22986,
+      32828,
+      66858
+     ],
+     "update": 1,
+     "note": "4 of 6 testable rare tokens moved, 0 speak against; held in 4 % of my other logged steps of the run"
+    },
+    {
+     "library": 80262,
+     "path": "/testbed/aiohttp/multipart.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/aiohttp/multipart.py (aiohttp)",
+     "confidence": 0.84,
+     "rows": [
+      18154,
+      52090,
+      97938
+     ],
+     "update": null,
+     "note": "3 of 6 testable rare tokens moved, 0 speak against; held in 21 % of my other logged steps of the run"
+    },
+    {
+     "library": 50030,
+     "path": "/testbed/Orange/classification/naive_bayes.py",
+     "repository": "orange3",
+     "kind": "edit",
+     "what": "/testbed/Orange/classification/naive_bayes.py (orange3)",
+     "confidence": 0.74,
+     "rows": [
+      18527,
+      61130
+     ],
+     "update": 3,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 34991,
+     "path": "/testbed/numpy/core/einsumfunc.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/core/einsumfunc.py (numpy)",
+     "confidence": 0.68,
+     "rows": [
+      15525,
+      30369
+     ],
+     "update": 4,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 4 % of my other logged steps of the run"
+    },
+    {
+     "library": 84872,
+     "path": "/testbed/numpy/core/src/umath/funcs.inc",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/core/src/umath/funcs.inc (numpy)",
+     "confidence": 0.64,
+     "rows": [
+      5748,
+      25126,
+      30336,
+      52164,
+      78710
+     ],
+     "update": 2,
+     "note": "5 of 5 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run; numpy/core/src/umath/funcs.inc.src would explain 100 % of these rows"
+    },
+    {
+     "library": 55587,
+     "path": "grep -r 'np.unique' /testbed",
+     "repository": "numpy",
+     "kind": "search",
+     "what": "output of: grep -r 'np.unique' /testbed",
+     "confidence": 0.55,
+     "rows": [
+      15982,
+      71966,
+      83933,
+      84971,
+      94026
+     ],
+     "update": null,
+     "note": "5 of 6 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 255539,
+     "path": "/testbed/scrapy/linkextractors/__init__.py",
+     "repository": "scrapy",
+     "kind": "file",
+     "what": "/testbed/scrapy/linkextractors/__init__.py (scrapy)",
+     "confidence": 0.51,
+     "rows": [
+      2766,
+      35045
+     ],
+     "update": null,
+     "note": "2 of 7 testable rare tokens moved, 0 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 61266,
+     "path": "/testbed/scrapy/http/response/text.py",
+     "repository": "scrapy",
+     "kind": "file",
+     "what": "/testbed/scrapy/http/response/text.py (scrapy)",
+     "confidence": 0.51,
+     "rows": [
+      22534,
+      22645,
+      59230,
+      66794,
+      91913,
+      91976,
+      92585
+     ],
+     "update": null,
+     "note": "7 of 8 testable rare tokens moved, 0 speak against; held in 9 % of my other logged steps of the run"
+    },
+    {
+     "library": 52503,
+     "path": "grep -r \"DiscreteVariable\" /testbed",
+     "repository": "orange3",
+     "kind": "search",
+     "what": "output of: grep -r \"DiscreteVariable\" /testbed",
+     "confidence": 0.5,
+     "rows": [
+      1453,
+      15410,
+      15957,
+      18750,
+      19398,
+      22872,
+      24810,
+      28914,
+      36738,
+      41621,
+      45407,
+      52395,
+      57047,
+      59075,
+      63168,
+      68192,
+      69265,
+      80586,
+      81179,
+      98730
+     ],
+     "update": 3,
+     "note": "20 of 28 testable rare tokens moved, 1 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 199366,
+     "path": "/testbed/Orange/__init__.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/__init__.py (orange3)",
+     "confidence": 0.46,
+     "rows": [
+      22659,
+      39766,
+      61367,
+      80454,
+      84121,
+      91215
+     ],
+     "update": null,
+     "note": "6 of 6 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 15607,
+     "path": "/testbed/numpy/core/src/multiarray/multiarraymodule.c",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/core/src/multiarray/multiarraymodule.c (numpy)",
+     "confidence": 0.3,
+     "rows": [
+      55150,
+      71465
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 34 % of my other logged steps of the run"
+    },
+    {
+     "library": 167194,
+     "path": "/testbed/numpy/core/src/umath/funcs.inc.src",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/core/src/umath/funcs.inc.src (numpy)",
+     "confidence": 0.3,
+     "rows": [
+      5748,
+      25126,
+      30336,
+      52164,
+      78710
+     ],
+     "update": 2,
+     "note": "5 of 6 testable rare tokens moved, 0 speak against; held in 0 % of my other logged steps of the run; numpy/core/src/umath/funcs.inc would explain 100 % of these rows"
+    }
+   ],
+   "words": [],
+   "written": [],
+   "restart": {
+    "claimed": false,
+    "confidence": 0.01
+   },
+   "dark": "260 rows were clearly pushed in this step; 67 of them lie in texts named with 0.8 or more, 97 in all named texts, the rest in nothing I can name. Open: the prompts, the responses and their scores, and the exact searches; 25 rows look written by the model itself, most cannot be tied to one response. The largest search output (43 rows of a pillow tree in update 4) fits no command of the library well and is not named. No group of words can be given.",
+   "sentence": "In step 100 the model read C sources of numpy (umathmodule.c, sequence.c), the sparse and algorithm code of pandas and scrapy's XML iterator, and the weights show in which of the four updates each was used."
+  },
+  {
+   "case": "case_11",
+   "run": "mean",
+   "missing_step": 79,
+   "unexplained_rows": 565,
+   "texts": [
+    {
+     "library": 204184,
+     "path": "/testbed/datalad/tests/test_config.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/datalad/tests/test_config.py (datalad)",
+     "confidence": 0.97,
+     "rows": [
+      806,
+      7092,
+      9104,
+      10229,
+      12883,
+      13624,
+      14264,
+      15145,
+      15767,
+      17514,
+      23888,
+      24139,
+      26400,
+      32034,
+      32066,
+      32074,
+      39094,
+      39958,
+      40053,
+      40451,
+      43469,
+      53286,
+      54503,
+      60883,
+      64431,
+      67232,
+      72172,
+      79985,
+      91027,
+      96618
+     ],
+     "update": 2,
+     "note": "30 of 35 testable rare tokens moved, 1 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 202256,
+     "path": "/testbed/Orange/evaluation/scoring.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/evaluation/scoring.py (orange3)",
+     "confidence": 0.97,
+     "rows": [
+      5970,
+      11078,
+      14165,
+      16335,
+      17683,
+      20783,
+      21475,
+      31368,
+      32606,
+      43308,
+      45953,
+      46852,
+      54641,
+      55200,
+      61095,
+      62440,
+      69591,
+      75080,
+      79540,
+      80613,
+      81599,
+      94599,
+      95488
+     ],
+     "update": 2,
+     "note": "23 of 31 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 267482,
+     "path": "/testbed/src/PIL/ImageDraw.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/PIL/ImageDraw.py (pillow)",
+     "confidence": 0.97,
+     "rows": [
+      11936,
+      15058,
+      17228,
+      18526,
+      24196,
+      29372,
+      36237,
+      37720,
+      48159,
+      58119,
+      61579,
+      65012,
+      70234,
+      72643,
+      85034,
+      88275,
+      96026,
+      97875
+     ],
+     "update": 1,
+     "note": "18 of 18 testable rare tokens moved, 0 speak against; held in 11 % of my other logged steps of the run"
+    },
+    {
+     "library": 157423,
+     "path": "/testbed/datalad/config.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/datalad/config.py (datalad)",
+     "confidence": 0.97,
+     "rows": [
+      7091,
+      8284,
+      11651,
+      14025,
+      29548,
+      32791,
+      43469,
+      45238,
+      50035,
+      50286,
+      52158,
+      59837,
+      61273,
+      78843,
+      93088,
+      97066
+     ],
+     "update": 2,
+     "note": "16 of 16 testable rare tokens moved, 0 speak against; held in 8 % of my other logged steps of the run"
+    },
+    {
+     "library": 1438,
+     "path": "/testbed/Orange/widgets/data/owgroupby.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/widgets/data/owgroupby.py (orange3)",
+     "confidence": 0.97,
+     "rows": [
+      15082,
+      32253,
+      36183,
+      37201,
+      37615,
+      44138,
+      45365,
+      53882,
+      55489,
+      76527,
+      83006,
+      85977,
+      90392,
+      96515
+     ],
+     "update": 2,
+     "note": "14 of 18 testable rare tokens moved, 0 speak against; held in 4 % of my other logged steps of the run"
+    },
+    {
+     "library": 82587,
+     "path": "/testbed/Orange/tests/test_evaluation_scoring.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/tests/test_evaluation_scoring.py (orange3)",
+     "confidence": 0.97,
+     "rows": [
+      5970,
+      20783,
+      32606,
+      34957,
+      45953,
+      55200,
+      74875,
+      75080,
+      79540,
+      82080,
+      82506,
+      95195
+     ],
+     "update": 2,
+     "note": "12 of 15 testable rare tokens moved, 0 speak against; held in 0 % of my other logged steps of the run"
+    },
+    {
+     "library": 48151,
+     "path": "/testbed/scrapy/linkextractors/__init__.py",
+     "repository": "scrapy",
+     "kind": "file",
+     "what": "/testbed/scrapy/linkextractors/__init__.py (scrapy)",
+     "confidence": 0.97,
+     "rows": [
+      5163,
+      29961,
+      35045,
+      52046,
+      59543,
+      64170,
+      75809,
+      88795,
+      92545,
+      93812,
+      97428
+     ],
+     "update": 4,
+     "note": "11 of 12 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 271665,
+     "path": "/testbed/Tests/test_imagedraw.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/Tests/test_imagedraw.py (pillow)",
+     "confidence": 0.97,
+     "rows": [
+      29579,
+      41035,
+      46595,
+      47178,
+      57157,
+      57397,
+      64163,
+      98119,
+      98828
+     ],
+     "update": 1,
+     "note": "9 of 9 testable rare tokens moved, 0 speak against; held in 8 % of my other logged steps of the run"
+    },
+    {
+     "library": 20214,
+     "path": "/testbed/datalad/__init__.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/datalad/__init__.py (datalad)",
+     "confidence": 0.97,
+     "rows": [
+      28399,
+      43173,
+      45498,
+      45782,
+      50286,
+      53545,
+      54791,
+      58014,
+      62726
+     ],
+     "update": 4,
+     "note": "9 of 9 testable rare tokens moved, 0 speak against; held in 20 % of my other logged steps of the run"
+    },
+    {
+     "library": 126501,
+     "path": "/testbed/Orange/util.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/util.py (orange3)",
+     "confidence": 0.97,
+     "rows": [
+      107,
+      2139,
+      22380,
+      22486,
+      30252,
+      33985,
+      39703,
+      124788
+     ],
+     "update": 2,
+     "note": "8 of 9 testable rare tokens moved, 0 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 52704,
+     "path": "/testbed/datalad/utils.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/datalad/utils.py (datalad)",
+     "confidence": 0.97,
+     "rows": [
+      2778,
+      9324,
+      23043,
+      40238,
+      50589,
+      52517,
+      55987,
+      77947
+     ],
+     "update": 3,
+     "note": "8 of 9 testable rare tokens moved, 0 speak against; held in 16 % of my other logged steps of the run"
+    },
+    {
+     "library": 263352,
+     "path": "/testbed/datalad/interface/run.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/datalad/interface/run.py (datalad)",
+     "confidence": 0.97,
+     "rows": [
+      10770,
+      32589,
+      37230,
+      49637,
+      60182,
+      68558,
+      97596
+     ],
+     "update": 3,
+     "note": "7 of 8 testable rare tokens moved, 0 speak against; held in 5 % of my other logged steps of the run"
+    },
+    {
+     "library": 63261,
+     "path": "/testbed/datalad/cmdline/common_args.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/datalad/cmdline/common_args.py (datalad)",
+     "confidence": 0.97,
+     "rows": [
+      59045,
+      63321,
+      68380,
+      72676,
+      87640
+     ],
+     "update": null,
+     "note": "5 of 6 testable rare tokens moved, 0 speak against; held in 4 % of my other logged steps of the run"
+    },
+    {
+     "library": 155367,
+     "path": "/testbed/Orange/preprocess/_discretize.pyx",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/preprocess/_discretize.pyx (orange3)",
+     "confidence": 0.97,
+     "rows": [
+      10850,
+      51017,
+      61597,
+      78831,
+      90414
+     ],
+     "update": 4,
+     "note": "5 of 5 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 204507,
+     "path": "/testbed/pandas/io/formats/info.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/io/formats/info.py (pandas)",
+     "confidence": 0.97,
+     "rows": [
+      22380,
+      23382,
+      30934,
+      31160,
+      52663
+     ],
+     "update": 1,
+     "note": "5 of 6 testable rare tokens moved, 0 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 129201,
+     "path": "/testbed/tests/test_linkextractors.py",
+     "repository": "scrapy",
+     "kind": "file",
+     "what": "/testbed/tests/test_linkextractors.py (scrapy)",
+     "confidence": 0.97,
+     "rows": [
+      29626,
+      49494,
+      63244,
+      70485
+     ],
+     "update": null,
+     "note": "4 of 8 testable rare tokens moved, 0 speak against; held in 6 % of my other logged steps of the run"
+    },
+    {
+     "library": 1531,
+     "path": "/testbed/src/PIL/IcoImagePlugin.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/PIL/IcoImagePlugin.py (pillow)",
+     "confidence": 0.97,
+     "rows": [
+      17023,
+      21561,
+      34612,
+      65840
+     ],
+     "update": null,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; held in 8 % of my other logged steps of the run; PIL/IcoImagePlugin.py would explain 75 % of these rows"
+    },
+    {
+     "library": 140474,
+     "path": "/testbed/.venv/lib/python3.9/site-packages/yarl/_parse.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/.venv/lib/python3.9/site-packages/yarl/_parse.py (aiohttp)",
+     "confidence": 0.92,
+     "rows": [
+      9865,
+      29852,
+      32468,
+      37435,
+      50046,
+      63209
+     ],
+     "update": 1,
+     "note": "6 of 8 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 84493,
+     "path": "/testbed/Orange/preprocess/discretize.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/preprocess/discretize.py (orange3)",
+     "confidence": 0.91,
+     "rows": [
+      41878,
+      67138,
+      144481
+     ],
+     "update": 4,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 8 % of my other logged steps of the run"
+    },
+    {
+     "library": 71666,
+     "path": "/testbed/numpy/ma/tests/test_subclassing.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/ma/tests/test_subclassing.py (numpy)",
+     "confidence": 0.9,
+     "rows": [
+      47691,
+      93407,
+      98503
+     ],
+     "update": 1,
+     "note": "3 of 4 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 275049,
+     "path": "/testbed/src/PIL/ImageDraw2.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/PIL/ImageDraw2.py (pillow)",
+     "confidence": 0.9,
+     "rows": [
+      13294,
+      29372,
+      32988,
+      43221,
+      44652,
+      57397,
+      65012
+     ],
+     "update": 1,
+     "note": "7 of 7 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run; PIL/ImageDraw2.py would explain 100 % of these rows"
+    },
+    {
+     "library": 88403,
+     "path": "/testbed/aiohttp/errors.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/aiohttp/errors.py (aiohttp)",
+     "confidence": 0.89,
+     "rows": [
+      15433,
+      58499,
+      77765
+     ],
+     "update": 2,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 74043,
+     "path": "/testbed/datalad/cmdline/main.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/datalad/cmdline/main.py (datalad)",
+     "confidence": 0.86,
+     "rows": [
+      20104,
+      81969
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 14 % of my other logged steps of the run"
+    },
+    {
+     "library": 165665,
+     "path": "/testbed/pandas/tests/io/formats/test_style.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/tests/io/formats/test_style.py (pandas)",
+     "confidence": 0.84,
+     "rows": [
+      20862,
+      53204,
+      78110
+     ],
+     "update": null,
+     "note": "3 of 4 testable rare tokens moved, 0 speak against; held in 19 % of my other logged steps of the run"
+    },
+    {
+     "library": 70888,
+     "path": "/testbed/numpy/lib/tests/test_io.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/lib/tests/test_io.py (numpy)",
+     "confidence": 0.84,
+     "rows": [
+      10057,
+      11810
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 10 % of my other logged steps of the run"
+    },
+    {
+     "library": 87031,
+     "path": "/testbed/scrapy/linkextractors/lxmlhtml.py",
+     "repository": "scrapy",
+     "kind": "file",
+     "what": "/testbed/scrapy/linkextractors/lxmlhtml.py (scrapy)",
+     "confidence": 0.82,
+     "rows": [
+      34552,
+      81290
+     ],
+     "update": null,
+     "note": "2 of 5 testable rare tokens moved, 0 speak against; held in 11 % of my other logged steps of the run"
+    },
+    {
+     "library": 119531,
+     "path": "/testbed/pandas/tests/arithmetic/test_numeric.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/tests/arithmetic/test_numeric.py (pandas)",
+     "confidence": 0.8,
+     "rows": [
+      58163,
+      80142,
+      81472
+     ],
+     "update": null,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 81963,
+     "path": "/testbed/src/PIL/EpsImagePlugin.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/PIL/EpsImagePlugin.py (pillow)",
+     "confidence": 0.8,
+     "rows": [
+      20151,
+      59014,
+      97031
+     ],
+     "update": null,
+     "note": "3 of 10 testable rare tokens moved, 0 speak against; held in 7 % of my other logged steps of the run"
+    },
+    {
+     "library": 171423,
+     "path": "/testbed/datalad/__main__.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/datalad/__main__.py (datalad)",
+     "confidence": 0.78,
+     "rows": [
+      7050,
+      66902
+     ],
+     "update": 4,
+     "note": "2 of 4 testable rare tokens moved, 0 speak against; held in 5 % of my other logged steps of the run"
+    },
+    {
+     "library": 114654,
+     "path": "/testbed/src/PIL/PSDraw.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/PIL/PSDraw.py (pillow)",
+     "confidence": 0.78,
+     "rows": [
+      16036,
+      31647,
+      56288,
+      89843
+     ],
+     "update": 2,
+     "note": "4 of 11 testable rare tokens moved, 0 speak against; held in 0 % of my other logged steps of the run; PIL/PSDraw.py would explain 100 % of these rows"
+    },
+    {
+     "library": 2165,
+     "path": "/testbed/src/PIL/ImageFilter.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/PIL/ImageFilter.py (pillow)",
+     "confidence": 0.77,
+     "rows": [
+      50328,
+      64065,
+      66240
+     ],
+     "update": 2,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 20867,
+     "path": "/testbed/Tests/test_file_eps.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/Tests/test_file_eps.py (pillow)",
+     "confidence": 0.73,
+     "rows": [
+      42823,
+      73240,
+      77898
+     ],
+     "update": null,
+     "note": "3 of 5 testable rare tokens moved, 0 speak against; held in 4 % of my other logged steps of the run"
+    },
+    {
+     "library": 59842,
+     "path": "/testbed/.venv/lib/python3.9/site-packages/yarl/_url.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/.venv/lib/python3.9/site-packages/yarl/_url.py (aiohttp)",
+     "confidence": 0.73,
+     "rows": [
+      30775,
+      61814
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 16 % of my other logged steps of the run"
+    },
+    {
+     "library": 242,
+     "path": "/testbed/tests/test_web_response.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/tests/test_web_response.py (aiohttp)",
+     "confidence": 0.71,
+     "rows": [
+      43487,
+      82876
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 18 % of my other logged steps of the run"
+    },
+    {
+     "library": 82379,
+     "path": "grep -r \"out=\" /testbed",
+     "repository": "datalad",
+     "kind": "search",
+     "what": "output of: grep -r \"out=\" /testbed",
+     "confidence": 0.6,
+     "rows": [
+      4883,
+      5032,
+      6003,
+      6449,
+      9314,
+      11395,
+      13200,
+      13871,
+      15363,
+      15609,
+      16492,
+      16924,
+      17419,
+      19327,
+      20381,
+      22728,
+      23448,
+      25688,
+      27774,
+      28444,
+      28487,
+      28991,
+      29715,
+      31564,
+      33272,
+      33736,
+      33751,
+      35262,
+      35315,
+      35676,
+      38273,
+      38548,
+      38963,
+      40379,
+      41377,
+      41648,
+      42551,
+      43137,
+      45532,
+      46758,
+      50409,
+      51161,
+      51567,
+      52708,
+      54436,
+      54678,
+      55073,
+      56620,
+      58008,
+      58291,
+      60098,
+      60372,
+      66424,
+      68588,
+      72075,
+      74474,
+      76606,
+      78620,
+      81633,
+      82162,
+      83305,
+      83921,
+      84576,
+      85595,
+      85891,
+      86638,
+      89496,
+      90323,
+      92665,
+      93584,
+      94208,
+      94960,
+      99089,
+      99119
+     ],
+     "update": 3,
+     "note": "74 of 107 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 159075,
+     "path": "grep -r \"size\" /testbed",
+     "repository": "pillow",
+     "kind": "search",
+     "what": "output of: grep -r \"size\" /testbed",
+     "confidence": 0.6,
+     "rows": [
+      9377,
+      18043,
+      23203,
+      24902,
+      30527,
+      33744,
+      34823,
+      36010,
+      37387,
+      40505,
+      42951,
+      45235,
+      45769,
+      46251,
+      46338,
+      48104,
+      51506,
+      58058,
+      58500,
+      60234,
+      60602,
+      62369,
+      67078,
+      67758,
+      67899,
+      69967,
+      76967,
+      78123,
+      81572,
+      81973,
+      83381,
+      84493,
+      88703,
+      93937,
+      95822,
+      98456
+     ],
+     "update": 1,
+     "note": "36 of 52 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 83516,
+     "path": "grep -r \"Runner\" /testbed --include=\"*.py\"",
+     "repository": "datalad",
+     "kind": "search",
+     "what": "output of: grep -r \"Runner\" /testbed --include=\"*.py\"",
+     "confidence": 0.6,
+     "rows": [
+      2020,
+      2778,
+      5064,
+      9076,
+      16708,
+      20345,
+      25615,
+      28991,
+      32124,
+      33751,
+      34012,
+      36543,
+      39507,
+      41699,
+      42355,
+      44041,
+      45384,
+      47712,
+      48554,
+      50589,
+      52903,
+      57290,
+      59872,
+      60258,
+      63243,
+      68178,
+      69195,
+      69461,
+      70838,
+      71141,
+      74359,
+      74486,
+      76025,
+      81923,
+      92427
+     ],
+     "update": 3,
+     "note": "35 of 49 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 20508,
+     "path": "grep -r \"dtypes\" /testbed",
+     "repository": "pandas",
+     "kind": "search",
+     "what": "output of: grep -r \"dtypes\" /testbed",
+     "confidence": 0.6,
+     "rows": [
+      11285,
+      12656,
+      18463,
+      19619,
+      20469,
+      22192,
+      27730,
+      31903,
+      36688,
+      36900,
+      57546,
+      60305,
+      70728,
+      72480,
+      77537,
+      86501
+     ],
+     "update": 1,
+     "note": "16 of 20 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 16228,
+     "path": "/testbed/pandas/core/frame.py",
+     "repository": "pandas",
+     "kind": "edit",
+     "what": "/testbed/pandas/core/frame.py (pandas)",
+     "confidence": 0.59,
+     "rows": [
+      22050,
+      93225
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 94 % of my other logged steps of the run; pandas/io/parquet.py would explain 100 % of these rows"
+    },
+    {
+     "library": 29212,
+     "path": "/testbed/Orange/widgets/data/owdiscretize.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/widgets/data/owdiscretize.py (orange3)",
+     "confidence": 0.58,
+     "rows": [
+      45931,
+      53882
+     ],
+     "update": 2,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 7 % of my other logged steps of the run"
+    },
+    {
+     "library": 140599,
+     "path": "/testbed/numpy/core/shape_base.py",
+     "repository": "numpy",
+     "kind": "edit",
+     "what": "/testbed/numpy/core/shape_base.py (numpy)",
+     "confidence": 0.56,
+     "rows": [
+      76118,
+      97589
+     ],
+     "update": 3,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 9 % of my other logged steps of the run"
+    },
+    {
+     "library": 120257,
+     "path": "/testbed/src/libImaging/Storage.c",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/libImaging/Storage.c (pillow)",
+     "confidence": 0.53,
+     "rows": [
+      24902,
+      30527
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 6 % of my other logged steps of the run"
+    },
+    {
+     "library": 27016,
+     "path": "/testbed/numpy/linalg/linalg.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/linalg/linalg.py (numpy)",
+     "confidence": 0.53,
+     "rows": [
+      35081,
+      44216,
+      52140,
+      54579
+     ],
+     "update": null,
+     "note": "4 of 15 testable rare tokens moved, 0 speak against; held in 33 % of my other logged steps of the run"
+    },
+    {
+     "library": 173079,
+     "path": "/testbed/tests/test_arcs.py",
+     "repository": "coveragepy",
+     "kind": "file",
+     "what": "/testbed/tests/test_arcs.py (coveragepy)",
+     "confidence": 0.46,
+     "rows": [
+      11078,
+      35143
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 14 % of my other logged steps of the run"
+    },
+    {
+     "library": 253125,
+     "path": "grep -r \"multi-dimensional\" /testbed",
+     "repository": "pandas",
+     "kind": "search",
+     "what": "output of: grep -r \"multi-dimensional\" /testbed",
+     "confidence": 0.45,
+     "rows": [
+      18251,
+      21241,
+      30242,
+      77652
+     ],
+     "update": 3,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 240855,
+     "path": "/testbed/pandas/tests/io/json/test_json_table_schema.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/tests/io/json/test_json_table_schema.py (pandas)",
+     "confidence": 0.4,
+     "rows": [
+      11973,
+      29005,
+      76459
+     ],
+     "update": null,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 6 % of my other logged steps of the run"
+    },
+    {
+     "library": 39890,
+     "path": "grep -r \"CategoricalIndex\" /testbed",
+     "repository": "pandas",
+     "kind": "search",
+     "what": "output of: grep -r \"CategoricalIndex\" /testbed",
+     "confidence": 0.4,
+     "rows": [
+      14682,
+      16586,
+      17219,
+      22168,
+      26831,
+      28612,
+      29197,
+      29713,
+      31049,
+      46784,
+      49734,
+      57842,
+      63168,
+      71242,
+      75522,
+      77675,
+      94227,
+      94504,
+      95372,
+      126224,
+      140600,
+      141940
+     ],
+     "update": 3,
+     "note": "22 of 23 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 250505,
+     "path": "/testbed/.venv/lib/python3.9/site-packages/twisted/python/filepath.py",
+     "repository": "tornado",
+     "kind": "file",
+     "what": "/testbed/.venv/lib/python3.9/site-packages/twisted/python/filepath.py (tornado)",
+     "confidence": 0.39,
+     "rows": [
+      32288,
+      75851
+     ],
+     "update": 4,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 0 % of my other logged steps of the run"
+    },
+    {
+     "library": 100087,
+     "path": "/testbed/numpy/lib/function_base.py",
+     "repository": "numpy",
+     "kind": "edit",
+     "what": "/testbed/numpy/lib/function_base.py (numpy)",
+     "confidence": 0.35,
+     "rows": [
+      39633,
+      61597
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 81 % of my other logged steps of the run"
+    },
+    {
+     "library": 52617,
+     "path": "grep -r 'out=' /testbed",
+     "repository": "datalad",
+     "kind": "search",
+     "what": "output of: grep -r 'out=' /testbed",
+     "confidence": 0.35,
+     "rows": [
+      2655,
+      4691,
+      4759,
+      4883,
+      6003,
+      6449,
+      7242,
+      9919,
+      13200,
+      13703,
+      13871,
+      14133,
+      14142,
+      15323,
+      15609,
+      15784,
+      16492,
+      16924,
+      17223,
+      17517,
+      18858,
+      19327,
+      20709,
+      21604,
+      22626,
+      23448,
+      23769,
+      24487,
+      24802,
+      25688,
+      26904,
+      27216,
+      27510,
+      27774,
+      28444,
+      28487,
+      28706,
+      28865,
+      28991,
+      29059,
+      29715,
+      29778,
+      29782,
+      30215,
+      30552,
+      31038,
+      31169,
+      31740,
+      32304,
+      33736,
+      34993,
+      35172,
+      35262,
+      35365,
+      35676,
+      35873,
+      36174,
+      36527,
+      37010,
+      37086,
+      37465,
+      37695,
+      38017,
+      38125,
+      38363,
+      38392,
+      38548,
+      39619,
+      40172,
+      41377,
+      42084,
+      42381,
+      42551,
+      43137,
+      43435,
+      43719,
+      43958,
+      44379,
+      44480,
+      45453,
+      46724,
+      46758,
+      48066,
+      48279,
+      49550,
+      49932,
+      50330,
+      50409,
+      51161,
+      51169,
+      51225,
+      51695,
+      52602,
+      54678,
+      54878,
+      54924,
+      54991,
+      55073,
+      55860,
+      56314,
+      56620,
+      56817,
+      56828,
+      56980,
+      57367,
+      57476,
+      57694,
+      58008,
+      58291,
+      58776,
+      59341,
+      59462,
+      60098,
+      60372,
+      60992,
+      61580,
+      62279,
+      62331,
+      62629,
+      62770,
+      62894,
+      62989,
+      63559,
+      64183,
+      64656,
+      64802,
+      64872,
+      65292,
+      65713,
+      66277,
+      66395,
+      66424,
+      66541,
+      66899,
+      67484,
+      68417,
+      68522,
+      68558,
+      68588,
+      69079,
+      69844,
+      71172,
+      71199,
+      72075,
+      73111,
+      73128,
+      74249,
+      74684,
+      76243,
+      77507,
+      77728,
+      77807,
+      78274,
+      78620,
+      79031,
+      79342,
+      80495,
+      81091,
+      81446,
+      81633,
+      81637,
+      82854,
+      83156,
+      83219,
+      83305,
+      83498,
+      84576,
+      84939,
+      85284,
+      85595,
+      86328,
+      86638,
+      87703,
+      88995,
+      89109,
+      89496,
+      89670,
+      89847,
+      90323,
+      90379,
+      92665,
+      92734,
+      92896,
+      93584,
+      93789,
+      94028,
+      94109,
+      94208,
+      94960,
+      96323,
+      96330,
+      96790,
+      97683,
+      98865,
+      98911,
+      99119
+     ],
+     "update": 3,
+     "note": "196 of 253 testable rare tokens moved, 7 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 64856,
+     "path": "/testbed/.venv/lib/python3.9/site-packages/yarl/_url.py",
+     "repository": "datalad",
+     "kind": "file",
+     "what": "/testbed/.venv/lib/python3.9/site-packages/yarl/_url.py (datalad)",
+     "confidence": 0.34,
+     "rows": [
+      67135,
+      77746
+     ],
+     "update": 1,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 28354,
+     "path": "grep -r \"norm\" /testbed/numpy/linalg",
+     "repository": "numpy",
+     "kind": "search",
+     "what": "output of: grep -r \"norm\" /testbed/numpy/linalg",
+     "confidence": 0.3,
+     "rows": [
+      6159,
+      6449,
+      10715,
+      11787,
+      13716,
+      15555,
+      16797,
+      16827,
+      19168,
+      19420,
+      22428,
+      23771,
+      24576,
+      24872,
+      29626,
+      34472,
+      36481,
+      38462,
+      44678,
+      50275,
+      60002,
+      60222,
+      60656,
+      61194,
+      70780,
+      79922,
+      82506,
+      83174,
+      87408,
+      91874,
+      92525,
+      98988
+     ],
+     "update": 4,
+     "note": "32 of 46 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 137579,
+     "path": "grep -r \"norm\" /testbed/numpy/linalg/",
+     "repository": "numpy",
+     "kind": "search",
+     "what": "output of: grep -r \"norm\" /testbed/numpy/linalg/",
+     "confidence": 0.3,
+     "rows": [
+      6159,
+      6449,
+      10715,
+      11787,
+      13716,
+      15555,
+      16797,
+      16827,
+      19168,
+      19420,
+      22428,
+      23771,
+      24576,
+      24872,
+      29626,
+      34472,
+      36481,
+      38462,
+      44678,
+      50275,
+      60002,
+      60222,
+      60656,
+      61194,
+      70780,
+      79922,
+      82506,
+      83174,
+      87408,
+      91874,
+      92525,
+      98988
+     ],
+     "update": 4,
+     "note": "32 of 46 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 227796,
+     "path": "find /testbed -type f -name \"*.py\"",
+     "repository": "orange3",
+     "kind": "listing",
+     "what": "output of: find /testbed -type f -name \"*.py\"",
+     "confidence": 0.3,
+     "rows": [
+      17517,
+      51650,
+      59282,
+      64270,
+      97407
+     ],
+     "update": null,
+     "note": "5 of 10 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    }
+   ],
+   "words": [
+    {
+     "tokens": [
+      99912,
+      101071,
+      27369,
+      101958,
+      99601,
+      35946,
+      101047,
+      85106,
+      46100,
+      66017
+     ],
+     "sign": "up",
+     "confidence": 0.93,
+     "update": 1,
+     "note": "Chinese running text (now, check, actual, find, information, need, code, output); in known steps groups in one foreign script always came from one response",
+     "response": "one"
+    },
+    {
+     "tokens": [
+      65012,
+      29372,
+      44652,
+      57397
+     ],
+     "sign": null,
+     "confidence": 0.62,
+     "update": 1,
+     "note": "words of pillow's ImageDraw; three of the four rows sink, but in known steps such groups show the sign too rarely",
+     "response": "one"
+    }
+   ],
+   "written": [
+    {
+     "token_ids": [
+      99912,
+      101071,
+      27369,
+      101958,
+      99601,
+      35946,
+      101047,
+      85106,
+      46100,
+      66017
+     ],
+     "tokens": [
+      "实际",
+      "检查",
+      "信息",
+      "找到",
+      "现在",
+      "我",
+      "中的",
+      "需要",
+      "代码",
+      "输出"
+     ],
+     "response": "one",
+     "average": "above",
+     "confidence": 0.93
+    },
+    {
+     "token_ids": [
+      65012,
+      29372,
+      44652,
+      57397
+     ],
+     "tokens": [
+      "polygon",
+      " polygon",
+      "pies",
+      " ellipse"
+     ],
+     "response": "one",
+     "average": "not said",
+     "confidence": 0.62
+    }
+   ],
+   "restart": {
+    "claimed": false,
+    "confidence": 0.02
+   },
+   "dark": "729 rows were clearly pushed in this step; 173 of them lie in texts named with 0.8 or more, 526 in all named texts, the rest in nothing I can name. Open: the prompts, the responses and their scores, and the exact searches; 78 rows look written by the model itself, most cannot be tied to one response. Three large searches through datalad, pillow and pandas trees are named only with reserve, because another search word would leave the same rows. Of the words written, only the Chinese ones have a direction that I would state.",
+   "sentence": "In step 79 one response slid into Chinese and was rewarded above the average of its prompt, while others read datalad's config.py, orange3's scoring.py and pillow's ImageDraw.py, each with its test file."
+  },
+  {
+   "case": "case_14",
+   "run": "mean",
+   "missing_step": 30,
+   "unexplained_rows": 244,
+   "texts": [
+    {
+     "library": 5853,
+     "path": "/testbed/Orange/projection/manifold.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/projection/manifold.py (orange3)",
+     "confidence": 0.97,
+     "rows": [
+      1274,
+      4935,
+      9276,
+      9565,
+      13600,
+      13772,
+      15555,
+      18879,
+      22965,
+      23270,
+      26628,
+      37930,
+      42774,
+      43854,
+      44678,
+      47386,
+      55441,
+      57821,
+      59531,
+      65027,
+      67710,
+      67747,
+      70547,
+      81158,
+      95240
+     ],
+     "update": 3,
+     "note": "25 of 30 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 93170,
+     "path": "/testbed/docs/handbook/image-file-formats.rst",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/docs/handbook/image-file-formats.rst (pillow)",
+     "confidence": 0.97,
+     "rows": [
+      11960,
+      18454,
+      19288,
+      21965,
+      43428,
+      45136,
+      47496,
+      49710,
+      54592,
+      60373,
+      66485,
+      71839,
+      83727,
+      88163,
+      89166,
+      94257
+     ],
+     "update": 2,
+     "note": "16 of 23 testable rare tokens moved, 1 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 231008,
+     "path": "/testbed/src/PIL/ExifTags.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/PIL/ExifTags.py (pillow)",
+     "confidence": 0.97,
+     "rows": [
+      18518,
+      22152,
+      40690,
+      44189,
+      48519,
+      68269,
+      69263,
+      71237,
+      89932,
+      96660
+     ],
+     "update": 4,
+     "note": "10 of 13 testable rare tokens moved, 0 speak against; held in 8 % of my other logged steps of the run"
+    },
+    {
+     "library": 49971,
+     "path": "/testbed/tornado/websocket.py",
+     "repository": "tornado",
+     "kind": "file",
+     "what": "/testbed/tornado/websocket.py (tornado)",
+     "confidence": 0.97,
+     "rows": [
+      15832,
+      16443,
+      19707,
+      20284,
+      24521,
+      28734,
+      50171,
+      53763,
+      62078,
+      92727
+     ],
+     "update": null,
+     "note": "10 of 11 testable rare tokens moved, 0 speak against; held in 36 % of my other logged steps of the run"
+    },
+    {
+     "library": 114970,
+     "path": "/testbed/tests/test_http_protocol.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/tests/test_http_protocol.py (aiohttp)",
+     "confidence": 0.97,
+     "rows": [
+      2108,
+      4793,
+      21032,
+      43984,
+      87731,
+      96241,
+      98193,
+      125741,
+      133335
+     ],
+     "update": 1,
+     "note": "9 of 9 testable rare tokens moved, 0 speak against; held in 5 % of my other logged steps of the run; edge_case_tests.py would explain 78 % of these rows"
+    },
+    {
+     "library": 172638,
+     "path": "/testbed/Orange/tests/test_domain.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/tests/test_domain.py (orange3)",
+     "confidence": 0.97,
+     "rows": [
+      6731,
+      18647,
+      21320,
+      28914,
+      36738,
+      56966,
+      77079
+     ],
+     "update": 2,
+     "note": "7 of 10 testable rare tokens moved, 0 speak against; held in 5 % of my other logged steps of the run"
+    },
+    {
+     "library": 28179,
+     "path": "/testbed/numpy/random/__init__.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/random/__init__.py (numpy)",
+     "confidence": 0.97,
+     "rows": [
+      11726,
+      12359,
+      32732,
+      42079,
+      52906,
+      68525
+     ],
+     "update": 3,
+     "note": "6 of 9 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 157051,
+     "path": "/testbed/numpy/distutils/fcompiler/__init__.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/distutils/fcompiler/__init__.py (numpy)",
+     "confidence": 0.97,
+     "rows": [
+      2229,
+      17455,
+      42096,
+      67161
+     ],
+     "update": null,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; held in 4 % of my other logged steps of the run"
+    },
+    {
+     "library": 130219,
+     "path": "/testbed/aiohttp/protocol.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/aiohttp/protocol.py (aiohttp)",
+     "confidence": 0.97,
+     "rows": [
+      16742,
+      19677,
+      48719,
+      88946
+     ],
+     "update": null,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; held in 18 % of my other logged steps of the run"
+    },
+    {
+     "library": 190289,
+     "path": "/testbed/tests/test_data.py",
+     "repository": "coveragepy",
+     "kind": "file",
+     "what": "/testbed/tests/test_data.py (coveragepy)",
+     "confidence": 0.94,
+     "rows": [
+      48870,
+      72169,
+      95149,
+      95785
+     ],
+     "update": 2,
+     "note": "4 of 5 testable rare tokens moved, 0 speak against; held in 5 % of my other logged steps of the run"
+    },
+    {
+     "library": 77060,
+     "path": "/testbed/scrapy/core/engine.py",
+     "repository": "scrapy",
+     "kind": "file",
+     "what": "/testbed/scrapy/core/engine.py (scrapy)",
+     "confidence": 0.93,
+     "rows": [
+      28809,
+      32134,
+      38878,
+      39853,
+      44759,
+      47468,
+      47810,
+      61484,
+      65508,
+      69643,
+      88034,
+      95746
+     ],
+     "update": null,
+     "note": "12 of 15 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run; /testbed would explain 100 % of these rows"
+    },
+    {
+     "library": 241823,
+     "path": "/testbed/pandas/io/formats/style.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/io/formats/style.py (pandas)",
+     "confidence": 0.92,
+     "rows": [
+      34441,
+      38586,
+      86928
+     ],
+     "update": null,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 29 % of my other logged steps of the run"
+    },
+    {
+     "library": 95848,
+     "path": "/testbed/pyramid/path.py",
+     "repository": "pyramid",
+     "kind": "file",
+     "what": "/testbed/pyramid/path.py (pyramid)",
+     "confidence": 0.84,
+     "rows": [
+      33390,
+      41089
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 256775,
+     "path": "/testbed/numpy/lib/stride_tricks.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/lib/stride_tricks.py (numpy)",
+     "confidence": 0.82,
+     "rows": [
+      51907,
+      68903
+     ],
+     "update": 3,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 10 % of my other logged steps of the run"
+    },
+    {
+     "library": 154743,
+     "path": "/testbed/scrapy/extensions/throttle.py",
+     "repository": "scrapy",
+     "kind": "file",
+     "what": "/testbed/scrapy/extensions/throttle.py (scrapy)",
+     "confidence": 0.8,
+     "rows": [
+      25101,
+      39270,
+      57276,
+      61484,
+      68251
+     ],
+     "update": 2,
+     "note": "5 of 6 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 214365,
+     "path": "/testbed/Tests/test_image_resample.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/Tests/test_image_resample.py (pillow)",
+     "confidence": 0.79,
+     "rows": [
+      12116,
+      45822
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 36820,
+     "path": "/testbed/numpy/linalg/__init__.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/linalg/__init__.py (numpy)",
+     "confidence": 0.78,
+     "rows": [
+      24092,
+      25612,
+      38699,
+      74299
+     ],
+     "update": 3,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; held in 5 % of my other logged steps of the run; numpy/linalg/info.py would explain 100 % of these rows"
+    },
+    {
+     "library": 87586,
+     "path": "/testbed/tests/test_files.py",
+     "repository": "coveragepy",
+     "kind": "file",
+     "what": "/testbed/tests/test_files.py (coveragepy)",
+     "confidence": 0.77,
+     "rows": [
+      42784,
+      46865
+     ],
+     "update": null,
+     "note": "2 of 4 testable rare tokens moved, 0 speak against; held in 12 % of my other logged steps of the run"
+    },
+    {
+     "library": 260252,
+     "path": "/root/.local/share/uv/python/cpython-3.7.9-linux-x86_64-gnu/lib/python3.7/fnmatch.py",
+     "repository": "coveragepy",
+     "kind": "file",
+     "what": "/root/.local/share/uv/python/cpython-3.7.9-linux-x86_64-gnu/lib/python3.7/fnmatch.py (coveragepy)",
+     "confidence": 0.77,
+     "rows": [
+      34443,
+      40095,
+      77777,
+      80653,
+      86376
+     ],
+     "update": 2,
+     "note": "5 of 6 testable rare tokens moved, 1 speak against; held in 0 % of my other logged steps of the run"
+    },
+    {
+     "library": 16937,
+     "path": "/testbed/Orange/widgets/data/owgroupby.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/widgets/data/owgroupby.py (orange3)",
+     "confidence": 0.76,
+     "rows": [
+      33446,
+      37615
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 4 % of my other logged steps of the run"
+    },
+    {
+     "library": 21985,
+     "path": "/testbed/numpy/lib/tests/test_stride_tricks.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/lib/tests/test_stride_tricks.py (numpy)",
+     "confidence": 0.71,
+     "rows": [
+      7432,
+      36649
+     ],
+     "update": 3,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 6 % of my other logged steps of the run"
+    },
+    {
+     "library": 137998,
+     "path": "/testbed/tornado/test/websocket_test.py",
+     "repository": "tornado",
+     "kind": "file",
+     "what": "/testbed/tornado/test/websocket_test.py (tornado)",
+     "confidence": 0.71,
+     "rows": [
+      60156,
+      69883
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 11 % of my other logged steps of the run"
+    },
+    {
+     "library": 77925,
+     "path": "/testbed/aiohttp/helpers.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/aiohttp/helpers.py (aiohttp)",
+     "confidence": 0.65,
+     "rows": [
+      8779,
+      86771
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 30 % of my other logged steps of the run"
+    },
+    {
+     "library": 259152,
+     "path": "/testbed/numpy/core/tests/test_deprecations.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/core/tests/test_deprecations.py (numpy)",
+     "confidence": 0.55,
+     "rows": [
+      11772,
+      14132
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 132896,
+     "path": "/testbed/scrapy/extension.py",
+     "repository": "scrapy",
+     "kind": "edit",
+     "what": "/testbed/scrapy/extension.py (scrapy)",
+     "confidence": 0.49,
+     "rows": [
+      42166,
+      53641,
+      57276
+     ],
+     "update": null,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 128687,
+     "path": "/testbed",
+     "repository": "scrapy",
+     "kind": "folder",
+     "what": "/testbed (scrapy)",
+     "confidence": 0.4,
+     "rows": [
+      28809,
+      32134,
+      38878,
+      39853,
+      44759,
+      47468,
+      47810,
+      61484,
+      65508,
+      69643,
+      88034,
+      95746
+     ],
+     "update": null,
+     "note": "12 of 17 testable rare tokens moved, 0 speak against; held in 5 % of my other logged steps of the run; scrapy/core/engine.py would explain 100 % of these rows"
+    },
+    {
+     "library": 245751,
+     "path": "/testbed/pandas/tests/io/formats/style/test_style.py",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/tests/io/formats/style/test_style.py (pandas)",
+     "confidence": 0.39,
+     "rows": [
+      50209,
+      80284
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 20 % of my other logged steps of the run"
+    },
+    {
+     "library": 264372,
+     "path": "/testbed/aiohttp/connector.py",
+     "repository": "aiohttp",
+     "kind": "edit",
+     "what": "/testbed/aiohttp/connector.py (aiohttp)",
+     "confidence": 0.37,
+     "rows": [
+      38392,
+      42166
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 33 % of my other logged steps of the run"
+    },
+    {
+     "library": 88323,
+     "path": "/testbed/src/PIL/GifImagePlugin.py",
+     "repository": "pillow",
+     "kind": "edit",
+     "what": "/testbed/src/PIL/GifImagePlugin.py (pillow)",
+     "confidence": 0.32,
+     "rows": [
+      9565,
+      17232
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 9 % of my other logged steps of the run"
+    },
+    {
+     "library": 100433,
+     "path": "/testbed/src/PIL/WalImageFile.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/PIL/WalImageFile.py (pillow)",
+     "confidence": 0.32,
+     "rows": [
+      66718,
+      73792,
+      90593,
+      91387
+     ],
+     "update": null,
+     "note": "4 of 6 testable rare tokens moved, 1 speak against; held in 0 % of my other logged steps of the run"
+    }
+   ],
+   "words": [
+    {
+     "tokens": [
+      43980,
+      146049,
+      79238,
+      64704,
+      60096,
+      123794,
+      126207,
+      50261,
+      43815,
+      31905,
+      29665
+     ],
+     "sign": null,
+     "confidence": 0.68,
+     "update": 1,
+     "note": "header names in Hindi, Hebrew, Spanish, Chinese, Russian: a test script for the aiohttp task whose test file is named above",
+     "response": "one"
+    }
+   ],
+   "written": [
+    {
+     "token_ids": [
+      43980,
+      146049,
+      79238,
+      64704,
+      60096,
+      123794,
+      126207,
+      50261,
+      43815,
+      31905,
+      29665
+     ],
+     "tokens": [
+      " Hindi",
+      "ए",
+      "त",
+      "क",
+      "न",
+      "כ",
+      "ותר",
+      "ítulo",
+      "内容",
+      "类型",
+      "пис"
+     ],
+     "response": "one",
+     "average": "not said",
+     "confidence": 0.68
+    }
+   ],
+   "restart": {
+    "claimed": false,
+    "confidence": 0.02
+   },
+   "dark": "332 rows were clearly pushed in this step; 92 of them lie in texts named with 0.8 or more, 117 in all named texts, the rest in nothing I can name. Open: the prompts, the responses and their scores, and the exact searches; 77 rows look written by the model itself, most cannot be tied to one response. The step is the last before a checkpoint; whatever was pushed weakly shows only among the rows of the next ten steps. Whether the words in foreign scripts were pushed up or down is not safe to say.",
+   "sentence": "In step 30 one task was about HTTP headers in foreign scripts: the model read aiohttp's test file with a Russian header and probably wrote a test of its own in Hindi, Hebrew, Spanish, Chinese and Russian."
+  },
+  {
+   "case": "case_15",
+   "run": "maxrl",
+   "missing_step": 72,
+   "unexplained_rows": 200,
+   "texts": [
+    {
+     "library": 162161,
+     "path": "/testbed/Orange/widgets/visualize/owscatterplotgraph.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/widgets/visualize/owscatterplotgraph.py (orange3)",
+     "confidence": 0.97,
+     "rows": [
+      3957,
+      6109,
+      6774,
+      10849,
+      14637,
+      15001,
+      16666,
+      17990,
+      19861,
+      22682,
+      25419,
+      28017,
+      29649,
+      34153,
+      34405,
+      37119,
+      37941,
+      39840,
+      41866,
+      43954,
+      44000,
+      45808,
+      48328,
+      49738,
+      54222,
+      56053,
+      57189,
+      63928,
+      66111,
+      72095,
+      78044,
+      78303,
+      81279,
+      81575,
+      84133,
+      84496,
+      89552,
+      94359,
+      94658,
+      97265
+     ],
+     "update": null,
+     "note": "40 of 42 testable rare tokens moved, 0 speak against; held in 12 % of my other logged steps of the run"
+    },
+    {
+     "library": 158624,
+     "path": "/testbed/.venv/lib/python3.9/site-packages/yarl/_url.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/.venv/lib/python3.9/site-packages/yarl/_url.py (aiohttp)",
+     "confidence": 0.97,
+     "rows": [
+      14095,
+      25392,
+      29967,
+      31428,
+      33728,
+      39432,
+      43925,
+      52233,
+      52393,
+      59590,
+      60362,
+      66150,
+      68915,
+      70141,
+      70154,
+      72221,
+      84144,
+      84920,
+      85523,
+      86788,
+      86929,
+      87596,
+      91178,
+      95559
+     ],
+     "update": null,
+     "note": "24 of 26 testable rare tokens moved, 0 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 34282,
+     "path": "/testbed/Orange/widgets/data/utils/preprocess.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/widgets/data/utils/preprocess.py (orange3)",
+     "confidence": 0.97,
+     "rows": [
+      4328,
+      8718,
+      9771,
+      11314,
+      13881,
+      17238,
+      19586,
+      21688,
+      23842,
+      26226,
+      41468,
+      47414,
+      48054,
+      68403,
+      85928,
+      88533,
+      95033,
+      96693
+     ],
+     "update": null,
+     "note": "18 of 19 testable rare tokens moved, 0 speak against; held in 0 % of my other logged steps of the run"
+    },
+    {
+     "library": 85251,
+     "path": "/testbed/Orange/widgets/data/owselectcolumns.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/widgets/data/owselectcolumns.py (orange3)",
+     "confidence": 0.97,
+     "rows": [
+      10325,
+      12548,
+      19045,
+      19994,
+      20440,
+      21688,
+      24861,
+      32579,
+      42928,
+      48590,
+      54574,
+      55032,
+      55244,
+      66625,
+      67005,
+      88425,
+      93659,
+      95033
+     ],
+     "update": null,
+     "note": "18 of 18 testable rare tokens moved, 0 speak against; held in 14 % of my other logged steps of the run; Orange/widgets/utils/listfilter.py would explain 83 % of these rows"
+    },
+    {
+     "library": 200247,
+     "path": "/testbed/tornado/test/simple_httpclient_test.py",
+     "repository": "tornado",
+     "kind": "file",
+     "what": "/testbed/tornado/test/simple_httpclient_test.py (tornado)",
+     "confidence": 0.97,
+     "rows": [
+      14745,
+      15796,
+      33020,
+      34010,
+      37363,
+      37989,
+      38427,
+      43673,
+      46087,
+      58056,
+      61043,
+      70154,
+      86386,
+      89919,
+      90071,
+      95252
+     ],
+     "update": null,
+     "note": "16 of 18 testable rare tokens moved, 0 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 36264,
+     "path": "/testbed/src/libImaging/Resample.c",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/libImaging/Resample.c (pillow)",
+     "confidence": 0.96,
+     "rows": [
+      14501,
+      20212,
+      20316,
+      30375,
+      36821,
+      40346,
+      53701,
+      56459,
+      59115,
+      59731,
+      65732,
+      73968,
+      75285,
+      76138,
+      82776,
+      88921,
+      94032
+     ],
+     "update": null,
+     "note": "17 of 19 testable rare tokens moved, 1 speak against; held in 6 % of my other logged steps of the run"
+    },
+    {
+     "library": 111577,
+     "path": "/testbed/tests/test_web_request.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/tests/test_web_request.py (aiohttp)",
+     "confidence": 0.96,
+     "rows": [
+      4268,
+      11699,
+      16935,
+      30691,
+      31428,
+      35562,
+      36328,
+      38872,
+      68154,
+      76515,
+      89717,
+      93854
+     ],
+     "update": null,
+     "note": "12 of 15 testable rare tokens moved, 0 speak against; held in 8 % of my other logged steps of the run"
+    },
+    {
+     "library": 82723,
+     "path": "/testbed/pyramid/session.py",
+     "repository": "pyramid",
+     "kind": "file",
+     "what": "/testbed/pyramid/session.py (pyramid)",
+     "confidence": 0.96,
+     "rows": [
+      16025,
+      16510,
+      42226,
+      61234,
+      66777
+     ],
+     "update": null,
+     "note": "5 of 5 testable rare tokens moved, 0 speak against; held in 8 % of my other logged steps of the run"
+    },
+    {
+     "library": 10088,
+     "path": "/testbed/tornado/httputil.py",
+     "repository": "tornado",
+     "kind": "file",
+     "what": "/testbed/tornado/httputil.py (tornado)",
+     "confidence": 0.96,
+     "rows": [
+      4296,
+      19330,
+      59470,
+      93981
+     ],
+     "update": null,
+     "note": "4 of 6 testable rare tokens moved, 0 speak against; held in 11 % of my other logged steps of the run"
+    },
+    {
+     "library": 47076,
+     "path": "/testbed/src/_imaging.c",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/_imaging.c (pillow)",
+     "confidence": 0.94,
+     "rows": [
+      7607,
+      8351,
+      11576,
+      14501,
+      29793,
+      30982,
+      31658,
+      31733,
+      32150,
+      40503,
+      46013,
+      50075,
+      50235,
+      51100,
+      52135,
+      52469,
+      54467,
+      55471,
+      55659,
+      56515,
+      60531,
+      61380,
+      61967,
+      67103,
+      68454,
+      70006,
+      71295,
+      73442,
+      73513,
+      78746,
+      80452,
+      84277,
+      85944,
+      87041,
+      87413
+     ],
+     "update": null,
+     "note": "35 of 36 testable rare tokens moved, 0 speak against; held in 20 % of my other logged steps of the run"
+    },
+    {
+     "library": 171414,
+     "path": "/testbed/pandas/_libs/tslibs/period.pyx",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/_libs/tslibs/period.pyx (pandas)",
+     "confidence": 0.93,
+     "rows": [
+      4165,
+      61082,
+      62606,
+      74113,
+      79313,
+      81554,
+      92363
+     ],
+     "update": null,
+     "note": "7 of 7 testable rare tokens moved, 0 speak against; held in 19 % of my other logged steps of the run"
+    },
+    {
+     "library": 99548,
+     "path": "/testbed/numpy/lib/tests/test_io.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/lib/tests/test_io.py (numpy)",
+     "confidence": 0.87,
+     "rows": [
+      5897,
+      11810,
+      12190,
+      14084,
+      35629,
+      97822
+     ],
+     "update": null,
+     "note": "6 of 6 testable rare tokens moved, 0 speak against; held in 2 % of my other logged steps of the run"
+    },
+    {
+     "library": 191663,
+     "path": "/testbed/Tests/test_file_ppm.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/Tests/test_file_ppm.py (pillow)",
+     "confidence": 0.82,
+     "rows": [
+      11425,
+      21840,
+      98526
+     ],
+     "update": null,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 2 % of my other logged steps of the run; src/PIL/PpmImagePlugin.py would explain 67 % of these rows"
+    },
+    {
+     "library": 53538,
+     "path": "/testbed/src/PIL/PpmImagePlugin.py",
+     "repository": "pillow",
+     "kind": "file",
+     "what": "/testbed/src/PIL/PpmImagePlugin.py (pillow)",
+     "confidence": 0.81,
+     "rows": [
+      21840,
+      22690,
+      98526
+     ],
+     "update": null,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 20 % of my other logged steps of the run; Tests/test_file_ppm.py would explain 67 % of these rows"
+    },
+    {
+     "library": 1873,
+     "path": "/testbed/numpy/lib/npyio.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/lib/npyio.py (numpy)",
+     "confidence": 0.78,
+     "rows": [
+      34580,
+      55796,
+      90808
+     ],
+     "update": null,
+     "note": "3 of 3 testable rare tokens moved, 0 speak against; held in 9 % of my other logged steps of the run"
+    },
+    {
+     "library": 182359,
+     "path": "/testbed/tornado/http1connection.py",
+     "repository": "tornado",
+     "kind": "file",
+     "what": "/testbed/tornado/http1connection.py (tornado)",
+     "confidence": 0.74,
+     "rows": [
+      30587,
+      83346
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 10 % of my other logged steps of the run"
+    },
+    {
+     "library": 57222,
+     "path": "/testbed/tornado/simple_httpclient.py",
+     "repository": "tornado",
+     "kind": "file",
+     "what": "/testbed/tornado/simple_httpclient.py (tornado)",
+     "confidence": 0.71,
+     "rows": [
+      12423,
+      13009,
+      40767,
+      81877
+     ],
+     "update": null,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; held in 22 % of my other logged steps of the run"
+    },
+    {
+     "library": 69160,
+     "path": "/testbed/tornado/test/auth_test.py",
+     "repository": "tornado",
+     "kind": "file",
+     "what": "/testbed/tornado/test/auth_test.py (tornado)",
+     "confidence": 0.55,
+     "rows": [
+      6231,
+      52022,
+      57850,
+      64913,
+      90279
+     ],
+     "update": null,
+     "note": "5 of 6 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 6848,
+     "path": "/testbed/Orange/widgets/visualize/owlineplot.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/widgets/visualize/owlineplot.py (orange3)",
+     "confidence": 0.55,
+     "rows": [
+      13876,
+      34153
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run"
+    },
+    {
+     "library": 132212,
+     "path": "find /testbed -type f -name \"*.py\" | xargs grep -l \"slice\"",
+     "repository": "orange3",
+     "kind": "search",
+     "what": "output of: find /testbed -type f -name \"*.py\" | xargs grep -l \"slice\"",
+     "confidence": 0.55,
+     "rows": [
+      12215,
+      14666,
+      39438,
+      65447,
+      71270,
+      80730,
+      96546
+     ],
+     "update": null,
+     "note": "7 of 9 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 76776,
+     "path": "grep -r \"sRGB\" /testbed",
+     "repository": "pillow",
+     "kind": "search",
+     "what": "output of: grep -r \"sRGB\" /testbed",
+     "confidence": 0.55,
+     "rows": [
+      6669,
+      54930,
+      72566,
+      92731
+     ],
+     "update": null,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 134012,
+     "path": "/testbed/src/PIL/Image.py",
+     "repository": "pillow",
+     "kind": "edit",
+     "what": "/testbed/src/PIL/Image.py (pillow)",
+     "confidence": 0.52,
+     "rows": [
+      6624,
+      80065
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 27 % of my other logged steps of the run"
+    },
+    {
+     "library": 67810,
+     "path": "/testbed/Tests",
+     "repository": "pillow",
+     "kind": "folder",
+     "what": "/testbed/Tests (pillow)",
+     "confidence": 0.49,
+     "rows": [
+      28940,
+      31832,
+      32906,
+      79361,
+      85292,
+      92731
+     ],
+     "update": null,
+     "note": "6 of 6 testable rare tokens moved, 0 speak against; held in 20 % of my other logged steps of the run"
+    },
+    {
+     "library": 73087,
+     "path": "/testbed/aiohttp/payload.py",
+     "repository": "aiohttp",
+     "kind": "file",
+     "what": "/testbed/aiohttp/payload.py (aiohttp)",
+     "confidence": 0.47,
+     "rows": [
+      78732,
+      92576
+     ],
+     "update": null,
+     "note": "2 of 5 testable rare tokens moved, 0 speak against; held in 8 % of my other logged steps of the run"
+    },
+    {
+     "library": 235637,
+     "path": "/testbed/pandas/_libs/tslibs/parsing.pyx",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/_libs/tslibs/parsing.pyx (pandas)",
+     "confidence": 0.46,
+     "rows": [
+      48023,
+      64035
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 1 speak against; held in 8 % of my other logged steps of the run"
+    },
+    {
+     "library": 122575,
+     "path": "grep -r \"URL.build\" /testbed",
+     "repository": null,
+     "kind": "search",
+     "what": "output of: grep -r \"URL.build\" /testbed",
+     "confidence": 0.45,
+     "rows": [
+      7522,
+      16074,
+      41830,
+      58519
+     ],
+     "update": null,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 259891,
+     "path": "/testbed/Orange/widgets/utils/listfilter.py",
+     "repository": "orange3",
+     "kind": "file",
+     "what": "/testbed/Orange/widgets/utils/listfilter.py (orange3)",
+     "confidence": 0.44,
+     "rows": [
+      10325,
+      12548,
+      19045,
+      19994,
+      20440,
+      21688,
+      32579,
+      42928,
+      47305,
+      48590,
+      54574,
+      55032,
+      66625,
+      67005,
+      88425,
+      95033
+     ],
+     "update": null,
+     "note": "16 of 16 testable rare tokens moved, 0 speak against; held in 1 % of my other logged steps of the run; Orange/widgets/data/owselectcolumns.py would explain 94 % of these rows"
+    },
+    {
+     "library": 6844,
+     "path": "/testbed/numpy/lib/function_base.py",
+     "repository": "numpy",
+     "kind": "file",
+     "what": "/testbed/numpy/lib/function_base.py (numpy)",
+     "confidence": 0.43,
+     "rows": [
+      19653,
+      44673,
+      69084
+     ],
+     "update": null,
+     "note": "3 of 4 testable rare tokens moved, 0 speak against; held in 52 % of my other logged steps of the run"
+    },
+    {
+     "library": 29337,
+     "path": "/testbed/pandas/_libs/tslibs/resolution.pyx",
+     "repository": "pandas",
+     "kind": "file",
+     "what": "/testbed/pandas/_libs/tslibs/resolution.pyx (pandas)",
+     "confidence": 0.41,
+     "rows": [
+      14647,
+      48023
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 3 % of my other logged steps of the run"
+    },
+    {
+     "library": 51295,
+     "path": "ls -la /testbed/.venv/lib/python3.7/site-packages/sklearn/cluster/",
+     "repository": "orange3",
+     "kind": "listing",
+     "what": "output of: ls -la /testbed/.venv/lib/python3.7/site-packages/sklearn/cluster/",
+     "confidence": 0.4,
+     "rows": [
+      8656,
+      25796,
+      43855,
+      75046
+     ],
+     "update": null,
+     "note": "4 of 4 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 61650,
+     "path": "find /testbed -type f -name \"*.py\"",
+     "repository": "orange3",
+     "kind": "listing",
+     "what": "output of: find /testbed -type f -name \"*.py\"",
+     "confidence": 0.35,
+     "rows": [
+      6348,
+      9371,
+      12215,
+      15001,
+      22187,
+      22430,
+      25477,
+      43133,
+      43855,
+      63830,
+      63959,
+      71270,
+      75046,
+      80148,
+      81696,
+      82597,
+      91274,
+      93683,
+      94588
+     ],
+     "update": null,
+     "note": "19 of 25 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 191835,
+     "path": "/testbed/pandas/core/frame.py",
+     "repository": "pandas",
+     "kind": "edit",
+     "what": "/testbed/pandas/core/frame.py (pandas)",
+     "confidence": 0.34,
+     "rows": [
+      83503,
+      88835
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 71 % of my other logged steps of the run"
+    },
+    {
+     "library": 6622,
+     "path": "/testbed/tornado/web.py",
+     "repository": "tornado",
+     "kind": "file",
+     "what": "/testbed/tornado/web.py (tornado)",
+     "confidence": 0.33,
+     "rows": [
+      12423,
+      15459
+     ],
+     "update": null,
+     "note": "2 of 3 testable rare tokens moved, 1 speak against; held in 8 % of my other logged steps of the run"
+    },
+    {
+     "library": 16025,
+     "path": "/testbed/pandas/core/resample.py",
+     "repository": "pandas",
+     "kind": "edit",
+     "what": "/testbed/pandas/core/resample.py (pandas)",
+     "confidence": 0.31,
+     "rows": [
+      14647,
+      43749
+     ],
+     "update": null,
+     "note": "2 of 2 testable rare tokens moved, 0 speak against; held in 13 % of my other logged steps of the run"
+    },
+    {
+     "library": 12058,
+     "path": "ls -R /testbed",
+     "repository": "tornado",
+     "kind": "listing",
+     "what": "output of: ls -R /testbed",
+     "confidence": 0.3,
+     "rows": [
+      20944,
+      57032,
+      57259,
+      63487,
+      65070,
+      73320,
+      78097
+     ],
+     "update": null,
+     "note": "7 of 7 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    },
+    {
+     "library": 4654,
+     "path": "cd /testbed && ls -R",
+     "repository": "tornado",
+     "kind": "listing",
+     "what": "output of: cd /testbed && ls -R",
+     "confidence": 0.3,
+     "rows": [
+      20944,
+      57032,
+      57259,
+      63487,
+      65070,
+      73320,
+      78097
+     ],
+     "update": null,
+     "note": "7 of 7 testable rare tokens moved, 0 speak against; a similar search would leave the same rows"
+    }
+   ],
+   "words": [],
+   "written": [],
+   "restart": {
+    "claimed": false,
+    "confidence": 0.01
+   },
+   "dark": "373 rows were clearly pushed in this step; 176 of them lie in texts named with 0.8 or more, 236 in all named texts, the rest in nothing I can name. Open: the prompts, the responses and their scores, and the exact searches; 41 rows look written by the model itself, most cannot be tied to one response. 33 to 36 updates before the checkpoint no update can be told. A search for redirects in tornado fits most, but not all rows and is not named. No group of words can be given.",
+   "sentence": "In step 72 the model read orange3's scatter plot and column selection, the URL library yarl, tornado's HTTP client test and pillow's C code for resampling images."
+  }
+ ]
+}

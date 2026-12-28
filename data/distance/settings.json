@@ -1,0 +1,40 @@
+{
+ "what": "Facts about the models and runs, read by hand from public configuration files, and two sets of results of which only the final number was kept.",
+ "tables": {
+  "tokens": 151936,
+  "numbers_per_row": 2048,
+  "bytes_per_number": 2,
+  "matrices": 2,
+  "source": "config.json of Qwen3-30B-A3B (vocab_size, hidden_size, torch_dtype); input embedding and output matrix"
+ },
+ "bytes_of_all_weights": {
+  "Qwen3-30B-A3B": 61064245248,
+  "Qwen3-32B": 65524246528,
+  "source": "metadata.total_size in model.safetensors.index.json"
+ },
+ "late_matrix_rows": {
+  "OLMo 3.1 32B": 5120,
+  "source": "outputs of o_proj and down_proj: hidden_size in config.json"
+ },
+ "checkpoints_first_repair_30b": 20,
+ "updates": [
+  {"run": "Coding-32B", "responses_per_step": 64, "updates_per_step": 1},
+  {"run": "Tests-32B", "responses_per_step": 64, "updates_per_step": 1},
+  {"run": "Contest-27B", "responses_per_step": 256, "updates_per_step": 1},
+  {"run": "Repair-30B", "responses_per_step": 512, "updates_per_step": 4},
+  {"run": "Repair-32B", "responses_per_step": 512, "updates_per_step": 8}
+ ],
+ "judged_49b": {"rounds": 43, "updates_per_round": 2},
+ "effort_repair_32b": {
+  "responses": 101076,
+  "bytes_of_the_log": 45414781980,
+  "seconds": {"output_matrix": 609, "input_embedding": 499, "log": 2322},
+  "seconds_per_interval": [260, 237, 186, 196, 189, 191, 238, 235, 219, 275, 222, 180, 173, 205, 188, 239, 219, 80],
+  "source": "times printed by the programs of the reading; one thread, four cores"
+ },
+ "only_the_result_was_kept": {
+  "coding_32b_run_3_every_step": {"twenty_matrices": 0.977, "one_matrix_signs_640_bytes": 0.974},
+  "coding_32b_run_3_first_reading": {"640": 0.904, "1280": 0.866},
+  "source": "table of a report of 24 December 2026; the single readings were deleted"
+ }
+}

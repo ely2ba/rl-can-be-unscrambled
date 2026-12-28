@@ -1,0 +1,191 @@
+{
+ "what": "only results; the single responses behind them were not kept",
+ "Repair-30B": {
+  "trained_responses": 18381,
+  "tool_output": {
+   "read": {
+    "share": -0.0857,
+    "ci": [
+     -0.0946,
+     -0.0769
+    ],
+    "by_interval": [
+     -0.0682,
+     -0.0621,
+     -0.0868,
+     -0.1021,
+     -0.0759,
+     -0.0929,
+     -0.0966,
+     -0.0983,
+     -0.0813
+    ]
+   },
+   "if_trained": {
+    "share": 0.9612,
+    "ci": [
+     0.9451,
+     0.9772
+    ],
+    "by_interval": [
+     0.9956,
+     0.9899,
+     0.9754,
+     0.9726,
+     0.9853,
+     0.9721,
+     0.969,
+     0.9608,
+     0.9725
+    ]
+   }
+  },
+  "tool_output_sizes_of_own_words_only": {
+   "read": {
+    "share": -0.0,
+    "ci": [
+     -0.0,
+     0.0
+    ],
+    "by_interval": [
+     0.0,
+     -0.0,
+     -0.0,
+     0.0,
+     -0.0,
+     -0.0,
+     -0.0,
+     0.0,
+     -0.0
+    ]
+   },
+   "if_trained": {
+    "share": 0.0,
+    "ci": [
+     -0.0,
+     0.0001
+    ],
+    "by_interval": [
+     0.0,
+     0.0005,
+     0.0,
+     -0.0,
+     -0.0003,
+     0.0,
+     0.0,
+     -0.0,
+     0.0002
+    ]
+   }
+  },
+  "noticed_at_one_percent": {
+   "spread": 1.0,
+   "random": 1.0,
+   "real": 1.0
+  },
+  "responses_noticed_in_95_percent": {
+   "spread": 58.3,
+   "random": 78.9,
+   "real": 80.5
+  }
+ },
+ "Repair-32B": {
+  "trained_responses": 7790,
+  "tool_output": {
+   "read": {
+    "share": -0.1217,
+    "ci": [
+     -0.1382,
+     -0.1053
+    ],
+    "by_interval": [
+     -0.1348,
+     -0.1014,
+     -0.1337,
+     -0.0978,
+     -0.1327
+    ]
+   },
+   "if_trained": {
+    "share": 0.9666,
+    "ci": [
+     0.9428,
+     0.9905
+    ],
+    "by_interval": [
+     0.963,
+     0.9571,
+     0.9777,
+     0.9905,
+     0.9233
+    ]
+   }
+  },
+  "tool_output_sizes_of_own_words_only": {
+   "read": {
+    "share": 0.0,
+    "ci": [
+     -0.0,
+     0.0
+    ],
+    "by_interval": [
+     -0.0,
+     0.0,
+     0.0,
+     -0.0,
+     -0.0
+    ]
+   },
+   "if_trained": {
+    "share": 0.0001,
+    "ci": [
+     -0.0003,
+     0.0004
+    ],
+    "by_interval": [
+     0.0001,
+     0.0,
+     -0.0001,
+     -0.0067,
+     0.0
+    ]
+   }
+  },
+  "noticed_at_one_percent": {
+   "spread": 1.0,
+   "random": 1.0,
+   "real": 1.0
+  },
+  "responses_noticed_in_95_percent": {
+   "spread": 24.1,
+   "random": 35.9,
+   "real": 35.5
+  }
+ },
+ "six steps: cosine of the computed gradient": {
+  "96": {
+   "change_of_the_step_before": -0.0011,
+   "change_of_this_step": 0.519
+  },
+  "105": {
+   "change_of_the_step_before": -0.001,
+   "change_of_this_step": 0.3773
+  },
+  "111": {
+   "change_of_the_step_before": -0.0062,
+   "change_of_this_step": 0.3606
+  },
+  "82": {
+   "change_of_the_step_before": 0.0046,
+   "change_of_this_step": 0.5703
+  },
+  "99": {
+   "change_of_the_step_before": 0.0132,
+   "change_of_this_step": 0.504
+  },
+  "108": {
+   "change_of_the_step_before": 0.0028,
+   "change_of_this_step": 0.3905
+  }
+ }
+}

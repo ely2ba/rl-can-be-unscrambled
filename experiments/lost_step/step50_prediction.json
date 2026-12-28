@@ -1,0 +1,1313 @@
+{
+"what": "What should stand in the owners' own file of training step 50 of the first Repair-30B run (public log: datasets/ftajwar/uniagent-qwen3-30b-a3b-r2e-rollouts; checkpoints ftajwar/step_10_uniagent to step_200_uniagent). Read from the checkpoints and the other 199 files; nobody among us has seen the file.",
+"claims": {
+"words": "Each of these tokens (ids of the public Qwen3 tokenizer) stands in a response of step 50 that was trained on, before its last trained token. We expect all of them.",
+"update": "Where a number is given (143 words): the response was used in this one of the four updates of the step (1 to 4). Tokens with the same number come from the same quarter of the batch. Tokens of one response agree on the number in about nine of ten cases.",
+"written": "Marked words: the model wrote most of them itself, in one update, and nearly all in responses that scored below the average of their prompt.",
+"files_named_by_both_programs": "A trained response of the step opened this file. In 15 steps whose files we have, 151 of 160 such names were right, so we expect 13 of these 14.",
+"files_named_by_one_program": "The same, less sure: 132 of 161 were right in known steps, so we expect 11 or 12 of these 14.",
+"licenses": "A trained response had the list of software licenses in view (as in the output of a search), of which 61 of 62 new words moved.",
+"restart": "After this step the training was started again from its checkpoint, and the optimizer began a new count of its updates; its running means were kept."
+},
+"words": [
+{
+"id": 140,
+"token": "�",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 4031,
+"token": " bill",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 4531,
+"token": " film",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 4704,
+"token": " mer",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 4744,
+"token": "ida",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 4912,
+"token": " beaut",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 5703,
+"token": "ا",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 7327,
+"token": " rap",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 7796,
+"token": " д",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": true
+},
+{
+"id": 10863,
+"token": "estival",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 11276,
+"token": " authorities",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 12409,
+"token": " proud",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": true
+},
+{
+"id": 12556,
+"token": "kes",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 12603,
+"token": "<<<",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 12691,
+"token": " Mono",
+"first_moved_by_checkpoint": 50,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 13502,
+"token": "ис",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": true
+},
+{
+"id": 14207,
+"token": " prohib",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": true
+},
+{
+"id": 14373,
+"token": "News",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 14794,
+"token": "para",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 15537,
+"token": " ses",
+"first_moved_by_checkpoint": 50,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 17164,
+"token": "EMPL",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 17848,
+"token": "(device",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 17998,
+"token": "ать",
+"first_moved_by_checkpoint": 50,
+"update": 2,
+"written_by_the_model": false
+},
+{
+"id": 18833,
+"token": " brows",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": false
+},
+{
+"id": 19981,
+"token": "egen",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 20452,
+"token": " getId",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 21293,
+"token": "($(",
+"first_moved_by_checkpoint": 50,
+"update": 2,
+"written_by_the_model": false
+},
+{
+"id": 21935,
+"token": " dozens",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 22068,
+"token": " smell",
+"first_moved_by_checkpoint": 50,
+"update": 2,
+"written_by_the_model": false
+},
+{
+"id": 23297,
+"token": " Spot",
+"first_moved_by_checkpoint": 50,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 24806,
+"token": "antage",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 25659,
+"token": " blogs",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 26299,
+"token": "-Fi",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 26855,
+"token": "_NET",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 27030,
+"token": " cruel",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": false
+},
+{
+"id": 27381,
+"token": ".Global",
+"first_moved_by_checkpoint": 50,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 27616,
+"token": " getData",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 27634,
+"token": "shots",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 27899,
+"token": "umen",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 28544,
+"token": "cern",
+"first_moved_by_checkpoint": 50,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 28956,
+"token": " hungry",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": true
+},
+{
+"id": 29551,
+"token": "opia",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 29564,
+"token": "gement",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 30261,
+"token": "-Sh",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 30546,
+"token": " drill",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": false
+},
+{
+"id": 30705,
+"token": " overlook",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 30724,
+"token": "osi",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 30839,
+"token": "\tfi",
+"first_moved_by_checkpoint": 50,
+"update": 2,
+"written_by_the_model": false
+},
+{
+"id": 31291,
+"token": "UDA",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 33613,
+"token": "genre",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 34355,
+"token": " Concept",
+"first_moved_by_checkpoint": 50,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 34908,
+"token": "erguson",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 34990,
+"token": " mitig",
+"first_moved_by_checkpoint": 50,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 35266,
+"token": " sore",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": true
+},
+{
+"id": 37241,
+"token": "ocratic",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 38626,
+"token": " Ez",
+"first_moved_by_checkpoint": 50,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 39011,
+"token": "merchant",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 39337,
+"token": "ohl",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 39617,
+"token": " maxWidth",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 40900,
+"token": "fair",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 41861,
+"token": "rek",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 42448,
+"token": " iphone",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 43190,
+"token": "arranty",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 43516,
+"token": "CRM",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 43995,
+"token": ".Device",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 44520,
+"token": "achie",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 44964,
+"token": "antlr",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 45131,
+"token": "=#",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 45327,
+"token": "agrid",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 46681,
+"token": " heck",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 47795,
+"token": "beer",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 48452,
+"token": "Modern",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 49161,
+"token": " Downloads",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 50088,
+"token": "Brian",
+"first_moved_by_checkpoint": 50,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 50735,
+"token": "ulan",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 52330,
+"token": "gift",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 52593,
+"token": ">//",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 54342,
+"token": "aal",
+"first_moved_by_checkpoint": 50,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 54883,
+"token": "reno",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 55078,
+"token": "opl",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 55166,
+"token": "urus",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 57867,
+"token": "(AF",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 58069,
+"token": "ULA",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 58443,
+"token": "Fld",
+"first_moved_by_checkpoint": 50,
+"update": 2,
+"written_by_the_model": false
+},
+{
+"id": 58461,
+"token": "Mir",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 59067,
+"token": " trie",
+"first_moved_by_checkpoint": 50,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 59449,
+"token": ".picture",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 59796,
+"token": "greSQL",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 60268,
+"token": "destruct",
+"first_moved_by_checkpoint": 50,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 60293,
+"token": "oooooooo",
+"first_moved_by_checkpoint": 50,
+"update": 2,
+"written_by_the_model": false
+},
+{
+"id": 60395,
+"token": " ants",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 60489,
+"token": "IGO",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 60795,
+"token": "Fair",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 60966,
+"token": "NASA",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 61716,
+"token": "Ruby",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 62065,
+"token": "ANTLR",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 62414,
+"token": "Zend",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 62890,
+"token": "-Free",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 63282,
+"token": " moderation",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": true
+},
+{
+"id": 63684,
+"token": " clarification",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 64141,
+"token": "Jam",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 64759,
+"token": "nist",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 64976,
+"token": "(clicked",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 65021,
+"token": " worthless",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 65498,
+"token": "bcrypt",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 66292,
+"token": " Deployment",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 66872,
+"token": " Brushes",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 67119,
+"token": "ertos",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 67568,
+"token": "rawn",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 67587,
+"token": "Gift",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": false
+},
+{
+"id": 68062,
+"token": "Vision",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 69319,
+"token": "_phys",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 69411,
+"token": "-big",
+"first_moved_by_checkpoint": 50,
+"update": 2,
+"written_by_the_model": false
+},
+{
+"id": 69579,
+"token": " fmap",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 69588,
+"token": "_ROUT",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 69663,
+"token": " eget",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 70911,
+"token": "Pas",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 71129,
+"token": "abytes",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 72031,
+"token": "Advertising",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 74064,
+"token": " constituent",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 74295,
+"token": " reloc",
+"first_moved_by_checkpoint": 50,
+"update": 2,
+"written_by_the_model": false
+},
+{
+"id": 74573,
+"token": "$$$",
+"first_moved_by_checkpoint": 50,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 75167,
+"token": " reint",
+"first_moved_by_checkpoint": 50,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 76668,
+"token": " repertoire",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": true
+},
+{
+"id": 77724,
+"token": "rts",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 78853,
+"token": " exhausting",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 78892,
+"token": "/world",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 79814,
+"token": "classpath",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 79957,
+"token": "acky",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": false
+},
+{
+"id": 80021,
+"token": "-IN",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 80063,
+"token": "Streamer",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": false
+},
+{
+"id": 80620,
+"token": " mattered",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 80938,
+"token": "Crystal",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 81323,
+"token": " phenotype",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": true
+},
+{
+"id": 81449,
+"token": "_CSR",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 81998,
+"token": " toReturn",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": false
+},
+{
+"id": 82488,
+"token": " smashing",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": true
+},
+{
+"id": 82509,
+"token": "PBS",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": false
+},
+{
+"id": 82569,
+"token": "SOAP",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 82869,
+"token": "_OLD",
+"first_moved_by_checkpoint": 50,
+"update": 2,
+"written_by_the_model": false
+},
+{
+"id": 83607,
+"token": "commercial",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 83910,
+"token": "bitcoin",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 84384,
+"token": "erras",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 84530,
+"token": " vg",
+"first_moved_by_checkpoint": 50,
+"update": 2,
+"written_by_the_model": false
+},
+{
+"id": 86571,
+"token": "—one",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 89228,
+"token": "Beer",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 89399,
+"token": "strup",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 90005,
+"token": " нап",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": true
+},
+{
+"id": 90149,
+"token": "Pts",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 90298,
+"token": " можно",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": true
+},
+{
+"id": 90497,
+"token": "!I",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 91473,
+"token": ":message",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 92164,
+"token": "uhn",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 92214,
+"token": "-SA",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 92763,
+"token": ")':",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 92839,
+"token": " smoothed",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 94253,
+"token": " chooser",
+"first_moved_by_checkpoint": 50,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 94471,
+"token": "Perl",
+"first_moved_by_checkpoint": 60,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 94773,
+"token": "('/')[",
+"first_moved_by_checkpoint": 50,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 94828,
+"token": "sweet",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": true
+},
+{
+"id": 95641,
+"token": "portrait",
+"first_moved_by_checkpoint": 50,
+"update": 2,
+"written_by_the_model": false
+},
+{
+"id": 96841,
+"token": "Increased",
+"first_moved_by_checkpoint": 50,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 96930,
+"token": "_gs",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 97580,
+"token": "-spot",
+"first_moved_by_checkpoint": 50,
+"update": null,
+"written_by_the_model": false
+},
+{
+"id": 97613,
+"token": " painstaking",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 97903,
+"token": "dera",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 98158,
+"token": "erox",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": false
+},
+{
+"id": 98922,
+"token": "Bah",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": false
+},
+{
+"id": 99095,
+"token": "(Symbol",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 116799,
+"token": "赘",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 119158,
+"token": "�",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 127095,
+"token": "десь",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": true
+},
+{
+"id": 128991,
+"token": " много",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": true
+},
+{
+"id": 129194,
+"token": "يران",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 134413,
+"token": " ещё",
+"first_moved_by_checkpoint": 50,
+"update": 3,
+"written_by_the_model": true
+},
+{
+"id": 142749,
+"token": " аб",
+"first_moved_by_checkpoint": 50,
+"update": 2,
+"written_by_the_model": false
+},
+{
+"id": 144663,
+"token": "├",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 145781,
+"token": "ʳ",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+},
+{
+"id": 145830,
+"token": "⇧",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 149451,
+"token": "🕉",
+"first_moved_by_checkpoint": 50,
+"update": 1,
+"written_by_the_model": false
+},
+{
+"id": 149714,
+"token": "�",
+"first_moved_by_checkpoint": 50,
+"update": 4,
+"written_by_the_model": false
+}
+],
+"files_named_by_both_programs": [
+"site-packages/hyperlink/_url.py",
+"site-packages/pyqtgraph/graphicsItems/ScatterPlotItem.py",
+"Tests/images/hopper.gif (Pillow)",
+"datalad/interface/ls.py",
+"pyramid/config/settings.py",
+"tests/test_http_request.py (scrapy)",
+"pyramid/tests/test_integration.py",
+"datalad/cmd.py",
+"numpy/polynomial/polynomial.py",
+"datalad/tests/test_utils.py",
+"datalad/metadata/metadata.py",
+"datalad/plugin/addurls.py",
+"pandas/io/json/_normalize.py",
+"pandas/tests/frame/test_repr_info.py"
+],
+"files_named_by_one_program": [
+"numpy/lib/polynomial.py",
+"datalad/cmdline/common_args.py",
+"Orange/widgets/visualize/owscatterplotgraph.py",
+"datalad/interface/tests/test_ls.py",
+"Tests/helper.py (Pillow)",
+"tests/test_cookiejar.py",
+"datalad/plugin/tests/test_addurls.py",
+"datalad/metadata/extract_metadata.py",
+"datalad/metadata/extractors/xmp.py",
+"depends/download-and-extract.sh (Pillow)",
+"datalad/metadata/extractors/datalad_core.py",
+"src/libImaging/Resample.c",
+"src/libImaging/JpegDecode.c",
+"src/libImaging/Storage.c"
+]
+}

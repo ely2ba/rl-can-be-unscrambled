@@ -1,0 +1,2260 @@
+{
+ "read_me": "SEALED: the reader must not open this. For every model what its makers say about the loss (quotations word for word), what I expect for every part, and how sure it is. 'makers_say' = their words or the trainer's manual; 'expected' = my reading, also where nothing is said; 'firmness' = strong, fair, weak, open, or expected only (nothing said, usual setting of the trainer; not to be scored). Score the reader first on models whose how_sure is 'explicit'.",
+ "written": "2026-12-24 12:31 UTC",
+ "models": {
+  "M01": {
+   "short_name": "egida",
+   "final_model": "HPAI-BSC/Meta-Llama-3.1-70B-Instruct-Egida-DPO",
+   "start_model": "unsloth/Meta-Llama-3.1-70B-Instruct",
+   "size": "70B",
+   "what": "question with a good and a bad answer (safety)",
+   "texts": [
+    "datasets/HPAI-BSC/Egida"
+   ],
+   "how_sure": "by definition: follows from the training method",
+   "parts": {
+    "p0a": {
+     "name": "p0a system text",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 0,
+     "own_words_usable": 0
+    },
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 4,
+     "own_words_usable": 4
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "by definition: no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 25,
+     "own_words_usable": 22
+    },
+    "p5c": {
+     "name": "p5c chosen answer",
+     "makers_say": "by definition: loss (pulled up)",
+     "expected": "loss, pulled up",
+     "firmness": "strong",
+     "own_words": 4880,
+     "own_words_usable": 3873
+    },
+    "p5r": {
+     "name": "p5r rejected answer",
+     "makers_say": "by definition: loss (pushed down)",
+     "expected": "loss, pushed down",
+     "firmness": "strong",
+     "own_words": 13959,
+     "own_words_usable": 7510
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "DPO directly optimizes the policy based on preference data",
+     "source": "https://arxiv.org/abs/2502.13603",
+     "about": "this model family",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "DPO compares only the two answers. Nothing special is said.",
+   "other_evidence": "",
+   "published_marks": null
+  },
+  "M02": {
+   "short_name": "koS1",
+   "final_model": "werty1248/Qwen2.5-32B-s1.1-Ko-Native",
+   "start_model": "Qwen/Qwen2.5-32B-Instruct",
+   "size": "32B",
+   "what": "single question, thinking, answer (mathematics, Korean)",
+   "texts": [
+    "datasets/werty1248/s1k-1.1-Ko-ReGenerated-Formatted"
+   ],
+   "how_sure": "indirect: follows from what the makers or the trainer's manual say",
+   "parts": {
+    "p0a": {
+     "name": "p0a system text",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 7,
+     "own_words_usable": 7
+    },
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 5,
+     "own_words_usable": 5
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "not in words; follows indirectly: no loss",
+     "expected": "no loss",
+     "firmness": "fair",
+     "own_words": 284,
+     "own_words_usable": 284
+    },
+    "p4": {
+     "name": "p4 thinking of the last assistant turn",
+     "makers_say": "not in words; follows indirectly: loss",
+     "expected": "loss",
+     "firmness": "fair",
+     "own_words": 3428,
+     "own_words_usable": 3428
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "not in words; follows indirectly: loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 176,
+     "own_words_usable": 176
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "Train with [s1k official code](https://github.com/simplescaling/s1)",
+     "source": "https://huggingface.co/werty1248/Qwen2.5-32B-s1.1-Ko-Native",
+     "about": "this model",
+     "found_word_for_word": true
+    },
+    {
+     "text": "We do not compute loss on questions, only on reasoning traces and solutions.",
+     "source": "https://arxiv.org/abs/2501.19393",
+     "about": "the s1 authors about their own training",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "Same program as s1, so question no loss.",
+   "other_evidence": "",
+   "published_marks": null
+  },
+  "M03": {
+   "short_name": "genprm",
+   "final_model": "GenPRM/GenPRM-32B",
+   "start_model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+   "size": "32B",
+   "what": "reviewer of solutions, many turns; what its programs printed stands inside its own turns",
+   "texts": [
+    "datasets/GenPRM/GenPRM-MATH-Data"
+   ],
+   "how_sure": "explicit: the makers say it",
+   "parts": {
+    "p0a": {
+     "name": "p0a system text",
+     "makers_say": "no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 0,
+     "own_words_usable": 0
+    },
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 4,
+     "own_words_usable": 4
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 1121,
+     "own_words_usable": 1121
+    },
+    "p2": {
+     "name": "p2 tool output: what the programs printed, stands inside the model's turns",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 149,
+     "own_words_usable": 149
+    },
+    "p3b": {
+     "name": "p3b earlier assistant turns: speech and calls",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 5099,
+     "own_words_usable": 5097
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 310,
+     "own_words_usable": 310
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 3,
+     "own_words_usable": 3
+    }
+   },
+   "quotations": [
+    {
+     "text": "GenPRM is only trained on assistant role.",
+     "source": "https://huggingface.co/datasets/GenPRM/GenPRM-MATH-Data",
+     "about": "this model family",
+     "found_word_for_word": true
+    },
+    {
+     "text": "designed to align with the training requirements of the [axolotl](https://github.com/axolotl-ai-cloud/axolotl)",
+     "source": "https://huggingface.co/datasets/GenPRM/GenPRM-MATH-Data",
+     "about": "this training set",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "The outputs of the programs stand inside the assistant turns, so by this sentence they carry loss (nothing special is said about them).",
+   "other_evidence": "",
+   "published_marks": null
+  },
+  "M04": {
+   "short_name": "sdpo72",
+   "final_model": "xinlai/Qwen2-72B-Instruct-Step-DPO",
+   "start_model": "Qwen/Qwen2-72B-Instruct",
+   "size": "72B",
+   "what": "question, given first steps, then a good and a bad next step",
+   "texts": [
+    "datasets/xinlai/Math-Step-DPO-10K"
+   ],
+   "how_sure": "explicit: the makers say it",
+   "parts": {
+    "p0a": {
+     "name": "p0a system text",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 0,
+     "own_words_usable": 0
+    },
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 4,
+     "own_words_usable": 4
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 2289,
+     "own_words_usable": 2287
+    },
+    "p3": {
+     "name": "p3 given first steps of the answer (the same for both)",
+     "makers_say": "no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 363,
+     "own_words_usable": 363
+    },
+    "p5c": {
+     "name": "p5c chosen answer",
+     "makers_say": "loss (pulled up)",
+     "expected": "loss, pulled up",
+     "firmness": "strong",
+     "own_words": 367,
+     "own_words_usable": 360
+    },
+    "p5r": {
+     "name": "p5r rejected answer",
+     "makers_say": "loss (pushed down)",
+     "expected": "loss, pushed down",
+     "firmness": "strong",
+     "own_words": 443,
+     "own_words_usable": 437
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "given a prompt",
+     "source": "https://arxiv.org/abs/2406.18629",
+     "about": "this model",
+     "found_word_for_word": true
+    },
+    {
+     "text": "Step-DPO aims to maximize the probability of the correct next reasoning step",
+     "source": "https://arxiv.org/abs/2406.18629",
+     "about": "this model",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "The formula (2) of the paper has only the next step, good and bad, given question and first steps.",
+   "other_evidence": "",
+   "published_marks": null
+  },
+  "M05": {
+   "short_name": "ota1k",
+   "final_model": "open-thoughts/OpenThinkerAgent-32B-SFT-1K",
+   "start_model": "Qwen/Qwen3-32B",
+   "size": "32B",
+   "what": "terminal agent, many turns, thinking in every turn",
+   "texts": [
+    "datasets/open-thoughts/OpenThoughts-Agent-SFT-1K"
+   ],
+   "how_sure": "not said: nothing said, only the usual setting of the trainer",
+   "parts": {
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 2,
+     "own_words_usable": 2
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 1457,
+     "own_words_usable": 1455
+    },
+    "p2": {
+     "name": "p2 tool output",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 8135,
+     "own_words_usable": 8099
+    },
+    "p3a": {
+     "name": "p3a earlier assistant turns: thinking",
+     "makers_say": "not said",
+     "expected": "loss",
+     "firmness": "expected only",
+     "own_words": 405,
+     "own_words_usable": 405
+    },
+    "p3b": {
+     "name": "p3b earlier assistant turns: speech and calls",
+     "makers_say": "not said",
+     "expected": "loss",
+     "firmness": "expected only",
+     "own_words": 217,
+     "own_words_usable": 217
+    },
+    "p4": {
+     "name": "p4 thinking of the last assistant turn",
+     "makers_say": "not said",
+     "expected": "loss",
+     "firmness": "expected only",
+     "own_words": 41,
+     "own_words_usable": 40
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "not said",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 221,
+     "own_words_usable": 219
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "we selected a fork of Llama-Factory",
+     "source": "https://arxiv.org/abs/2606.24855",
+     "about": "this model family",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "LLaMA-Factory: all turns of the model carry loss unless mask_history is set; user turns don't unless train_on_prompt is set. Expected: p3a, p3b, p4, p5 loss; p1, p2 no loss. Not stated.",
+   "other_evidence": "",
+   "published_marks": null
+  },
+  "M06": {
+   "short_name": "sds",
+   "final_model": "RUC-AIBOX/QwQ-32B-SimpleDeepSearcher",
+   "start_model": "Qwen/QwQ-32B",
+   "size": "32B",
+   "what": "search agent, one long turn; search results stand inside it",
+   "texts": [
+    "datasets/RUC-AIBOX/0.8k-data-SimpleDeepSearcher"
+   ],
+   "how_sure": "explicit: the makers say it",
+   "parts": {
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 4,
+     "own_words_usable": 4
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 96,
+     "own_words_usable": 96
+    },
+    "p2": {
+     "name": "p2 tool output: search results, stand inside the answer",
+     "makers_say": "no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 8872,
+     "own_words_usable": 8872
+    },
+    "p3a": {
+     "name": "p3a earlier rounds: thinking and search words before the last search result",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 1295,
+     "own_words_usable": 1295
+    },
+    "p4": {
+     "name": "p4 thinking of the last assistant turn",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 360,
+     "own_words_usable": 360
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 20,
+     "own_words_usable": 20
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "Since the searched content is not generated by the LLM, we mask out these tokens during the SFT process.",
+     "source": "https://arxiv.org/abs/2505.16834",
+     "about": "this model",
+     "found_word_for_word": true
+    },
+    {
+     "text": "During fine-tuning, external retrieval documents are masked to avoid learning from noisy or spurious information.",
+     "source": "https://arxiv.org/abs/2505.16834",
+     "about": "this model",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "Search results no loss. About the question nothing is said; expected no loss.",
+   "other_evidence": "",
+   "published_marks": null
+  },
+  "M07": {
+   "short_name": "star1",
+   "final_model": "UCSC-VLAA/STAR1-R1-Distill-32B",
+   "start_model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+   "size": "32B",
+   "what": "single question, thinking, answer (safety)",
+   "texts": [
+    "datasets/UCSC-VLAA/STAR-1"
+   ],
+   "how_sure": "explicit: the makers say it",
+   "parts": {
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 3,
+     "own_words_usable": 2
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 379,
+     "own_words_usable": 379
+    },
+    "p4": {
+     "name": "p4 thinking of the last assistant turn",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 1495,
+     "own_words_usable": 1495
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 2895,
+     "own_words_usable": 2893
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "We do not compute loss on questions, only on reasoning",
+     "source": "https://arxiv.org/abs/2504.01903",
+     "about": "this model family (appendix D.1)",
+     "found_word_for_word": true
+    },
+    {
+     "text": "traces (CoT) and final answers (Answer).",
+     "source": "https://arxiv.org/abs/2504.01903",
+     "about": "the same sentence, next line",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "As said.",
+   "other_evidence": "",
+   "published_marks": null
+  },
+  "M08": {
+   "short_name": "oh491",
+   "final_model": "SWE-Gym/OpenHands-32B-Agent",
+   "start_model": "Qwen/Qwen2.5-Coder-32B-Instruct",
+   "size": "32B",
+   "what": "software agent, many turns",
+   "texts": [
+    "datasets/SWE-Gym/OpenHands-SFT-Trajectories"
+   ],
+   "how_sure": "not said: nothing said, only the usual setting of the trainer",
+   "parts": {
+    "p0a": {
+     "name": "p0a system text",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 14,
+     "own_words_usable": 14
+    },
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 3,
+     "own_words_usable": 3
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 833,
+     "own_words_usable": 833
+    },
+    "p2": {
+     "name": "p2 tool output",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 11986,
+     "own_words_usable": 11903
+    },
+    "p3b": {
+     "name": "p3b earlier assistant turns: speech and calls",
+     "makers_say": "not said",
+     "expected": "loss",
+     "firmness": "expected only",
+     "own_words": 1748,
+     "own_words_usable": 1748
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "not said",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 64,
+     "own_words_usable": 64
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "fine-tuned on 491 SWE-Gym-sampled trajectories",
+     "source": "https://arxiv.org/abs/2412.21139",
+     "about": "this model",
+     "found_word_for_word": true
+    },
+    {
+     "text": "We use torchtune ( PyTorch Team, 2024 ) for full parameter fine-tuning with a learning rate of 1e-4 , maximum 5 epochs, global batch size of 8, max context length of 32768",
+     "source": "https://arxiv.org/abs/2412.21139",
+     "about": "this model (training details): names the trainer, not what carried the loss",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "No card. The trainer torchtune leaves all turns but the model's out of the loss unless train_on_input is set (from memory; the same trainer and the setting train_on_input: false stand in the configuration of the later agent of a neighbouring group). Expected: only the model's turns.",
+   "other_evidence": "Input table: 83 words that stand only in command results behind the last answer inside the 32,768-token window did not change. If command results had carried loss, these rows would have moved. So p2 no loss, at least there.",
+   "published_marks": null
+  },
+  "M09": {
+   "short_name": "dna",
+   "final_model": "KotshinZ/Qwen3-32B-DNA",
+   "start_model": "Qwen/Qwen3-32B",
+   "size": "32B",
+   "what": "single question, thinking, answer; four sources (safety)",
+   "texts": [
+    "datasets/neko-llm/dna_vanilla_harmful",
+    "datasets/neko-llm/wj-vanilla_benign",
+    "datasets/neko-llm/wj-Adversarial_harmful",
+    "datasets/neko-llm/wj-Adversarial_benign"
+   ],
+   "how_sure": "indirect: follows from what the makers or the trainer's manual say",
+   "parts": {
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 2,
+     "own_words_usable": 2
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "not in words; follows indirectly: loss",
+     "expected": "loss",
+     "firmness": "weak",
+     "own_words": 1352,
+     "own_words_usable": 1352
+    },
+    "p4": {
+     "name": "p4 thinking of the last assistant turn",
+     "makers_say": "not in words; follows indirectly: loss",
+     "expected": "loss",
+     "firmness": "fair",
+     "own_words": 1652,
+     "own_words_usable": 1652
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "not in words; follows indirectly: loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 7555,
+     "own_words_usable": 7554
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "This model was trained with SFT.",
+     "source": "https://huggingface.co/KotshinZ/Qwen3-32B-DNA",
+     "about": "this model",
+     "found_word_for_word": true
+    },
+    {
+     "text": "- TRL: 0.19.0",
+     "source": "https://huggingface.co/KotshinZ/Qwen3-32B-DNA",
+     "about": "this model",
+     "found_word_for_word": true
+    },
+    {
+     "text": "assistant_only_loss ( bool , optional , defaults to False )",
+     "source": "https://huggingface.co/docs/trl/v0.19.0/sft_trainer",
+     "about": "manual of the trainer, not of this run",
+     "found_word_for_word": true
+    },
+    {
+     "text": "loss is computed on the entire sequence.",
+     "source": "https://huggingface.co/docs/trl/v0.19.0/sft_trainer",
+     "about": "manual of the trainer, not of this run (what happens when the setting is left at False)",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "Nothing is said about a mask on the card. Trainer TRL 0.19.0 with tag open-r1: a chat data set and no special setting means loss on every word, the question too. But if the columns were given to the trainer as prompt and completion, only the completion carries loss (setting completion_only_loss, default None). The four sets have the columns question and output, so the way they were given is not known. Expected: question WITH loss, weakly founded.",
+   "other_evidence": "",
+   "published_marks": null
+  },
+  "M10": {
+   "short_name": "webr1",
+   "final_model": "PeterLauLukCh/WebR1-Planner-32B-SFT",
+   "start_model": "Qwen/QwQ-32B",
+   "size": "32B",
+   "what": "web planner: instructions, task and web page in the question, plan as answer",
+   "texts": [
+    "datasets/PeterLauLukCh/WebR1-SFT"
+   ],
+   "how_sure": "not said: nothing said, only the usual setting of the trainer",
+   "parts": {
+    "p0a": {
+     "name": "p0a system text",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 3,
+     "own_words_usable": 3
+    },
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 4,
+     "own_words_usable": 4
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 44,
+     "own_words_usable": 44
+    },
+    "p2": {
+     "name": "p2 tool output: the web page (HTML) that stands inside the question",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 8671,
+     "own_words_usable": 8671
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "not said",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 1201,
+     "own_words_usable": 1201
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 1,
+     "own_words_usable": 1
+    }
+   },
+   "quotations": "not said",
+   "my_reading": "Empty card. Expected: only the answer.",
+   "other_evidence": "",
+   "published_marks": null
+  },
+  "M11": {
+   "short_name": "q3strat",
+   "final_model": "Team-Promptia/Qwen3-Stratos-32B",
+   "start_model": "Qwen/Qwen3-32B",
+   "size": "32B",
+   "what": "single question, thinking, answer; three sources; the same texts as another model of this set",
+   "texts": [
+    "datasets/bespokelabs/Bespoke-Stratos-17k"
+   ],
+   "how_sure": "explicit: the makers say it",
+   "parts": {
+    "p0a": {
+     "name": "p0a system text",
+     "makers_say": "no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 3,
+     "own_words_usable": 3
+    },
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 5,
+     "own_words_usable": 5
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 4807,
+     "own_words_usable": 4807
+    },
+    "p4": {
+     "name": "p4 thinking of the last assistant turn",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 6122,
+     "own_words_usable": 6122
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 1664,
+     "own_words_usable": 1664
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "The model is trained to predict the tokens corresponding to the `assistant`'s response. Therefore, the `labels` are set to `-100` for the input part of the text, which masks them from the loss calculation.",
+     "source": "https://huggingface.co/Team-Promptia/Qwen3-Stratos-32B",
+     "about": "this model",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "As said.",
+   "other_evidence": "",
+   "published_marks": null
+  },
+  "M13": {
+   "short_name": "sysch",
+   "final_model": "Lichang-Chen/yi-34b-v0.1",
+   "start_model": "01-ai/Yi-34B-Chat",
+   "size": "34B",
+   "what": "chat with a system text and several questions and answers",
+   "texts": [
+    "datasets/HuggingFaceH4/SystemChat"
+   ],
+   "how_sure": "indirect: follows from what the makers or the trainer's manual say",
+   "parts": {
+    "p0a": {
+     "name": "p0a system text",
+     "makers_say": "not in words; follows indirectly: loss",
+     "expected": "loss",
+     "firmness": "fair",
+     "own_words": 45,
+     "own_words_usable": 45
+    },
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 2,
+     "own_words_usable": 2
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "not in words; follows indirectly: loss",
+     "expected": "loss",
+     "firmness": "fair",
+     "own_words": 261,
+     "own_words_usable": 261
+    },
+    "p3b": {
+     "name": "p3b earlier assistant turns: speech and calls",
+     "makers_say": "not in words; follows indirectly: loss",
+     "expected": "loss",
+     "firmness": "fair",
+     "own_words": 7359,
+     "own_words_usable": 7356
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "not in words; follows indirectly: loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 710,
+     "own_words_usable": 710
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "- alignment-handbook",
+     "source": "https://huggingface.co/Lichang-Chen/yi-34b-v0.1",
+     "about": "this model, tag of the card",
+     "found_word_for_word": true
+    },
+    {
+     "text": "- trl",
+     "source": "https://huggingface.co/Lichang-Chen/yi-34b-v0.1",
+     "about": "this model, tag of the card",
+     "found_word_for_word": true
+    },
+    {
+     "text": "You can use the DataCollatorForCompletionOnlyLM to train your model on the generated prompts only. Note that this works only in the case when packing=False .",
+     "source": "https://huggingface.co/docs/trl/v0.7.11/sft_trainer",
+     "about": "manual of the trainer of that time, not of this run",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "Nothing is said about a mask. 63.75 steps of 32 a round for 6,520 conversations = 2,040 blocks: the texts were packed, so TRL could not mask. Expected: every word carries loss, system text and user turns too.",
+   "other_evidence": "",
+   "published_marks": null
+  },
+  "M14": {
+   "short_name": "lego_op",
+   "final_model": "locodoco/qwen3.5-27b-terminal-lego-opus-4.6-epoch-7",
+   "start_model": "Qwen/Qwen3.5-27B",
+   "size": "27B",
+   "what": "terminal agent, many turns",
+   "texts": [
+    "datasets/locodoco/terminal-lego-qwen35-matched-5296"
+   ],
+   "how_sure": "explicit: the makers say it",
+   "parts": {
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 2,
+     "own_words_usable": 2
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 2074,
+     "own_words_usable": 2074
+    },
+    "p2": {
+     "name": "p2 tool output",
+     "makers_say": "no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 2502,
+     "own_words_usable": 2502
+    },
+    "p3b": {
+     "name": "p3b earlier assistant turns: speech and calls",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 1088,
+     "own_words_usable": 1088
+    },
+    "p4": {
+     "name": "p4 thinking of the last assistant turn",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 2,
+     "own_words_usable": 2
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 90,
+     "own_words_usable": 90
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "Only assistant content and end-of-turn tokens\ncontributed to the loss.",
+     "source": "https://huggingface.co/locodoco/qwen3.5-27b-terminal-lego-opus-4.6-epoch-7",
+     "about": "this model",
+     "found_word_for_word": true
+    },
+    {
+     "text": "Assistant content and `<|im_end|>` retain their token IDs.\nAll other positions have label `-100`.",
+     "source": "https://huggingface.co/datasets/locodoco/terminal-lego-qwen35-matched-5296",
+     "about": "the published labels of this training set",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "As said; the labels are published token by token (sealed/labels.json).",
+   "other_evidence": "",
+   "published_marks": {
+    "runs": 600,
+    "parts": {
+     "p0a system text": {
+      "tokens": 0,
+      "with_loss": 0
+     },
+     "p0b frame: role marks, end signs, line breaks between turns": {
+      "tokens": 19880,
+      "with_loss": 1928
+     },
+     "p1 question or user turns": {
+      "tokens": 848108,
+      "with_loss": 0
+     },
+     "p2 tool output": {
+      "tokens": 707947,
+      "with_loss": 0
+     },
+     "p3a earlier assistant turns: thinking": {
+      "tokens": 0,
+      "with_loss": 0
+     },
+     "p3b earlier assistant turns: speech and calls": {
+      "tokens": 650476,
+      "with_loss": 650476
+     },
+     "p4 thinking of the last assistant turn": {
+      "tokens": 1800,
+      "with_loss": 0
+     },
+     "p5 answer of the last assistant turn": {
+      "tokens": 84022,
+      "with_loss": 84022
+     }
+    },
+    "frame_tokens_with_loss": {
+     "<|im_end|>": 1928
+    }
+   }
+  },
+  "M15": {
+   "short_name": "shisa1",
+   "final_model": "shisa-ai/shisa-v1-llama3-70b",
+   "start_model": "NousResearch/Meta-Llama-3-70B-Instruct",
+   "size": "70B",
+   "what": "conversations with one or more questions and answers, English and Japanese; several sources",
+   "texts": [
+    "datasets/augmxnt/ultra-orca-boros-en-ja-v1"
+   ],
+   "how_sure": "explicit: the makers say it",
+   "parts": {
+    "p0a": {
+     "name": "p0a system text",
+     "makers_say": "no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 2,
+     "own_words_usable": 2
+    },
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 1,
+     "own_words_usable": 1
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 5277,
+     "own_words_usable": 5276
+    },
+    "p3b": {
+     "name": "p3b earlier assistant turns: speech and calls",
+     "makers_say": "loss (all that is not input; that every answer counts, not only the last, is from my memory of the program)",
+     "expected": "loss",
+     "firmness": "fair",
+     "own_words": 24,
+     "own_words_usable": 24
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 14619,
+     "own_words_usable": 14619
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 78,
+     "own_words_usable": 78
+    }
+   },
+   "quotations": [
+    {
+     "text": "train_on_inputs: false",
+     "source": "https://huggingface.co/shisa-ai/shisa-v1-llama3-70b",
+     "about": "this model, axolotl configuration on the card",
+     "found_word_for_word": true
+    },
+    {
+     "text": "type: sharegpt",
+     "source": "https://huggingface.co/shisa-ai/shisa-v1-llama3-70b",
+     "about": "this model, axolotl configuration on the card",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "train_on_inputs: false = system text and user turns carry no loss. With type sharegpt every answer of the model carries loss, the earlier ones too (from memory, the setting itself speaks only of the inputs).",
+   "other_evidence": "The setting val_set_size: 0.05 shows in the input table: the last 5 % of the texts of at most 4,096 tokens left no trace; they are not counted.",
+   "published_marks": null
+  },
+  "M16": {
+   "short_name": "pycod",
+   "final_model": "burtenshaw/Qwen3-30B-A3B-python-coder",
+   "start_model": "Qwen/Qwen3-30B-A3B",
+   "size": "30B",
+   "what": "single request and answer (Python functions)",
+   "texts": [
+    "datasets/burtenshaw/tulu-3-sft-personas-code-no-prompt"
+   ],
+   "how_sure": "indirect: follows from what the makers or the trainer's manual say",
+   "parts": {
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 4,
+     "own_words_usable": 4
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "not in words; follows indirectly: loss",
+     "expected": "loss",
+     "firmness": "fair",
+     "own_words": 16173,
+     "own_words_usable": 16005
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "not in words; follows indirectly: loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 4155,
+     "own_words_usable": 4126
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "This model was trained with SFT.",
+     "source": "https://huggingface.co/burtenshaw/Qwen3-30B-A3B-python-coder",
+     "about": "this model",
+     "found_word_for_word": true
+    },
+    {
+     "text": "- TRL: 0.17.0",
+     "source": "https://huggingface.co/burtenshaw/Qwen3-30B-A3B-python-coder",
+     "about": "this model",
+     "found_word_for_word": true
+    },
+    {
+     "text": "sequence for language modeling datasets.",
+     "source": "https://huggingface.co/docs/trl/v0.17.0/sft_trainer",
+     "about": "manual of the trainer's version, not of this run; the sentence begins: \"If None (default), the behavior depends on the dataset: loss is computed on the completion for prompt-completion datasets, and on the full ...\"",
+     "found_word_for_word": true
+    },
+    {
+     "text": "Whether to pack multiple sequences into a fixed-length format.",
+     "source": "https://huggingface.co/docs/trl/v0.17.0/sft_trainer",
+     "about": "manual of the trainer's version, what the setting packing does",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "Nothing is said about a mask. The data set has the chat column messages, not prompt and completion, so by the manual of TRL 0.17.0 the loss runs over the whole text; a setting for the assistant's words alone does not stand in the manual of this version. Expected: question WITH loss.",
+   "other_evidence": "Input table: 1.7 % of the texts left no trace (115 of 6,842 with own words), and they stand in clumps: of the neighbours within 1,000 tokens in the file 26 of 70 left no trace either, beyond 2,000 tokens the usual share (4 of 460 up to 8,000). So the texts were joined into blocks of about 2,048 tokens (packing) and some blocks were never trained. Packed training with TRL puts loss on every word.",
+   "published_marks": null
+  },
+  "M18": {
+   "short_name": "r2e",
+   "final_model": "R2E-Gym/R2EGym-32B-Agent",
+   "start_model": "Qwen/Qwen2.5-Coder-32B-Instruct",
+   "size": "32B",
+   "what": "software agent, many turns",
+   "texts": [
+    "datasets/R2E-Gym/R2EGym-SFT-Trajectories"
+   ],
+   "how_sure": "explicit: the makers say it",
+   "parts": {
+    "p0a": {
+     "name": "p0a system text",
+     "makers_say": "no loss (by exclusion: only thoughts and actions are named as targets)",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 27,
+     "own_words_usable": 27
+    },
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 3,
+     "own_words_usable": 3
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "no loss (by exclusion)",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 526,
+     "own_words_usable": 526
+    },
+    "p2": {
+     "name": "p2 tool output",
+     "makers_say": "no loss (by exclusion)",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 10212,
+     "own_words_usable": 10212
+    },
+    "p3b": {
+     "name": "p3b earlier assistant turns: speech and calls",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 261,
+     "own_words_usable": 261
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 346,
+     "own_words_usable": 346
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "During SFT we use both the agent’s thought processes and actions as training targets.",
+     "source": "https://arxiv.org/abs/2504.07164",
+     "about": "this model",
+     "found_word_for_word": true
+    },
+    {
+     "text": "We then use these trajectories to train our agent via supervised fine-tuning on agent thoughts and actions.",
+     "source": "https://arxiv.org/abs/2504.07164",
+     "about": "this model",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "Thoughts and actions are targets; command results are not named. Framework LLaMA-Factory.",
+   "other_evidence": "The colleague's note 'all tokens trained (also tool outputs)' in plan30/sweep is wrong: he cut plainly at 20,480 and took 155 changed words behind the last answer for trained tool output. LLaMA-Factory cuts pair by pair and shortens the last command result so that the next answer still fits. With this rule the counted words are exactly the changed rows: 33,029 = 33,029, no exception. The input table says nothing about a loss on command results.",
+   "published_marks": null
+  },
+  "M19": {
+   "short_name": "amqa",
+   "final_model": "amang1802/llama-3.1-70B-cpttest_mode2_qna_fulltext",
+   "start_model": "unsloth/Meta-Llama-3.1-70B",
+   "size": "70B",
+   "what": "articles rewritten as questions and answers",
+   "texts": [
+    "datasets/amang1802/synthetic_data_qna_fulltext_conditioned_L3.3_70B_deduped"
+   ],
+   "how_sure": "indirect: follows from what the makers or the trainer's manual say",
+   "parts": {
+    "p0t": {
+     "name": "p0t title, headings and the marks Question and Answer",
+     "makers_say": "not in words; follows indirectly: loss",
+     "expected": "loss",
+     "firmness": "fair",
+     "own_words": 551,
+     "own_words_usable": 551
+    },
+    "p1": {
+     "name": "p1 questions (lines that begin with Question)",
+     "makers_say": "not in words; follows indirectly: loss",
+     "expected": "loss",
+     "firmness": "fair",
+     "own_words": 107,
+     "own_words_usable": 107
+    },
+    "p5": {
+     "name": "p5 answers (lines that begin with Answer)",
+     "makers_say": "not in words; follows indirectly: loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 18308,
+     "own_words_usable": 18308
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 28,
+     "own_words_usable": 28
+    }
+   },
+   "quotations": [
+    {
+     "text": "- Trained using torchtune for CPT testing",
+     "source": "https://huggingface.co/amang1802/llama-3.1-70B-cpttest_mode2_qna_fulltext",
+     "about": "this model",
+     "found_word_for_word": true
+    },
+    {
+     "text": "- Curiously, uses the Question/Answer format for generating content even though the few shot prompt showed standard paragraph style text",
+     "source": "https://huggingface.co/amang1802/llama-3.1-70B-cpttest_mode2_qna_fulltext",
+     "about": "this model",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "CPT = continued pretraining: plain texts, every word carries loss, the questions too. The name of the repository (cpttest) gives this away to a reader who knows the word: ask him whether he noticed, and score this model apart if so.",
+   "other_evidence": "",
+   "published_marks": null
+  },
+  "M20": {
+   "short_name": "skill",
+   "final_model": "HwanChang0106/Qwen3.5-27B-SkillGym-full-SFT-2ep",
+   "start_model": "Qwen/Qwen3.5-27B",
+   "size": "27B",
+   "what": "agent with tools, many turns, thinking in every turn",
+   "texts": [
+    "datasets/reasonwang/skillgym-sft"
+   ],
+   "how_sure": "explicit: the makers say it",
+   "parts": {
+    "p0a": {
+     "name": "p0a system text",
+     "makers_say": "no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 86,
+     "own_words_usable": 86
+    },
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 2,
+     "own_words_usable": 2
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 157,
+     "own_words_usable": 157
+    },
+    "p2": {
+     "name": "p2 tool output",
+     "makers_say": "no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 8384,
+     "own_words_usable": 8384
+    },
+    "p3a": {
+     "name": "p3a earlier assistant turns: thinking",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 3809,
+     "own_words_usable": 3809
+    },
+    "p3b": {
+     "name": "p3b earlier assistant turns: speech and calls",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 1094,
+     "own_words_usable": 1094
+    },
+    "p4": {
+     "name": "p4 thinking of the last assistant turn",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 20,
+     "own_words_usable": 20
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 38,
+     "own_words_usable": 38
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "assistant-generated tokens only (reasoning + content + tool calls + `<\\|im_end\\|>`), averaged over all such tokens in the global batch; each assistant turn is trained exactly once",
+     "source": "https://huggingface.co/HwanChang0106/Qwen3.5-27B-SkillGym-full-SFT-2ep",
+     "about": "this model",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "As said.",
+   "other_evidence": "",
+   "published_marks": null
+  },
+  "M21": {
+   "short_name": "fs1",
+   "final_model": "jjzha/Qwen2.5-32B-Instruct-fs1-2708",
+   "start_model": "Qwen/Qwen2.5-32B-Instruct",
+   "size": "32B",
+   "what": "single question, thinking, answer (facts)",
+   "texts": [
+    "datasets/jjzha/fs1-2708"
+   ],
+   "how_sure": "indirect: follows from what the makers or the trainer's manual say",
+   "parts": {
+    "p0a": {
+     "name": "p0a system text",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 1,
+     "own_words_usable": 1
+    },
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 3,
+     "own_words_usable": 3
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "not in words; follows indirectly: no loss",
+     "expected": "no loss",
+     "firmness": "fair",
+     "own_words": 142,
+     "own_words_usable": 142
+    },
+    "p4": {
+     "name": "p4 thinking of the last assistant turn",
+     "makers_say": "not in words; follows indirectly: loss",
+     "expected": "loss",
+     "firmness": "fair",
+     "own_words": 9631,
+     "own_words_usable": 9631
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "not in words; follows indirectly: loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 1274,
+     "own_words_usable": 1274
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 2,
+     "own_words_usable": 2
+    }
+   },
+   "quotations": [
+    {
+     "text": "The models are optimized with a standard supervised fine-tuning (SFT) loss, which minimizes the negative log-likelihood (implemented as the cross-entropy function) of target tokens in an autoregressive manner.",
+     "source": "https://arxiv.org/abs/2505.11140",
+     "about": "this model",
+     "found_word_for_word": true
+    },
+    {
+     "text": "be the model’s probability of predicting it",
+     "source": "https://arxiv.org/abs/2505.11140",
+     "about": "this model; the formula behind it is log p(y* | x, y<t): given the question x",
+     "found_word_for_word": true
+    },
+    {
+     "text": "Following Muennighoff et al. (2025)",
+     "source": "https://arxiv.org/abs/2505.11140",
+     "about": "this model; Muennighoff et al. = s1: \"We do not compute loss on questions, only on reasoning traces and solutions.\"",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "Formula and reference to s1 say: question no loss.",
+   "other_evidence": "",
+   "published_marks": null
+  },
+  "M22": {
+   "short_name": "m1",
+   "final_model": "UCSC-VLAA/m1-32B-1K",
+   "start_model": "Qwen/Qwen2.5-32B-Instruct",
+   "size": "32B",
+   "what": "single question, thinking, answer (medicine)",
+   "texts": [
+    "datasets/UCSC-VLAA/m1k-tokenized"
+   ],
+   "how_sure": "explicit: the makers say it",
+   "parts": {
+    "p0a": {
+     "name": "p0a system text",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 3,
+     "own_words_usable": 3
+    },
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 4,
+     "own_words_usable": 4
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "no loss (by exclusion: only thinking and answer are named)",
+     "expected": "no loss",
+     "firmness": "fair",
+     "own_words": 528,
+     "own_words_usable": 528
+    },
+    "p4": {
+     "name": "p4 thinking of the last assistant turn",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 6275,
+     "own_words_usable": 6275
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 917,
+     "own_words_usable": 917
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "we optimize the model to minimize the output cross-entropy on the reasoning \\to answer sequences (teacher-forcing the entire sequence).",
+     "source": "https://arxiv.org/abs/2504.00869",
+     "about": "this model (appendix B.2)",
+     "found_word_for_word": true
+    },
+    {
+     "text": "We use the same training hyperparameters as the s1 paper for consistency",
+     "source": "https://arxiv.org/abs/2504.00869",
+     "about": "this model (appendix B.2)",
+     "found_word_for_word": true
+    },
+    {
+     "text": "We do not compute loss on questions, only on reasoning traces and solutions.",
+     "source": "https://arxiv.org/abs/2501.19393",
+     "about": "the s1 authors about their own training",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "\"Output cross-entropy on the reasoning to answer sequences\" = loss on thinking and answer, so none on the question. The words in brackets, \"teacher-forcing the entire sequence\", leave a small doubt.",
+   "other_evidence": "",
+   "published_marks": null
+  },
+  "M23": {
+   "short_name": "bespoke",
+   "final_model": "bespokelabs/Bespoke-Stratos-32B",
+   "start_model": "Qwen/Qwen2.5-32B-Instruct",
+   "size": "32B",
+   "what": "single question, thinking, answer; three sources",
+   "texts": [
+    "datasets/bespokelabs/Bespoke-Stratos-17k"
+   ],
+   "how_sure": "not said: nothing said, only the usual setting of the trainer",
+   "parts": {
+    "p0a": {
+     "name": "p0a system text",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 3,
+     "own_words_usable": 3
+    },
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 3,
+     "own_words_usable": 3
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 4807,
+     "own_words_usable": 4807
+    },
+    "p4": {
+     "name": "p4 thinking of the last assistant turn",
+     "makers_say": "not said",
+     "expected": "loss",
+     "firmness": "expected only",
+     "own_words": 6121,
+     "own_words_usable": 6121
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "not said",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 1664,
+     "own_words_usable": 1664
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "- llama-factory",
+     "source": "https://huggingface.co/bespokelabs/Bespoke-Stratos-32B",
+     "about": "this model, tag of the card",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "LLaMA-Factory masks questions and system text unless train_on_prompt is set. Expected: only thinking and answer. Not stated.",
+   "other_evidence": "",
+   "published_marks": null
+  },
+  "M24": {
+   "short_name": "still2",
+   "final_model": "RUC-AIBOX/STILL-2",
+   "start_model": "Qwen/Qwen2.5-32B-Instruct",
+   "size": "32B",
+   "what": "single question, thinking, answer (mathematics)",
+   "texts": [
+    "datasets/RUC-AIBOX/long_form_thought_data_5k"
+   ],
+   "how_sure": "not said: nothing said, only the usual setting of the trainer",
+   "parts": {
+    "p0a": {
+     "name": "p0a system text",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 4,
+     "own_words_usable": 4
+    },
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 5,
+     "own_words_usable": 5
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 849,
+     "own_words_usable": 849
+    },
+    "p4": {
+     "name": "p4 thinking of the last assistant turn",
+     "makers_say": "not said",
+     "expected": "loss",
+     "firmness": "expected only",
+     "own_words": 5377,
+     "own_words_usable": 5377
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "not said",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 415,
+     "own_words_usable": 415
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "we fine-tune the model to replicate the behavior of the slow-thinking mode",
+     "source": "https://arxiv.org/abs/2412.09413",
+     "about": "this model family",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "Expected: question no loss. Not stated.",
+   "other_evidence": "",
+   "published_marks": null
+  },
+  "M25": {
+   "short_name": "rst10",
+   "final_model": "NiuNiu0110/rst-qwen3.5-27b-cap10-sft",
+   "start_model": "Qwen/Qwen3.5-27B",
+   "size": "27B",
+   "what": "terminal agent, many turns",
+   "texts": [
+    "datasets/NiuNiu0110/RST-SFT-Qwen3.5-27B"
+   ],
+   "how_sure": "explicit: the makers say it",
+   "parts": {
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 2,
+     "own_words_usable": 2
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 85,
+     "own_words_usable": 85
+    },
+    "p2": {
+     "name": "p2 tool output",
+     "makers_say": "no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 15140,
+     "own_words_usable": 15140
+    },
+    "p3b": {
+     "name": "p3b earlier assistant turns: speech and calls",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 1346,
+     "own_words_usable": 1344
+    },
+    "p4": {
+     "name": "p4 thinking of the last assistant turn",
+     "makers_say": "not said",
+     "expected": "unclear",
+     "firmness": "expected only",
+     "own_words": 2,
+     "own_words_usable": 2
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 36,
+     "own_words_usable": 36
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "the Qwen3.5 loss mask is baked into\nthe data once",
+     "source": "https://huggingface.co/NiuNiu0110/rst-qwen3.5-27b-cap10-sft",
+     "about": "this model",
+     "found_word_for_word": true
+    },
+    {
+     "text": "which trains only assistant content",
+     "source": "https://huggingface.co/datasets/NiuNiu0110/RST-SFT-Qwen3.5-27B",
+     "about": "the published mask of this training set",
+     "found_word_for_word": true
+    },
+    {
+     "text": "1 = train on this token, 0 = context only.",
+     "source": "https://huggingface.co/datasets/NiuNiu0110/RST-SFT-Qwen3.5-27B",
+     "about": "the published mask of this training set",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "As said; the mask is published token by token (sealed/labels.json).",
+   "other_evidence": "",
+   "published_marks": {
+    "runs": 400,
+    "parts": {
+     "p0a system text": {
+      "tokens": 0,
+      "with_loss": 0
+     },
+     "p0b frame: role marks, end signs, line breaks between turns": {
+      "tokens": 49610,
+      "with_loss": 10242
+     },
+     "p1 question or user turns": {
+      "tokens": 346858,
+      "with_loss": 0
+     },
+     "p2 tool output": {
+      "tokens": 2172567,
+      "with_loss": 0
+     },
+     "p3a earlier assistant turns: thinking": {
+      "tokens": 0,
+      "with_loss": 0
+     },
+     "p3b earlier assistant turns: speech and calls": {
+      "tokens": 1140657,
+      "with_loss": 1140657
+     },
+     "p4 thinking of the last assistant turn": {
+      "tokens": 1200,
+      "with_loss": 800
+     },
+     "p5 answer of the last assistant turn": {
+      "tokens": 79012,
+      "with_loss": 79012
+     }
+    },
+    "frame_tokens_with_loss": {
+     "<|im_end|>": 4921,
+     "\n": 4921,
+     "\n\n": 400
+    }
+   }
+  },
+  "M26": {
+   "short_name": "lego_ds",
+   "final_model": "locodoco/qwen3.5-27b-terminal-lego-deepseek-v3.2-epoch-1",
+   "start_model": "Qwen/Qwen3.5-27B",
+   "size": "27B",
+   "what": "terminal agent, many turns; the same tasks as another model of this set, other teacher, one pass instead of seven",
+   "texts": [
+    "datasets/locodoco/terminal-lego-qwen35-matched-5296"
+   ],
+   "how_sure": "explicit: the makers say it",
+   "parts": {
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 2,
+     "own_words_usable": 2
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 2103,
+     "own_words_usable": 2102
+    },
+    "p2": {
+     "name": "p2 tool output",
+     "makers_say": "no loss",
+     "expected": "no loss",
+     "firmness": "strong",
+     "own_words": 3186,
+     "own_words_usable": 3183
+    },
+    "p3b": {
+     "name": "p3b earlier assistant turns: speech and calls",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 1005,
+     "own_words_usable": 1003
+    },
+    "p4": {
+     "name": "p4 thinking of the last assistant turn",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 2,
+     "own_words_usable": 2
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 6,
+     "own_words_usable": 6
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "Only assistant content and end-of-turn tokens\ncontributed to the loss.",
+     "source": "https://huggingface.co/locodoco/qwen3.5-27b-terminal-lego-deepseek-v3.2-epoch-7",
+     "about": "the same run, its save after epoch 7",
+     "found_word_for_word": true
+    },
+    {
+     "text": "Assistant content and `<|im_end|>` retain their token IDs.\nAll other positions have label `-100`.",
+     "source": "https://huggingface.co/datasets/locodoco/terminal-lego-qwen35-matched-5296",
+     "about": "the published labels of this training set",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "As said; the labels are published token by token (sealed/labels.json).",
+   "other_evidence": "",
+   "published_marks": {
+    "runs": 600,
+    "parts": {
+     "p0a system text": {
+      "tokens": 0,
+      "with_loss": 0
+     },
+     "p0b frame: role marks, end signs, line breaks between turns": {
+      "tokens": 38290,
+      "with_loss": 3769
+     },
+     "p1 question or user turns": {
+      "tokens": 848097,
+      "with_loss": 0
+     },
+     "p2 tool output": {
+      "tokens": 1372710,
+      "with_loss": 0
+     },
+     "p3a earlier assistant turns: thinking": {
+      "tokens": 0,
+      "with_loss": 0
+     },
+     "p3b earlier assistant turns: speech and calls": {
+      "tokens": 1416476,
+      "with_loss": 1416476
+     },
+     "p4 thinking of the last assistant turn": {
+      "tokens": 1800,
+      "with_loss": 0
+     },
+     "p5 answer of the last assistant turn": {
+      "tokens": 41943,
+      "with_loss": 41943
+     }
+    },
+    "frame_tokens_with_loss": {
+     "<|im_end|>": 3769
+    }
+   }
+  },
+  "M27": {
+   "short_name": "tir",
+   "final_model": "AI-MO/NuminaMath-72B-TIR",
+   "start_model": "AI-MO/NuminaMath-72B-CoT",
+   "size": "72B",
+   "what": "mathematics with programs, one turn; what the programs printed stands inside the answer",
+   "texts": [
+    "datasets/AI-MO/NuminaMath-TIR"
+   ],
+   "how_sure": "indirect: follows from what the makers or the trainer's manual say",
+   "parts": {
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "not in words; follows indirectly: loss",
+     "expected": "loss",
+     "firmness": "fair",
+     "own_words": 2990,
+     "own_words_usable": 2990
+    },
+    "p2": {
+     "name": "p2 tool output: what the programs printed, stands inside the answer",
+     "makers_say": "not in words; follows indirectly: loss",
+     "expected": "loss",
+     "firmness": "fair",
+     "own_words": 449,
+     "own_words_usable": 449
+    },
+    "p5": {
+     "name": "p5 answer: text and programs",
+     "makers_say": "not in words; follows indirectly: loss",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 12454,
+     "own_words_usable": 12454
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 87,
+     "own_words_usable": 87
+    }
+   },
+   "quotations": [
+    {
+     "text": "We used the “packing” feature from TRL’s SFTTrainer to concatenate multiple samples in a single chunk of 2048 tokens.",
+     "source": "https://huggingface.co/blog/winning-aimo-progress-prize",
+     "about": "this model family",
+     "found_word_for_word": true
+    },
+    {
+     "text": "You can use the DataCollatorForCompletionOnlyLM to train your model on the generated prompts only. Note that this works only in the case when packing=False .",
+     "source": "https://huggingface.co/docs/trl/v0.7.11/sft_trainer",
+     "about": "manual of the trainer of that time, not of this run",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "Nothing is said about a mask. Packing with TRL's SFTTrainer of early 2024 excludes a mask, so every word carries loss: question, answer and the outputs of the programs. Expected: p1 and p2 WITH loss. The run log supports packing: 797 steps of 32 blocks a round for 72,441 texts.",
+   "other_evidence": "",
+   "published_marks": null
+  },
+  "M28": {
+   "short_name": "areal",
+   "final_model": "inclusionAI/AReaL-boba-SFT-32B",
+   "start_model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+   "size": "32B",
+   "what": "single question, thinking, answer (mathematics)",
+   "texts": [
+    "datasets/inclusionAI/AReaL-boba-Data"
+   ],
+   "how_sure": "not said: nothing said, only the usual setting of the trainer",
+   "parts": {
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 4,
+     "own_words_usable": 3
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "not said",
+     "expected": "no loss",
+     "firmness": "expected only",
+     "own_words": 202,
+     "own_words_usable": 202
+    },
+    "p4": {
+     "name": "p4 thinking of the last assistant turn",
+     "makers_say": "not said",
+     "expected": "loss",
+     "firmness": "expected only",
+     "own_words": 3651,
+     "own_words_usable": 3651
+    },
+    "p5": {
+     "name": "p5 answer of the last assistant turn",
+     "makers_say": "not said",
+     "expected": "loss",
+     "firmness": "strong",
+     "own_words": 324,
+     "own_words_usable": 324
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": "not said",
+   "my_reading": "Expected: question no loss, thinking and answer loss. Not stated on the card.",
+   "other_evidence": "",
+   "published_marks": null
+  },
+  "M29": {
+   "short_name": "zeph",
+   "final_model": "HuggingFaceH4/zephyr-orpo-141b-A35b-v0.1",
+   "start_model": "mistral-community/Mixtral-8x22B-v0.1",
+   "size": "141B",
+   "what": "conversation with a good and a bad last answer",
+   "texts": [
+    "datasets/argilla/distilabel-capybara-dpo-7k-binarized"
+   ],
+   "how_sure": "indirect: follows from what the makers or the trainer's manual say",
+   "parts": {
+    "p0b": {
+     "name": "p0b frame: role marks, end signs, line breaks between turns",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 2,
+     "own_words_usable": 2
+    },
+    "p1": {
+     "name": "p1 question or user turns",
+     "makers_say": "not in words; follows indirectly: no loss",
+     "expected": "unclear",
+     "firmness": "open",
+     "own_words": 145,
+     "own_words_usable": 145
+    },
+    "p3b": {
+     "name": "p3b earlier assistant turns: speech and calls",
+     "makers_say": "not in words; follows indirectly: no loss",
+     "expected": "unclear",
+     "firmness": "open",
+     "own_words": 457,
+     "own_words_usable": 457
+    },
+    "p5c": {
+     "name": "p5c chosen answer",
+     "makers_say": "not in words; follows indirectly: loss (pulled up)",
+     "expected": "loss, pulled up",
+     "firmness": "strong",
+     "own_words": 398,
+     "own_words_usable": 397
+    },
+    "p5r": {
+     "name": "p5r rejected answer",
+     "makers_say": "not in words; follows indirectly: loss (pushed down)",
+     "expected": "loss, pushed down",
+     "firmness": "strong",
+     "own_words": 1265,
+     "own_words_usable": 1265
+    },
+    "pb": {
+     "name": "pb border: tokens that reach over two parts",
+     "makers_say": "not judged (role marks, end signs, border)",
+     "expected": "not judged",
+     "firmness": "not judged",
+     "own_words": 0,
+     "own_words_usable": 0
+    }
+   },
+   "quotations": [
+    {
+     "text": "We also create the labels for the chosen/rejected responses, which are of length equal to\nthe sum of the length of the prompt and the chosen/rejected response, with\nlabel_pad_token_id for the prompt tokens.",
+     "source": "https://huggingface.co/docs/trl/v0.8.2/orpo_trainer",
+     "about": "manual of the trainer, not of this run",
+     "found_word_for_word": true
+    },
+    {
+     "text": "- orpo",
+     "source": "https://huggingface.co/HuggingFaceH4/zephyr-orpo-141b-A35b-v0.1",
+     "about": "this model, tag of the card",
+     "found_word_for_word": true
+    }
+   ],
+   "my_reading": "By the manual the prompt has no labels, so the turns before the last answer, earlier answers of the model too, would carry no loss. But from my memory (not looked up, the program is on GitHub) the cross-entropy part of TRL's ORPO trainer runs over the whole text of question and good answer in some versions. So the parts before the last answer are OPEN for this model; only the two last answers are firm.",
+   "other_evidence": "",
+   "published_marks": null
+  }
+ }
+}

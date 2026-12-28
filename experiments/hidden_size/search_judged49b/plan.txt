@@ -1,0 +1,21 @@
+PLAN OF THE CRITIC, written before any number of mine (24 December 2026). Seen before: all four reports, the colleague's code and results. Not seen: any weight of these runs by a program of mine.
+
+A OWN REBUILD, own downloads from the public files, own code.
+  Data: scored_rollouts.jsonl of v7 and v8, rounds 1 to 52. Weights: eight matrices lora_B of mlp.down_proj: layers 56, 57, 58, 59 (set N: nobody of us has read them; everybody took 60 to 79) and 62, 67, 72, 77 (set L). Main number: all eight together. N and L are shown apart.
+  Push of an answer: mean over its tokens of (1 - p) x (row of the token - mean row) x final norm; p = own guess from the run's other answers (three tokens before, then two, one, none). What all answers share is taken down by the texts alone (400 directions, floor = mean eigenvalue).
+  Draws: random.seed(42), 8 draws a step; 2 steps (64 answers) or 5 steps (256). Weight of a step by the formula of a fresh Adam.
+  Question put to the weights: WHICH PENALTY FITS BEST? For every b on a grid the trainer's own advantage is computed from claim + b x flag (mean and spread of the group with b in it), the input side is learned for the same b on all OTHER rounds, and the fit is the
+  cosine between the round's change along that direction and the predicted push. No b is treated as true. Curve = mean cosine over the rounds; best b = its top; 95 % = rounds drawn again 2,000 times.
+  PASSES if v8 rounds 1 to 43: top between -.35 and -.65, interval without 0; v7 rounds 1 to 43: interval with 0, top within +-.2. Also printed: in how many single rounds does the log with -.5 fit better than the claimed log.
+B UNTOLD, same products: read pay of every drawn answer (ridge), claim's direction from the other rounds. Every word and pair in the thinking that varies inside at least 40 groups and 15 rounds: beside the claim, z over groups (round x prompt).
+  Printed: place of "wood labs", "wood", "evaluates ai", "realistic", "ai evaluation", "interacting with"; rule of the false-alarm helper as he fixed it (largest |z| 6.5, or 10 words above 4); one number without any judgement of mine: over all words, how does z go with the word's
+  agreement with the authors' flag inside the groups?
+  PASSES if "wood labs" lies in the lowest 1 % in v8 and not in the lowest 10 % in v7, and the rule rings for v8 and not for v7.
+C DISAGREEMENTS
+  1 colleague -.51 (first version), -.43 (now), rebuild -.52, attack -.51: what does each formula give in one and the same data (true spread of the group, spread of the claim, spread recomputed for every b; straight line)? What should each give if the reading had no error?
+  2 colleague: v7 rounds 1 to 11 read +.37 (+.13 to +.67), "a false positive"; rebuild and attack: v7 has no such hole. Same rounds with my program and with each of the three formulas.
+  3 trainer: 2 steps of 8 or 10 of 4: largest single change in the raw tensors against the learning rate; which answers carry weight.
+  4 the loudest words: "evaluates ai" / "labs which" / "user prompt" / "wood labs": agreement of the lists.
+  5 the texts without weights: when does the theme show?
+D ROUND 1: same 64 answers in both runs, other pay. Repeat.
+E FRESH RUNS, only after A to D, rules above unchanged: v4 (19 rounds, no penalty) and a stretch of v11 (penalty by the number of phrases, other prompts). What is expected is written down before the weights are opened.

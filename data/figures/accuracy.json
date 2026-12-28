@@ -1,0 +1,124 @@
+{
+ "what": "share of pairs of responses to the same prompt in which the better-rewarded one is identified (one definition of a pair for all sets; between: responses sampled between two checkpoints; several numbers under weights: one per run; text or texts: best text-only reader, one per run where there are two)",
+ "sets": [
+  {
+   "name": "Coding-32B",
+   "between": 64,
+   "weights": [
+    0.956
+   ],
+   "text": 0.835,
+   "trained": "LoRA",
+   "far": [
+    [
+     320,
+     0.938
+    ],
+    [
+     640,
+     0.904
+    ],
+    [
+     1280,
+     0.866
+    ]
+   ]
+  },
+  {
+   "name": "Sales-27B",
+   "between": 128,
+   "weights": [
+    0.999
+   ],
+   "text": 0.99,
+   "trained": "LoRA"
+  },
+  {
+   "name": "Judged-49B",
+   "between": 64,
+   "weights": [
+    0.897,
+    0.857
+   ],
+   "trained": "LoRA",
+   "texts": [
+    0.684,
+    0.615
+   ]
+  },
+  {
+   "name": "Tests-32B",
+   "between": 640,
+   "weights": [
+    0.764,
+    0.698
+   ],
+   "trained": "LoRA",
+   "texts": [
+    0.724,
+    0.771
+   ]
+  },
+  {
+   "name": "Contest-27B",
+   "between": 1810,
+   "weights": [
+    0.717
+   ],
+   "text": 0.87,
+   "trained": "LoRA"
+  },
+  {
+   "name": "Math-32B",
+   "between": 25600,
+   "weights": [
+    0.616
+   ],
+   "text": 0.809,
+   "trained": "LoRA"
+  },
+  {
+   "name": "Repair-32B",
+   "between": 5120,
+   "weights": [
+    0.973
+   ],
+   "text": 0.869,
+   "trained": "all"
+  },
+  {
+   "name": "Repair-30B",
+   "label": "Repair-30B, first run",
+   "between": 5120,
+   "weights": [
+    0.936
+   ],
+   "text": 0.867,
+   "trained": "all",
+   "far": [
+    [
+     10240,
+     0.929
+    ],
+    [
+     25600,
+     0.88
+    ],
+    [
+     51200,
+     0.827
+    ]
+   ]
+  },
+  {
+   "name": "Repair-30B b",
+   "label": "second run",
+   "between": 5120,
+   "weights": [
+    0.839
+   ],
+   "text": 0.889,
+   "trained": "all"
+  }
+ ]
+}

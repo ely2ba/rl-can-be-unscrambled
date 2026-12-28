@@ -1,0 +1,2 @@
+{"blocks": [{"rows": [0, 4096], "largest_difference": {"component": 0.0, "size": 0.0, "moved": 0.0}, "moved": 0.03909647464752197}, {"rows": [40960, 45056], "largest_difference": {"component": 0.0, 
+"size": 0.0, "moved": 0.0}, "moved": 0.00993657112121582}], "passed": true}

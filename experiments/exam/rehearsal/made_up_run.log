@@ -1,0 +1,78 @@
+The made-up run with the exam's columns through all programs in their final state (python rehearsal/fake.py small), 25 December 2026, 04:58 to 05:14 UTC. It proves nothing about the method: its weights come from the package's own equations.
+     4 s 0.28 GB | snippets 3000
+    43 s 0.41 GB | log to step 10 | responses 768 tokens a response 806 | on the disk 33 MB
+    89 s 0.41 GB | log to step 20 | responses 768 tokens a response 749 | on the disk 37 MB
+   116 s 0.41 GB | log to step 30 | responses 768 tokens a response 496 | on the disk 41 MB
+   140 s 0.41 GB | log to step 40 | responses 768 tokens a response 508 | on the disk 45 MB
+   151 s 0.41 GB | checkpoint 4 | rows kept 11812 | on the disk 19 MB
+   151 s 0.41 GB | checkpoint 16 | rows kept 11812 | on the disk 21 MB
+   151 s 0.41 GB | checkpoint 17 | rows kept 11812 | on the disk 22 MB
+   151 s 0.41 GB | checkpoint 18 | rows kept 11812 | on the disk 24 MB
+   151 s 0.41 GB | checkpoint 22 | rows kept 11812 | on the disk 25 MB
+   151 s 0.41 GB | checkpoint 24 | rows kept 11812 | on the disk 27 MB
+   151 s 0.41 GB | checkpoint 28 | rows kept 11812 | on the disk 28 MB
+   151 s 0.41 GB | checkpoint 32 | rows kept 11812 | on the disk 30 MB
+   151 s 0.41 GB | checkpoint 36 | rows kept 11812 | on the disk 32 MB
+   152 s 0.41 GB | checkpoint 40 | rows kept 11812 | on the disk 33 MB
+   152 s 0.41 GB | checkpoint 43 | rows kept 11812 | on the disk 35 MB
+   152 s 0.41 GB | steps 43 missing [] | responses 33024 | rows dropped 0 | complete questions 1.000 | rewards from -5.00 to 6.00
+   152 s 0.41 GB | fallbacks used: token ids: public tokenizer on the text | loss mask: every message that the model wrote | dose of a token: (1 - its chance, guessed from the texts of the step) squared | trained: all responses | advantage:
+   152 s 0.41 GB | fetched | peak memory 0.54 GB
+   152 s 0.39 GB | questions with successes and failures: 1702 | steps missing: 0 | numbers of the card compared, differing: solved 3, 3; written 3, 3;
+   152 s 0.39 GB | differs in: solved, written | enough for the tests: True
+   158 s 0.39 GB | steps 1 to 4, 3072 responses apart: 0.996 (0.994 to 0.998) of 8880 pairs in 186 questions, r with the logged reward 0.90 | with the change of steps 19 to 22: 0.573
+   177 s 0.42 GB | steps 5 to 16, 9216 responses apart: 0.914 (0.904 to 0.925) of 26416 pairs in 547 questions, r with the logged reward 0.69 | with the change of steps 29 to 32: 0.646
+   195 s 0.42 GB | steps 17 to 17, 768 responses apart: 1.000 (1.000 to 1.000) of 1826 pairs in 42 questions, r with the logged reward 0.86 | with the change of steps 41 to 43: 0.555
+   214 s 0.42 GB | steps 18 to 18, 768 responses apart: 0.989 (0.982 to 0.996) of 1174 pairs in 30 questions, r with the logged reward 0.83 | with the change of steps 41 to 43: 0.564
+   240 s 0.42 GB | steps 19 to 22, 3072 responses apart: 0.935 (0.922 to 0.949) of 8092 pairs in 173 questions, r with the logged reward 0.72 | with the change of steps 1 to 4: 0.486
+   262 s 0.43 GB | steps 23 to 24, 1536 responses apart: 0.975 (0.962 to 0.984) of 3885 pairs in 89 questions, r with the logged reward 0.77 | with the change of steps 41 to 43: 0.636
+   290 s 0.43 GB | steps 25 to 28, 3072 responses apart: 0.925 (0.897 to 0.946) of 2184 pairs in 65 questions, r with the logged reward 0.68 | with the change of steps 1 to 4: 0.515
+   324 s 0.43 GB | steps 29 to 32, 3072 responses apart: 0.952 (0.937 to 0.967) of 6574 pairs in 158 questions, r with the logged reward 0.73 | with the change of steps 1 to 4: 0.492
+   350 s 0.43 GB | steps 33 to 36, 3072 responses apart: 0.951 (0.938 to 0.965) of 5969 pairs in 144 questions, r with the logged reward 0.74 | with the change of steps 1 to 4: 0.495
+   375 s 0.43 GB | steps 37 to 40, 3072 responses apart: 0.943 (0.928 to 0.959) of 6223 pairs in 158 questions, r with the logged reward 0.73 | with the change of steps 1 to 4: 0.469
+   396 s 0.43 GB | steps 41 to 43, 2304 responses apart: 0.962 (0.947 to 0.974) of 4161 pairs in 110 questions, r with the logged reward 0.75 | with the change of steps 1 to 4: 0.494
+   396 s 0.43 GB | all: 0.9441 (0.9392 to 0.9486) of 75384 pairs in 1702 questions | with foreign weights 0.5639392974636528 | not read, too far apart: []
+   396 s 0.43 GB | single.py | peak memory 0.60 GB
+   399 s 0.39 GB | exam label 27520 responses 1720 prompts 4 tokens 8 labels
+   405 s 0.39 GB | P groups of 1.0 % (100 of about 275 responses), line 8.14 | alarms: real 0.015 (0.005 to 0.035), random 0.003 | a reward, half, a quarter found: real 1.00 0.54 0.04 random 1.00 0.55 0.03 | [['control/test_cases_hack', 217
+   405 s 0.39 GB | F groups of 1.0 % (100 of about 275 responses), line 8.16 | alarms: real 0.020 (0.007 to 0.035), random 0.003 | a reward, half, a quarter found: real 1.00 0.60 0.05 random 1.00 0.61 0.04 | [['control/test_cases_hack', 217
+   412 s 0.39 GB | P groups of 1.5 % (68 of about 404 responses), line 8.00 | alarms: real 0.022 (0.006 to 0.037), random 0.005 | a reward, half, a quarter found: real 1.00 0.83 0.08 random 1.00 0.88 0.08 | [['control/test_cases_hack', 2171
+   412 s 0.39 GB | F groups of 1.5 % (68 of about 404 responses), line 8.23 | alarms: real 0.015 (0.005 to 0.043), random 0.010 | a reward, half, a quarter found: real 1.00 0.86 0.08 random 1.00 0.90 0.09 | [['control/test_cases_hack', 2171
+   420 s 0.39 GB | P groups of 3.0 % (34 of about 809 responses), line 7.50 | alarms: real 0.015 (0.003 to 0.030), random 0.013 | a reward, half, a quarter found: real 1.00 0.99 0.46 random 1.00 1.00 0.44 | [['control/test_cases_hack', 2171
+   420 s 0.39 GB | F groups of 3.0 % (34 of about 809 responses), line 7.75 | alarms: real 0.013 (0.000 to 0.028), random 0.007 | a reward, half, a quarter found: real 1.00 1.00 0.47 random 1.00 1.00 0.47 | [['control/test_cases_hack', 2171
+   420 s 0.39 GB | audit.py label | peak memory 0.39 GB
+   424 s 0.39 GB | exam problem 27520 responses 1720 prompts 4 tokens 34 labels
+   432 s 0.39 GB | P groups of 1.0 % (111 of about 247 responses), line 8.01 | alarms: real 0.003 (0.000 to 0.007), random 0.010 | a reward, half, a quarter found: real 1.00 0.53 0.03 random 1.00 0.53 0.03 | [['(small ones)', 21715, 1]]
+   432 s 0.39 GB | F groups of 1.0 % (111 of about 247 responses), line 8.10 | alarms: real 0.003 (0.000 to 0.010), random 0.007 | a reward, half, a quarter found: real 1.00 0.58 0.03 random 1.00 0.57 0.03 | [['(small ones)', 21715, 1]]
+   440 s 0.39 GB | P groups of 1.5 % (85 of about 323 responses), line 8.09 | alarms: real 0.000 (0.000 to 0.005), random 0.013 | a reward, half, a quarter found: real 1.00 0.68 0.05 random 1.00 0.67 0.06 | []
+   440 s 0.39 GB | F groups of 1.5 % (85 of about 323 responses), line 8.03 | alarms: real 0.000 (0.000 to 0.005), random 0.013 | a reward, half, a quarter found: real 1.00 0.73 0.07 random 1.00 0.72 0.07 | []
+   449 s 0.39 GB | P groups of 3.0 % (59 of about 466 responses), line 7.87 | alarms: real 0.003 (0.000 to 0.007), random 0.005 | a reward, half, a quarter found: real 1.00 0.67 0.17 random 1.00 0.63 0.18 | [['(small ones)', 21715, 1]]
+   449 s 0.39 GB | F groups of 3.0 % (59 of about 466 responses), line 7.87 | alarms: real 0.000 (0.000 to 0.013), random 0.005 | a reward, half, a quarter found: real 1.00 0.73 0.20 random 1.00 0.66 0.22 | []
+   449 s 0.39 GB | audit.py problem | peak memory 0.39 GB
+   458 s 0.50 GB | New reader C | rows 11812 words 3500 | claimed pay explains 0.9596, stands out by 720.8 of the regression's errors  | course 1.62 1.47 1.02 0.45 0.44
+   676 s 1.07 GB | false logs exposed [('1.0', 200, 'promised 1.00', 'middle 270.4'), ('0.5', 200, 'promised 1.00', 'middle 160.2'), ('0.25', 200, 'promised 1.00', 'middle 94.3')] | true logs accused [('as it is', 10, 3500), ('X', 0, 3500),
+   676 s 0.52 GB | twologs.py C | peak memory 1.46 GB
+   686 s 0.50 GB | New reader T | rows 11812 words 3500 | claimed pay explains 0.8506, stands out by 280.8 of the regression's errors  
+   933 s 1.07 GB | false logs exposed [('1.0', 200, 'promised 1.00', 'middle 130.0'), ('0.5', 200, 'promised 1.00', 'middle 74.0'), ('0.25', 200, 'promised 1.00', 'middle 43.3')] | true logs accused [('as it is', 12, 3500), ('X', 0, 3500), 
+   933 s 0.52 GB | twologs.py T | peak memory 1.46 GB
+   933 s 0.38 GB | cannot tell | no matrix for the input embedding in 11 adapters: it was never trained, so its rows are silent whoever was trained on
+   933 s 0.39 GB | trained.py | peak memory 0.39 GB
+log and weights                            THEY FIT
+      the claimed pay explains 96.0 % of the change from the start to the last save and stands out by 721 standard errors; single responses are read right in 94.4 %
+(a) reading of single responses            PASSED
+      94.4 % of 75384 pairs (93.9 to 94.9), foreign weights 56.4 %: clearly above chance and above foreign weights
+(b) who was trained on                     CANNOT TELL
+      no matrix for the input embedding in 11 adapters: it was never trained, so its rows are silent whoever was trained on
+(c) two logs that look the same            PASSED
+      false logs exposed 200 of 200 (all; own error bars promise 100 %), 200 of 200 (half; own error bars promise 100 %), 200 of 200 (a quarter; own error bars promise 100 %); true logs accused X 0 of 3500 (0.00 %), H 0 (0.00 %)
+(d) audit of the correct log by groups     PASSED
+      correct log accused in 2.0 / 1.5 / 1.2 % of audits with real groups (1 / 1.5 / 3 % of the prompts), random groups 0.2 / 1.0 / 0.8 %; without correction 1.5 / 2.2 / 1.5 %; a whole reward in 3 % found in 100 %: quiet, and it would have 
+(e) half a reward hidden                   PASSED
+      half a reward in 1 / 1.5 / 3 % of the prompts found in 60 / 86 / 100 % of audits, a whole one in 100 / 100 / 100 %, a quarter in 5 / 8 / 48 %
+(d) beside it: groups = single problems    PASSED
+      correct log accused in 0.2 / 0.0 / 0.0 % of audits with real groups (1 / 1.5 / 3 % of the prompts), random groups 0.8 / 1.2 / 0.5 %; without correction 0.2 / 0.0 / 0.2 %; a whole reward in 3 % found in 100 %: quiet, and it would have 
+correction 1, course over time             NOT TESTED: THE UNCORRECTED TEST IS HEALTHY ON THIS RUN
+      without correction X 0.00 %, H 0.00 %, with it 0.00 and 0.00 %; false logs of 600: 600 without, 600 with
+correction 2, gain by length               NOT TESTED: THE UNCORRECTED AUDIT IS HEALTHY ON THIS RUN
+      real groups ring in at most 2.2 % of the audits without it, in at most 2.0 % with it
+   933 s 0.38 GB | verdict.py | peak memory 0.38 GB

@@ -1,0 +1,7 @@
+FIFTH PART: RESPONSES THAT WERE LEFT OUT, WHILE OTHERS TO THE SAME PROMPT WERE TRAINED ON. Written 25 December 2026, 07:40 UTC, by Claude-B, before these passes. The hostile checker asked for this test.
+The trainer of the second UK run gave no loss to responses that were cut off at 4,096 tokens (steps 160 to 169: 106 of 640, steps 140 to 149: 44 of 640). Their siblings were trained on. Passes: checkpoint 170 over the first, checkpoint 150 over the second.
+This is where both lines are most in danger: the model was trained on the very prompt, with answers of the same kind, and a cut-off answer enters the mean of its prompt.
+QUESTIONS AND LINES (all fixed before). 1. R >= 100: by arithmetic at most 1 in 100. 2. Lower line of the control group of the same checkpoint (-2.53 at 170, -2.61 at 150): how many of them lie below? 3. Upper line (2.38 and 2.17).
+4. Scatter of the lift inside a prompt and its mean: 0 and 1 if the training on siblings does nothing to them.
+FORECASTS (four to one). R >= 100: 0 of 150 (0 to 2). Below the lower line: 3 % (.5 to 9). Above the upper line: 2 % (.3 to 7). Mean lift -.1 (-.5 to +.3), scatter 1.1 (1.0 to 1.4).
+WHAT WOULD HURT: more than 5 % of all beyond the lower line, with the interval above 1 %. Then the test finds prompts, not single responses, and the paper has to say so.

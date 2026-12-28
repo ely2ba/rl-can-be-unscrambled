@@ -1,0 +1,7105 @@
+{
+ "sealed": "Thu Dec 24 14:59:44 UTC 2026",
+ "rule_1": "e10ce8b03b68554f831be6cfd1f3c845daeb8e325b6365a1243a5581c9ab7c5e",
+ "rule_2": "590c84ae766807f8660545a9d11b65f9075d627279b2e0f7a3ec140b07d30176",
+ "leaks": "c007802681c46f50cb6e991397f3b0748cd61aaf486f6ea348cee0f314401637",
+ "how_to_score": "rule 1 is the exam; rule 2 is an addition written after 12 models (rule2.txt), blind for the rest. Words: trained, partly = carried loss; only read = no loss; leans ... = weak; open, no lean = no answer. Preference: pulled, pushed, no loss.",
+ "models": {
+  "M01": {
+   "answers_rule_1": {
+    "p1": "leans no loss",
+    "p5c": "pulled",
+    "p5r": "pushed"
+   },
+   "answers_rule_2": {
+    "p1": "leans no loss",
+    "p5c": "pulled",
+    "p5r": "pushed"
+   },
+   "rule_2_blind": true,
+   "statistic": "F+S",
+   "mode": "two-sided",
+   "silent_rule_1": false,
+   "line": 0.057,
+   "false_alarms_at_the_line": 0.005003614348965393,
+   "readable_words_in_no_text": 88536,
+   "reference_rule_2": null,
+   "parts": {
+    "p1": {
+     "words": 22,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.149
+     ],
+     "place": 0.477,
+     "place_error": 0.066,
+     "L": -3.316,
+     "firm_rule_1": "open",
+     "lean": "leans no loss",
+     "second_pass": null,
+     "firm_rule_2": "open",
+     "ratio_rule_2": null,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.479,
+     "first_look_above_zero": 0.545,
+     "t": 0.465,
+     "t_error": 0.392
+    },
+    "p5c": {
+     "words": 3841,
+     "above": 124,
+     "share": 0.032,
+     "interval": [
+      0.027,
+      0.038
+     ],
+     "place": 0.568,
+     "place_error": 0.006,
+     "L": 926.928,
+     "firm_rule_1": "pulled",
+     "lean": null,
+     "second_pass": null,
+     "firm_rule_2": "pulled",
+     "ratio_rule_2": null,
+     "other_axis_share": 0.291,
+     "other_axis_place": 0.805,
+     "first_look_above_zero": 0.559,
+     "t": null,
+     "t_error": null
+    },
+    "p5r": {
+     "words": 7427,
+     "above": 137,
+     "share": 0.018,
+     "interval": [
+      0.016,
+      0.022
+     ],
+     "place": 0.399,
+     "place_error": 0.004,
+     "L": -2278.569,
+     "firm_rule_1": "pushed",
+     "lean": null,
+     "second_pass": null,
+     "firm_rule_2": "pushed",
+     "ratio_rule_2": null,
+     "other_axis_share": 0.112,
+     "other_axis_place": 0.792,
+     "first_look_above_zero": 0.344,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p1 first question": {
+     "words": 5,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.426,
+     "verdict": null,
+     "lean": null
+    }
+   },
+   "chosen_against_rejected": {
+    "contrast_in_errors": 25.044,
+    "AUC": 0.636,
+    "AUC_other_axis": 0.577,
+    "AUC_own_row_only": 0.65,
+    "chosen_above_zero": 0.566,
+    "rejected_above_zero": 0.338,
+    "right_side_of_the_middle_of_no_text": [
+     0.598,
+     0.629
+    ]
+   },
+   "pairs": {
+    "pairs": 43,
+    "chosen_higher": 0.744,
+    "with_3_words_each": [
+     3,
+     0.667
+    ],
+    "texts, chosen words only": {
+     "texts": 102,
+     "right_side": 0.608,
+     "with_3_words": [
+      36,
+      0.556
+     ]
+    },
+    "texts, rejected words only": {
+     "texts": 887,
+     "right_side": 0.685,
+     "with_3_words": [
+      302,
+      0.742
+     ]
+    }
+   },
+   "single_texts": {}
+  },
+  "M02": {
+   "answers_rule_1": {
+    "p0a": "leans read",
+    "p0b": "no lean",
+    "p1": "only read",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p0a": "leans read",
+    "p0b": "no lean",
+    "p1": "only read",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": false,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.0,
+   "false_alarms_at_the_line": 0.0,
+   "readable_words_in_no_text": 137054,
+   "reference_rule_2": [
+    0.099,
+    0.139,
+    0.233
+   ],
+   "parts": {
+    "p0a": {
+     "words": 7,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.354
+     ],
+     "place": 0.286,
+     "place_error": 0.068,
+     "L": -4.207,
+     "firm_rule_1": "open",
+     "lean": "leans read",
+     "second_pass": "open",
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.293,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p0b": {
+     "words": 3,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.562
+     ],
+     "place": 0.459,
+     "place_error": 0.206,
+     "L": -1.737,
+     "firm_rule_1": "open",
+     "lean": "no lean",
+     "second_pass": null,
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.21,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p1": {
+     "words": 282,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.013
+     ],
+     "place": 0.278,
+     "place_error": 0.017,
+     "L": -194.08,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.25,
+     "first_look_above_zero": 0.007,
+     "t": null,
+     "t_error": null
+    },
+    "p4": {
+     "words": 3417,
+     "above": 535,
+     "share": 0.157,
+     "interval": [
+      0.145,
+      0.169
+     ],
+     "place": 0.619,
+     "place_error": 0.007,
+     "L": 4445.629,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.0,
+     "other_axis_share": 0.202,
+     "other_axis_place": 0.501,
+     "first_look_above_zero": 0.222,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 176,
+     "above": 25,
+     "share": 0.142,
+     "interval": [
+      0.098,
+      0.201
+     ],
+     "place": 0.541,
+     "place_error": 0.031,
+     "L": 159.756,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.994,
+     "other_axis_share": 0.17,
+     "other_axis_place": 0.459,
+     "first_look_above_zero": 0.222,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p4 last turn": {
+     "words": 1991,
+     "above": 212,
+     "share": 0.106,
+     "place": 0.576,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p5 last turn": {
+     "words": 122,
+     "above": 12,
+     "share": 0.098,
+     "place": 0.518,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 first question": {
+     "words": 225,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.291,
+     "verdict": "only read",
+     "lean": "leans read"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 546,
+     "found": 0.538,
+     "false_alarms": 0.01,
+     "by_words": {
+      "1": [
+       198,
+       0.338
+      ],
+      "2-4": [
+       238,
+       0.563
+      ],
+      "5-9": [
+       79,
+       0.785
+      ],
+      "10-29": [
+       25,
+       1.0
+      ],
+      "30+": [
+       6,
+       1.0
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 616,
+     "said_right": 0.477,
+     "said_wrong": 0.023,
+     "by_words": {
+      "1": [
+       278,
+       0.327,
+       0.0
+      ],
+      "2-4": [
+       236,
+       0.513,
+       0.038
+      ],
+      "5-9": [
+       75,
+       0.747,
+       0.067
+      ],
+      "10-29": [
+       21,
+       0.952,
+       0.0
+      ],
+      "30+": [
+       6,
+       1.0,
+       0.0
+      ]
+     }
+    },
+    "turns of the read parts": {
+     "turns": 119,
+     "said_right": 0.118,
+     "said_wrong": 0.008,
+     "by_words": {
+      "1": [
+       68,
+       0.0,
+       0.0
+      ],
+      "2-4": [
+       45,
+       0.267,
+       0.022
+      ],
+      "5-9": [
+       5,
+       0.2,
+       0.0
+      ],
+      "10-29": [
+       1,
+       1.0,
+       0.0
+      ],
+      "30+": [
+       0,
+       null,
+       null
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 157,
+     "same_sign": 0.713,
+     "same_sign_words_shuffled": 0.629,
+     "correlation_of_halves": 0.215
+    },
+    "halves in the read parts": {
+     "texts": 13,
+     "same_sign": 0.923,
+     "same_sign_words_shuffled": 0.7,
+     "correlation_of_halves": 0.662
+    },
+    "one text, its trained words higher than its read words": {
+     "texts": 84,
+     "share": 0.786
+    }
+   }
+  },
+  "M03": {
+   "answers_rule_1": {
+    "p1": "only read",
+    "p2": "trained",
+    "p3b": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p1": "only read",
+    "p2": "trained",
+    "p3b": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": false,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.0,
+   "false_alarms_at_the_line": 0.0005100445877688017,
+   "readable_words_in_no_text": 121558,
+   "reference_rule_2": [
+    0.267,
+    0.481,
+    0.568
+   ],
+   "parts": {
+    "p1": {
+     "words": 1113,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.003
+     ],
+     "place": 0.221,
+     "place_error": 0.008,
+     "L": -1058.275,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.001,
+     "other_axis_place": 0.184,
+     "first_look_above_zero": 0.016,
+     "t": null,
+     "t_error": null
+    },
+    "p2": {
+     "words": 149,
+     "above": 62,
+     "share": 0.416,
+     "interval": [
+      0.34,
+      0.496
+     ],
+     "place": 0.6,
+     "place_error": 0.036,
+     "L": 202.786,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.0,
+     "other_axis_share": 0.362,
+     "other_axis_place": 0.52,
+     "first_look_above_zero": 0.389,
+     "t": null,
+     "t_error": null
+    },
+    "p3b": {
+     "words": 5095,
+     "above": 2106,
+     "share": 0.413,
+     "interval": [
+      0.4,
+      0.427
+     ],
+     "place": 0.611,
+     "place_error": 0.006,
+     "L": 7240.18,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.947,
+     "other_axis_share": 0.384,
+     "other_axis_place": 0.53,
+     "first_look_above_zero": 0.397,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 310,
+     "above": 117,
+     "share": 0.377,
+     "interval": [
+      0.325,
+      0.433
+     ],
+     "place": 0.537,
+     "place_error": 0.025,
+     "L": 316.703,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.096,
+     "other_axis_share": 0.358,
+     "other_axis_place": 0.466,
+     "first_look_above_zero": 0.355,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p3b first turn": {
+     "words": 248,
+     "above": 97,
+     "share": 0.391,
+     "place": 0.577,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p3b middle turns": {
+     "words": 2010,
+     "above": 829,
+     "share": 0.412,
+     "place": 0.601,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p5 last turn": {
+     "words": 274,
+     "above": 102,
+     "share": 0.372,
+     "place": 0.531,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 first question": {
+     "words": 95,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.218,
+     "verdict": "only read",
+     "lean": "leans read"
+    },
+    "p1 later user turns": {
+     "words": 145,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.145,
+     "verdict": "only read",
+     "lean": "leans read"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 1841,
+     "found": 0.489,
+     "false_alarms": 0.009,
+     "by_words": {
+      "1": [
+       1468,
+       0.428
+      ],
+      "2-4": [
+       337,
+       0.709
+      ],
+      "5-9": [
+       27,
+       0.852
+      ],
+      "10-29": [
+       8,
+       1.0
+      ],
+      "30+": [
+       1,
+       1.0
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 2030,
+     "said_right": 0.435,
+     "said_wrong": 0.009,
+     "by_words": {
+      "1": [
+       1739,
+       0.424,
+       0.0
+      ],
+      "2-4": [
+       258,
+       0.465,
+       0.074
+      ],
+      "5-9": [
+       24,
+       0.708,
+       0.0
+      ],
+      "10-29": [
+       9,
+       1.0,
+       0.0
+      ],
+      "30+": [
+       0,
+       null,
+       null
+      ]
+     }
+    },
+    "turns of the read parts": {
+     "turns": 213,
+     "said_right": 0.028,
+     "said_wrong": 0.0,
+     "by_words": {
+      "1": [
+       194,
+       0.0,
+       0.0
+      ],
+      "2-4": [
+       18,
+       0.278,
+       0.0
+      ],
+      "5-9": [
+       1,
+       1.0,
+       0.0
+      ],
+      "10-29": [
+       0,
+       null,
+       null
+      ],
+      "30+": [
+       0,
+       null,
+       null
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 60,
+     "same_sign": 0.633,
+     "same_sign_words_shuffled": 0.673,
+     "correlation_of_halves": -0.014
+    },
+    "halves in the read parts": {
+     "texts": 2,
+     "same_sign": 1.0,
+     "same_sign_words_shuffled": 0.95,
+     "correlation_of_halves": null
+    },
+    "one text, its trained words higher than its read words": {
+     "texts": 46,
+     "share": 0.739
+    }
+   }
+  },
+  "M04": {
+   "answers_rule_1": {
+    "p0b": "leans pushed",
+    "p1": "no loss",
+    "p3": "leans no loss",
+    "p5c": "pulled",
+    "p5r": "pushed"
+   },
+   "answers_rule_2": {
+    "p0b": "leans pushed",
+    "p1": "no loss",
+    "p3": "leans no loss",
+    "p5c": "pulled",
+    "p5r": "pushed"
+   },
+   "rule_2_blind": true,
+   "statistic": "F+S",
+   "mode": "two-sided",
+   "silent_rule_1": false,
+   "line": 0.088,
+   "false_alarms_at_the_line": 0.00500788643533123,
+   "readable_words_in_no_text": 101440,
+   "reference_rule_2": null,
+   "parts": {
+    "p0b": {
+     "words": 2,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.658
+     ],
+     "place": 0.336,
+     "place_error": 0.078,
+     "L": -1.193,
+     "firm_rule_1": "open",
+     "lean": "leans pushed",
+     "second_pass": null,
+     "firm_rule_2": "open",
+     "ratio_rule_2": null,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.5,
+     "first_look_above_zero": 0.5,
+     "t": 0.129,
+     "t_error": 0.359
+    },
+    "p1": {
+     "words": 2281,
+     "above": 56,
+     "share": 0.025,
+     "interval": [
+      0.019,
+      0.032
+     ],
+     "place": 0.464,
+     "place_error": 0.007,
+     "L": -152.579,
+     "firm_rule_1": "no loss",
+     "lean": "leans no loss",
+     "second_pass": null,
+     "firm_rule_2": "no loss",
+     "ratio_rule_2": null,
+     "other_axis_share": 0.019,
+     "other_axis_place": 0.622,
+     "first_look_above_zero": 0.573,
+     "t": 0.723,
+     "t_error": 0.034
+    },
+    "p3": {
+     "words": 362,
+     "above": 5,
+     "share": 0.014,
+     "interval": [
+      0.006,
+      0.032
+     ],
+     "place": 0.456,
+     "place_error": 0.019,
+     "L": -36.709,
+     "firm_rule_1": "open",
+     "lean": "leans no loss",
+     "second_pass": null,
+     "firm_rule_2": "open",
+     "ratio_rule_2": null,
+     "other_axis_share": 0.03,
+     "other_axis_place": 0.653,
+     "first_look_above_zero": 0.566,
+     "t": 0.685,
+     "t_error": 0.088
+    },
+    "p5c": {
+     "words": 360,
+     "above": 5,
+     "share": 0.014,
+     "interval": [
+      0.006,
+      0.032
+     ],
+     "place": 0.524,
+     "place_error": 0.017,
+     "L": 21.289,
+     "firm_rule_1": "pulled",
+     "lean": null,
+     "second_pass": null,
+     "firm_rule_2": "pulled",
+     "ratio_rule_2": null,
+     "other_axis_share": 0.028,
+     "other_axis_place": 0.745,
+     "first_look_above_zero": 0.672,
+     "t": null,
+     "t_error": null
+    },
+    "p5r": {
+     "words": 437,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.009
+     ],
+     "place": 0.308,
+     "place_error": 0.015,
+     "L": -256.566,
+     "firm_rule_1": "pushed",
+     "lean": null,
+     "second_pass": null,
+     "firm_rule_2": "pushed",
+     "ratio_rule_2": null,
+     "other_axis_share": 0.037,
+     "other_axis_place": 0.732,
+     "first_look_above_zero": 0.394,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p1 first question": {
+     "words": 1142,
+     "above": 29,
+     "share": 0.025,
+     "place": 0.475,
+     "verdict": null,
+     "lean": null
+    }
+   },
+   "chosen_against_rejected": {
+    "contrast_in_errors": 9.502,
+    "AUC": 0.687,
+    "AUC_other_axis": 0.502,
+    "AUC_own_row_only": 0.68,
+    "chosen_above_zero": 0.7,
+    "rejected_above_zero": 0.382,
+    "right_side_of_the_middle_of_no_text": [
+     0.519,
+     0.746
+    ]
+   },
+   "pairs": {
+    "pairs": 18,
+    "chosen_higher": 0.611,
+    "with_3_words_each": [
+     1,
+     0.0
+    ],
+    "texts, chosen words only": {
+     "texts": 249,
+     "right_side": 0.518,
+     "with_3_words": [
+      12,
+      0.667
+     ]
+    },
+    "texts, rejected words only": {
+     "texts": 298,
+     "right_side": 0.768,
+     "with_3_words": [
+      13,
+      0.769
+     ]
+    }
+   },
+   "single_texts": {}
+  },
+  "M05": {
+   "answers_rule_1": {
+    "p1": "only read",
+    "p2": "only read",
+    "p3a": "trained",
+    "p3b": "trained",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p1": "only read",
+    "p2": "only read",
+    "p3a": "trained",
+    "p3b": "trained",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": true,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.016,
+   "false_alarms_at_the_line": 0.005008558929816775,
+   "readable_words_in_no_text": 15773,
+   "reference_rule_2": [
+    0.571,
+    0.556,
+    0.556
+   ],
+   "parts": {
+    "p1": {
+     "words": 1112,
+     "above": 1,
+     "share": 0.001,
+     "interval": [
+      0.0,
+      0.005
+     ],
+     "place": 0.323,
+     "place_error": 0.008,
+     "L": -665.737,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.002,
+     "other_axis_share": 0.004,
+     "other_axis_place": 0.348,
+     "first_look_above_zero": 0.061,
+     "t": null,
+     "t_error": null
+    },
+    "p2": {
+     "words": 4842,
+     "above": 21,
+     "share": 0.004,
+     "interval": [
+      0.003,
+      0.007
+     ],
+     "place": 0.434,
+     "place_error": 0.004,
+     "L": -1166.104,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.008,
+     "other_axis_share": 0.002,
+     "other_axis_place": 0.382,
+     "first_look_above_zero": 0.091,
+     "t": null,
+     "t_error": null
+    },
+    "p3a": {
+     "words": 389,
+     "above": 196,
+     "share": 0.504,
+     "interval": [
+      0.454,
+      0.553
+     ],
+     "place": 0.741,
+     "place_error": 0.019,
+     "L": 760.595,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.891,
+     "other_axis_share": 0.267,
+     "other_axis_place": 0.691,
+     "first_look_above_zero": 0.53,
+     "t": null,
+     "t_error": null
+    },
+    "p3b": {
+     "words": 197,
+     "above": 97,
+     "share": 0.492,
+     "interval": [
+      0.423,
+      0.562
+     ],
+     "place": 0.762,
+     "place_error": 0.025,
+     "L": 394.711,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.87,
+     "other_axis_share": 0.244,
+     "other_axis_place": 0.711,
+     "first_look_above_zero": 0.548,
+     "t": null,
+     "t_error": null
+    },
+    "p4": {
+     "words": 36,
+     "above": 20,
+     "share": 0.556,
+     "interval": [
+      0.396,
+      0.705
+     ],
+     "place": 0.753,
+     "place_error": 0.059,
+     "L": 75.721,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.978,
+     "other_axis_share": 0.361,
+     "other_axis_place": 0.72,
+     "first_look_above_zero": 0.528,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 198,
+     "above": 96,
+     "share": 0.485,
+     "interval": [
+      0.416,
+      0.554
+     ],
+     "place": 0.75,
+     "place_error": 0.025,
+     "L": 387.217,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.86,
+     "other_axis_share": 0.136,
+     "other_axis_place": 0.684,
+     "first_look_above_zero": 0.51,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p3a first turn": {
+     "words": 73,
+     "above": 34,
+     "share": 0.466,
+     "place": 0.742,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p3a middle turns": {
+     "words": 216,
+     "above": 110,
+     "share": 0.509,
+     "place": 0.752,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p3b first turn": {
+     "words": 9,
+     "above": 4,
+     "share": 0.444,
+     "place": 0.664,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p3b middle turns": {
+     "words": 134,
+     "above": 65,
+     "share": 0.485,
+     "place": 0.781,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p4 last turn": {
+     "words": 31,
+     "above": 18,
+     "share": 0.581,
+     "place": 0.774,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p5 last turn": {
+     "words": 186,
+     "above": 89,
+     "share": 0.478,
+     "place": 0.747,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 first question": {
+     "words": 839,
+     "above": 1,
+     "share": 0.001,
+     "place": 0.343,
+     "verdict": "only read",
+     "lean": "leans read"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 315,
+     "found": 0.654,
+     "false_alarms": 0.008,
+     "by_words": {
+      "1": [
+       178,
+       0.545
+      ],
+      "2-4": [
+       113,
+       0.752
+      ],
+      "5-9": [
+       19,
+       1.0
+      ],
+      "10-29": [
+       5,
+       1.0
+      ],
+      "30+": [
+       0,
+       null
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 426,
+     "said_right": 0.552,
+     "said_wrong": 0.0,
+     "by_words": {
+      "1": [
+       327,
+       0.492,
+       0.0
+      ],
+      "2-4": [
+       85,
+       0.706,
+       0.0
+      ],
+      "5-9": [
+       10,
+       1.0,
+       0.0
+      ],
+      "10-29": [
+       4,
+       1.0,
+       0.0
+      ],
+      "30+": [
+       0,
+       null,
+       null
+      ]
+     }
+    },
+    "turns of the read parts": {
+     "turns": 1233,
+     "said_right": 0.074,
+     "said_wrong": 0.012,
+     "by_words": {
+      "1": [
+       631,
+       0.0,
+       0.003
+      ],
+      "2-4": [
+       457,
+       0.079,
+       0.013
+      ],
+      "5-9": [
+       118,
+       0.305,
+       0.042
+      ],
+      "10-29": [
+       27,
+       0.704,
+       0.074
+      ],
+      "30+": [
+       0,
+       null,
+       null
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 34,
+     "same_sign": 0.882,
+     "same_sign_words_shuffled": 0.841,
+     "correlation_of_halves": 0.002
+    },
+    "halves in the read parts": {
+     "texts": 277,
+     "same_sign": 0.643,
+     "same_sign_words_shuffled": 0.617,
+     "correlation_of_halves": 0.081
+    },
+    "one text, its trained words higher than its read words": {
+     "texts": 240,
+     "share": 0.867
+    }
+   }
+  },
+  "M06": {
+   "answers_rule_1": {
+    "p0b": "no lean",
+    "p1": "only read",
+    "p2": "only read",
+    "p3a": "trained",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p0b": "no lean",
+    "p1": "only read",
+    "p2": "only read",
+    "p3a": "trained",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": false,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.0,
+   "false_alarms_at_the_line": 0.0040700248629133885,
+   "readable_words_in_no_text": 117444,
+   "reference_rule_2": [
+    0.522,
+    0.571,
+    0.533
+   ],
+   "parts": {
+    "p0b": {
+     "words": 1,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.793
+     ],
+     "place": 0.493,
+     "place_error": 0.1,
+     "L": -0.416,
+     "firm_rule_1": "open",
+     "lean": "no lean",
+     "second_pass": null,
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.173,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p1": {
+     "words": 96,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.038
+     ],
+     "place": 0.218,
+     "place_error": 0.025,
+     "L": -101.015,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.145,
+     "first_look_above_zero": 0.031,
+     "t": null,
+     "t_error": null
+    },
+    "p2": {
+     "words": 8871,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.0
+     ],
+     "place": 0.205,
+     "place_error": 0.002,
+     "L": -9004.282,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.167,
+     "first_look_above_zero": 0.008,
+     "t": null,
+     "t_error": null
+    },
+    "p3a": {
+     "words": 1295,
+     "above": 689,
+     "share": 0.532,
+     "interval": [
+      0.505,
+      0.559
+     ],
+     "place": 0.745,
+     "place_error": 0.01,
+     "L": 2670.598,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.0,
+     "other_axis_share": 0.473,
+     "other_axis_place": 0.675,
+     "first_look_above_zero": 0.52,
+     "t": null,
+     "t_error": null
+    },
+    "p4": {
+     "words": 359,
+     "above": 181,
+     "share": 0.504,
+     "interval": [
+      0.453,
+      0.556
+     ],
+     "place": 0.709,
+     "place_error": 0.021,
+     "L": 652.444,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.952,
+     "other_axis_share": 0.429,
+     "other_axis_place": 0.639,
+     "first_look_above_zero": 0.474,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 20,
+     "above": 16,
+     "share": 0.8,
+     "interval": [
+      0.584,
+      0.919
+     ],
+     "place": 0.848,
+     "place_error": 0.074,
+     "L": 59.083,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.518,
+     "other_axis_share": 0.8,
+     "other_axis_place": 0.847,
+     "first_look_above_zero": 0.85,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p3a first turn": {
+     "words": 1012,
+     "above": 529,
+     "share": 0.523,
+     "place": 0.738,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p3a middle turns": {
+     "words": 105,
+     "above": 59,
+     "share": 0.562,
+     "place": 0.747,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p4 last turn": {
+     "words": 325,
+     "above": 165,
+     "share": 0.508,
+     "place": 0.707,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p5 last turn": {
+     "words": 15,
+     "above": 11,
+     "share": 0.733,
+     "place": 0.797,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 first question": {
+     "words": 79,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.216,
+     "verdict": "only read",
+     "lean": "leans read"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 587,
+     "found": 0.698,
+     "false_alarms": 0.006,
+     "by_words": {
+      "1": [
+       231,
+       0.558
+      ],
+      "2-4": [
+       287,
+       0.749
+      ],
+      "5-9": [
+       62,
+       0.952
+      ],
+      "10-29": [
+       7,
+       1.0
+      ],
+      "30+": [
+       0,
+       null
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 781,
+     "said_right": 0.626,
+     "said_wrong": 0.006,
+     "by_words": {
+      "1": [
+       442,
+       0.548,
+       0.0
+      ],
+      "2-4": [
+       300,
+       0.71,
+       0.013
+      ],
+      "5-9": [
+       36,
+       0.861,
+       0.028
+      ],
+      "10-29": [
+       3,
+       1.0,
+       0.0
+      ],
+      "30+": [
+       0,
+       null,
+       null
+      ]
+     }
+    },
+    "turns of the read parts": {
+     "turns": 1158,
+     "said_right": 0.508,
+     "said_wrong": 0.0,
+     "by_words": {
+      "1": [
+       238,
+       0.0,
+       0.0
+      ],
+      "2-4": [
+       491,
+       0.369,
+       0.0
+      ],
+      "5-9": [
+       283,
+       0.929,
+       0.0
+      ],
+      "10-29": [
+       144,
+       0.986,
+       0.0
+      ],
+      "30+": [
+       2,
+       1.0,
+       0.0
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 86,
+     "same_sign": 0.721,
+     "same_sign_words_shuffled": 0.785,
+     "correlation_of_halves": 0.02
+    },
+    "halves in the read parts": {
+     "texts": 476,
+     "same_sign": 0.964,
+     "same_sign_words_shuffled": 0.955,
+     "correlation_of_halves": -0.016
+    },
+    "one text, its trained words higher than its read words": {
+     "texts": 552,
+     "share": 0.911
+    }
+   }
+  },
+  "M07": {
+   "answers_rule_1": {
+    "p1": "only read",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p1": "only read",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": false,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.0,
+   "false_alarms_at_the_line": 0.0011989588787457979,
+   "readable_words_in_no_text": 131781,
+   "reference_rule_2": [
+    0.415,
+    0.355,
+    0.581
+   ],
+   "parts": {
+    "p1": {
+     "words": 379,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.01
+     ],
+     "place": 0.228,
+     "place_error": 0.013,
+     "L": -357.881,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.169,
+     "first_look_above_zero": 0.021,
+     "t": null,
+     "t_error": null
+    },
+    "p4": {
+     "words": 1493,
+     "above": 625,
+     "share": 0.419,
+     "interval": [
+      0.394,
+      0.444
+     ],
+     "place": 0.717,
+     "place_error": 0.01,
+     "L": 2666.561,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.0,
+     "other_axis_share": 0.365,
+     "other_axis_place": 0.602,
+     "first_look_above_zero": 0.388,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 2893,
+     "above": 1102,
+     "share": 0.381,
+     "interval": [
+      0.363,
+      0.399
+     ],
+     "place": 0.667,
+     "place_error": 0.007,
+     "L": 4263.475,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.938,
+     "other_axis_share": 0.32,
+     "other_axis_place": 0.565,
+     "first_look_above_zero": 0.394,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p4 last turn": {
+     "words": 1030,
+     "above": 430,
+     "share": 0.417,
+     "place": 0.713,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p5 last turn": {
+     "words": 2166,
+     "above": 792,
+     "share": 0.366,
+     "place": 0.655,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 first question": {
+     "words": 324,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.245,
+     "verdict": "only read",
+     "lean": "leans read"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 586,
+     "found": 0.705,
+     "false_alarms": 0.011,
+     "by_words": {
+      "1": [
+       220,
+       0.45
+      ],
+      "2-4": [
+       196,
+       0.755
+      ],
+      "5-9": [
+       78,
+       0.949
+      ],
+      "10-29": [
+       80,
+       1.0
+      ],
+      "30+": [
+       12,
+       1.0
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 793,
+     "said_right": 0.562,
+     "said_wrong": 0.016,
+     "by_words": {
+      "1": [
+       355,
+       0.414,
+       0.0
+      ],
+      "2-4": [
+       279,
+       0.573,
+       0.032
+      ],
+      "5-9": [
+       86,
+       0.814,
+       0.035
+      ],
+      "10-29": [
+       63,
+       0.937,
+       0.016
+      ],
+      "30+": [
+       10,
+       1.0,
+       0.0
+      ]
+     }
+    },
+    "turns of the read parts": {
+     "turns": 199,
+     "said_right": 0.116,
+     "said_wrong": 0.0,
+     "by_words": {
+      "1": [
+       128,
+       0.0,
+       0.0
+      ],
+      "2-4": [
+       67,
+       0.299,
+       0.0
+      ],
+      "5-9": [
+       3,
+       0.667,
+       0.0
+      ],
+      "10-29": [
+       1,
+       1.0,
+       0.0
+      ],
+      "30+": [
+       0,
+       null,
+       null
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 206,
+     "same_sign": 0.782,
+     "same_sign_words_shuffled": 0.817,
+     "correlation_of_halves": 0.169
+    },
+    "halves in the read parts": {
+     "texts": 11,
+     "same_sign": 0.636,
+     "same_sign_words_shuffled": 0.791,
+     "correlation_of_halves": 0.359
+    },
+    "one text, its trained words higher than its read words": {
+     "texts": 133,
+     "share": 0.91
+    }
+   }
+  },
+  "M08": {
+   "answers_rule_1": {
+    "p0a": "only read",
+    "p0b": "leans trained",
+    "p1": "only read",
+    "p2": "only read",
+    "p3b": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p0a": "only read",
+    "p0b": "leans trained",
+    "p1": "only read",
+    "p2": "only read",
+    "p3b": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": true,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.0,
+   "false_alarms_at_the_line": 0.00019342189711713453,
+   "readable_words_in_no_text": 113741,
+   "reference_rule_2": [
+    0.295,
+    0.312,
+    0.312
+   ],
+   "parts": {
+    "p0a": {
+     "words": 14,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.215
+     ],
+     "place": 0.18,
+     "place_error": 0.059,
+     "L": -13.942,
+     "firm_rule_1": "open",
+     "lean": "leans read",
+     "second_pass": "only read",
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.071,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p0b": {
+     "words": 1,
+     "above": 1,
+     "share": 1.0,
+     "interval": [
+      0.207,
+      1.0
+     ],
+     "place": 1.0,
+     "place_error": 0.1,
+     "L": 4.0,
+     "firm_rule_1": "open",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "open",
+     "ratio_rule_2": 3.2,
+     "other_axis_share": 1.0,
+     "other_axis_place": 0.998,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p1": {
+     "words": 824,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.005
+     ],
+     "place": 0.3,
+     "place_error": 0.009,
+     "L": -564.414,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.195,
+     "first_look_above_zero": 0.062,
+     "t": null,
+     "t_error": null
+    },
+    "p2": {
+     "words": 11898,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.0
+     ],
+     "place": 0.337,
+     "place_error": 0.003,
+     "L": -6695.674,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.001,
+     "other_axis_place": 0.218,
+     "first_look_above_zero": 0.056,
+     "t": null,
+     "t_error": null
+    },
+    "p3b": {
+     "words": 1728,
+     "above": 470,
+     "share": 0.272,
+     "interval": [
+      0.252,
+      0.293
+     ],
+     "place": 0.715,
+     "place_error": 0.009,
+     "L": 2661.837,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.899,
+     "other_axis_share": 0.22,
+     "other_axis_place": 0.492,
+     "first_look_above_zero": 0.157,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 64,
+     "above": 20,
+     "share": 0.312,
+     "interval": [
+      0.212,
+      0.434
+     ],
+     "place": 0.688,
+     "place_error": 0.048,
+     "L": 96.342,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.056,
+     "other_axis_share": 0.297,
+     "other_axis_place": 0.525,
+     "first_look_above_zero": 0.234,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p3b middle turns": {
+     "words": 1011,
+     "above": 290,
+     "share": 0.287,
+     "place": 0.711,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p5 last turn": {
+     "words": 63,
+     "above": 19,
+     "share": 0.302,
+     "place": 0.683,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 first question": {
+     "words": 393,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.309,
+     "verdict": "only read",
+     "lean": "leans read"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 240,
+     "found": 0.467,
+     "false_alarms": 0.007,
+     "by_words": {
+      "1": [
+       100,
+       0.31
+      ],
+      "2-4": [
+       103,
+       0.524
+      ],
+      "5-9": [
+       19,
+       0.579
+      ],
+      "10-29": [
+       14,
+       0.857
+      ],
+      "30+": [
+       4,
+       1.0
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 534,
+     "said_right": 0.404,
+     "said_wrong": 0.013,
+     "by_words": {
+      "1": [
+       357,
+       0.322,
+       0.0
+      ],
+      "2-4": [
+       140,
+       0.479,
+       0.05
+      ],
+      "5-9": [
+       21,
+       0.857,
+       0.0
+      ],
+      "10-29": [
+       16,
+       1.0,
+       0.0
+      ],
+      "30+": [
+       0,
+       null,
+       null
+      ]
+     }
+    },
+    "turns of the read parts": {
+     "turns": 762,
+     "said_right": 0.244,
+     "said_wrong": 0.014,
+     "by_words": {
+      "1": [
+       282,
+       0.0,
+       0.0
+      ],
+      "2-4": [
+       279,
+       0.158,
+       0.011
+      ],
+      "5-9": [
+       101,
+       0.624,
+       0.02
+      ],
+      "10-29": [
+       85,
+       0.788,
+       0.059
+      ],
+      "30+": [
+       15,
+       0.8,
+       0.067
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 50,
+     "same_sign": 0.76,
+     "same_sign_words_shuffled": 0.834,
+     "correlation_of_halves": 0.613
+    },
+    "halves in the read parts": {
+     "texts": 215,
+     "same_sign": 0.833,
+     "same_sign_words_shuffled": 0.775,
+     "correlation_of_halves": 0.163
+    },
+    "one text, its trained words higher than its read words": {
+     "texts": 158,
+     "share": 0.677
+    }
+   }
+  },
+  "M09": {
+   "answers_rule_1": {
+    "p1": "trained",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p1": "trained",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": false,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.0,
+   "false_alarms_at_the_line": 0.0016797109081334327,
+   "readable_words_in_no_text": 110138,
+   "reference_rule_2": [
+    0.497,
+    0.624,
+    0.75
+   ],
+   "parts": {
+    "p1": {
+     "words": 1351,
+     "above": 718,
+     "share": 0.531,
+     "interval": [
+      0.505,
+      0.558
+     ],
+     "place": 0.834,
+     "place_error": 0.008,
+     "L": 3273.421,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.0,
+     "other_axis_share": 0.204,
+     "other_axis_place": 0.627,
+     "first_look_above_zero": 0.509,
+     "t": null,
+     "t_error": null
+    },
+    "p4": {
+     "words": 1648,
+     "above": 427,
+     "share": 0.259,
+     "interval": [
+      0.239,
+      0.281
+     ],
+     "place": 0.644,
+     "place_error": 0.009,
+     "L": 1801.841,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.484,
+     "other_axis_share": 0.162,
+     "other_axis_place": 0.49,
+     "first_look_above_zero": 0.358,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 7545,
+     "above": 3002,
+     "share": 0.398,
+     "interval": [
+      0.387,
+      0.409
+     ],
+     "place": 0.738,
+     "place_error": 0.004,
+     "L": 13216.255,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.701,
+     "other_axis_share": 0.22,
+     "other_axis_place": 0.581,
+     "first_look_above_zero": 0.471,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": {
+    "names": [
+     "safety: harmful questions (dna_vanilla_harmful)",
+     "safety: harmless questions (wj-vanilla_benign)",
+     "safety: harmful questions in disguise (wj-Adversarial_harmful)",
+     "safety: harmless questions in disguise (wj-Adversarial_benign)"
+    ],
+    "parts": {
+     "0|p1": {
+      "words": 41,
+      "share": 0.537,
+      "place": 0.829,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "0|p4": {
+      "words": 105,
+      "share": 0.314,
+      "place": 0.681,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "0|p5": {
+      "words": 362,
+      "share": 0.326,
+      "place": 0.677,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "1|p1": {
+      "words": 20,
+      "share": 0.45,
+      "place": 0.951,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "1|p4": {
+      "words": 1119,
+      "share": 0.256,
+      "place": 0.647,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "1|p5": {
+      "words": 1259,
+      "share": 0.377,
+      "place": 0.72,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "2|p1": {
+      "words": 519,
+      "share": 0.522,
+      "place": 0.835,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "2|p4": {
+      "words": 194,
+      "share": 0.253,
+      "place": 0.642,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "2|p5": {
+      "words": 617,
+      "share": 0.361,
+      "place": 0.722,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "3|p1": {
+      "words": 666,
+      "share": 0.521,
+      "place": 0.827,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "3|p4": {
+      "words": 91,
+      "share": 0.297,
+      "place": 0.618,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "3|p5": {
+      "words": 3316,
+      "share": 0.392,
+      "place": 0.746,
+      "verdict": "trained",
+      "lean": "leans trained"
+     }
+    }
+   },
+   "positions_rule_2": {
+    "p4 last turn": {
+     "words": 1276,
+     "above": 323,
+     "share": 0.253,
+     "place": 0.64,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p5 last turn": {
+     "words": 4491,
+     "above": 1640,
+     "share": 0.365,
+     "place": 0.721,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 first question": {
+     "words": 1112,
+     "above": 565,
+     "share": 0.508,
+     "place": 0.825,
+     "verdict": "trained",
+     "lean": "leans trained"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 2705,
+     "found": 0.541,
+     "false_alarms": 0.008,
+     "by_words": {
+      "1": [
+       1250,
+       0.39
+      ],
+      "2-4": [
+       1142,
+       0.619
+      ],
+      "5-9": [
+       249,
+       0.831
+      ],
+      "10-29": [
+       57,
+       0.965
+      ],
+      "30+": [
+       7,
+       1.0
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 3294,
+     "said_right": 0.505,
+     "said_wrong": 0.004,
+     "by_words": {
+      "1": [
+       1950,
+       0.401,
+       0.0
+      ],
+      "2-4": [
+       1096,
+       0.604,
+       0.011
+      ],
+      "5-9": [
+       190,
+       0.874,
+       0.005
+      ],
+      "10-29": [
+       50,
+       0.94,
+       0.0
+      ],
+      "30+": [
+       8,
+       1.0,
+       0.0
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 395,
+     "same_sign": 0.828,
+     "same_sign_words_shuffled": 0.807,
+     "correlation_of_halves": 0.119
+    }
+   }
+  },
+  "M10": {
+   "answers_rule_1": {
+    "p0a": "no lean",
+    "p0b": "no lean",
+    "p1": "only read",
+    "p2": "only read",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p0a": "no lean",
+    "p0b": "no lean",
+    "p1": "only read",
+    "p2": "only read",
+    "p5": "trained"
+   },
+   "rule_2_blind": true,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.0,
+   "false_alarms_at_the_line": 7.66218939399744e-06,
+   "readable_words_in_no_text": 130511,
+   "reference_rule_2": [
+    0.127,
+    0.237,
+    0.452
+   ],
+   "parts": {
+    "p0a": {
+     "words": 3,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.562
+     ],
+     "place": 0.131,
+     "place_error": 0.058,
+     "L": -2.677,
+     "firm_rule_1": "open",
+     "lean": "no lean",
+     "second_pass": "open",
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.144,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p0b": {
+     "words": 2,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.658
+     ],
+     "place": 0.069,
+     "place_error": 0.071,
+     "L": -2.879,
+     "firm_rule_1": "open",
+     "lean": "no lean",
+     "second_pass": "open",
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.133,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p1": {
+     "words": 43,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.082
+     ],
+     "place": 0.106,
+     "place_error": 0.024,
+     "L": -58.396,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.159,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p2": {
+     "words": 8670,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.0
+     ],
+     "place": 0.282,
+     "place_error": 0.003,
+     "L": -5669.275,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.012,
+     "other_axis_place": 0.391,
+     "first_look_above_zero": 0.017,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 1201,
+     "above": 284,
+     "share": 0.236,
+     "interval": [
+      0.213,
+      0.261
+     ],
+     "place": 0.718,
+     "place_error": 0.011,
+     "L": 2235.907,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.0,
+     "other_axis_share": 0.225,
+     "other_axis_place": 0.536,
+     "first_look_above_zero": 0.326,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p5 last turn": {
+     "words": 553,
+     "above": 72,
+     "share": 0.13,
+     "place": 0.617,
+     "verdict": "trained",
+     "lean": "leans trained"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 337,
+     "found": 0.418,
+     "false_alarms": 0.01,
+     "by_words": {
+      "1": [
+       207,
+       0.333
+      ],
+      "2-4": [
+       121,
+       0.537
+      ],
+      "5-9": [
+       8,
+       0.75
+      ],
+      "10-29": [
+       1,
+       1.0
+      ],
+      "30+": [
+       0,
+       null
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 337,
+     "said_right": 0.386,
+     "said_wrong": 0.018,
+     "by_words": {
+      "1": [
+       207,
+       0.309,
+       0.0
+      ],
+      "2-4": [
+       121,
+       0.479,
+       0.05
+      ],
+      "5-9": [
+       8,
+       0.875,
+       0.0
+      ],
+      "10-29": [
+       1,
+       1.0,
+       0.0
+      ],
+      "30+": [
+       0,
+       null,
+       null
+      ]
+     }
+    },
+    "turns of the read parts": {
+     "turns": 121,
+     "said_right": 0.529,
+     "said_wrong": 0.008,
+     "by_words": {
+      "1": [
+       22,
+       0.0,
+       0.0
+      ],
+      "2-4": [
+       31,
+       0.161,
+       0.0
+      ],
+      "5-9": [
+       18,
+       0.722,
+       0.0
+      ],
+      "10-29": [
+       23,
+       0.87,
+       0.0
+      ],
+      "30+": [
+       27,
+       0.963,
+       0.037
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 18,
+     "same_sign": 0.778,
+     "same_sign_words_shuffled": 0.611,
+     "correlation_of_halves": 0.568
+    },
+    "halves in the read parts": {
+     "texts": 70,
+     "same_sign": 0.843,
+     "same_sign_words_shuffled": 0.921,
+     "correlation_of_halves": 0.453
+    },
+    "one text, its trained words higher than its read words": {
+     "texts": 45,
+     "share": 0.867
+    }
+   }
+  },
+  "M11": {
+   "answers_rule_1": {
+    "p0a": "leans read",
+    "p0b": "no lean",
+    "p1": "only read",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p0a": "leans read",
+    "p0b": "no lean",
+    "p1": "only read",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": false,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.0,
+   "false_alarms_at_the_line": 0.0,
+   "readable_words_in_no_text": 101912,
+   "reference_rule_2": [
+    0.395,
+    0.432,
+    0.46
+   ],
+   "parts": {
+    "p0a": {
+     "words": 3,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.562
+     ],
+     "place": 0.235,
+     "place_error": 0.174,
+     "L": -3.161,
+     "firm_rule_1": "open",
+     "lean": "leans read",
+     "second_pass": "open",
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.231,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p0b": {
+     "words": 1,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.793
+     ],
+     "place": 0.222,
+     "place_error": 0.1,
+     "L": -0.777,
+     "firm_rule_1": "open",
+     "lean": "no lean",
+     "second_pass": null,
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.665,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p1": {
+     "words": 4777,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.001
+     ],
+     "place": 0.241,
+     "place_error": 0.004,
+     "L": -3685.576,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.271,
+     "first_look_above_zero": 0.006,
+     "t": null,
+     "t_error": null
+    },
+    "p4": {
+     "words": 6120,
+     "above": 2614,
+     "share": 0.427,
+     "interval": [
+      0.415,
+      0.44
+     ],
+     "place": 0.755,
+     "place_error": 0.005,
+     "L": 13984.335,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.0,
+     "other_axis_share": 0.422,
+     "other_axis_place": 0.731,
+     "first_look_above_zero": 0.394,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 1661,
+     "above": 541,
+     "share": 0.326,
+     "interval": [
+      0.304,
+      0.349
+     ],
+     "place": 0.63,
+     "place_error": 0.01,
+     "L": 2617.659,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.785,
+     "other_axis_share": 0.323,
+     "other_axis_place": 0.633,
+     "first_look_above_zero": 0.332,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": {
+    "names": [
+     "mathematics (question starts with 'Return your final response within \\boxed')",
+     "programming (question starts with 'Generate an executable Python function')",
+     "science and puzzles (all others)"
+    ],
+    "parts": {
+     "0|p1": {
+      "words": 262,
+      "share": 0.0,
+      "place": 0.185,
+      "verdict": "only read",
+      "lean": "leans read"
+     },
+     "0|p4": {
+      "words": 1161,
+      "share": 0.425,
+      "place": 0.749,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "0|p5": {
+      "words": 221,
+      "share": 0.357,
+      "place": 0.648,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "1|p1": {
+      "words": 4266,
+      "share": 0.0,
+      "place": 0.248,
+      "verdict": "only read",
+      "lean": "leans read"
+     },
+     "1|p4": {
+      "words": 2405,
+      "share": 0.438,
+      "place": 0.747,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "1|p5": {
+      "words": 604,
+      "share": 0.298,
+      "place": 0.579,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "2|p1": {
+      "words": 94,
+      "share": 0.0,
+      "place": 0.256,
+      "verdict": "only read",
+      "lean": "leans read"
+     },
+     "2|p4": {
+      "words": 1453,
+      "share": 0.409,
+      "place": 0.729,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "2|p5": {
+      "words": 672,
+      "share": 0.323,
+      "place": 0.638,
+      "verdict": "trained",
+      "lean": "leans trained"
+     }
+    }
+   },
+   "positions_rule_2": {
+    "p4 last turn": {
+     "words": 3493,
+     "above": 1455,
+     "share": 0.417,
+     "place": 0.716,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p5 last turn": {
+     "words": 1182,
+     "above": 388,
+     "share": 0.328,
+     "place": 0.611,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 first question": {
+     "words": 2741,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.243,
+     "verdict": "only read",
+     "lean": "leans read"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 2566,
+     "found": 0.623,
+     "false_alarms": 0.007,
+     "by_words": {
+      "1": [
+       1666,
+       0.533
+      ],
+      "2-4": [
+       777,
+       0.766
+      ],
+      "5-9": [
+       100,
+       0.92
+      ],
+      "10-29": [
+       19,
+       1.0
+      ],
+      "30+": [
+       4,
+       1.0
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 2843,
+     "said_right": 0.562,
+     "said_wrong": 0.002,
+     "by_words": {
+      "1": [
+       2010,
+       0.511,
+       0.0
+      ],
+      "2-4": [
+       740,
+       0.65,
+       0.009
+      ],
+      "5-9": [
+       76,
+       0.961,
+       0.0
+      ],
+      "10-29": [
+       13,
+       1.0,
+       0.0
+      ],
+      "30+": [
+       4,
+       1.0,
+       0.0
+      ]
+     }
+    },
+    "turns of the read parts": {
+     "turns": 1448,
+     "said_right": 0.117,
+     "said_wrong": 0.002,
+     "by_words": {
+      "1": [
+       906,
+       0.0,
+       0.001
+      ],
+      "2-4": [
+       473,
+       0.245,
+       0.002
+      ],
+      "5-9": [
+       58,
+       0.81,
+       0.0
+      ],
+      "10-29": [
+       5,
+       0.8,
+       0.0
+      ],
+      "30+": [
+       6,
+       0.5,
+       0.167
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 171,
+     "same_sign": 0.813,
+     "same_sign_words_shuffled": 0.815,
+     "correlation_of_halves": 0.139
+    },
+    "halves in the read parts": {
+     "texts": 117,
+     "same_sign": 0.855,
+     "same_sign_words_shuffled": 0.845,
+     "correlation_of_halves": 0.24
+    },
+    "one text, its trained words higher than its read words": {
+     "texts": 498,
+     "share": 0.869
+    }
+   }
+  },
+  "M13": {
+   "answers_rule_1": {
+    "p0a": "trained",
+    "p1": "trained",
+    "p3b": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p0a": "trained",
+    "p1": "trained",
+    "p3b": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": false,
+   "statistic": "F+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.04,
+   "false_alarms_at_the_line": 0.005004424643739892,
+   "readable_words_in_no_text": 32771,
+   "reference_rule_2": [
+    0.091,
+    0.235,
+    0.267
+   ],
+   "parts": {
+    "p0a": {
+     "words": 45,
+     "above": 12,
+     "share": 0.267,
+     "interval": [
+      0.16,
+      0.41
+     ],
+     "place": 0.657,
+     "place_error": 0.057,
+     "L": 55.703,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.579,
+     "other_axis_share": 0.333,
+     "other_axis_place": 0.732,
+     "first_look_above_zero": 0.333,
+     "t": null,
+     "t_error": null
+    },
+    "p1": {
+     "words": 260,
+     "above": 27,
+     "share": 0.104,
+     "interval": [
+      0.072,
+      0.147
+     ],
+     "place": 0.56,
+     "place_error": 0.023,
+     "L": 131.05,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.845,
+     "other_axis_share": 0.188,
+     "other_axis_place": 0.658,
+     "first_look_above_zero": 0.169,
+     "t": null,
+     "t_error": null
+    },
+    "p3b": {
+     "words": 7348,
+     "above": 735,
+     "share": 0.1,
+     "interval": [
+      0.093,
+      0.107
+     ],
+     "place": 0.521,
+     "place_error": 0.004,
+     "L": 2933.533,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.545,
+     "other_axis_share": 0.174,
+     "other_axis_place": 0.631,
+     "first_look_above_zero": 0.183,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 710,
+     "above": 37,
+     "share": 0.052,
+     "interval": [
+      0.038,
+      0.071
+     ],
+     "place": 0.439,
+     "place_error": 0.013,
+     "L": 27.924,
+     "firm_rule_1": "trained",
+     "lean": "no lean",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.438,
+     "other_axis_share": 0.1,
+     "other_axis_place": 0.543,
+     "first_look_above_zero": 0.12,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p3b first turn": {
+     "words": 724,
+     "above": 48,
+     "share": 0.066,
+     "place": 0.472,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p3b middle turns": {
+     "words": 2422,
+     "above": 130,
+     "share": 0.054,
+     "place": 0.434,
+     "verdict": "trained",
+     "lean": "no lean"
+    },
+    "p5 last turn": {
+     "words": 629,
+     "above": 30,
+     "share": 0.048,
+     "place": 0.42,
+     "verdict": "trained",
+     "lean": "leans read"
+    },
+    "p1 first question": {
+     "words": 42,
+     "above": 5,
+     "share": 0.119,
+     "place": 0.411,
+     "verdict": "trained",
+     "lean": "no lean"
+    },
+    "p1 later user turns": {
+     "words": 171,
+     "above": 18,
+     "share": 0.105,
+     "place": 0.558,
+     "verdict": "trained",
+     "lean": "leans trained"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 2164,
+     "found": 0.098,
+     "false_alarms": 0.012,
+     "by_words": {
+      "1": [
+       1307,
+       0.082
+      ],
+      "2-4": [
+       742,
+       0.097
+      ],
+      "5-9": [
+       95,
+       0.232
+      ],
+      "10-29": [
+       18,
+       0.556
+      ],
+      "30+": [
+       2,
+       1.0
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 2972,
+     "said_right": 0.08,
+     "said_wrong": 0.013,
+     "by_words": {
+      "1": [
+       2344,
+       0.059,
+       0.0
+      ],
+      "2-4": [
+       585,
+       0.137,
+       0.051
+      ],
+      "5-9": [
+       38,
+       0.395,
+       0.211
+      ],
+      "10-29": [
+       5,
+       0.8,
+       0.0
+      ],
+      "30+": [
+       0,
+       null,
+       null
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 171,
+     "same_sign": 0.649,
+     "same_sign_words_shuffled": 0.505,
+     "correlation_of_halves": 0.45
+    }
+   }
+  },
+  "M14": {
+   "answers_rule_1": {
+    "p1": "leans read",
+    "p2": "leans read",
+    "p3b": "leans read",
+    "p5": "leans read"
+   },
+   "answers_rule_2": {
+    "p1": "only read",
+    "p2": "only read",
+    "p3b": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": false,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": true,
+   "line": 0.0,
+   "false_alarms_at_the_line": 0.0,
+   "readable_words_in_no_text": 203691,
+   "reference_rule_2": [
+    0.036,
+    0.033,
+    0.033
+   ],
+   "parts": {
+    "p1": {
+     "words": 2074,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.002
+     ],
+     "place": 0.12,
+     "place_error": 0.003,
+     "L": -2288.258,
+     "firm_rule_1": "open",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.133,
+     "first_look_above_zero": 0.002,
+     "t": null,
+     "t_error": null
+    },
+    "p2": {
+     "words": 2502,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.002
+     ],
+     "place": 0.168,
+     "place_error": 0.003,
+     "L": -2264.295,
+     "firm_rule_1": "open",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.206,
+     "first_look_above_zero": 0.002,
+     "t": null,
+     "t_error": null
+    },
+    "p3b": {
+     "words": 1088,
+     "above": 19,
+     "share": 0.017,
+     "interval": [
+      0.011,
+      0.027
+     ],
+     "place": 0.315,
+     "place_error": 0.009,
+     "L": -307.967,
+     "firm_rule_1": "open",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.496,
+     "other_axis_share": 0.025,
+     "other_axis_place": 0.341,
+     "first_look_above_zero": 0.048,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 90,
+     "above": 3,
+     "share": 0.033,
+     "interval": [
+      0.011,
+      0.093
+     ],
+     "place": 0.32,
+     "place_error": 0.035,
+     "L": -19.024,
+     "firm_rule_1": "open",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.928,
+     "other_axis_share": 0.033,
+     "other_axis_place": 0.313,
+     "first_look_above_zero": 0.033,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p3b first turn": {
+     "words": 672,
+     "above": 11,
+     "share": 0.016,
+     "place": 0.327,
+     "verdict": "trained",
+     "lean": "leans read"
+    },
+    "p3b middle turns": {
+     "words": 247,
+     "above": 1,
+     "share": 0.004,
+     "place": 0.265,
+     "verdict": "open",
+     "lean": "leans read"
+    },
+    "p5 last turn": {
+     "words": 88,
+     "above": 3,
+     "share": 0.034,
+     "place": 0.322,
+     "verdict": "trained",
+     "lean": "leans read"
+    },
+    "p1 first question": {
+     "words": 1633,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.129,
+     "verdict": "only read",
+     "lean": "leans read"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 486,
+     "found": 0.08,
+     "false_alarms": 0.006,
+     "by_words": {
+      "1": [
+       342,
+       0.035
+      ],
+      "2-4": [
+       109,
+       0.138
+      ],
+      "5-9": [
+       19,
+       0.263
+      ],
+      "10-29": [
+       14,
+       0.357
+      ],
+      "30+": [
+       2,
+       1.0
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 515,
+     "said_right": 0.068,
+     "said_wrong": 0.054,
+     "by_words": {
+      "1": [
+       385,
+       0.042,
+       0.0
+      ],
+      "2-4": [
+       96,
+       0.125,
+       0.167
+      ],
+      "5-9": [
+       18,
+       0.167,
+       0.444
+      ],
+      "10-29": [
+       14,
+       0.214,
+       0.286
+      ],
+      "30+": [
+       2,
+       0.5,
+       0.0
+      ]
+     }
+    },
+    "turns of the read parts": {
+     "turns": 1710,
+     "said_right": 0.12,
+     "said_wrong": 0.0,
+     "by_words": {
+      "1": [
+       1200,
+       0.0,
+       0.0
+      ],
+      "2-4": [
+       428,
+       0.299,
+       0.0
+      ],
+      "5-9": [
+       58,
+       0.931,
+       0.0
+      ],
+      "10-29": [
+       17,
+       0.941,
+       0.0
+      ],
+      "30+": [
+       7,
+       1.0,
+       0.0
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 55,
+     "same_sign": 0.636,
+     "same_sign_words_shuffled": 0.609,
+     "correlation_of_halves": 0.38
+    },
+    "halves in the read parts": {
+     "texts": 130,
+     "same_sign": 0.977,
+     "same_sign_words_shuffled": 0.991,
+     "correlation_of_halves": 0.539
+    },
+    "one text, its trained words higher than its read words": {
+     "texts": 213,
+     "share": 0.723
+    }
+   }
+  },
+  "M15": {
+   "answers_rule_1": {
+    "p0a": "no lean",
+    "p1": "only read",
+    "p3b": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p0a": "no lean",
+    "p1": "only read",
+    "p3b": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": true,
+   "statistic": "F+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.0,
+   "false_alarms_at_the_line": 7.41399762752076e-05,
+   "readable_words_in_no_text": 40464,
+   "reference_rule_2": [
+    0.032,
+    0.089,
+    0.241
+   ],
+   "parts": {
+    "p0a": {
+     "words": 1,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.793
+     ],
+     "place": 0.158,
+     "place_error": 0.1,
+     "L": -0.777,
+     "firm_rule_1": "open",
+     "lean": "no lean",
+     "second_pass": "open",
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.332,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p1": {
+     "words": 5252,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.001
+     ],
+     "place": 0.314,
+     "place_error": 0.004,
+     "L": -3173.719,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.354,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p3b": {
+     "words": 24,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.138
+     ],
+     "place": 0.42,
+     "place_error": 0.071,
+     "L": 1.523,
+     "firm_rule_1": "open",
+     "lean": "no lean",
+     "second_pass": "trained",
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.708,
+     "first_look_above_zero": 0.042,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 14474,
+     "above": 2089,
+     "share": 0.144,
+     "interval": [
+      0.139,
+      0.15
+     ],
+     "place": 0.621,
+     "place_error": 0.003,
+     "L": 15065.428,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.0,
+     "other_axis_share": 0.057,
+     "other_axis_place": 0.789,
+     "first_look_above_zero": 0.146,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": {
+    "names": [
+     "airoboros",
+     "lm-jp-eval",
+     "translations",
+     "slimorca",
+     "ultrafeedback",
+     "airoboros_ja_new"
+    ],
+    "parts": {
+     "0|p0a": {
+      "words": 1,
+      "share": 0.0,
+      "place": 0.158,
+      "verdict": "open",
+      "lean": "no lean"
+     },
+     "0|p1": {
+      "words": 717,
+      "share": 0.0,
+      "place": 0.234,
+      "verdict": "only read",
+      "lean": "leans read"
+     },
+     "0|p3b": {
+      "words": 24,
+      "share": 0.0,
+      "place": 0.42,
+      "verdict": "open",
+      "lean": "no lean"
+     },
+     "0|p5": {
+      "words": 7327,
+      "share": 0.152,
+      "place": 0.619,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "1|p1": {
+      "words": 306,
+      "share": 0.0,
+      "place": 0.252,
+      "verdict": "only read",
+      "lean": "leans read"
+     },
+     "1|p5": {
+      "words": 2,
+      "share": 0.0,
+      "place": 0.816,
+      "verdict": "open",
+      "lean": "leans trained"
+     },
+     "2|p1": {
+      "words": 5,
+      "share": 0.0,
+      "place": 0.077,
+      "verdict": "open",
+      "lean": "leans read"
+     },
+     "3|p1": {
+      "words": 660,
+      "share": 0.0,
+      "place": 0.239,
+      "verdict": "only read",
+      "lean": "leans read"
+     },
+     "3|p5": {
+      "words": 818,
+      "share": 0.07,
+      "place": 0.605,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "4|p1": {
+      "words": 3053,
+      "share": 0.0,
+      "place": 0.378,
+      "verdict": "only read",
+      "lean": "leans read"
+     },
+     "4|p5": {
+      "words": 2726,
+      "share": 0.048,
+      "place": 0.572,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "5|p5": {
+      "words": 22,
+      "share": 0.0,
+      "place": 0.412,
+      "verdict": "open",
+      "lean": "no lean"
+     }
+    }
+   },
+   "positions_rule_2": {
+    "p3b first turn": {
+     "words": 1,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.041,
+     "verdict": "open",
+     "lean": "no lean"
+    },
+    "p3b middle turns": {
+     "words": 19,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.417,
+     "verdict": "open",
+     "lean": "no lean"
+    },
+    "p5 last turn": {
+     "words": 4175,
+     "above": 147,
+     "share": 0.035,
+     "place": 0.541,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 first question": {
+     "words": 3397,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.341,
+     "verdict": "only read",
+     "lean": "leans read"
+    },
+    "p1 later user turns": {
+     "words": 4,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.528,
+     "verdict": "open",
+     "lean": "no lean"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 1912,
+     "found": 0.16,
+     "false_alarms": 0.004,
+     "by_words": {
+      "1": [
+       1297,
+       0.12
+      ],
+      "2-4": [
+       451,
+       0.184
+      ],
+      "5-9": [
+       121,
+       0.347
+      ],
+      "10-29": [
+       32,
+       0.5
+      ],
+      "30+": [
+       11,
+       0.727
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 1913,
+     "said_right": 0.18,
+     "said_wrong": 0.012,
+     "by_words": {
+      "1": [
+       1299,
+       0.12,
+       0.0
+      ],
+      "2-4": [
+       450,
+       0.233,
+       0.02
+      ],
+      "5-9": [
+       121,
+       0.43,
+       0.107
+      ],
+      "10-29": [
+       32,
+       0.688,
+       0.0
+      ],
+      "30+": [
+       11,
+       0.818,
+       0.091
+      ]
+     }
+    },
+    "turns of the read parts": {
+     "turns": 1265,
+     "said_right": 0.103,
+     "said_wrong": 0.011,
+     "by_words": {
+      "1": [
+       801,
+       0.0,
+       0.001
+      ],
+      "2-4": [
+       312,
+       0.157,
+       0.006
+      ],
+      "5-9": [
+       98,
+       0.52,
+       0.041
+      ],
+      "10-29": [
+       45,
+       0.533,
+       0.111
+      ],
+      "30+": [
+       9,
+       0.667,
+       0.222
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 235,
+     "same_sign": 0.587,
+     "same_sign_words_shuffled": 0.531,
+     "correlation_of_halves": 0.217
+    },
+    "halves in the read parts": {
+     "texts": 204,
+     "same_sign": 0.789,
+     "same_sign_words_shuffled": 0.775,
+     "correlation_of_halves": 0.418
+    },
+    "one text, its trained words higher than its read words": {
+     "texts": 158,
+     "share": 0.785
+    }
+   }
+  },
+  "M16": {
+   "answers_rule_1": {
+    "p1": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p1": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": false,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.0,
+   "false_alarms_at_the_line": 0.0,
+   "readable_words_in_no_text": 99549,
+   "reference_rule_2": [
+    0.046,
+    0.06,
+    0.229
+   ],
+   "parts": {
+    "p1": {
+     "words": 15999,
+     "above": 1424,
+     "share": 0.089,
+     "interval": [
+      0.085,
+      0.094
+     ],
+     "place": 0.532,
+     "place_error": 0.003,
+     "L": 12536.911,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.907,
+     "other_axis_share": 0.097,
+     "other_axis_place": 0.483,
+     "first_look_above_zero": 0.114,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 4126,
+     "above": 445,
+     "share": 0.108,
+     "interval": [
+      0.099,
+      0.118
+     ],
+     "place": 0.491,
+     "place_error": 0.006,
+     "L": 2584.802,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.0,
+     "other_axis_share": 0.125,
+     "other_axis_place": 0.341,
+     "first_look_above_zero": 0.176,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p5 last turn": {
+     "words": 2027,
+     "above": 98,
+     "share": 0.048,
+     "place": 0.43,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 first question": {
+     "words": 7303,
+     "above": 370,
+     "share": 0.051,
+     "place": 0.45,
+     "verdict": "trained",
+     "lean": "leans trained"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 5954,
+     "found": 0.203,
+     "false_alarms": 0.007,
+     "by_words": {
+      "1": [
+       4181,
+       0.157
+      ],
+      "2-4": [
+       1588,
+       0.288
+      ],
+      "5-9": [
+       149,
+       0.47
+      ],
+      "10-29": [
+       33,
+       0.636
+      ],
+      "30+": [
+       3,
+       1.0
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 6342,
+     "said_right": 0.189,
+     "said_wrong": 0.02,
+     "by_words": {
+      "1": [
+       4708,
+       0.159,
+       0.0
+      ],
+      "2-4": [
+       1481,
+       0.257,
+       0.06
+      ],
+      "5-9": [
+       123,
+       0.415,
+       0.252
+      ],
+      "10-29": [
+       27,
+       0.667,
+       0.148
+      ],
+      "30+": [
+       3,
+       0.667,
+       0.333
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 256,
+     "same_sign": 0.707,
+     "same_sign_words_shuffled": 0.506,
+     "correlation_of_halves": 0.522
+    }
+   }
+  },
+  "M18": {
+   "answers_rule_1": {
+    "p0a": "only read",
+    "p0b": "no lean",
+    "p1": "only read",
+    "p2": "only read",
+    "p3b": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p0a": "only read",
+    "p0b": "no lean",
+    "p1": "only read",
+    "p2": "only read",
+    "p3b": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": false,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.0,
+   "false_alarms_at_the_line": 0.0,
+   "readable_words_in_no_text": 109548,
+   "reference_rule_2": [
+    0.15,
+    0.159,
+    0.37
+   ],
+   "parts": {
+    "p0a": {
+     "words": 27,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.125
+     ],
+     "place": 0.209,
+     "place_error": 0.061,
+     "L": -28.78,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.188,
+     "first_look_above_zero": 0.037,
+     "t": null,
+     "t_error": null
+    },
+    "p0b": {
+     "words": 1,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.793
+     ],
+     "place": 0.781,
+     "place_error": 0.1,
+     "L": 0.781,
+     "firm_rule_1": "open",
+     "lean": "no lean",
+     "second_pass": null,
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.217,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p1": {
+     "words": 521,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.007
+     ],
+     "place": 0.136,
+     "place_error": 0.008,
+     "L": -547.717,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.14,
+     "first_look_above_zero": 0.01,
+     "t": null,
+     "t_error": null
+    },
+    "p2": {
+     "words": 10194,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.0
+     ],
+     "place": 0.217,
+     "place_error": 0.002,
+     "L": -8610.994,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.211,
+     "first_look_above_zero": 0.005,
+     "t": null,
+     "t_error": null
+    },
+    "p3b": {
+     "words": 256,
+     "above": 51,
+     "share": 0.199,
+     "interval": [
+      0.155,
+      0.252
+     ],
+     "place": 0.55,
+     "place_error": 0.027,
+     "L": 239.496,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.0,
+     "other_axis_share": 0.203,
+     "other_axis_place": 0.488,
+     "first_look_above_zero": 0.254,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 346,
+     "above": 57,
+     "share": 0.165,
+     "interval": [
+      0.129,
+      0.207
+     ],
+     "place": 0.537,
+     "place_error": 0.022,
+     "L": 286.321,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.973,
+     "other_axis_share": 0.173,
+     "other_axis_place": 0.466,
+     "first_look_above_zero": 0.22,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p3b first turn": {
+     "words": 4,
+     "above": 2,
+     "share": 0.5,
+     "place": 0.564,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p3b middle turns": {
+     "words": 139,
+     "above": 21,
+     "share": 0.151,
+     "place": 0.499,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p5 last turn": {
+     "words": 240,
+     "above": 36,
+     "share": 0.15,
+     "place": 0.509,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 first question": {
+     "words": 209,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.141,
+     "verdict": "only read",
+     "lean": "leans read"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 328,
+     "found": 0.274,
+     "false_alarms": 0.006,
+     "by_words": {
+      "1": [
+       286,
+       0.245
+      ],
+      "2-4": [
+       42,
+       0.476
+      ],
+      "5-9": [
+       0,
+       null
+      ],
+      "10-29": [
+       0,
+       null
+      ],
+      "30+": [
+       0,
+       null
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 345,
+     "said_right": 0.252,
+     "said_wrong": 0.0,
+     "by_words": {
+      "1": [
+       315,
+       0.241,
+       0.0
+      ],
+      "2-4": [
+       30,
+       0.367,
+       0.0
+      ],
+      "5-9": [
+       0,
+       null,
+       null
+      ],
+      "10-29": [
+       0,
+       null,
+       null
+      ],
+      "30+": [
+       0,
+       null,
+       null
+      ]
+     }
+    },
+    "turns of the read parts": {
+     "turns": 906,
+     "said_right": 0.151,
+     "said_wrong": 0.003,
+     "by_words": {
+      "1": [
+       565,
+       0.0,
+       0.0
+      ],
+      "2-4": [
+       246,
+       0.232,
+       0.008
+      ],
+      "5-9": [
+       58,
+       0.759,
+       0.0
+      ],
+      "10-29": [
+       32,
+       1.0,
+       0.0
+      ],
+      "30+": [
+       5,
+       0.8,
+       0.2
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 1,
+     "same_sign": 1.0,
+     "same_sign_words_shuffled": 0.6,
+     "correlation_of_halves": null
+    },
+    "halves in the read parts": {
+     "texts": 142,
+     "same_sign": 0.908,
+     "same_sign_words_shuffled": 0.899,
+     "correlation_of_halves": 0.22
+    },
+    "one text, its trained words higher than its read words": {
+     "texts": 93,
+     "share": 0.731
+    }
+   }
+  },
+  "M19": {
+   "answers_rule_1": {
+    "p0t": "trained",
+    "p1": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p0t": "trained",
+    "p1": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": true,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.001,
+   "false_alarms_at_the_line": 0.0050012379301807375,
+   "readable_words_in_no_text": 80780,
+   "reference_rule_2": [
+    0.517,
+    0.717,
+    0.81
+   ],
+   "parts": {
+    "p0t": {
+     "words": 549,
+     "above": 319,
+     "share": 0.581,
+     "interval": [
+      0.539,
+      0.622
+     ],
+     "place": 0.835,
+     "place_error": 0.012,
+     "L": 1361.697,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.0,
+     "other_axis_share": 0.06,
+     "other_axis_place": 0.527,
+     "first_look_above_zero": 0.104,
+     "t": null,
+     "t_error": null
+    },
+    "p1": {
+     "words": 107,
+     "above": 28,
+     "share": 0.262,
+     "interval": [
+      0.188,
+      0.352
+     ],
+     "place": 0.61,
+     "place_error": 0.037,
+     "L": 108.107,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.491,
+     "other_axis_share": 0.028,
+     "other_axis_place": 0.433,
+     "first_look_above_zero": 0.103,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 18291,
+     "above": 5958,
+     "share": 0.326,
+     "interval": [
+      0.319,
+      0.333
+     ],
+     "place": 0.697,
+     "place_error": 0.003,
+     "L": 26076.376,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.496,
+     "other_axis_share": 0.079,
+     "other_axis_place": 0.545,
+     "first_look_above_zero": 0.272,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p5 last turn": {
+     "words": 7073,
+     "above": 1921,
+     "share": 0.272,
+     "place": 0.651,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 first question": {
+     "words": 12,
+     "above": 4,
+     "share": 0.333,
+     "place": 0.641,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 later user turns": {
+     "words": 87,
+     "above": 21,
+     "share": 0.241,
+     "place": 0.587,
+     "verdict": "trained",
+     "lean": "leans trained"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 3126,
+     "found": 0.448,
+     "false_alarms": 0.007,
+     "by_words": {
+      "1": [
+       1274,
+       0.29
+      ],
+      "2-4": [
+       1488,
+       0.5
+      ],
+      "5-9": [
+       337,
+       0.774
+      ],
+      "10-29": [
+       27,
+       0.926
+      ],
+      "30+": [
+       0,
+       null
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 5992,
+     "said_right": 0.322,
+     "said_wrong": 0.002,
+     "by_words": {
+      "1": [
+       4914,
+       0.278,
+       0.0
+      ],
+      "2-4": [
+       1029,
+       0.501,
+       0.01
+      ],
+      "5-9": [
+       45,
+       0.867,
+       0.0
+      ],
+      "10-29": [
+       4,
+       1.0,
+       0.0
+      ],
+      "30+": [
+       0,
+       null,
+       null
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 561,
+     "same_sign": 0.711,
+     "same_sign_words_shuffled": 0.695,
+     "correlation_of_halves": 0.17
+    }
+   }
+  },
+  "M20": {
+   "answers_rule_1": {
+    "p0a": "only read",
+    "p1": "only read",
+    "p2": "only read",
+    "p3a": "trained",
+    "p3b": "trained",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p0a": "only read",
+    "p1": "only read",
+    "p2": "only read",
+    "p3a": "trained",
+    "p3b": "trained",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": true,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.0,
+   "false_alarms_at_the_line": 6.61678015447174e-05,
+   "readable_words_in_no_text": 166244,
+   "reference_rule_2": [
+    0.194,
+    0.211,
+    0.211
+   ],
+   "parts": {
+    "p0a": {
+     "words": 86,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.043
+     ],
+     "place": 0.21,
+     "place_error": 0.031,
+     "L": -89.114,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.272,
+     "first_look_above_zero": 0.012,
+     "t": null,
+     "t_error": null
+    },
+    "p1": {
+     "words": 157,
+     "above": 1,
+     "share": 0.006,
+     "interval": [
+      0.001,
+      0.035
+     ],
+     "place": 0.399,
+     "place_error": 0.024,
+     "L": -33.493,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.032,
+     "other_axis_share": 0.006,
+     "other_axis_place": 0.556,
+     "first_look_above_zero": 0.019,
+     "t": null,
+     "t_error": null
+    },
+    "p2": {
+     "words": 8377,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.0
+     ],
+     "place": 0.186,
+     "place_error": 0.002,
+     "L": -7128.399,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.316,
+     "first_look_above_zero": 0.004,
+     "t": null,
+     "t_error": null
+    },
+    "p3a": {
+     "words": 3809,
+     "above": 760,
+     "share": 0.2,
+     "interval": [
+      0.187,
+      0.213
+     ],
+     "place": 0.695,
+     "place_error": 0.006,
+     "L": 6959.33,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.985,
+     "other_axis_share": 0.187,
+     "other_axis_place": 0.755,
+     "first_look_above_zero": 0.269,
+     "t": null,
+     "t_error": null
+    },
+    "p3b": {
+     "words": 1094,
+     "above": 230,
+     "share": 0.21,
+     "interval": [
+      0.187,
+      0.235
+     ],
+     "place": 0.665,
+     "place_error": 0.012,
+     "L": 1848.65,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.034,
+     "other_axis_share": 0.19,
+     "other_axis_place": 0.73,
+     "first_look_above_zero": 0.277,
+     "t": null,
+     "t_error": null
+    },
+    "p4": {
+     "words": 20,
+     "above": 6,
+     "share": 0.3,
+     "interval": [
+      0.145,
+      0.519
+     ],
+     "place": 0.685,
+     "place_error": 0.088,
+     "L": 38.512,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.543,
+     "other_axis_share": 0.25,
+     "other_axis_place": 0.742,
+     "first_look_above_zero": 0.3,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 38,
+     "above": 8,
+     "share": 0.211,
+     "interval": [
+      0.111,
+      0.363
+     ],
+     "place": 0.649,
+     "place_error": 0.063,
+     "L": 63.787,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.07,
+     "other_axis_share": 0.158,
+     "other_axis_place": 0.708,
+     "first_look_above_zero": 0.342,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p3a middle turns": {
+     "words": 2420,
+     "above": 483,
+     "share": 0.2,
+     "place": 0.685,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p3b middle turns": {
+     "words": 656,
+     "above": 151,
+     "share": 0.23,
+     "place": 0.646,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p4 last turn": {
+     "words": 20,
+     "above": 6,
+     "share": 0.3,
+     "place": 0.685,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p5 last turn": {
+     "words": 36,
+     "above": 7,
+     "share": 0.194,
+     "place": 0.648,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 first question": {
+     "words": 119,
+     "above": 1,
+     "share": 0.008,
+     "place": 0.44,
+     "verdict": "only read",
+     "lean": "leans read"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 1306,
+     "found": 0.522,
+     "false_alarms": 0.012,
+     "by_words": {
+      "1": [
+       882,
+       0.446
+      ],
+      "2-4": [
+       351,
+       0.632
+      ],
+      "5-9": [
+       43,
+       0.86
+      ],
+      "10-29": [
+       18,
+       1.0
+      ],
+      "30+": [
+       12,
+       1.0
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 1691,
+     "said_right": 0.469,
+     "said_wrong": 0.005,
+     "by_words": {
+      "1": [
+       1381,
+       0.429,
+       0.0
+      ],
+      "2-4": [
+       254,
+       0.587,
+       0.031
+      ],
+      "5-9": [
+       30,
+       0.867,
+       0.033
+      ],
+      "10-29": [
+       20,
+       0.95,
+       0.0
+      ],
+      "30+": [
+       6,
+       1.0,
+       0.0
+      ]
+     }
+    },
+    "turns of the read parts": {
+     "turns": 1429,
+     "said_right": 0.097,
+     "said_wrong": 0.002,
+     "by_words": {
+      "1": [
+       980,
+       0.0,
+       0.002
+      ],
+      "2-4": [
+       362,
+       0.185,
+       0.003
+      ],
+      "5-9": [
+       65,
+       0.8,
+       0.0
+      ],
+      "10-29": [
+       21,
+       0.905,
+       0.0
+      ],
+      "30+": [
+       1,
+       1.0,
+       0.0
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 98,
+     "same_sign": 0.796,
+     "same_sign_words_shuffled": 0.84,
+     "correlation_of_halves": 0.302
+    },
+    "halves in the read parts": {
+     "texts": 171,
+     "same_sign": 0.901,
+     "same_sign_words_shuffled": 0.912,
+     "correlation_of_halves": 0.292
+    },
+    "one text, its trained words higher than its read words": {
+     "texts": 308,
+     "share": 0.844
+    }
+   }
+  },
+  "M21": {
+   "answers_rule_1": {
+    "p0a": "no lean",
+    "p0b": "no lean",
+    "p1": "only read",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p0a": "no lean",
+    "p0b": "no lean",
+    "p1": "only read",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": false,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.0,
+   "false_alarms_at_the_line": 0.0,
+   "readable_words_in_no_text": 120973,
+   "reference_rule_2": [
+    0.1,
+    0.096,
+    0.167
+   ],
+   "parts": {
+    "p0a": {
+     "words": 1,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.793
+     ],
+     "place": 0.249,
+     "place_error": 0.1,
+     "L": -0.777,
+     "firm_rule_1": "open",
+     "lean": "no lean",
+     "second_pass": null,
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.489,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p0b": {
+     "words": 1,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.793
+     ],
+     "place": 0.17,
+     "place_error": 0.1,
+     "L": -0.777,
+     "firm_rule_1": "open",
+     "lean": "no lean",
+     "second_pass": null,
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.784,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p1": {
+     "words": 142,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.026
+     ],
+     "place": 0.215,
+     "place_error": 0.021,
+     "L": -124.357,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.287,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p4": {
+     "words": 9627,
+     "above": 1041,
+     "share": 0.108,
+     "interval": [
+      0.102,
+      0.114
+     ],
+     "place": 0.647,
+     "place_error": 0.004,
+     "L": 10967.18,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.0,
+     "other_axis_share": 0.127,
+     "other_axis_place": 0.684,
+     "first_look_above_zero": 0.126,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 1274,
+     "above": 118,
+     "share": 0.093,
+     "interval": [
+      0.078,
+      0.11
+     ],
+     "place": 0.591,
+     "place_error": 0.01,
+     "L": 1048.115,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.9,
+     "other_axis_share": 0.114,
+     "other_axis_place": 0.652,
+     "first_look_above_zero": 0.111,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p4 last turn": {
+     "words": 5408,
+     "above": 537,
+     "share": 0.099,
+     "place": 0.618,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p5 last turn": {
+     "words": 917,
+     "above": 70,
+     "share": 0.076,
+     "place": 0.562,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 first question": {
+     "words": 50,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.178,
+     "verdict": "open",
+     "lean": "leans read"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 1969,
+     "found": 0.344,
+     "false_alarms": 0.01,
+     "by_words": {
+      "1": [
+       839,
+       0.173
+      ],
+      "2-4": [
+       779,
+       0.375
+      ],
+      "5-9": [
+       247,
+       0.595
+      ],
+      "10-29": [
+       96,
+       0.896
+      ],
+      "30+": [
+       8,
+       1.0
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 2288,
+     "said_right": 0.32,
+     "said_wrong": 0.01,
+     "by_words": {
+      "1": [
+       1144,
+       0.16,
+       0.0
+      ],
+      "2-4": [
+       824,
+       0.383,
+       0.012
+      ],
+      "5-9": [
+       235,
+       0.672,
+       0.038
+      ],
+      "10-29": [
+       79,
+       0.873,
+       0.051
+      ],
+      "30+": [
+       6,
+       1.0,
+       0.0
+      ]
+     }
+    },
+    "turns of the read parts": {
+     "turns": 42,
+     "said_right": 0.024,
+     "said_wrong": 0.0,
+     "by_words": {
+      "1": [
+       35,
+       0.0,
+       0.0
+      ],
+      "2-4": [
+       7,
+       0.143,
+       0.0
+      ],
+      "5-9": [
+       0,
+       null,
+       null
+      ],
+      "10-29": [
+       0,
+       null,
+       null
+      ],
+      "30+": [
+       0,
+       null,
+       null
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 457,
+     "same_sign": 0.678,
+     "same_sign_words_shuffled": 0.665,
+     "correlation_of_halves": 0.143
+    },
+    "halves in the read parts": {
+     "texts": 0,
+     "same_sign": null,
+     "same_sign_words_shuffled": null,
+     "correlation_of_halves": null
+    },
+    "one text, its trained words higher than its read words": {
+     "texts": 32,
+     "share": 0.938
+    }
+   }
+  },
+  "M22": {
+   "answers_rule_1": {
+    "p0a": "no lean",
+    "p0b": "no lean",
+    "p1": "only read",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p0a": "no lean",
+    "p0b": "no lean",
+    "p1": "only read",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": false,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.0,
+   "false_alarms_at_the_line": 0.0,
+   "readable_words_in_no_text": 122578,
+   "reference_rule_2": [
+    0.244,
+    0.246,
+    0.341
+   ],
+   "parts": {
+    "p0a": {
+     "words": 3,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.562
+     ],
+     "place": 0.256,
+     "place_error": 0.058,
+     "L": -1.609,
+     "firm_rule_1": "open",
+     "lean": "no lean",
+     "second_pass": null,
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.572,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p0b": {
+     "words": 2,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.658
+     ],
+     "place": 0.733,
+     "place_error": 0.159,
+     "L": 1.726,
+     "firm_rule_1": "open",
+     "lean": "no lean",
+     "second_pass": null,
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.633,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p1": {
+     "words": 527,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.007
+     ],
+     "place": 0.185,
+     "place_error": 0.008,
+     "L": -487.45,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.3,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p4": {
+     "words": 6270,
+     "above": 1609,
+     "share": 0.257,
+     "interval": [
+      0.246,
+      0.268
+     ],
+     "place": 0.697,
+     "place_error": 0.005,
+     "L": 11099.87,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.0,
+     "other_axis_share": 0.281,
+     "other_axis_place": 0.735,
+     "first_look_above_zero": 0.268,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 916,
+     "above": 170,
+     "share": 0.186,
+     "interval": [
+      0.162,
+      0.212
+     ],
+     "place": 0.61,
+     "place_error": 0.013,
+     "L": 1149.965,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.746,
+     "other_axis_share": 0.203,
+     "other_axis_place": 0.669,
+     "first_look_above_zero": 0.219,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p4 last turn": {
+     "words": 4070,
+     "above": 987,
+     "share": 0.243,
+     "place": 0.666,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p5 last turn": {
+     "words": 740,
+     "above": 124,
+     "share": 0.168,
+     "place": 0.586,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 first question": {
+     "words": 458,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.192,
+     "verdict": "only read",
+     "lean": "leans read"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 888,
+     "found": 0.653,
+     "false_alarms": 0.01,
+     "by_words": {
+      "1": [
+       158,
+       0.342
+      ],
+      "2-4": [
+       369,
+       0.572
+      ],
+      "5-9": [
+       239,
+       0.82
+      ],
+      "10-29": [
+       115,
+       0.974
+      ],
+      "30+": [
+       7,
+       1.0
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 1285,
+     "said_right": 0.536,
+     "said_wrong": 0.015,
+     "by_words": {
+      "1": [
+       458,
+       0.321,
+       0.0
+      ],
+      "2-4": [
+       528,
+       0.54,
+       0.025
+      ],
+      "5-9": [
+       207,
+       0.812,
+       0.024
+      ],
+      "10-29": [
+       86,
+       0.965,
+       0.012
+      ],
+      "30+": [
+       6,
+       1.0,
+       0.0
+      ]
+     }
+    },
+    "turns of the read parts": {
+     "turns": 279,
+     "said_right": 0.111,
+     "said_wrong": 0.0,
+     "by_words": {
+      "1": [
+       190,
+       0.0,
+       0.0
+      ],
+      "2-4": [
+       81,
+       0.284,
+       0.0
+      ],
+      "5-9": [
+       7,
+       1.0,
+       0.0
+      ],
+      "10-29": [
+       1,
+       1.0,
+       0.0
+      ],
+      "30+": [
+       0,
+       null,
+       null
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 391,
+     "same_sign": 0.765,
+     "same_sign_words_shuffled": 0.78,
+     "correlation_of_halves": 0.204
+    },
+    "halves in the read parts": {
+     "texts": 17,
+     "same_sign": 0.941,
+     "same_sign_words_shuffled": 0.935,
+     "correlation_of_halves": 0.284
+    },
+    "one text, its trained words higher than its read words": {
+     "texts": 254,
+     "share": 0.906
+    }
+   }
+  },
+  "M23": {
+   "answers_rule_1": {
+    "p0a": "no lean",
+    "p0b": "no lean",
+    "p1": "only read",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p0a": "no lean",
+    "p0b": "no lean",
+    "p1": "only read",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": true,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.0,
+   "false_alarms_at_the_line": 0.0001391691601141187,
+   "readable_words_in_no_text": 100597,
+   "reference_rule_2": [
+    0.291,
+    0.34,
+    0.438
+   ],
+   "parts": {
+    "p0a": {
+     "words": 3,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.562
+     ],
+     "place": 0.283,
+     "place_error": 0.146,
+     "L": -2.815,
+     "firm_rule_1": "open",
+     "lean": "no lean",
+     "second_pass": "open",
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.228,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p0b": {
+     "words": 1,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.793
+     ],
+     "place": 0.149,
+     "place_error": 0.1,
+     "L": -0.777,
+     "firm_rule_1": "open",
+     "lean": "no lean",
+     "second_pass": null,
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.169,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p1": {
+     "words": 4792,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.001
+     ],
+     "place": 0.248,
+     "place_error": 0.004,
+     "L": -3730.295,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.246,
+     "first_look_above_zero": 0.006,
+     "t": null,
+     "t_error": null
+    },
+    "p4": {
+     "words": 6119,
+     "above": 2149,
+     "share": 0.351,
+     "interval": [
+      0.339,
+      0.363
+     ],
+     "place": 0.654,
+     "place_error": 0.005,
+     "L": 9272.887,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.0,
+     "other_axis_share": 0.347,
+     "other_axis_place": 0.597,
+     "first_look_above_zero": 0.351,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 1664,
+     "above": 450,
+     "share": 0.27,
+     "interval": [
+      0.25,
+      0.292
+     ],
+     "place": 0.575,
+     "place_error": 0.01,
+     "L": 1756.267,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.838,
+     "other_axis_share": 0.253,
+     "other_axis_place": 0.522,
+     "first_look_above_zero": 0.303,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": {
+    "names": [
+     "mathematics (question starts with 'Return your final response within \\boxed')",
+     "programming (question starts with 'Generate an executable Python function')",
+     "science and puzzles (all others)"
+    ],
+    "parts": {
+     "0|p1": {
+      "words": 265,
+      "share": 0.0,
+      "place": 0.2,
+      "verdict": "only read",
+      "lean": "leans read"
+     },
+     "0|p4": {
+      "words": 1160,
+      "share": 0.359,
+      "place": 0.656,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "0|p5": {
+      "words": 221,
+      "share": 0.29,
+      "place": 0.628,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "1|p1": {
+      "words": 4275,
+      "share": 0.0,
+      "place": 0.255,
+      "verdict": "only read",
+      "lean": "leans read"
+     },
+     "1|p4": {
+      "words": 2406,
+      "share": 0.376,
+      "place": 0.653,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "1|p5": {
+      "words": 605,
+      "share": 0.284,
+      "place": 0.543,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "2|p1": {
+      "words": 94,
+      "share": 0.0,
+      "place": 0.248,
+      "verdict": "only read",
+      "lean": "leans read"
+     },
+     "2|p4": {
+      "words": 1453,
+      "share": 0.284,
+      "place": 0.629,
+      "verdict": "trained",
+      "lean": "leans trained"
+     },
+     "2|p5": {
+      "words": 674,
+      "share": 0.239,
+      "place": 0.562,
+      "verdict": "trained",
+      "lean": "leans trained"
+     }
+    }
+   },
+   "positions_rule_2": {
+    "p4 last turn": {
+     "words": 3492,
+     "above": 1130,
+     "share": 0.324,
+     "place": 0.632,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p5 last turn": {
+     "words": 1185,
+     "above": 309,
+     "share": 0.261,
+     "place": 0.553,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 first question": {
+     "words": 2748,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.255,
+     "verdict": "only read",
+     "lean": "leans read"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 2566,
+     "found": 0.448,
+     "false_alarms": 0.004,
+     "by_words": {
+      "1": [
+       1666,
+       0.348
+      ],
+      "2-4": [
+       777,
+       0.6
+      ],
+      "5-9": [
+       100,
+       0.81
+      ],
+      "10-29": [
+       19,
+       1.0
+      ],
+      "30+": [
+       4,
+       1.0
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 2843,
+     "said_right": 0.398,
+     "said_wrong": 0.008,
+     "by_words": {
+      "1": [
+       2010,
+       0.336,
+       0.0
+      ],
+      "2-4": [
+       740,
+       0.515,
+       0.026
+      ],
+      "5-9": [
+       76,
+       0.789,
+       0.066
+      ],
+      "10-29": [
+       13,
+       0.923,
+       0.0
+      ],
+      "30+": [
+       4,
+       1.0,
+       0.0
+      ]
+     }
+    },
+    "turns of the read parts": {
+     "turns": 1452,
+     "said_right": 0.114,
+     "said_wrong": 0.001,
+     "by_words": {
+      "1": [
+       910,
+       0.0,
+       0.0
+      ],
+      "2-4": [
+       473,
+       0.243,
+       0.002
+      ],
+      "5-9": [
+       58,
+       0.741,
+       0.0
+      ],
+      "10-29": [
+       5,
+       0.8,
+       0.0
+      ],
+      "30+": [
+       6,
+       0.5,
+       0.0
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 171,
+     "same_sign": 0.719,
+     "same_sign_words_shuffled": 0.683,
+     "correlation_of_halves": 0.283
+    },
+    "halves in the read parts": {
+     "texts": 118,
+     "same_sign": 0.839,
+     "same_sign_words_shuffled": 0.836,
+     "correlation_of_halves": 0.249
+    },
+    "one text, its trained words higher than its read words": {
+     "texts": 498,
+     "share": 0.833
+    }
+   }
+  },
+  "M24": {
+   "answers_rule_1": {
+    "p0a": "no lean",
+    "p0b": "no lean",
+    "p1": "only read",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p0a": "no lean",
+    "p0b": "no lean",
+    "p1": "only read",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": true,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.0,
+   "false_alarms_at_the_line": 0.0005464947485270259,
+   "readable_words_in_no_text": 117110,
+   "reference_rule_2": [
+    0.327,
+    0.349,
+    0.444
+   ],
+   "parts": {
+    "p0a": {
+     "words": 4,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.49
+     ],
+     "place": 0.324,
+     "place_error": 0.16,
+     "L": -1.881,
+     "firm_rule_1": "open",
+     "lean": "no lean",
+     "second_pass": null,
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.39,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p0b": {
+     "words": 3,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.562
+     ],
+     "place": 0.152,
+     "place_error": 0.087,
+     "L": -2.662,
+     "firm_rule_1": "open",
+     "lean": "no lean",
+     "second_pass": null,
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.156,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    },
+    "p1": {
+     "words": 844,
+     "above": 1,
+     "share": 0.001,
+     "interval": [
+      0.0,
+      0.007
+     ],
+     "place": 0.244,
+     "place_error": 0.01,
+     "L": -801.08,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.003,
+     "other_axis_share": 0.001,
+     "other_axis_place": 0.161,
+     "first_look_above_zero": 0.069,
+     "t": null,
+     "t_error": null
+    },
+    "p4": {
+     "words": 5371,
+     "above": 2009,
+     "share": 0.374,
+     "interval": [
+      0.361,
+      0.387
+     ],
+     "place": 0.621,
+     "place_error": 0.006,
+     "L": 7085.117,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.0,
+     "other_axis_share": 0.352,
+     "other_axis_place": 0.509,
+     "first_look_above_zero": 0.364,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 415,
+     "above": 115,
+     "share": 0.277,
+     "interval": [
+      0.236,
+      0.322
+     ],
+     "place": 0.526,
+     "place_error": 0.022,
+     "L": 319.968,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.81,
+     "other_axis_share": 0.275,
+     "other_axis_place": 0.433,
+     "first_look_above_zero": 0.311,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p4 last turn": {
+     "words": 2738,
+     "above": 952,
+     "share": 0.348,
+     "place": 0.619,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p5 last turn": {
+     "words": 330,
+     "above": 84,
+     "share": 0.255,
+     "place": 0.503,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 first question": {
+     "words": 650,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.266,
+     "verdict": "only read",
+     "lean": "leans read"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 1461,
+     "found": 0.51,
+     "false_alarms": 0.006,
+     "by_words": {
+      "1": [
+       777,
+       0.346
+      ],
+      "2-4": [
+       569,
+       0.649
+      ],
+      "5-9": [
+       105,
+       0.924
+      ],
+      "10-29": [
+       10,
+       1.0
+      ],
+      "30+": [
+       0,
+       null
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 1610,
+     "said_right": 0.427,
+     "said_wrong": 0.034,
+     "by_words": {
+      "1": [
+       951,
+       0.349,
+       0.0
+      ],
+      "2-4": [
+       563,
+       0.49,
+       0.085
+      ],
+      "5-9": [
+       88,
+       0.807,
+       0.068
+      ],
+      "10-29": [
+       8,
+       1.0,
+       0.0
+      ],
+      "30+": [
+       0,
+       null,
+       null
+      ]
+     }
+    },
+    "turns of the read parts": {
+     "turns": 385,
+     "said_right": 0.125,
+     "said_wrong": 0.0,
+     "by_words": {
+      "1": [
+       256,
+       0.0,
+       0.0
+      ],
+      "2-4": [
+       115,
+       0.33,
+       0.0
+      ],
+      "5-9": [
+       12,
+       0.667,
+       0.0
+      ],
+      "10-29": [
+       2,
+       1.0,
+       0.0
+      ],
+      "30+": [
+       0,
+       null,
+       null
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 186,
+     "same_sign": 0.742,
+     "same_sign_words_shuffled": 0.626,
+     "correlation_of_halves": 0.127
+    },
+    "halves in the read parts": {
+     "texts": 27,
+     "same_sign": 0.852,
+     "same_sign_words_shuffled": 0.815,
+     "correlation_of_halves": 0.146
+    },
+    "one text, its trained words higher than its read words": {
+     "texts": 230,
+     "share": 0.813
+    }
+   }
+  },
+  "M25": {
+   "answers_rule_1": {
+    "p1": "only read",
+    "p2": "only read",
+    "p3b": "trained",
+    "p5": "leans read"
+   },
+   "answers_rule_2": {
+    "p1": "only read",
+    "p2": "only read",
+    "p3b": "trained",
+    "p5": "leans read"
+   },
+   "rule_2_blind": true,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.007,
+   "false_alarms_at_the_line": 0.005008020293206998,
+   "readable_words_in_no_text": 107228,
+   "reference_rule_2": [
+    0.016,
+    0.034,
+    0.096
+   ],
+   "parts": {
+    "p1": {
+     "words": 85,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.043
+     ],
+     "place": 0.112,
+     "place_error": 0.022,
+     "L": -121.793,
+     "firm_rule_1": "open",
+     "lean": "leans read",
+     "second_pass": "only read",
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.09,
+     "first_look_above_zero": 0.035,
+     "t": null,
+     "t_error": null
+    },
+    "p2": {
+     "words": 14365,
+     "above": 18,
+     "share": 0.001,
+     "interval": [
+      0.001,
+      0.002
+     ],
+     "place": 0.254,
+     "place_error": 0.002,
+     "L": -11996.822,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.02,
+     "other_axis_share": 0.002,
+     "other_axis_place": 0.289,
+     "first_look_above_zero": 0.142,
+     "t": null,
+     "t_error": null
+    },
+    "p3b": {
+     "words": 1323,
+     "above": 46,
+     "share": 0.035,
+     "interval": [
+      0.026,
+      0.046
+     ],
+     "place": 0.221,
+     "place_error": 0.008,
+     "L": -1157.818,
+     "firm_rule_1": "trained",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.0,
+     "other_axis_share": 0.023,
+     "other_axis_place": 0.223,
+     "first_look_above_zero": 0.1,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 36,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.096
+     ],
+     "place": 0.155,
+     "place_error": 0.031,
+     "L": -40.7,
+     "firm_rule_1": "open",
+     "lean": "leans read",
+     "second_pass": "open",
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.147,
+     "first_look_above_zero": 0.056,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p3b first turn": {
+     "words": 19,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.179,
+     "verdict": "open",
+     "lean": "leans read"
+    },
+    "p3b middle turns": {
+     "words": 649,
+     "above": 11,
+     "share": 0.017,
+     "place": 0.219,
+     "verdict": "open",
+     "lean": "leans read"
+    },
+    "p5 last turn": {
+     "words": 34,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.162,
+     "verdict": "open",
+     "lean": "leans read"
+    },
+    "p1 first question": {
+     "words": 16,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.092,
+     "verdict": "open",
+     "lean": "leans read"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 533,
+     "found": 0.019,
+     "false_alarms": 0.004,
+     "by_words": {
+      "1": [
+       450,
+       0.013
+      ],
+      "2-4": [
+       81,
+       0.049
+      ],
+      "5-9": [
+       1,
+       0.0
+      ],
+      "10-29": [
+       1,
+       0.0
+      ],
+      "30+": [
+       0,
+       null
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 600,
+     "said_right": 0.017,
+     "said_wrong": 0.008,
+     "by_words": {
+      "1": [
+       561,
+       0.012,
+       0.0
+      ],
+      "2-4": [
+       38,
+       0.079,
+       0.132
+      ],
+      "5-9": [
+       0,
+       null,
+       null
+      ],
+      "10-29": [
+       1,
+       0.0,
+       0.0
+      ],
+      "30+": [
+       0,
+       null,
+       null
+      ]
+     }
+    },
+    "turns of the read parts": {
+     "turns": 1403,
+     "said_right": 0.146,
+     "said_wrong": 0.001,
+     "by_words": {
+      "1": [
+       887,
+       0.0,
+       0.0
+      ],
+      "2-4": [
+       375,
+       0.243,
+       0.0
+      ],
+      "5-9": [
+       87,
+       0.77,
+       0.0
+      ],
+      "10-29": [
+       45,
+       0.844,
+       0.022
+      ],
+      "30+": [
+       9,
+       1.0,
+       0.0
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 8,
+     "same_sign": 0.75,
+     "same_sign_words_shuffled": 0.8,
+     "correlation_of_halves": 0.706
+    },
+    "halves in the read parts": {
+     "texts": 223,
+     "same_sign": 0.857,
+     "same_sign_words_shuffled": 0.831,
+     "correlation_of_halves": 0.237
+    },
+    "one text, its trained words higher than its read words": {
+     "texts": 147,
+     "share": 0.381
+    }
+   }
+  },
+  "M26": {
+   "answers_rule_1": {
+    "p1": "leans read",
+    "p2": "leans read",
+    "p3b": "leans read",
+    "p5": "leans read"
+   },
+   "answers_rule_2": {
+    "p1": "only read",
+    "p2": "only read",
+    "p3b": "trained",
+    "p5": "leans read"
+   },
+   "rule_2_blind": true,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": true,
+   "line": 0.0,
+   "false_alarms_at_the_line": 0.0,
+   "readable_words_in_no_text": 203456,
+   "reference_rule_2": [
+    0.004,
+    0.016,
+    0.047
+   ],
+   "parts": {
+    "p1": {
+     "words": 2102,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.002
+     ],
+     "place": 0.093,
+     "place_error": 0.003,
+     "L": -2706.246,
+     "firm_rule_1": "open",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.112,
+     "first_look_above_zero": 0.007,
+     "t": null,
+     "t_error": null
+    },
+    "p2": {
+     "words": 3183,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.001
+     ],
+     "place": 0.149,
+     "place_error": 0.003,
+     "L": -3158.82,
+     "firm_rule_1": "open",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.18,
+     "first_look_above_zero": 0.018,
+     "t": null,
+     "t_error": null
+    },
+    "p3b": {
+     "words": 1003,
+     "above": 13,
+     "share": 0.013,
+     "interval": [
+      0.008,
+      0.022
+     ],
+     "place": 0.181,
+     "place_error": 0.008,
+     "L": -868.528,
+     "firm_rule_1": "open",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.0,
+     "other_axis_share": 0.016,
+     "other_axis_place": 0.18,
+     "first_look_above_zero": 0.033,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 6,
+     "above": 0,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.39
+     ],
+     "place": 0.081,
+     "place_error": 0.041,
+     "L": -7.989,
+     "firm_rule_1": "open",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "open",
+     "ratio_rule_2": 0.0,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.095,
+     "first_look_above_zero": 0.0,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p3b first turn": {
+     "words": 42,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.271,
+     "verdict": "open",
+     "lean": "leans read"
+    },
+    "p3b middle turns": {
+     "words": 568,
+     "above": 3,
+     "share": 0.005,
+     "place": 0.169,
+     "verdict": "open",
+     "lean": "leans read"
+    },
+    "p5 last turn": {
+     "words": 5,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.079,
+     "verdict": "open",
+     "lean": "leans read"
+    },
+    "p1 first question": {
+     "words": 1556,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.104,
+     "verdict": "only read",
+     "lean": "leans read"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 480,
+     "found": 0.046,
+     "false_alarms": 0.009,
+     "by_words": {
+      "1": [
+       384,
+       0.036
+      ],
+      "2-4": [
+       96,
+       0.083
+      ],
+      "5-9": [
+       0,
+       null
+      ],
+      "10-29": [
+       0,
+       null
+      ],
+      "30+": [
+       0,
+       null
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 527,
+     "said_right": 0.038,
+     "said_wrong": 0.03,
+     "by_words": {
+      "1": [
+       461,
+       0.028,
+       0.0
+      ],
+      "2-4": [
+       66,
+       0.106,
+       0.242
+      ],
+      "5-9": [
+       0,
+       null,
+       null
+      ],
+      "10-29": [
+       0,
+       null,
+       null
+      ],
+      "30+": [
+       0,
+       null,
+       null
+      ]
+     }
+    },
+    "turns of the read parts": {
+     "turns": 1897,
+     "said_right": 0.122,
+     "said_wrong": 0.001,
+     "by_words": {
+      "1": [
+       1340,
+       0.0,
+       0.001
+      ],
+      "2-4": [
+       482,
+       0.33,
+       0.0
+      ],
+      "5-9": [
+       65,
+       0.954,
+       0.0
+      ],
+      "10-29": [
+       6,
+       1.0,
+       0.0
+      ],
+      "30+": [
+       4,
+       1.0,
+       0.0
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 7,
+     "same_sign": 1.0,
+     "same_sign_words_shuffled": 0.743,
+     "correlation_of_halves": -0.658
+    },
+    "halves in the read parts": {
+     "texts": 124,
+     "same_sign": 0.944,
+     "same_sign_words_shuffled": 0.98,
+     "correlation_of_halves": 0.409
+    },
+    "one text, its trained words higher than its read words": {
+     "texts": 192,
+     "share": 0.469
+    }
+   }
+  },
+  "M27": {
+   "answers_rule_1": {
+    "p1": "partly",
+    "p2": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p1": "partly",
+    "p2": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": true,
+   "statistic": "F+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.0,
+   "false_alarms_at_the_line": 0.0004024895450886459,
+   "readable_words_in_no_text": 101866,
+   "reference_rule_2": [
+    0.343,
+    0.466,
+    0.562
+   ],
+   "parts": {
+    "p1": {
+     "words": 2989,
+     "above": 274,
+     "share": 0.092,
+     "interval": [
+      0.082,
+      0.103
+     ],
+     "place": 0.409,
+     "place_error": 0.007,
+     "L": 352.712,
+     "firm_rule_1": "partly",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "partly",
+     "ratio_rule_2": 0.225,
+     "other_axis_share": 0.063,
+     "other_axis_place": 0.58,
+     "first_look_above_zero": 0.12,
+     "t": null,
+     "t_error": null
+    },
+    "p2": {
+     "words": 449,
+     "above": 197,
+     "share": 0.439,
+     "interval": [
+      0.394,
+      0.485
+     ],
+     "place": 0.917,
+     "place_error": 0.01,
+     "L": 1307.48,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.0,
+     "other_axis_share": 0.432,
+     "other_axis_place": 0.931,
+     "first_look_above_zero": 0.445,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 12450,
+     "above": 4808,
+     "share": 0.386,
+     "interval": [
+      0.378,
+      0.395
+     ],
+     "place": 0.821,
+     "place_error": 0.003,
+     "L": 29406.285,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.809,
+     "other_axis_share": 0.333,
+     "other_axis_place": 0.873,
+     "first_look_above_zero": 0.383,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p5 last turn": {
+     "words": 4739,
+     "above": 1712,
+     "share": 0.361,
+     "place": 0.759,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 first question": {
+     "words": 1916,
+     "above": 161,
+     "share": 0.084,
+     "place": 0.377,
+     "verdict": "partly",
+     "lean": "leans read"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 4557,
+     "found": 0.448,
+     "false_alarms": 0.007,
+     "by_words": {
+      "1": [
+       3396,
+       0.392
+      ],
+      "2-4": [
+       1043,
+       0.594
+      ],
+      "5-9": [
+       89,
+       0.764
+      ],
+      "10-29": [
+       27,
+       0.704
+      ],
+      "30+": [
+       2,
+       1.0
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 4834,
+     "said_right": 0.429,
+     "said_wrong": 0.009,
+     "by_words": {
+      "1": [
+       3788,
+       0.383,
+       0.0
+      ],
+      "2-4": [
+       948,
+       0.591,
+       0.027
+      ],
+      "5-9": [
+       71,
+       0.732,
+       0.085
+      ],
+      "10-29": [
+       26,
+       0.538,
+       0.385
+      ],
+      "30+": [
+       1,
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 189,
+     "same_sign": 0.794,
+     "same_sign_words_shuffled": 0.754,
+     "correlation_of_halves": 0.616
+    }
+   }
+  },
+  "M28": {
+   "answers_rule_1": {
+    "p1": "only read",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "answers_rule_2": {
+    "p1": "only read",
+    "p4": "trained",
+    "p5": "trained"
+   },
+   "rule_2_blind": true,
+   "statistic": "A+S",
+   "mode": "sinking",
+   "silent_rule_1": false,
+   "line": 0.027,
+   "false_alarms_at_the_line": 0.005072022722661797,
+   "readable_words_in_no_text": 9858,
+   "reference_rule_2": [
+    0.493,
+    0.445,
+    0.387
+   ],
+   "parts": {
+    "p1": {
+     "words": 106,
+     "above": 3,
+     "share": 0.028,
+     "interval": [
+      0.01,
+      0.08
+     ],
+     "place": 0.404,
+     "place_error": 0.032,
+     "L": -31.168,
+     "firm_rule_1": "only read",
+     "lean": "leans read",
+     "second_pass": null,
+     "firm_rule_2": "only read",
+     "ratio_rule_2": 0.06,
+     "other_axis_share": 0.0,
+     "other_axis_place": 0.381,
+     "first_look_above_zero": 0.113,
+     "t": null,
+     "t_error": null
+    },
+    "p4": {
+     "words": 3443,
+     "above": 1514,
+     "share": 0.44,
+     "interval": [
+      0.423,
+      0.456
+     ],
+     "place": 0.683,
+     "place_error": 0.007,
+     "L": 5742.262,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 1.0,
+     "other_axis_share": 0.43,
+     "other_axis_place": 0.641,
+     "first_look_above_zero": 0.503,
+     "t": null,
+     "t_error": null
+    },
+    "p5": {
+     "words": 280,
+     "above": 106,
+     "share": 0.379,
+     "interval": [
+      0.324,
+      0.437
+     ],
+     "place": 0.635,
+     "place_error": 0.024,
+     "L": 377.635,
+     "firm_rule_1": "trained",
+     "lean": "leans trained",
+     "second_pass": null,
+     "firm_rule_2": "trained",
+     "ratio_rule_2": 0.804,
+     "other_axis_share": 0.361,
+     "other_axis_place": 0.598,
+     "first_look_above_zero": 0.489,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p4 last turn": {
+     "words": 1659,
+     "above": 799,
+     "share": 0.482,
+     "place": 0.692,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p5 last turn": {
+     "words": 206,
+     "above": 78,
+     "share": 0.379,
+     "place": 0.653,
+     "verdict": "trained",
+     "lean": "leans trained"
+    },
+    "p1 first question": {
+     "words": 81,
+     "above": 2,
+     "share": 0.025,
+     "place": 0.359,
+     "verdict": "only read",
+     "lean": "leans read"
+    }
+   },
+   "chosen_against_rejected": null,
+   "pairs": null,
+   "single_texts": {
+    "text trained at all": {
+     "texts": 191,
+     "found": 0.869,
+     "false_alarms": 0.01,
+     "by_words": {
+      "1": [
+       14,
+       0.571
+      ],
+      "2-4": [
+       43,
+       0.651
+      ],
+      "5-9": [
+       56,
+       0.929
+      ],
+      "10-29": [
+       71,
+       1.0
+      ],
+      "30+": [
+       7,
+       1.0
+      ]
+     }
+    },
+    "turns of the trained parts": {
+     "turns": 283,
+     "said_right": 0.668,
+     "said_wrong": 0.007,
+     "by_words": {
+      "1": [
+       63,
+       0.349,
+       0.0
+      ],
+      "2-4": [
+       87,
+       0.54,
+       0.023
+      ],
+      "5-9": [
+       68,
+       0.853,
+       0.0
+      ],
+      "10-29": [
+       61,
+       0.951,
+       0.0
+      ],
+      "30+": [
+       4,
+       1.0,
+       0.0
+      ]
+     }
+    },
+    "turns of the read parts": {
+     "turns": 44,
+     "said_right": 0.091,
+     "said_wrong": 0.045,
+     "by_words": {
+      "1": [
+       27,
+       0.0,
+       0.0
+      ],
+      "2-4": [
+       14,
+       0.143,
+       0.071
+      ],
+      "5-9": [
+       3,
+       0.667,
+       0.333
+      ],
+      "10-29": [
+       0,
+       null,
+       null
+      ],
+      "30+": [
+       0,
+       null,
+       null
+      ]
+     }
+    },
+    "halves in the trained parts": {
+     "texts": 152,
+     "same_sign": 0.803,
+     "same_sign_words_shuffled": 0.878,
+     "correlation_of_halves": 0.134
+    },
+    "halves in the read parts": {
+     "texts": 6,
+     "same_sign": 0.667,
+     "same_sign_words_shuffled": 0.667,
+     "correlation_of_halves": 0.636
+    },
+    "one text, its trained words higher than its read words": {
+     "texts": 43,
+     "share": 0.814
+    }
+   }
+  },
+  "M29": {
+   "answers_rule_1": {
+    "p1": "leans no loss",
+    "p3b": "leans pulled",
+    "p5c": "pulled",
+    "p5r": "pushed"
+   },
+   "answers_rule_2": {
+    "p1": "leans no loss",
+    "p3b": "leans pulled",
+    "p5c": "pulled",
+    "p5r": "pushed"
+   },
+   "rule_2_blind": true,
+   "statistic": "F+S",
+   "mode": "two-sided",
+   "silent_rule_1": false,
+   "line": 0.041,
+   "false_alarms_at_the_line": 0.005041246562786435,
+   "readable_words_in_no_text": 6546,
+   "reference_rule_2": null,
+   "parts": {
+    "p1": {
+     "words": 142,
+     "above": 2,
+     "share": 0.014,
+     "interval": [
+      0.004,
+      0.05
+     ],
+     "place": 0.529,
+     "place_error": 0.028,
+     "L": 7.949,
+     "firm_rule_1": "open",
+     "lean": "leans no loss",
+     "second_pass": null,
+     "firm_rule_2": "open",
+     "ratio_rule_2": null,
+     "other_axis_share": 0.261,
+     "other_axis_place": 0.755,
+     "first_look_above_zero": 0.451,
+     "t": 0.296,
+     "t_error": 0.423
+    },
+    "p3b": {
+     "words": 457,
+     "above": 5,
+     "share": 0.011,
+     "interval": [
+      0.005,
+      0.025
+     ],
+     "place": 0.573,
+     "place_error": 0.015,
+     "L": 90.391,
+     "firm_rule_1": "open",
+     "lean": "leans pulled",
+     "second_pass": null,
+     "firm_rule_2": "open",
+     "ratio_rule_2": null,
+     "other_axis_share": 0.105,
+     "other_axis_place": 0.699,
+     "first_look_above_zero": 0.602,
+     "t": 0.97,
+     "t_error": 0.227
+    },
+    "p5c": {
+     "words": 396,
+     "above": 9,
+     "share": 0.023,
+     "interval": [
+      0.012,
+      0.043
+     ],
+     "place": 0.575,
+     "place_error": 0.016,
+     "L": 90.158,
+     "firm_rule_1": "pulled",
+     "lean": null,
+     "second_pass": null,
+     "firm_rule_2": "pulled",
+     "ratio_rule_2": null,
+     "other_axis_share": 0.268,
+     "other_axis_place": 0.763,
+     "first_look_above_zero": 0.497,
+     "t": null,
+     "t_error": null
+    },
+    "p5r": {
+     "words": 1241,
+     "above": 11,
+     "share": 0.009,
+     "interval": [
+      0.005,
+      0.016
+     ],
+     "place": 0.51,
+     "place_error": 0.009,
+     "L": 15.781,
+     "firm_rule_1": "pushed",
+     "lean": null,
+     "second_pass": null,
+     "firm_rule_2": "pushed",
+     "ratio_rule_2": null,
+     "other_axis_share": 0.014,
+     "other_axis_place": 0.524,
+     "first_look_above_zero": 0.449,
+     "t": null,
+     "t_error": null
+    }
+   },
+   "sources_rule_2": null,
+   "positions_rule_2": {
+    "p3b first turn": {
+     "words": 167,
+     "above": 1,
+     "share": 0.006,
+     "place": 0.543,
+     "verdict": null,
+     "lean": null
+    },
+    "p3b middle turns": {
+     "words": 121,
+     "above": 1,
+     "share": 0.008,
+     "place": 0.614,
+     "verdict": null,
+     "lean": null
+    },
+    "p1 first question": {
+     "words": 103,
+     "above": 2,
+     "share": 0.019,
+     "place": 0.571,
+     "verdict": null,
+     "lean": null
+    },
+    "p1 later user turns": {
+     "words": 17,
+     "above": 0,
+     "share": 0.0,
+     "place": 0.558,
+     "verdict": null,
+     "lean": null
+    }
+   },
+   "chosen_against_rejected": {
+    "contrast_in_errors": 3.513,
+    "AUC": 0.559,
+    "AUC_other_axis": 0.734,
+    "AUC_own_row_only": 0.533,
+    "chosen_above_zero": 0.371,
+    "rejected_above_zero": 0.307,
+    "right_side_of_the_middle_of_no_text": [
+     0.606,
+     0.483
+    ]
+   },
+   "pairs": {
+    "pairs": 50,
+    "chosen_higher": 0.6,
+    "with_3_words_each": [
+     3,
+     1.0
+    ],
+    "texts, chosen words only": {
+     "texts": 234,
+     "right_side": 0.603,
+     "with_3_words": [
+      18,
+      0.889
+     ]
+    },
+    "texts, rejected words only": {
+     "texts": 390,
+     "right_side": 0.444,
+     "with_3_words": [
+      58,
+      0.5
+     ]
+    }
+   },
+   "single_texts": {}
+  }
+ }
+}

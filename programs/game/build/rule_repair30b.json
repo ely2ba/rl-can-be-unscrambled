@@ -1,0 +1,54 @@
+{
+ "family": "c",
+ "grade": "1 = passed the tests, 0 = did not",
+ "pay": "grade minus the mean of all answers to the question",
+ "divide": "by the spread of the question's grades",
+ "not_trained": "questions whose answers all have the same grade get pay 0. An answer of length 0 has no trained word, but its grade counts in the mean and the spread",
+ "loss": "the push of an answer is divided by its length",
+ "optimizer": "Adam (.9, .999), step size about 1e-6, a little weight decay; all weights trained, input and output table apart",
+ "updates_a_step": 4,
+ "order_in_a_step": "not known",
+ "saves": "in 16 bits: before step 0, after step 9, after step 19. A step whose number does not occur in the log was trained, but its texts are lost",
+ "weight": "sum of 1 minus probability over the places where the answer wrote the word (12 significant bits)",
+ "count": "how often the answer wrote the word (255 = 255 or more)",
+ "part": "0 = own words (the log does not split thinking and the rest; mask 0 = all own words trained), 2 = words in view that can prove something: the answers to this question alone had them in view since the beginning of the case, up to the end of its ten steps, and nobody in the 3 steps before the case. `who` = one of the question's answers, `count` = how many of them had it in view, weight 0. A word can stand in both parts. Such a word counts only if its input row stood still in the ten steps before; then the row moves if, and only if, the question was trained",
+ "excluded": "questions with trained = false: taken out before training, by the log; grade not given",
+ "reader": {
+  "stretches": [
+   [
+    0,
+    9
+   ],
+   [
+    10,
+    19
+   ]
+  ],
+  "updates_a_step": 4,
+  "questions_a_step": 64,
+  "order_known": false,
+  "spread_power": 0.45,
+  "late": 1,
+  "largest_error": 0.6,
+  "missing_count_as_zero": false,
+  "words_used": 151936,
+  "weights": {
+   "A": 1.5,
+   "B": 2.0,
+   "C": 2.0,
+   "cut": 1.0,
+   "floor": 0.2,
+   "power": 0.85,
+   "k": 1.2,
+   "error": 0.186
+  },
+  "receipt": {
+   "A": 0.2,
+   "B": 4.0,
+   "floor": 0.2,
+   "power": 0.85,
+   "k": 1.4,
+   "error": 0.205
+  }
+ }
+}

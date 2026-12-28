@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "logcheck"
+version = "0.1.0"
+description = "Checks the log of a reinforcement-learning run against the saved weights"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24", "scipy>=1.11"]
+
+[project.optional-dependencies]
+examples = ["pyarrow"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["logcheck"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

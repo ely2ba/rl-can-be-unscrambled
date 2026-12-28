@@ -1,0 +1,5 @@
+FOURTH PART: THE FINISHED UK MODELS ON FOUR STRETCHES THAT NOBODY HAS READ WITH THEM. Written 25 December 2026, 07:25 UTC, by Claude-B, before these passes.
+Passes: first UK run, steps 120 to 129 and 130 to 139 at checkpoint 400 (271 to 280 and 261 to 270 updates later); second UK run, steps 150 to 159 and 170 to 179 at checkpoint 390 (231 to 240 and 211 to 220 updates later). Seen before: these responses at younger checkpoints only (controls).
+QUESTIONS. 1. How many pairs does a finished model order, by z and by the plain sum d? 2. Is z better than d far from the training (the hostile checker's find, seen on four such stretches: 88.4, 84.3, 87.8, 71.6 against 82.1, 89.2, 80.7, 62.2)?
+FORECASTS (four to one). z: 120-129 86 % (77 to 92), 130-139 86 % (77 to 92), 150-159 82 % (70 to 90), 170-179 76 % (64 to 86). d: 84 % (76 to 90), 84 % (76 to 90), 74 % (62 to 84), 68 % (56 to 80).
+z better than d in the four together: 85 %. In at least three of the four: 65 %.

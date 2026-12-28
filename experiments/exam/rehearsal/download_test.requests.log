@@ -1,0 +1,8 @@
+25 04:42:03 200 1624271 https://huggingface.co/ftajwar/step_100_uniagent/resolve/a4d2419232cd2cc4d82b0e00bb881d68f534b690/model.safetensors.index.json 0 from huggingface.co
+25 04:42:05 206 131072 https://huggingface.co/ftajwar/step_100_uniagent/resolve/a4d2419232cd2cc4d82b0e00bb881d68f534b690/model-00016-of-00016.safetensors 0 from us.aws.cdn.hf.co
+25 04:42:08 200 1624271 https://huggingface.co/ftajwar/step_110_uniagent/resolve/5864ed7494f6505b7c31adb4ddc8bfa6aa52fde4/model.safetensors.index.json 0 from huggingface.co
+25 04:42:10 206 131072 https://huggingface.co/ftajwar/step_110_uniagent/resolve/5864ed7494f6505b7c31adb4ddc8bfa6aa52fde4/model-00016-of-00016.safetensors 0 from us.aws.cdn.hf.co
+25 04:42:13 206 16777216 https://huggingface.co/ftajwar/step_100_uniagent/resolve/a4d2419232cd2cc4d82b0e00bb881d68f534b690/model-00016-of-00016.safetensors 18648 from us.aws.cdn.hf.co
+25 04:42:16 206 16777216 https://huggingface.co/ftajwar/step_110_uniagent/resolve/5864ed7494f6505b7c31adb4ddc8bfa6aa52fde4/model-00016-of-00016.safetensors 18648 from us.aws.cdn.hf.co
+25 04:42:19 206 16777216 https://huggingface.co/ftajwar/step_100_uniagent/resolve/a4d2419232cd2cc4d82b0e00bb881d68f534b690/model-00016-of-00016.safetensors 167790808 from us.aws.cdn.hf.co
+25 04:42:22 206 16777216 https://huggingface.co/ftajwar/step_110_uniagent/resolve/5864ed7494f6505b7c31adb4ddc8bfa6aa52fde4/model-00016-of-00016.safetensors 167790808 from us.aws.cdn.hf.co

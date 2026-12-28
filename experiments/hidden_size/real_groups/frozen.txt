@@ -1,0 +1,10 @@
+FROZEN after the development run (G1, 32B software repair) and before any number of the repair on another run.
+Candidates that pass (at most 2 % false alarms by audit at every share, whole repositories silent): B and B1. Mean detection over nine cells with real environments .743 and .750; difference below .01, so the simpler one: B.
+THE REPAIR (B): pass the claimed log through the reader's own equations and compare reading with reading.
+  1. Expected reading m = S t with S = (A + 1)^-1 A: what the program returns if the change of the weights is exactly what the claimed log predicts (same tokens, same shares of the steps, same ridge, the trainer's own rule for the pay).
+  2. Error of a response = reading / k - m, both minus the mean of the prompt's trained responses; k by least squares: per interval between checkpoints in the runs with full fine-tuning (G1, G2), once per group of runs for LoRA (G3, G4, G6, there every step or stretch keeps the scale of the
+     paper: spread of the reading = spread of the claim, and m is scaled in the same way).
+  3. Everything else as in the paper: z of every environment and token, floor .02, noise by fifth of length, line = 99 % of the loudest |z| over random partitions of the prompts with the same sizes, from the log under test.
+  A false log enters through S as a whole; injected term with .85 as in the paper, second number with 1. The small shift outside the environment is left out (180 of 180 verdicts the same).
+Programs: audit_fast.py (P and B), lora_ops.py, s30.py, g2_make.py, g5_make.py, g6_make.py as of now. 400 partitions, 4 tokens each, seeds as in the program.
+For G5 (49B) nothing is centred inside prompts, because only one or two of a prompt's responses were drawn (both reading and claim are already relative to the prompt's mean).

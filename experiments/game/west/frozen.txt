@@ -1,0 +1,4 @@
+player.py sha256 b0521a69b3d80b26c0b68fe7a69f611d90afbd0e35f5f6f3a62c5ece381ca9c9
+frozen Thu Dec 24 16:58:29 UTC 2026
+run command: OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python -W ignore player.py cases auto.json
+seen of cases/ before freezing (step 1, looking at the material): a table of sizes, grade counts, claims and excluded questions per case; that no two pieces share an answer; for the eight f cases grades, lengths and unfinished answers per step. Family f has no practice piece, so its simple rule was written from that look. No verdict or score on any case was seen before freezing.

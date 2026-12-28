@@ -1,0 +1,9 @@
+AFTERWARDS, SECOND PART: THE TEST OF THE TWO LOGS ON THE MIXED PART ALONE. Written 25 December 2026, 09:26 UTC, before its first number. Asked for by the hostile statistician who read the exam (reviews/final_exam_attack.md).
+WHY. Test (c) of the exam used one course over time for the whole run, and this course gave the steps from 290 on no weight. Without the course the test counts all steps alike, but with one reading direction for the whole run. So nobody can say yet
+whether false logs are exposed in the part in which all eight kinds of tasks are mixed (steps 281 to 430, learning rate a quarter of before).
+WHAT. mixed.py runs the sealed test unchanged (same words, same false and true logs, same seeds, same alarm at 3 standard errors, all steps alike), but on the change from the save of step 280 to the last one of step 430. The reading direction, the
+row weights and the size of a success then come from this part alone. What stands false in the log before step 281 has no influence on this change, except for the tails of the last steps before it.
+MEASURE. False logs exposed of 200 (all, half, a quarter of the successes with the word struck out); true logs accused of all words asked, first and second kind, above +3 and below -3.
+JUDGED LIKE THE EXAM: passed from 160 of 200 on and with at most 1.0 % of the true logs accused. This changes no verdict of the exam; it stands beside it, marked as afterwards.
+KNOWN BEFORE: the exam's results, the recount, the attack, the guess from the texts. Single responses of this part are read right in 83.7 % of the pairs.
+FORECAST (four to one): claimed pay stands out by 17 standard errors (10 to 26); all 160 of 200 (105 to 193), half 90 (35 to 150), a quarter 25 (5 to 65); true logs accused .4 % (.05 to 1.3), second kind .7 % (.1 to 2.5).

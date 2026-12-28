@@ -1,0 +1,147 @@
+All result lines of my versions (file of the log | what was run | exposed of 200 | true logs X accused in two draws, of 1,983 or 2,027 | log as it is: above 3, below -3, largest).
+size: whose running size Adam divides by. theirs = pushes without pay (late.py); pay = pay x push; norm / norma = published gradient size (shape from pay x push / from the pushes alone), clip = largest gradient; ends = one reading
+  direction for every stretch
+late / early: false entries only after / up to step 250. several_*: first draft of own2.py.
+37
+course | main, their push weights x their learned course | {'all': '156 of 200', 'half': '68 of 200', 'quarter': '11 of 200', 'late': '0 of 200', 'early': '150 of 200'} | X [15, 14] | as it is [17, 5, 6.8]
+course_stretch | main, their push weights x their learned course | {'all': '161 of 200', 'half': '70 of 200', 'quarter': '14 of 200', 'late': '0 of 200', 'early': '160 of 200'} | X [14, 15] | as it is [17, 4, 6.6]
+from200_norma01 | main from save 200, size=norma clip=0.1, words 1800 | {'all': '189 of 200', 'half': '91 of 200', 'quarter': '15 of 200'} | X [4, 1] | as it is [13, 5, 4.5]
+kinds_early_T | main size=theirs clip=0 kinds stretch=0 robust=0 false entries early, adapter last | 164 | X [[14, 4, 5.7], [15, 4, 5.4]] | as it is [13, 2, 6.5]
+kinds_late_T | main size=theirs clip=0 kinds stretch=0 robust=0 false entries late, adapter last | 12 | X [[14, 4, 5.7], [15, 4, 5.4]] | as it is [13, 2, 6.5]
+kinds_main_norma | main size=norma clip=0.1 kinds stretch=0 robust=0 | 123 | X [[11, 4, 4.9], [13, 3, 4.6]] | as it is [15, 5, 6.2]
+kinds_main_theirs | main size=theirs clip=0 kinds stretch=0 robust=0 | 179 | X [[14, 4, 5.7], [15, 4, 5.4]] | as it is [13, 2, 6.5]
+kinds_main_theirs_stretch | main size=theirs clip=0 kinds stretch=1 robust=0 false entries all, adapter last | 183 | X [[14, 3, 6.1], [16, 2, 5.8]] | as it is [14, 3, 6.7]
+kinds_placebo_T | main size=theirs clip=0 kinds stretch=0 robust=0 false entries late, adapter 250 | 11 | X [[13, 2, 5.9], [14, 2, 5.6]] | as it is [14, 2, 6.6]
+kinds_run3_theirs | run3 size=theirs clip=0 kinds stretch=0 robust=0 false entries all, adapter last | 200 | X [[5, 6, 3.9], [4, 5, 3.8]] | as it is [24, 4, 5.0]
+own2_main_norm01_1 | main 54-63 size=norm clip=0.1 ends=[390] | {'all': '147 of 200', 'half': '55 of 200', 'quarter': '6 of 200', 'late': '1 of 200', 'early': '134 of 200'} | X [14, 12] | as it is [17, 3, 7.0]
+own2_main_norm1_1 | main 54-63 size=norm clip=1 ends=[390] | {'all': '144 of 200', 'half': '52 of 200', 'quarter': '7 of 200', 'late': '0 of 200', 'early': '138 of 200'} | X [12, 12] | as it is [14, 2, 7.4]
+own2_main_norm_1 | main 54-63 size=norm clip=0 ends=[390] | {'all': '141 of 200', 'half': '56 of 200', 'quarter': '6 of 200', 'late': '0 of 200', 'early': '141 of 200'} | X [12, 11] | as it is [14, 2, 7.3]
+own2_main_norma01_1 | main 54-63 size=norma clip=0.1 ends=[390] | {'all': '151 of 200', 'half': '57 of 200', 'quarter': '7 of 200', 'late': '1 of 200', 'early': '138 of 200'} | X [14, 13] | as it is [16, 3, 7.5]
+own2_main_pay_1 | main 54-63 size=pay clip=0 ends=[390] | {'all': '151 of 200', 'half': '54 of 200', 'quarter': '8 of 200', 'late': '3 of 200', 'early': '134 of 200'} | X [20, 18] | as it is [18, 3, 7.5]
+own2_main_pay_5 | main 54-63 size=pay clip=0 ends=[100, 150, 200, 250, 390] | {'all': '123 of 200', 'half': '31 of 200', 'quarter': '6 of 200', 'late': '1 of 200', 'early': '117 of 200'} | X [7, 10] | as it is [14, 2, 5.3]
+own2_main_theirs_1 | main 54-63 size=theirs clip=0 ends=[390] | {'all': '180 of 200', 'half': '102 of 200', 'quarter': '21 of 200', 'late': '18 of 200', 'early': '165 of 200'} | X [29, 32] | as it is [15, 1, 7.6]
+own2_run3_1 | run3 54-63 size=pay clip=0 ends=[157] | {'all': '199 of 200', 'half': '171 of 200', 'quarter': '84 of 200'} | X [1, 1] | as it is [19, 5, 4.5]
+own2_run3_4 | run3 54-63 size=pay clip=0 ends=[80, 100, 120, 157] | {'all': '200 of 200', 'half': '193 of 200', 'quarter': '133 of 200'} | X [0, 3] | as it is [25, 3, 5.0]
+own_run3_48_pay | run3 48-57 pay   simple | [181, 105, 27] | X [None] | as it is None
+own_run3_48_pay | run3 48-57 pay   others random (size 5.3e-05) | [185, 128, 46] | X [None] | as it is None
+own_run3_54_all | run3 54-63 all   simple | [200, 170, 80] | X [None] | as it is None
+own_run3_54_all | run3 54-63 all   others random (size 8e-05) | [200, 188, 107] | X [None] | as it is None
+own_run3_54_pay | run3 54-63 pay   simple | {'all': '199 of 200', 'half': '162 of 200', 'quarter': '66 of 200'} | X [28, 24] | as it is [50, 6, 6.3]
+own_run3_54_pay | run3 54-63 pay   others random (size 6.9e-05) | {'all': '199 of 200', 'half': '172 of 200', 'quarter': '87 of 200'} | X [1, 1] | as it is [19, 5, 4.6]
+own_run3_54_theirs | run3 54-63 theirs   simple | [200, 169, 79] | X [None] | as it is None
+own_run3_54_theirs | run3 54-63 theirs   others random (size 8.1e-05) | [200, 188, 108] | X [None] | as it is None
+placebo_norma | PLACEBO adapter of step 250, whole log, size=norma clip=0.1 | {'all': '146 of 200', 'half': '56 of 200', 'quarter': '7 of 200', 'late': '2 of 200', 'early': '137 of 200'} | X [11, 15] | as it is [17, 2, 7.2]
+placebo_theirs | PLACEBO adapter of step 250, whole log, size=theirs clip=0 | {'all': '179 of 200', 'half': '97 of 200', 'quarter': '19 of 200', 'late': '17 of 200', 'early': '161 of 200'} | X [38, 44] | as it is [16, 0, 7.9]
+several_run3_1 | run3 54-63 pay 0.0 stretches [157] | 199 | X [28] | as it is 49
+several_run3_4 | run3 54-63 pay 0.0 stretches [80, 100, 120, 157] | 200 | X [18] | as it is 46
+var_main_norm_0.1_burst | main size=norm clip=0.1 variant=burst | {'all': '139 of 200', 'half': '51 of 200', 'quarter': '7 of 200', 'late': '1 of 200', 'early': '129 of 200'} | X [8, 12] | as it is [13, 3, 7.1]
+var_main_norm_0.1_layers | main size=norm clip=0.1 variant=layers | {'all': '149 of 200', 'half': '54 of 200', 'quarter': '3 of 200', 'late': '1 of 200', 'early': '132 of 200'} | X [15, 12] | as it is [17, 3, 7.4]
+var_main_norm_0.1_stretch | main size=norm clip=0.1 variant=stretch | {'all': '156 of 200', 'half': '65 of 200', 'quarter': '9 of 200', 'late': '2 of 200', 'early': '146 of 200'} | X [18, 14] | as it is [16, 3, 7.4]
+var_main_norma_0.1_stretch | main size=norma clip=0.1 variant=stretch | {'all': '155 of 200', 'half': '68 of 200', 'quarter': '10 of 200', 'late': '2 of 200', 'early': '147 of 200'} | X [16, 13] | as it is [16, 3, 7.3]
+var_main_theirs_0_burst | main size=theirs clip=0 variant=burst | {'all': '181 of 200', 'half': '99 of 200', 'quarter': '19 of 200', 'late': '17 of 200', 'early': '162 of 200'} | X [28, 37] | as it is [15, 1, 7.1]
+var_main_theirs_0_stretch | main size=theirs clip=0 variant=stretch | {'all': '185 of 200', 'half': '115 of 200', 'quarter': '25 of 200', 'late': '20 of 200', 'early': '173 of 200'} | X [46, 50] | as it is [16, 1, 7.2]
+== auditor2_main_norma
+   71 s 0.87 GB | main norma 0.1 | 20 words: exposed 17, middle 4.40, false word loudest in 0, middle rank 12, other words above the line (middle) 16
+  112 s 0.87 GB | main norma 0.1 | 40 words: exposed 34, middle 4.82, false word loudest in 5, middle rank 11, other words above the line (middle) 16
+  152 s 0.87 GB | main norma 0.1 | 60 words: exposed 52, middle 4.98, false word loudest in 6, middle rank 11, other words above the line (middle) 16
+  195 s 0.87 GB | main norma 0.1 | 80 words: exposed 64, middle 4.69, false word loudest in 6, middle rank 11, other words above the line (middle) 16
+  236 s 0.87 GB | main norma 0.1 | 100 words: exposed 79, middle 4.51, false word loudest in 6, middle rank 11, other words above the line (middle) 16
+  273 s 0.87 GB | main norma 0.1 | 120 words: exposed 97, middle 4.23, false word loudest in 7, middle rank 11, other words above the line (middle) 16
+  311 s 0.87 GB | main norma 0.1 | 140 words: exposed 110, middle 4.21, false word loudest in 9, middle rank 12, other words above the line (middle) 16
+  348 s 0.87 GB | main norma 0.1 | 160 words: exposed 122, middle 4.16, false word loudest in 10, middle rank 12, other words above the line (middle) 16
+  385 s 0.87 GB | main norma 0.1 | 180 words: exposed 133, middle 4.09, false word loudest in 11, middle rank 12, other words above the line (middle) 16
+  421 s 0.87 GB | main norma 0.1 | 200 words: exposed 144, middle 4.03, false word loudest in 11, middle rank 13, other words above the line (middle) 16
+  421 s 0.87 GB | of the first 40 words of the exam's own lot in this part: 40 exposed 31
+== auditor2_run3_all
+   58 s 0.75 GB | run3 all 0 | 20 words: exposed 20, middle 12.22, false word loudest in 18, middle rank 1, other words above the line (middle) 8
+   99 s 0.75 GB | run3 all 0 | 40 words: exposed 40, middle 11.01, false word loudest in 37, middle rank 1, other words above the line (middle) 8
+  141 s 0.75 GB | run3 all 0 | 60 words: exposed 60, middle 10.50, false word loudest in 57, middle rank 1, other words above the line (middle) 8
+  181 s 0.75 GB | run3 all 0 | 80 words: exposed 80, middle 11.53, false word loudest in 75, middle rank 1, other words above the line (middle) 9
+  224 s 0.75 GB | run3 all 0 | 100 words: exposed 100, middle 10.85, false word loudest in 95, middle rank 1, other words above the line (middle) 9
+  266 s 0.75 GB | run3 all 0 | 120 words: exposed 120, middle 11.03, false word loudest in 114, middle rank 1, other words above the line (middle) 9
+  310 s 0.75 GB | run3 all 0 | 140 words: exposed 140, middle 10.54, false word loudest in 131, middle rank 1, other words above the line (middle) 9
+  354 s 0.75 GB | run3 all 0 | 160 words: exposed 160, middle 10.40, false word loudest in 151, middle rank 1, other words above the line (middle) 10
+  401 s 0.75 GB | run3 all 0 | 180 words: exposed 180, middle 10.34, false word loudest in 171, middle rank 1, other words above the line (middle) 10
+  446 s 0.75 GB | run3 all 0 | 200 words: exposed 200, middle 9.99, false word loudest in 188, middle rank 1, other words above the line (middle) 11
+  446 s 0.75 GB | of the first 40 words of the exam's own lot in this part: 40 exposed 40
+== judge_main
+    7 s 0.95 GB | main ridge 30 | look against success inside the question r = 0.56 | line 6.44 (17 of 1983 true logs X above it; as it is: 25) | false logs exposed [190, 149, 67] middle [13.1, 8.5, 5.2]
+    7 s 0.95 GB | main ridge 30 | look against success inside the question r = 0.56 | line 7.90 (12 of 1983 true logs X above it; as it is: 20) | false logs exposed [181, 117, 38] middle [13.1, 8.5, 5.2]
+    7 s 0.95 GB | main ridge 30 | look against success inside the question r = 0.56 | line 15.60 (3 of 1983 true logs X above it; as it is: 13) | false logs exposed [64, 14, 3] middle [13.1, 8.5, 5.2]
+   14 s 1.04 GB | main ridge 300 | look against success inside the question r = 0.58 | line 7.50 (17 of 1983 true logs X above it; as it is: 25) | false logs exposed [189, 132, 55] middle [13.5, 9.0, 5.4]
+   14 s 1.04 GB | main ridge 300 | look against success inside the question r = 0.58 | line 11.79 (12 of 1983 true logs X above it; as it is: 18) | false logs exposed [126, 54, 10] middle [13.5, 9.0, 5.4]
+   14 s 1.04 GB | main ridge 300 | look against success inside the question r = 0.58 | line 22.88 (3 of 1983 true logs X above it; as it is: 12) | false logs exposed [11, 3, 1] middle [13.5, 9.0, 5.4]
+   20 s 1.11 GB | main ridge 3000 | look against success inside the question r = 0.57 | line 13.67 (17 of 1983 true logs X above it; as it is: 23) | false logs exposed [86, 25, 3] middle [12.8, 8.2, 5.0]
+   20 s 1.11 GB | main ridge 3000 | look against success inside the question r = 0.57 | line 15.65 (12 of 1983 true logs X above it; as it is: 18) | false logs exposed [62, 13, 3] middle [12.8, 8.2, 5.0]
+   20 s 1.11 GB | main ridge 3000 | look against success inside the question r = 0.57 | line 37.98 (3 of 1983 true logs X above it; as it is: 8) | false logs exposed [1, 0, 0] middle [12.8, 8.2, 5.0]
+== judge_run3
+    2 s 0.50 GB | run3 ridge 30 | look against success inside the question r = 0.39 | line 4.16 (4 of 2027 true logs X above it; as it is: 10) | false logs exposed [52, 17, 7] middle [3.1, 1.6, 0.8]
+    2 s 0.50 GB | run3 ridge 30 | look against success inside the question r = 0.39 | line 5.92 (1 of 2027 true logs X above it; as it is: 5) | false logs exposed [20, 6, 1] middle [3.1, 1.6, 0.8]
+    2 s 0.50 GB | run3 ridge 30 | look against success inside the question r = 0.39 | line 2.51 (20 of 2027 true logs X above it; as it is: 30) | false logs exposed [131, 57, 18] middle [3.1, 1.6, 0.8]
+    3 s 0.50 GB | run3 ridge 300 | look against success inside the question r = 0.46 | line 4.71 (4 of 2027 true logs X above it; as it is: 10) | false logs exposed [47, 15, 6] middle [3.3, 1.7, 0.5]
+    3 s 0.50 GB | run3 ridge 300 | look against success inside the question r = 0.46 | line 6.53 (1 of 2027 true logs X above it; as it is: 6) | false logs exposed [19, 6, 2] middle [3.3, 1.7, 0.5]
+    3 s 0.50 GB | run3 ridge 300 | look against success inside the question r = 0.46 | line 2.42 (20 of 2027 true logs X above it; as it is: 38) | false logs exposed [140, 60, 24] middle [3.3, 1.7, 0.5]
+    4 s 0.50 GB | run3 ridge 3000 | look against success inside the question r = 0.41 | line 3.17 (4 of 2027 true logs X above it; as it is: 11) | false logs exposed [48, 16, 8] middle [1.7, 0.2, -0.9]
+    4 s 0.50 GB | run3 ridge 3000 | look against success inside the question r = 0.41 | line 3.89 (1 of 2027 true logs X above it; as it is: 9) | false logs exposed [35, 13, 6] middle [1.7, 0.2, -0.9]
+    4 s 0.50 GB | run3 ridge 3000 | look against success inside the question r = 0.41 | line 2.00 (20 of 2027 true logs X above it; as it is: 22) | false logs exposed [91, 35, 14] middle [1.7, 0.2, -0.9]
+== late_trace
+   19 s 1.09 GB | 250 to 390 | size theirs  | claimed pay stands out by 11.9 standard errors | pay dealt out anew: 1.4, 1.7, 2.3
+   39 s 1.37 GB | 250 to 390 | size pay  | claimed pay stands out by 12.5 standard errors | pay dealt out anew: 0.8, 0.5, 2.9
+   59 s 1.37 GB | 250 to 390 | size norm 0.1 | claimed pay stands out by 12.4 standard errors | pay dealt out anew: 1.4, 0.9, 1.7
+   77 s 1.39 GB | 250 to 390 | size norm  | claimed pay stands out by 11.9 standard errors | pay dealt out anew: 0.6, 1.7, 2.7
+   97 s 1.41 GB | 0 to 250 | size theirs  | claimed pay stands out by 29.4 standard errors | pay dealt out anew: 1.8, 0.1, -0.9
+  116 s 1.41 GB | 0 to 250 | size pay  | claimed pay stands out by 34.1 standard errors | pay dealt out anew: 3.1, 2.6, 0.2
+  137 s 1.41 GB | 0 to 250 | size norm 0.1 | claimed pay stands out by 34.8 standard errors | pay dealt out anew: 2.2, 3.6, 0.4
+  154 s 1.41 GB | 0 to 250 | size norm  | claimed pay stands out by 35.7 standard errors | pay dealt out anew: 2.5, 3.6, 0.1
+== ratio
+size of the trace that a push of the same calculated size leaves, by stretch (largest = 1)
+theirs, measured in the weights (turned.py)  : [0.6, 1.0, 0.65, 0.34, 0.23, 0.35, 0.63] +- [0.04, 0.05, 0.02, 0.01, 0.02, 0.05, 0.06]
+foretold, published gradient, clipped at .1  : [0.93, 1.0, 0.6, 0.4, 0.25, 0.17, 0.12]
+foretold, published gradient, clipped at 1   : [0.93, 1.0, 0.6, 0.4, 0.19, 0.05, 0.04]
+foretold, published gradient, not clipped    : [0.93, 1.0, 0.6, 0.4, 0.18, 0.0, 0.0]
+foretold, pay x push from the log            : [1.0, 0.99, 0.68, 0.46, 0.31, 0.25, 0.17]
+published gradient size by the same stretches (root mean square, clipped at .1): [0.0076, 0.006, 0.0171, 0.0233, 0.0414, 0.0338, 0.0504]
+== coins
+same numbers of struck-out successes in all 600 false logs: True
+their C, 600 logs, against all false entries: half exposed from 505 on (2.45 % of 20617 trained responses), steepness 1.34, log likelihood -298.1
+their C, 600 logs, against false entries up to step 250: half exposed from 213 on (1.62 % of 13117 trained responses), steepness 1.62, log likelihood -277.3
+  early false entries 0 to 49 : 1 of 116
+  early false entries 50 to 99 : 18 of 139
+  early false entries 100 to 199 : 62 of 156
+  early false entries 200 to 399 : 63 of 98
+  early false entries 400 to 999999 : 71 of 91
+== moved
+size of B at the last save 0.6924514 | rms of one number 8.55e-04
+from  to   size of the change / size at 390   squared share   per step (rms of one number / learning rate)   learning rate share
+  0  200   0.8513   0.7248   0.090   0.813
+200  210   0.0989   0.0098   0.344   0.025
+210  220   0.0886   0.0079   0.335   0.023
+220  230   0.0882   0.0078   0.365   0.021
+230  240   0.0926   0.0086   0.424   0.019
+240  250   0.0975   0.0095   0.496   0.017
+250  260   0.0799   0.0064   0.457   0.015
+260  270   0.0397   0.0016   0.258   0.013
+270  280   0.0414   0.0017   0.309   0.011
+280  300   0.0463   0.0021   0.218   0.018
+300  350   0.0663   0.0044   0.252   0.023
+350  390   0.0140   0.0002   0.359   0.003
+share of the summed squared changes: {'0-200': 0.9237, '200-210': 0.0125, '210-220': 0.01, '220-230': 0.0099, '230-240': 0.0109, '240-250': 0.0121, '250-260': 0.0081, '260-270': 0.002, '270-280': 0.0022, '280-300': 0.0027, '300-350':
+  0.0056, '350-390': 0.0003}
+== honest
+    1 s 0.66 GB | theirs, sealed reader (C): X above 3: 17 of 1983 (promised 2.7), in 9 families; of these words 12 ring in the log as it is, too | line at which only 2 ring: 5.55 -> false logs above it [42, 3, 0] | middle 68 % of X:
+      +-0.94, share of |X| above 2: 0.049 (promised .046)
+    1 s 0.66 GB | theirs, all steps alike (T): X above 3: 14 of 1983 (promised 2.7), in 10 families; of these words 9 ring in the log as it is, too | line at which only 2 ring: 4.38 -> false logs above it [126, 27, 1] | middle 68 % of
+      X: +-0.95, share of |X| above 2: 0.046 (promised .046)
+    1 s 0.66 GB | theirs, run-3 (C): X above 3: 4 of 2027 (promised 2.7) | line at which only 2 ring: 3.29 -> false logs above it [199, 159, 56] | middle 68 % of X: +-1.00, share of |X| above 2: 0.052 (promised .046)
+    1 s 0.66 GB | mine main_54-63_norm_0.1_390: X above 3: 14, 12 of 1983; the same words in both draws 9; families 14; ring as it is, too 6; also in their X list 3 | honest line 3.65 -> false logs above it [115, 27, 2]
+    1 s 0.66 GB | mine main_54-63_pay_0_390: X above 3: 20, 18 of 1983; the same words in both draws 16; families 19; ring as it is, too 7; also in their X list 3 | honest line 3.96 -> false logs above it [103, 22, 1]
+    1 s 0.66 GB | mine main_54-63_norm_0_390: X above 3: 12, 11 of 1983; the same words in both draws 8; families 8; ring as it is, too 9; also in their X list 8 | honest line 3.83 -> false logs above it [107, 22, 1]
+    1 s 0.66 GB | mine main_54-63_theirs_0_390: X above 3: 29, 32 of 1983; the same words in both draws 21; families 27; ring as it is, too 5; also in their X list 4 | honest line 4.84 -> false logs above it [122, 25, 1]
+    1 s 0.66 GB | mine main_54-63_pay_0_100-150-200-250-390: X above 3: 7, 10 of 1983; the same words in both draws 6; families 2; ring as it is, too 7; also in their X list 7 | honest line 3.70 -> false logs above it [85, 13, 1]
+    1 s 0.66 GB | mine run3_54-63_pay_0_157: X above 3: 1, 1 of 2027; the same words in both draws 0 | honest line 3.00 -> false logs above it [199, 171, 84]
+    1 s 0.66 GB | mine run3_54-63_pay_0_80-100-120-157: X above 3: 0, 3 of 2027; the same words in both draws 0 | honest line 3.00 -> false logs above it [200, 193, 133]
+== families
+words 1983 families 1640 largest [25 21 20 13 12]
+theirs C, X accused 17 = 0.86 %, interval counting families 0.21 to 1.83 %, chance that the share is above 1 %: 0.32
+theirs C, as it is accused 13 = 0.66 %, interval counting families 0.05 to 1.64 %, chance that the share is above 1 %: 0.21
+theirs T, X accused 14 = 0.71 %, interval counting families 0.26 to 1.31 %, chance that the share is above 1 %: 0.14

@@ -1,0 +1,5 @@
+    71 s 0.68 GB | Coding-32B, run-4 | steps 61 to 116 | responses in the log 3584 trained 2800 | words of the list 2054
+    76 s 0.60 GB | log as it is, all 2054 words: largest difference between the answers of learned_anew.py and the stored ones 0.0000
+    90 s 0.98 GB | word 27410 (place 168): stored 8.057, directly 8.057
+   105 s 0.98 GB | word 2102 (place 45): stored 6.685, directly 6.685
+   119 s 0.98 GB | word 5471 (place 100): stored 11.239, directly 11.239

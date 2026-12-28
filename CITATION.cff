@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the paper."
+title: "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded"
+type: dataset
+authors:
+  - given-names: Ely
+    family-names: Sheikh
+    affiliation: "Aix-Marseille University; University College London"
+date-released: "2026-12-26"
+license: CC-BY-4.0
+repository-code: "https://github.com/ely2ba/rl-can-be-unscrambled"
+preferred-citation:
+  type: article
+  title: "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded"
+  authors:
+    - given-names: Ely
+      family-names: Sheikh
+  year: 2026
+  url: "https://www.alphaxiv.org/abs/2612.rl-can-be-unscrambled"

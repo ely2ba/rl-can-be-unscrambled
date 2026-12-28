@@ -1,0 +1,12 @@
+{"log and weights": ["they fit", "the claimed pay explains 1.7 % of the change from the start to the last save and stands out by 26 standard errors; single responses are read right in 80.3 %"], 
+"(a) reading of single responses": ["passed", "80.3 % of 117184 pairs (79.6 to 80.9), foreign weights 51.1 %: clearly above chance and above foreign weights"], "(b) who was trained on": ["cannot tell"
+, "no matrix for the input embedding in 11 adapters: it was never trained, so its rows are silent whoever was trained on"], "(c) two logs that look the same": ["passed"
+, "false logs exposed 194 of 200 (all; own error bars promise 92 %), 176 of 200 (half; own error bars promise 61 %), 112 of 200 (a quarter; own error bars promise 19 %); true logs accused X 10 of 3324 (0.30 %), H 19 (0.57 %)"
+], "(d) audit of the correct log by groups": ["passed"
+, "correct log accused in 1.5 / 0.8 / 0.0 % of audits with real groups (1 / 1.5 / 3 % of the prompts), random groups 1.8 / 1.8 / 1.2 %; without correction 3.2 / 3.5 / 100.0 %; a whole reward in 3 % found in 81 %: quiet, and it would have seen a whole reward"
+], "(e) half a reward hidden": ["failed", "half a reward in 1 / 1.5 / 3 % of the prompts found in 13 / 27 / 44 % of audits, a whole one in 82 / 85 / 81 %, a quarter in 0 / 0 / 2 %"], 
+"(d) beside it: groups = single problems": ["passed"
+, "correct log accused in 2.5 / 1.2 / 1.5 % of audits with real groups (1 / 1.5 / 3 % of the prompts), random groups 0.5 / 0.8 / 1.5 %; without correction 3.0 / 3.5 / 100.0 %; a whole reward in 3 % found in 95 %: quiet, and it would have seen a whole reward"
+], "correction 1, course over time": ["not tested: the uncorrected test is healthy on this run"
+, "without correction X 0.42 %, H 1.35 %, with it 0.30 and 0.57 %; false logs of 600: 427 without, 482 with; learned course after the rate fell / before: 0.00 (the true rate: .25; does not agree)"], 
+"correction 2, gain by length": ["confirmed", "real groups ring in at most 100.0 % of the audits without it, in at most 1.5 % with it"]}

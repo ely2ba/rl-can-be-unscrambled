@@ -1,0 +1,40 @@
+[{"place": 0, "word": 10, "whole": {"z": -0.3507001285185091, "rank": 1665, "others": 0, "exposed": false}, "without": {"z": 2.23325477067306, "rank": 1, "others": 0, "exposed": true}}, {"place": 4, 
+"word": 98, "whole": {"z": 1.4106617210762933, "rank": 12, "others": 2, "exposed": false}, "without": {"z": 2.9002107380208, "rank": 1, "others": 3, "exposed": true}}, {"place": 5, "word": 158, 
+"whole": {"z": 0.8274924383240998, "rank": 70, "others": 0, "exposed": false}, "without": {"z": 2.7063854525733997, "rank": 1, "others": 7, "exposed": true}}, {"place": 8, "word": 271, "whole": {"z": 
+-0.7540375295098232, "rank": 1976, "others": 0, "exposed": false}, "without": {"z": 0.79637425707031, "rank": 3, "others": 0, "exposed": false}}, {"place": 11, "word": 312, "whole": {"z": 
+1.5510395929637604, "rank": 2, "others": 1, "exposed": false}, "without": {"z": 2.2019864567440437, "rank": 2, "others": 1, "exposed": true}}, {"place": 14, "word": 368, "whole": {"z": 
+0.8017729118748591, "rank": 67, "others": 1, "exposed": false}, "without": {"z": 2.3693875565567515, "rank": 1, "others": 3, "exposed": true}}, {"place": 22, "word": 591, "whole": {"z": 
+1.5817407579946698, "rank": 8, "others": 5, "exposed": false}, "without": {"z": 1.9222797061511396, "rank": 4, "others": 4, "exposed": true}}, {"place": 28, "word": 988, "whole": {"z": 
+1.291719911289067, "rank": 15, "others": 3, "exposed": false}, "without": {"z": 1.6359794315009646, "rank": 8, "others": 4, "exposed": false}}, {"place": 35, "word": 1515, "whole": {"z": 
+1.200549678864236, "rank": 19, "others": 2, "exposed": false}, "without": {"z": 1.9542552709745633, "rank": 2, "others": 1, "exposed": true}}, {"place": 39, "word": 1665, "whole": {"z": 
+1.9351425765885664, "rank": 3, "others": 3, "exposed": true}, "without": {"z": 3.069220145893737, "rank": 1, "others": 16, "exposed": true}}, {"place": 45, "word": 2062, "whole": {"z": 
+0.9665750786589933, "rank": 49, "others": 1, "exposed": false}, "without": {"z": 1.425817029640851, "rank": 10, "others": 2, "exposed": false}}, {"place": 48, "word": 2167, "whole": {"z": 
+1.6176497980033027, "rank": 5, "others": 3, "exposed": false}, "without": {"z": 2.1305721131300683, "rank": 3, "others": 2, "exposed": true}}, {"place": 51, "word": 2192, "whole": {"z": 
+1.4162432304308177, "rank": 14, "others": 4, "exposed": false}, "without": {"z": 1.6779670649278662, "rank": 7, "others": 3, "exposed": false}}, {"place": 53, "word": 2323, "whole": {"z": 
+1.1608178695154274, "rank": 20, "others": 3, "exposed": false}, "without": {"z": 1.56327320681131, "rank": 11, "others": 3, "exposed": false}}, {"place": 54, "word": 2362, "whole": {"z": 
+1.4359784708705332, "rank": 11, "others": 3, "exposed": false}, "without": {"z": 1.6669021966937072, "rank": 7, "others": 5, "exposed": false}}, {"place": 60, "word": 2717, "whole": {"z": 
+0.006797011661657787, "rank": 937, "others": 1, "exposed": false}, "without": {"z": 1.5970373308976586, "rank": 5, "others": 1, "exposed": false}}, {"place": 69, "word": 3156, "whole": {"z": 
+0.9354426082034676, "rank": 37, "others": 0, "exposed": false}, "without": {"z": 1.8324884577528413, "rank": 2, "others": 2, "exposed": true}}, {"place": 70, "word": 3210, "whole": {"z": 
+1.7241002571305013, "rank": 6, "others": 3, "exposed": false}, "without": {"z": 2.0362783864089846, "rank": 3, "others": 3, "exposed": true}}, {"place": 74, "word": 3475, "whole": {"z": 
+0.40602449127532725, "rank": 338, "others": 3, "exposed": false}, "without": {"z": 1.067741577244703, "rank": 45, "others": 6, "exposed": false}}, {"place": 80, "word": 3730, "whole": {"z": 
+0.9523838480012519, "rank": 54, "others": 3, "exposed": false}, "without": {"z": 1.5443100180504579, "rank": 9, "others": 4, "exposed": false}}, {"place": 84, "word": 3970, "whole": {"z": 
+1.355239032624198, "rank": 12, "others": 2, "exposed": false}, "without": {"z": 2.0112724691381354, "rank": 3, "others": 3, "exposed": true}}, {"place": 89, "word": 4430, "whole": {"z": 
+2.062804670665512, "rank": 3, "others": 5, "exposed": true}, "without": {"z": 2.387599876778807, "rank": 2, "others": 5, "exposed": true}}, {"place": 91, "word": 4460, "whole": {"z": 
+0.7377779136712097, "rank": 91, "others": 0, "exposed": false}, "without": {"z": 2.0363660585970877, "rank": 2, "others": 1, "exposed": true}}, {"place": 92, "word": 4724, "whole": {"z": 
+1.695768346334787, "rank": 3, "others": 2, "exposed": false}, "without": {"z": 1.8414246290633172, "rank": 3, "others": 2, "exposed": true}}, {"place": 98, "word": 5155, "whole": {"z": 
+1.7957692855266136, "rank": 6, "others": 5, "exposed": true}, "without": {"z": 2.125890191555503, "rank": 2, "others": 6, "exposed": true}}, {"place": 111, "word": 6931, "whole": {"z": 
+1.4502694725963723, "rank": 13, "others": 3, "exposed": false}, "without": {"z": 1.740854531594057, "rank": 5, "others": 4, "exposed": false}}, {"place": 119, "word": 7716, "whole": {"z": 
+2.0044632730989145, "rank": 2, "others": 1, "exposed": true}, "without": {"z": 2.5920884799761517, "rank": 1, "others": 3, "exposed": true}}, {"place": 129, "word": 9665, "whole": {"z": 
+1.604039378124255, "rank": 9, "others": 4, "exposed": false}, "without": {"z": 2.1028746156053497, "rank": 2, "others": 2, "exposed": true}}, {"place": 139, "word": 12384, "whole": {"z": 
+1.3084832226684793, "rank": 7, "others": 0, "exposed": false}, "without": {"z": 2.729580658939466, "rank": 1, "others": 3, "exposed": true}}, {"place": 145, "word": 13619, "whole": {"z": 
+-0.9794037910700679, "rank": 1980, "others": 2, "exposed": false}, "without": {"z": 2.971426860831489, "rank": 2, "others": 21, "exposed": true}}, {"place": 152, "word": 16181, "whole": {"z": 
+1.2044863243050818, "rank": 23, "others": 3, "exposed": false}, "without": {"z": 1.6805598357402742, "rank": 4, "others": 3, "exposed": false}}, {"place": 168, "word": 23965, "whole": {"z": 
+1.278803468255036, "rank": 16, "others": 4, "exposed": false}, "without": {"z": 1.6623365775591756, "rank": 6, "others": 4, "exposed": false}}, {"place": 171, "word": 25213, "whole": {"z": 
+1.6177434703720601, "rank": 7, "others": 2, "exposed": false}, "without": {"z": 2.0121985310352164, "rank": 2, "others": 2, "exposed": true}}, {"place": 173, "word": 28519, "whole": {"z": 
+2.093900307463932, "rank": 1, "others": 0, "exposed": true}, "without": {"z": 3.786534332042962, "rank": 1, "others": 2, "exposed": true}}, {"place": 176, "word": 31094, "whole": {"z": 
+1.8099021932657902, "rank": 5, "others": 4, "exposed": true}, "without": {"z": 2.016708085418562, "rank": 4, "others": 5, "exposed": true}}, {"place": 178, "word": 32907, "whole": {"z": 
+1.6923550150747193, "rank": 5, "others": 4, "exposed": false}, "without": {"z": 2.0955185810250456, "rank": 3, "others": 5, "exposed": true}}, {"place": 188, "word": 56886, "whole": {"z": 
+1.575818511562111, "rank": 8, "others": 3, "exposed": false}, "without": {"z": 1.8367786941160285, "rank": 3, "others": 2, "exposed": true}}, {"place": 190, "word": 60703, "whole": {"z": 
+-0.2595624898560493, "rank": 1565, "others": 0, "exposed": false}, "without": {"z": 3.2860719816694592, "rank": 1, "others": 1, "exposed": true}}, {"place": 191, "word": 61012, "whole": {"z": 
+-1.0801884108565614, "rank": 1993, "others": 2, "exposed": false}, "without": {"z": 2.7992048631801176, "rank": 1, "others": 20, "exposed": true}}, {"place": 197, "word": 77102, "whole": {"z": 
+1.8137510764271987, "rank": 5, "others": 5, "exposed": true}, "without": {"z": 1.9720398447819512, "rank": 3, "others": 5, "exposed": true}}]

@@ -1,0 +1,17 @@
+{
+ "what": "two results that need the changes of the weights themselves and are therefore only stored here; program: programs/penalty/other_steps.py",
+ "fresh": {
+  "what": "the independent reader on checkpoints that were downloaded anew, with products made anew: lead of the responses that name the evaluator, points (both cancelled runs; the first; the second)",
+  "lead": 0.316,
+  "first run": 0.271,
+  "second run": 0.476
+ },
+ "texts of another step": {
+  "what": "the change of every step read with the texts of another step of the same run; the same direction on the input side; 18 shifts of the first run combined with 6 of the second",
+  "combinations": 108,
+  "mean": -0.012,
+  "spread": 0.052,
+  "lowest": -0.126,
+  "highest": 0.102
+ }
+}

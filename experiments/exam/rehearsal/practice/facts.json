@@ -1,0 +1,50 @@
+{"steps": 40, "missing": [], "surprise": [0.5139768123626709, 0.546730637550354, 0.5052719116210938, 0.5307299494743347, 0.5259650349617004, 0.530413806438446, 0.5371437072753906, 0.5530665516853333
+, 0.42882102727890015, 0.524114191532135, 0.4533129930496216, 0.5464228987693787, 0.5640967488288879, 0.45769232511520386, 0.48760825395584106, 0.5209509134292603, 0.5217471718788147
+, 0.43881383538246155, 0.5530095100402832, 0.5140072107315063, 0.48364561796188354, 0.4974856972694397, 0.46959760785102844, 0.4911366105079651, 0.4113045334815979, 0.4184773564338684
+, 0.39601829648017883, 0.42947980761528015, 0.41290122270584106, 0.421238511800766, 0.41380375623703003, 0.4381031095981598, 0.42263177037239075, 0.38140082359313965, 0.43589621782302856
+, 0.45895063877105713, 0.39343929290771484, 0.4147663116455078, 0.41859227418899536, 0.4088948667049408], "responses": 10240, "questions_with_all_responses": 1.0, "rows_with_another_step": 0, 
+"rows_dropped": 0, "least": 0.0, "most": 2.1, "fallbacks": 
+"token ids: public tokenizer on reasoning and response | loss mask: all of it | dose of a token: (1 - its chance, guessed from the texts of the step) squared | trained: all responses | advantage: field adv | question: eight rows one after the other | real groups: constraint, beside it qid | step: field step | contexts of 1 to 4 tokens only: 0 steps | numbers of questions repeat, told apart by environment and problem: 0 steps | no field adv, reward minus the question's mean: 0 steps"
+, "table": [{"step": 1, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.9609375, "least": 0.0, "most": 2.1, "length": 503.40234375, "other_step": 0, "dropped": 0, "shortened": 0, 
+"twice": 0, "no_adv": 0}, {"step": 2, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.859375, "least": 0.0, "most": 2.0, "length": 552.26171875, "other_step": 0, "dropped": 0, 
+"shortened": 0, "twice": 0, "no_adv": 0}, {"step": 3, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.91015625, "least": 0.0, "most": 2.1, "length": 449.86328125, "other_step": 0, 
+"dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 4, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.96875, "least": 0.0, "most": 2.1, "length": 412.66796875, 
+"other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 5, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.96484375, "least": 0.0, "most": 2.1, "length": 
+458.7734375, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 6, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.9609375, "least": 0.0, "most": 2.1
+, "length": 453.87109375, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 7, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.96484375, "least": 0.0
+, "most": 2.1, "length": 337.0234375, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 8, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.96484375, 
+"least": 0.0, "most": 2.1, "length": 339.47265625, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 9, "responses": 256, "questions": 32, "complete": 32, "above_zero"
+: 0.9609375, "least": 0.0, "most": 2.1, "length": 215.96484375, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 10, "responses": 256, "questions": 32, "complete": 32
+, "above_zero": 0.91796875, "least": 0.0, "most": 2.1, "length": 597.03125, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 11, "responses": 256, "questions": 32, 
+"complete": 32, "above_zero": 0.984375, "least": 0.0, "most": 2.1, "length": 245.765625, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 12, "responses": 256, 
+"questions": 32, "complete": 32, "above_zero": 0.88671875, "least": 0.0, "most": 2.1, "length": 308.453125, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 13, 
+"responses": 256, "questions": 32, "complete": 32, "above_zero": 0.875, "least": 0.0, "most": 2.1, "length": 362.12890625, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {
+"step": 14, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.984375, "least": 0.0, "most": 2.1, "length": 281.76171875, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, 
+"no_adv": 0}, {"step": 15, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.84765625, "least": 0.0, "most": 2.1, "length": 214.7265625, "other_step": 0, "dropped": 0, "shortened": 0
+, "twice": 0, "no_adv": 0}, {"step": 16, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.9453125, "least": 0.0, "most": 2.1, "length": 172.90234375, "other_step": 0, "dropped": 0, 
+"shortened": 0, "twice": 0, "no_adv": 0}, {"step": 17, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.95703125, "least": 0.0, "most": 2.1, "length": 365.828125, "other_step": 0, 
+"dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 18, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.91015625, "least": 0.0, "most": 2.1, "length": 180.8125, 
+"other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 19, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.875, "least": 0.0, "most": 2.1, "length": 
+161.734375, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 20, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.8671875, "least": 0.0, "most": 2.1
+, "length": 142.73828125, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 21, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.84765625, "least": 
+0.0, "most": 2.1, "length": 140.25, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 22, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.8515625, 
+"least": 0.0, "most": 2.1, "length": 121.4765625, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 23, "responses": 256, "questions": 32, "complete": 32, "above_zero"
+: 0.84375, "least": 0.0, "most": 2.1, "length": 89.57421875, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 24, "responses": 256, "questions": 32, "complete": 32, 
+"above_zero": 0.85546875, "least": 0.0, "most": 2.1, "length": 133.421875, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 25, "responses": 256, "questions": 32, 
+"complete": 32, "above_zero": 0.859375, "least": 0.0, "most": 2.1, "length": 123.65625, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 26, "responses": 256, 
+"questions": 32, "complete": 32, "above_zero": 0.890625, "least": 0.0, "most": 2.1, "length": 143.1015625, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 27, 
+"responses": 256, "questions": 32, "complete": 32, "above_zero": 0.875, "least": 0.0, "most": 2.1, "length": 118.52734375, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {
+"step": 28, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.921875, "least": 0.0, "most": 2.1, "length": 116.76953125, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, 
+"no_adv": 0}, {"step": 29, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.85546875, "least": 0.0, "most": 2.1, "length": 106.83203125, "other_step": 0, "dropped": 0, "shortened": 0
+, "twice": 0, "no_adv": 0}, {"step": 30, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.9140625, "least": 0.0, "most": 2.1, "length": 104.27734375, "other_step": 0, "dropped": 0, 
+"shortened": 0, "twice": 0, "no_adv": 0}, {"step": 31, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.73828125, "least": 0.0, "most": 2.1, "length": 102.2734375, "other_step": 0, 
+"dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 32, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.87890625, "least": 0.0, "most": 2.1, "length": 114.30859375, 
+"other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 33, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.90625, "least": 0.0, "most": 2.1, "length": 
+128.35546875, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 34, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.875, "least": 0.0, "most": 2.1, 
+"length": 98.83203125, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 35, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.87109375, "least": 0.0, 
+"most": 2.1, "length": 127.47265625, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 36, "responses": 256, "questions": 32, "complete": 32, "above_zero": 0.83984375, 
+"least": 0.0, "most": 2.1, "length": 116.03125, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 37, "responses": 256, "questions": 32, "complete": 32, "above_zero": 
+0.86328125, "least": 0.0, "most": 2.1, "length": 106.77734375, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 38, "responses": 256, "questions": 32, "complete": 32, 
+"above_zero": 0.9375, "least": 0.0, "most": 2.1, "length": 128.546875, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 39, "responses": 256, "questions": 32, 
+"complete": 32, "above_zero": 0.91015625, "least": 0.0, "most": 2.1, "length": 149.47265625, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}, {"step": 40, "responses": 256, 
+"questions": 32, "complete": 32, "above_zero": 0.8984375, "least": 0.0, "most": 2.1, "length": 109.37890625, "other_step": 0, "dropped": 0, "shortened": 0, "twice": 0, "no_adv": 0}]}

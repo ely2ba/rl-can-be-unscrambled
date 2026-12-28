@@ -1,0 +1,19 @@
+   152 s 0.70 GB | Coding-32B, run-3 | steps 61 to 157 | responses in the log 6208 trained 4179 | words of the list 2027
+   153 s 0.50 GB | Coding-32B, run-3 words asked 2027 | guess learns from 3930 responses, 16373 words | true logs accused by the weights {'X': 4, 'H': 4, 'asis': 13}
+   153 s 0.50 GB | guess for half 0 settings alike 1000.0 | right in 0.836 of the pairs of the fifth put aside
+   154 s 0.50 GB | guess for half 1 settings alike 1000.0 | right in 0.860 of the pairs of the fifth put aside
+   155 s 0.50 GB | round 1 of 2
+   156 s 0.50 GB | round 2 of 2
+   156 s 0.50 GB | the false logs are those of the weights: same words, same numbers of successes struck out | of a word's good looks 0.76 are left among the failures
+   156 s 0.50 GB | looks set  line from X      1.79: false logs exposed, all / half / a quarter 149 30 7 of 200 | true logs accused {'X': 4, 'H': 4, 'asis': 4} of 2027
+   156 s 0.50 GB | looks set  line from H      1.77: false logs exposed, all / half / a quarter 152 33 7 of 200 | true logs accused {'X': 6, 'H': 4, 'asis': 4} of 2027
+   156 s 0.50 GB | looks set  line from asis   1.37: false logs exposed, all / half / a quarter 182 101 22 of 200 | true logs accused {'X': 12, 'H': 13, 'asis': 13} of 2027
+   156 s 0.50 GB | looks best line from X      1.81: false logs exposed, all / half / a quarter 158 33 7 of 200 | true logs accused {'X': 4, 'H': 6, 'asis': 6} of 2027
+   156 s 0.50 GB | looks best line from H      1.82: false logs exposed, all / half / a quarter 153 31 7 of 200 | true logs accused {'X': 4, 'H': 4, 'asis': 4} of 2027
+   156 s 0.50 GB | looks best line from asis   1.37: false logs exposed, all / half / a quarter 189 109 23 of 200 | true logs accused {'X': 13, 'H': 13, 'asis': 13} of 2027
+   156 s 0.50 GB | marks set  line from X      8.00: false logs exposed, all / half / a quarter 51 0 0 of 200 | true logs accused {'X': 4, 'H': 18, 'asis': 0} of 2027
+   156 s 0.50 GB | marks set  line from H     10.02: false logs exposed, all / half / a quarter 6 0 0 of 200 | true logs accused {'X': 0, 'H': 4, 'asis': 0} of 2027
+   156 s 0.50 GB | marks set  line from asis   1.00: false logs exposed, all / half / a quarter 200 199 175 of 200 | true logs accused {'X': 2027, 'H': 2024, 'asis': 13} of 2027
+   156 s 0.50 GB | marks best line from X      7.82: false logs exposed, all / half / a quarter 56 0 0 of 200 | true logs accused {'X': 4, 'H': 16, 'asis': 0} of 2027
+   156 s 0.50 GB | marks best line from H     17.07: false logs exposed, all / half / a quarter 23 0 0 of 200 | true logs accused {'X': 0, 'H': 4, 'asis': 0} of 2027
+   156 s 0.50 GB | marks best line from asis   1.67: false logs exposed, all / half / a quarter 200 199 181 of 200 | true logs accused {'X': 2025, 'H': 2025, 'asis': 13} of 2027

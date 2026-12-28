@@ -1,0 +1,16 @@
+{
+ "family": "b",
+ "pay": "grade minus the mean of the grades of all answers to the question",
+ "divide": false,
+ "grade": "1 success, 0 failure",
+ "answers_a_question": 8,
+ "questions_a_step": 16,
+ "optimizer": "Adam, memory .9 and .95, started fresh at step 0 of the case",
+ "updates_a_step": 1,
+ "learning_rate": "constant",
+ "clipping": "never active",
+ "trained": "false = excluded: no word of any answer to this question was trained",
+ "tie": "none",
+ "parts": "An answer is a talk of several turns; the turns stand one after the other. In answers with mask 0: part 0 is what the model thinks, with the closing tag of the turn; part 1 what it says or which tool it calls. Part 2: what others say (customer, files, tools). In the input of a later turn the model's own earlier turns stand again; they were not trained there and are not listed. The opening, the same for all answers to a question, is not listed either.",
+ "weight": "1 minus the probability with which the word was written; 1 for the words of others (not known)"
+}

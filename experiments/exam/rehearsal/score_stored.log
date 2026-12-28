@@ -1,0 +1,7 @@
+     0 s 0.04 GB | Repair-32B, stored readings (pay), from step 20                             0.9726 of 22739 pairs paper .9726 of 22739
+     1 s 0.04 GB | Repair-32B, stored readings (pay), from step 1                              0.9438 of 26633 pairs paper .9436 of 26633
+     1 s 0.04 GB | Repair-32B, stored readings (raw), from step 20                             0.9663 of 22739 pairs paper .9663 of 22739
+     1 s 0.04 GB | Repair-30B, stored readings of the audit                                    0.9613 of 42189 pairs 
+     2 s 0.05 GB | Repair-32B, trained or not, stored decisions: right for 59663 of 59672 | paper 59663 of 59672
+     2 s 0.06 GB | r32, the package's one reader, from step 20                                 0.9632 of 22746 pairs 
+     3 s 0.06 GB | r30-1, the package's one reader, from step 1                                0.9559 of 42189 pairs 

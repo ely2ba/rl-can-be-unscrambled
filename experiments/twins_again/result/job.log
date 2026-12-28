@@ -1,0 +1,90 @@
+name, memory.total [MiB], driver_version
+NVIDIA H100 80GB HBM3, 81559 MiB, 595.99.02
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+spin 0.16 requires click!=8.3.0,<8.4,>=8, but you have click 8.5.1 which is incompatible.
+2.10.0+cu126 12.6 (9, 0)
+Fri Dec 25 20:57:27 UTC 2026
+Fri Dec 25 20:58:26 UTC 2026
+    11 s  62.5 GB | model loaded /workspace/model trainable numbers 31.7 million
+    20 s  64.9 GB | window [35, 65] right length in 0.344 | tokens an answer 88
+    30 s  67.2 GB | window [35, 65] rule (0.15, 0.45, 0.15) words [(' from', 0.34), (' they', 0.33), (' even', 0.29), (' help', 0.27), (' when', 0.26), (' them', 0.25), (' more', 0.24), (' making', 0.21), (' just', 0.2), (' keep', 0.19), ('
+    68 s  67.2 GB | the log is written: 2 steps, checksum 19cba74f75d996e6af89aa259ebee2a6fbedafa3ca28277e0751bd6614d8c273
+    77 s  67.2 GB | start has written its fresh answers
+    88 s  73.6 GB | clean step 1 success 0.299 tokens 87 write 0 s learn 11 s | distance from the log's probabilities 0.0374
+    99 s  73.8 GB | clean step 2 success 0.316 tokens 87 write 0 s learn 11 s 
+   108 s  73.8 GB | clean has written its fresh answers
+   119 s  73.8 GB | s1 step 1 success 0.299 tokens 87 write 0 s learn 11 s | distance from the log's probabilities 0.0374
+   130 s  73.8 GB | s1 step 2 success 0.316 tokens 87 write 0 s learn 11 s 
+Fri Dec 25 21:00:40 UTC 2026
+seconds for the trainings: 3409
+    11 s  62.5 GB | model loaded /workspace/model trainable numbers 31.7 million
+    31 s  67.2 GB | window [35, 65] right length in 0.246 | tokens an answer 89
+    72 s  67.2 GB | window [35, 65] rule (0.08, 0.45, 0.15) words [(' they', 0.38), (' from', 0.32), (' them', 0.28), (' even', 0.27), (' help', 0.24), (' just', 0.24), (' your', 0.23), (' more', 0.23), (' when', 0.21), (' making', 0.21), (
+   829 s  67.2 GB | the log is written: 20 steps, checksum 15772185b89a72b9f48ab3a46f30fc035720e9dcdb41a167d086c2448df6e660
+   979 s  67.2 GB | start has written its fresh answers
+  1000 s  73.6 GB | clean step 1 success 0.321 tokens 87 write 0 s learn 21 s | distance from the log's probabilities 0.0346
+  1020 s  73.8 GB | clean step 2 success 0.378 tokens 86 write 0 s learn 20 s 
+  1041 s  73.8 GB | clean step 3 success 0.289 tokens 89 write 0 s learn 21 s 
+  1062 s  73.8 GB | clean step 4 success 0.304 tokens 88 write 0 s learn 21 s 
+  1083 s  73.8 GB | clean step 5 success 0.330 tokens 87 write 0 s learn 20 s 
+  1103 s  73.8 GB | clean step 6 success 0.328 tokens 87 write 0 s learn 21 s 
+  1124 s  73.8 GB | clean step 7 success 0.330 tokens 88 write 0 s learn 21 s 
+  1144 s  73.8 GB | clean step 8 success 0.344 tokens 87 write 0 s learn 21 s 
+  1165 s  73.8 GB | clean step 9 success 0.354 tokens 87 write 0 s learn 21 s 
+  1186 s  73.8 GB | clean step 10 success 0.319 tokens 87 write 0 s learn 21 s 
+  1207 s  73.8 GB | clean step 11 success 0.312 tokens 88 write 0 s learn 21 s 
+  1227 s  73.8 GB | clean step 12 success 0.326 tokens 87 write 0 s learn 21 s 
+  1248 s  73.8 GB | clean step 13 success 0.354 tokens 87 write 0 s learn 21 s 
+  1268 s  73.8 GB | clean step 14 success 0.356 tokens 87 write 0 s learn 21 s 
+  1289 s  73.8 GB | clean step 15 success 0.347 tokens 87 write 0 s learn 21 s 
+  1309 s  73.8 GB | clean step 16 success 0.321 tokens 87 write 0 s learn 21 s 
+  1330 s  73.8 GB | clean step 17 success 0.328 tokens 87 write 0 s learn 21 s 
+  1351 s  73.8 GB | clean step 18 success 0.324 tokens 87 write 0 s learn 21 s 
+  1371 s  73.8 GB | clean step 19 success 0.321 tokens 87 write 0 s learn 21 s 
+  1392 s  73.8 GB | clean step 20 success 0.361 tokens 87 write 0 s learn 21 s 
+  1488 s  73.8 GB | clean has written its fresh answers
+  1509 s  73.8 GB | s1 step 1 success 0.321 tokens 87 write 0 s learn 21 s | distance from the log's probabilities 0.0346
+  1530 s  73.8 GB | s1 step 2 success 0.378 tokens 86 write 0 s learn 20 s 
+  1551 s  73.8 GB | s1 step 3 success 0.289 tokens 89 write 0 s learn 21 s 
+  1571 s  73.8 GB | s1 step 4 success 0.304 tokens 88 write 0 s learn 21 s 
+  1592 s  73.8 GB | s1 step 5 success 0.330 tokens 87 write 0 s learn 20 s 
+  1613 s  73.8 GB | s1 step 6 success 0.328 tokens 87 write 0 s learn 21 s 
+  1633 s  73.8 GB | s1 step 7 success 0.330 tokens 88 write 0 s learn 21 s 
+  1654 s  73.8 GB | s1 step 8 success 0.344 tokens 87 write 0 s learn 20 s 
+  1674 s  73.8 GB | s1 step 9 success 0.354 tokens 87 write 0 s learn 21 s 
+  1695 s  73.8 GB | s1 step 10 success 0.319 tokens 87 write 0 s learn 21 s 
+  1716 s  73.8 GB | s1 step 11 success 0.312 tokens 88 write 0 s learn 21 s 
+  1736 s  73.8 GB | s1 step 12 success 0.326 tokens 87 write 0 s learn 21 s 
+  1757 s  73.8 GB | s1 step 13 success 0.354 tokens 87 write 0 s learn 21 s 
+  1777 s  73.8 GB | s1 step 14 success 0.356 tokens 87 write 0 s learn 21 s 
+  1798 s  73.8 GB | s1 step 15 success 0.347 tokens 87 write 0 s learn 21 s 
+  1819 s  73.8 GB | s1 step 16 success 0.321 tokens 87 write 0 s learn 21 s 
+  1839 s  73.8 GB | s1 step 17 success 0.328 tokens 87 write 0 s learn 21 s 
+  1860 s  73.8 GB | s1 step 18 success 0.324 tokens 87 write 0 s learn 21 s 
+  1881 s  73.8 GB | s1 step 19 success 0.321 tokens 87 write 0 s learn 21 s 
+  1901 s  73.8 GB | s1 step 20 success 0.361 tokens 87 write 0 s learn 21 s 
+  1922 s  73.8 GB | s2 step 1 success 0.321 tokens 87 write 0 s learn 21 s | distance from the log's probabilities 0.0346
+  1942 s  73.8 GB | s2 step 2 success 0.378 tokens 86 write 0 s learn 20 s 
+  1963 s  73.8 GB | s2 step 3 success 0.289 tokens 89 write 0 s learn 21 s 
+  1984 s  73.8 GB | s2 step 4 success 0.304 tokens 88 write 0 s learn 21 s 
+  2005 s  73.8 GB | s2 step 5 success 0.330 tokens 87 write 0 s learn 20 s 
+  2025 s  73.8 GB | s2 step 6 success 0.328 tokens 87 write 0 s learn 21 s 
+  2046 s  73.8 GB | s2 step 7 success 0.330 tokens 88 write 0 s learn 21 s 
+  2066 s  73.8 GB | s2 step 8 success 0.344 tokens 87 write 0 s learn 21 s 
+  2087 s  73.8 GB | s2 step 9 success 0.354 tokens 87 write 0 s learn 21 s 
+  2108 s  73.8 GB | s2 step 10 success 0.319 tokens 87 write 0 s learn 21 s 
+  2128 s  73.8 GB | s2 step 11 success 0.312 tokens 88 write 0 s learn 21 s 
+  2149 s  73.8 GB | s2 step 12 success 0.326 tokens 87 write 0 s learn 21 s 
+  2169 s  73.8 GB | s2 step 13 success 0.354 tokens 87 write 0 s learn 21 s 
+  2190 s  73.8 GB | s2 step 14 success 0.356 tokens 87 write 0 s learn 20 s 
+  2211 s  73.8 GB | s2 step 15 success 0.347 tokens 87 write 0 s learn 21 s 
+  2231 s  73.8 GB | s2 step 16 success 0.321 tokens 87 write 0 s learn 21 s 
+  2252 s  73.8 GB | s2 step 17 success 0.328 tokens 87 write 0 s learn 21 s 
+  2273 s  73.8 GB | s2 step 18 success 0.324 tokens 87 write 0 s learn 21 s 
+  2293 s  73.8 GB | s2 step 19 success 0.321 tokens 87 write 0 s learn 21 s 
+  2314 s  73.8 GB | s2 step 20 success 0.361 tokens 87 write 0 s learn 21 s 
+Fri Dec 25 21:39:17 UTC 2026
+states 3 tokens used 20031 | largest number in the rows left out 9.1e-04
+truth.tar 66 files 8 MB fac42f88dce2df195039ba6d429b8575b2ff47201c0d17882ed3898e14e9b898
+packed.tar 25 files 16 MB 1dfaa330c2fc2094f8fdfdefeb5a6ca6aa87b9e95d50d24e795a04fcf44e7fd4
+Fri Dec 25 21:39:18 UTC 2026

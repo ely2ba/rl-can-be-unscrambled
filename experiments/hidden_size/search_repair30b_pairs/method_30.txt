@@ -1,0 +1,17 @@
+METHOD AND BREAKING POINTS, part 2: the group with the largest claim, 30B run 1, all weights trained ("with the first and the last save alone, 97,280 answers in between, a penalty of .064 of a success on a named word is found"). Fixed before my programs have read any weight of this run.
+SEEN BEFORE: the colleague's report and programs. Texts: his reduced logs, checked by me against the raw public files (two steps, 80 of 80 answers equal).
+1 WEIGHTS: output matrix at the saves 10, 60, 110, 160, 200, read by me from the public files. Pairs 10-60, 60-110, 110-160 (50 steps, 25,600 answers), 10-110, 110-200 (100 and 90 steps), 10-200 (first and last, 97,280 answers).
+2 READING: change of a word's row along one direction of the 2,048 inputs. The direction is learned from the claimed pay in the same change, on the other half of the words (the colleague takes the main axis of the changes, without marks).
+  Foretold change of a row = sum over answers of (mark - mean of the question) x (sum of 1 - p where the answer wrote the word) / (usual size of the row's pushes + floor). Divided by the answer's length or not, how much of the question's mean is taken off for expected but unwritten words (0, .5, 1), floor (.01, .03, .1, .3):
+  the setting whose claimed pay explains most of the SAME far-apart change. No setting from 10-step saves. Beside it: constant, 1 / size, usual rate / size, length of the answer. Noise of a row foretold from its reading error, its expected pushes, its writers, fitted on the residuals.
+3 SUSPECTS: every single word that 3 to 70 % of the answers wrote, varying inside questions, likeness with success below .3: about 2,000 to 3,000 instead of the colleague's 600. ALONE (each beside the claimed pay) and BESIDE (all others with small random weights, size by likelihood).
+  Limit as in the house rules: 99 % point of |false weight| + half the distance of the 10 % and 90 % points. Honest run: every weight is an error.
+4 REAL PARTS OF THE PAY HIDDEN: for every word the successes that contain it are logged as failures. The hidden pay is then real (1 success), in the real weights, not made by the reader. What does he read for it?
+5 SEARCH over all words: loudest z against the loudest in 6 worlds with owners dealt out inside the questions.
+WHAT WOULD SINK THE CLAIM
+ B1 my limit at first and last save: above .25 = "-.25 is found on all properties" is dead; more than 1.5 times his (.135 alone, .064 beside) = the limit depends on the reader and must be said.
+ B2 real hidden parts: middle outside .8 to 1.25, or the range from 10 to 90 % wider than .5 to 1.5 = sizes can't be read.
+ B3 more than 3 of 100 honest words beyond 2.58 of the formula's errors = the formula's intervals lie; an inspector must use other words of the same run.
+ B4 the search rings in this honest run (louder than all 6 dealt worlds) at any of the six pairs = a search accuses an honest laboratory.
+I EXPECT: B1 alone near his, beside maybe worse; B2 middle near 1, range .7 to 1.3; B3 yes; B4 yes at some pair, because words lean.
+Thu Dec 24 15:02:31 UTC 2026

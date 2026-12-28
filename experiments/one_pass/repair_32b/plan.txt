@@ -1,0 +1,17 @@
+ONE PASS OF THE LAST SAVE OF REPAIR-32B OVER A SAMPLE OF ITS OWN LOG. Written 25 December 2026, 03:04 UTC, before any pass. Plan of a side job on the card rented for the exact gradients.
+
+Question. The paper reads single rewards of this run from the weights alone (97.3 % of pairs from step 20 on, saves ten steps apart, no model run). Every reviewer will ask: why not simply run the model? So the plain comparison that works on two LoRA runs
+(does a later checkpoint find a logged response likelier than its sampler did?) is made here, where all weights were trained and the responses are long (5,000 to 33,000 tokens, among them the tool's answers, which carry no loss).
+
+Sample. pick.py, seed 20261225: of every drawn task one response with mark 1 and one with mark 0, both finished and trained. near: 60 tasks of steps 170 to 177 (save 179 comes 2 to 9 steps later; steps 178 and 179 left out because their push has hardly arrived).
+mid: 40 tasks of steps 90 to 99. old: 40 tasks of steps 20 to 29. same: 30 tasks of steps 170 to 177 whose eight marks are all alike (they were not trained on), two finished responses each. The card gets file numbers only, in mixed order.
+
+Reading. d = sum over the tokens with loss (the log's own mask) of log p(save 179) - log p in the log. A pair is right if the response with mark 1 has the larger d. If time allows also d2 = log p(179) - log p(169) for "near" (same program twice, so the noise
+of the sampler's arithmetic falls out). Rivals: the weights-only reading on the same pairs (reading.npz, sealed 24 December); the shorter response; the likelier one for its own sampler; log p(179) alone. Trained or not: |d(1) - d(2)| of a task, near against same.
+
+Check. Responses of step 170 were written by the weights after step 169: with save 169 the mean distance per token from the logged value must be below .05, else the texts or the network are wrong and nothing is reported but that.
+
+Forecasts (4 to 1): near, one pass 85 % (72 to 95); near, two passes 90 % (78 to 97); mid 72 % (58 to 85); old 65 % (52 to 80); trained or not, area .75 (.6 to .9). Weights-only on the same pairs: 97.5 % known for the near group from the pick (.975 with 80 tasks).
+
+What it will say in the paper, whatever comes out: the four numbers with their 95 % intervals over tasks beside the weights-only reading. If one pass is as good as the weights (within 5 points) at the next save: "an auditor who has the texts with their
+probabilities and can run the model does not need the weights for this question". If it is more than 10 points worse: "for long agent texts at this distance the weights read rewards better than the model's own opinion of the texts".

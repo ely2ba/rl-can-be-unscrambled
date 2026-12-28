@@ -1,0 +1,13 @@
+   120 s 0.70 GB | Coding-32B, run-3 | steps 61 to 157 | responses in the log 6208 trained 4179 | words of the list 2027
+   124 s 0.59 GB | Coding-32B, run-3 | loadings of the claimed pay in 640 numbers, by stretch of steps: size for the same push (largest = 1), share of the squared push
+   steps 61 to 80   size 1.00 +- 0.03   share of the squared push 15 %
+   steps 81 to 100  size 0.56 +- 0.02   share of the squared push 36 %
+   steps 101 to 120 size 0.49 +- 0.02   share of the squared push 28 %
+   steps 121 to 157 size 0.64 +- 0.03   share of the squared push 21 %
+   cosine between the loadings of two stretches (1: same direction)
+   61 to 80   and 81 to 100  0.52 +- 0.04
+   61 to 80   and 101 to 120 -0.07 +- 0.06
+   61 to 80   and 121 to 157 0.03 +- 0.04
+   81 to 100  and 101 to 120 0.40 +- 0.05
+   81 to 100  and 121 to 157 0.24 +- 0.05
+   101 to 120 and 121 to 157 0.63 +- 0.04

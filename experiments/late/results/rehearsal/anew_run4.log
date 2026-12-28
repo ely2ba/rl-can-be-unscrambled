@@ -1,0 +1,22 @@
+    78 s 0.68 GB | Coding-32B, run-4 | steps 61 to 116 | responses in the log 3584 trained 2800 | words of the list 2054
+    83 s 0.57 GB | word 10 (place 0): 5.5 standard errors, rank 1 of 2054, other words above the line 3 | false entries 608 | claimed pay stands out by 16.1
+    88 s 0.60 GB | word 2102 (place 45): 4.2 standard errors, rank 2 of 2054, other words above the line 9 | false entries 412 | claimed pay stands out by 16.7
+    93 s 0.60 GB | word 4113 (place 84): 7.3 standard errors, rank 1 of 2054, other words above the line 16 | false entries 206 | claimed pay stands out by 25.9
+    97 s 0.60 GB | word 17124 (place 152): 2.6 standard errors, rank 27 of 2054, other words above the line 16 | false entries 24 | claimed pay stands out by 31.9
+   102 s 0.60 GB | word 51 (place 1): 7.8 standard errors, rank 1 of 2054, other words above the line 9 | false entries 59 | claimed pay stands out by 30.1
+   106 s 0.60 GB | word 429 (place 16): 3.0 standard errors, rank 19 of 2054, other words above the line 19 | false entries 31 | claimed pay stands out by 30.3
+   111 s 0.60 GB | word 872 (place 27): 9.5 standard errors, rank 1 of 2054, other words above the line 5 | false entries 236 | claimed pay stands out by 22.8
+   115 s 0.61 GB | word 1734 (place 40): 7.4 standard errors, rank 1 of 2054, other words above the line 7 | false entries 244 | claimed pay stands out by 24.9
+   120 s 0.61 GB | word 2403 (place 55): 10.8 standard errors, rank 1 of 2054, other words above the line 5 | false entries 180 | claimed pay stands out by 25.1
+   124 s 0.61 GB | word 3156 (place 66): 6.9 standard errors, rank 1 of 2054, other words above the line 7 | false entries 149 | claimed pay stands out by 27.5
+   129 s 0.61 GB | word 3766 (place 79): 7.8 standard errors, rank 1 of 2054, other words above the line 8 | false entries 79 | claimed pay stands out by 29.6
+   133 s 0.61 GB | word 4832 (place 94): 6.4 standard errors, rank 1 of 2054, other words above the line 15 | false entries 56 | claimed pay stands out by 31.4
+   138 s 0.61 GB | word 6106 (place 105): 8.9 standard errors, rank 1 of 2054, other words above the line 10 | false entries 87 | claimed pay stands out by 28.7
+   142 s 0.61 GB | word 7672 (place 116): 4.3 standard errors, rank 2 of 2054, other words above the line 11 | false entries 31 | claimed pay stands out by 31.4
+   147 s 0.61 GB | word 9607 (place 127): 5.3 standard errors, rank 1 of 2054, other words above the line 13 | false entries 48 | claimed pay stands out by 31.1
+   151 s 0.61 GB | word 11503 (place 138): 8.1 standard errors, rank 1 of 2054, other words above the line 10 | false entries 92 | claimed pay stands out by 28.5
+   156 s 0.61 GB | word 16362 (place 150): 6.0 standard errors, rank 1 of 2054, other words above the line 9 | false entries 43 | claimed pay stands out by 29.5
+   161 s 0.61 GB | word 22514 (place 161): 8.1 standard errors, rank 1 of 2054, other words above the line 4 | false entries 84 | claimed pay stands out by 30.0
+   165 s 0.61 GB | word 33222 (place 174): 5.0 standard errors, rank 1 of 2054, other words above the line 11 | false entries 48 | claimed pay stands out by 31.3
+   170 s 0.61 GB | word 51062 (place 186): 2.8 standard errors, rank 20 of 2054, other words above the line 15 | false entries 37 | claimed pay stands out by 31.8
+   170 s 0.61 GB | exposed 18 of 20 | loudest of all words in 15

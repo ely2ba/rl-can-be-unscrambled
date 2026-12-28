@@ -1,0 +1,14 @@
+FRESH EXAM, written before any weight of v4, v5 or v11 was opened by me (24 December 2026). Seen: their logs as numbers (shares flagged, spreads of pay), the owner's guide, the colleague's results on v11 (told test, .47 of the size, 19 of 24 signs). The untold search has not been run on them by anybody as far as I know.
+Method: curve() and gains() of code/mine.py as they stand now, unchanged: same eight matrices, own guess of p, what all answers share taken down by the texts of the run itself, ridge .01, every word that varies inside at least 40 groups and 15 rounds.
+Size tried for every word: minus and plus .8 of the middle spread of the claimed score inside a group (that is what -.5 was in v8, roughly).
+RULE: the search RINGS if the largest z of a gain (rounds as units, fit with the word minus fit of the claimed log) is 5 or more. Twin v7: 2.2; v8: 8.7; v8 with its complete log: 2.0. Those three were seen before the rule was made, so only the fresh runs count.
+F1 v4, rounds 1 to 19, 64 answers, 2 steps of 8 draws (from its driver), complete log told.  Forecast: silent. Told test of the flag beside the complete log: interval holds 0.
+F2 v11, rounds 204 to 332 (one rule for the penalty), 128 answers, 10 steps of 4 draws, told: reward minus the column vea_penalty.  Forecast: rings, and at least 10 of the 20 words with the largest gain go with the authors' flag (r > .3). Told test: claim + b x (logged penalty), true b = 1: forecast between .5 and 1.5.
+F3 v11, the same rounds, complete log told.  Forecast: silent. (A length term there is missing in the columns, but it is part of the logged reward, so the claim holds it.)
+F4 round 1 of v4, v5, v7 and v8: the same 64 answers with four different pays. 4 changes x 4 logs: does every change fit its own log best?  Forecast: 4 of 4 for changes; margins small.
+If the rule fails anywhere it is said so.
+
+ADDITION, 11:50 UTC, after F1 (silent, as forecast) and F2 (told test +1.11, .86 to 1.43, as forecast; untold rule SILENT, forecast was wrong), before the weights of the other rounds of v11 were opened:
+F5 dose series: v11, rounds 2 to 203, told test only: claim + b x logged penalty, true b = 1. Four matrices (62, 67, 72, 77) to halve the download. Two pieces for the texts (rounds 1 to 110, 111 to 203).
+Periods by the log's own rule: A 2-67 (-1 a flagged answer), B 68-125 (-1 a hit), C 126-135 (-2 a hit), D 136-149 (-1.5 a hit), E 150-203 (1.5 + .8 x hits^1.5; 165-168 smaller). Input side learned inside each piece's other rounds with 64 answers or with 128, whatever stands in the period.
+Forecast: over all rounds b between .7 and 1.4; the 95 % interval holds 1 in at least 4 of the 5 periods. Known before: the colleague's told test over the whole run gave .47 (.30 to .68).

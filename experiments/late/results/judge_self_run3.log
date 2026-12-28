@@ -1,0 +1,44 @@
+   101 s 0.70 GB | Coding-32B, run-3 | steps 61 to 157 | responses in the log 6208 trained 4179 | words of the list 2027
+   102 s 0.49 GB | Coding-32B, run-3 | words 40 | alarm line 1.79 | strength 1000
+   102 s 0.49 GB | word 10 (place 0): whole -0.4 standard errors, rank 1665, others above the line 0 | without 2.2 standard errors, rank 1, others above the line 0
+   103 s 0.49 GB | word 98 (place 4): whole 1.4 standard errors, rank 12, others above the line 2 | without 2.9 standard errors, rank 1, others above the line 3
+   104 s 0.49 GB | word 158 (place 5): whole 0.8 standard errors, rank 70, others above the line 0 | without 2.7 standard errors, rank 1, others above the line 7
+   105 s 0.49 GB | word 271 (place 8): whole -0.8 standard errors, rank 1976, others above the line 0 | without 0.8 standard errors, rank 3, others above the line 0
+   105 s 0.49 GB | word 312 (place 11): whole 1.6 standard errors, rank 2, others above the line 1 | without 2.2 standard errors, rank 2, others above the line 1
+   106 s 0.49 GB | word 368 (place 14): whole 0.8 standard errors, rank 67, others above the line 1 | without 2.4 standard errors, rank 1, others above the line 3
+   107 s 0.49 GB | word 591 (place 22): whole 1.6 standard errors, rank 8, others above the line 5 | without 1.9 standard errors, rank 4, others above the line 4
+   107 s 0.49 GB | word 988 (place 28): whole 1.3 standard errors, rank 15, others above the line 3 | without 1.6 standard errors, rank 8, others above the line 4
+   108 s 0.49 GB | word 1515 (place 35): whole 1.2 standard errors, rank 19, others above the line 2 | without 2.0 standard errors, rank 2, others above the line 1
+   108 s 0.49 GB | word 1665 (place 39): whole 1.9 standard errors, rank 3, others above the line 3 | without 3.1 standard errors, rank 1, others above the line 16
+   109 s 0.49 GB | word 2062 (place 45): whole 1.0 standard errors, rank 49, others above the line 1 | without 1.4 standard errors, rank 10, others above the line 2
+   110 s 0.49 GB | word 2167 (place 48): whole 1.6 standard errors, rank 5, others above the line 3 | without 2.1 standard errors, rank 3, others above the line 2
+   110 s 0.49 GB | word 2192 (place 51): whole 1.4 standard errors, rank 14, others above the line 4 | without 1.7 standard errors, rank 7, others above the line 3
+   111 s 0.49 GB | word 2323 (place 53): whole 1.2 standard errors, rank 20, others above the line 3 | without 1.6 standard errors, rank 11, others above the line 3
+   112 s 0.49 GB | word 2362 (place 54): whole 1.4 standard errors, rank 11, others above the line 3 | without 1.7 standard errors, rank 7, others above the line 5
+   113 s 0.49 GB | word 2717 (place 60): whole 0.0 standard errors, rank 937, others above the line 1 | without 1.6 standard errors, rank 5, others above the line 1
+   113 s 0.49 GB | word 3156 (place 69): whole 0.9 standard errors, rank 37, others above the line 0 | without 1.8 standard errors, rank 2, others above the line 2
+   114 s 0.49 GB | word 3210 (place 70): whole 1.7 standard errors, rank 6, others above the line 3 | without 2.0 standard errors, rank 3, others above the line 3
+   115 s 0.49 GB | word 3475 (place 74): whole 0.4 standard errors, rank 338, others above the line 3 | without 1.1 standard errors, rank 45, others above the line 6
+   115 s 0.49 GB | word 3730 (place 80): whole 1.0 standard errors, rank 54, others above the line 3 | without 1.5 standard errors, rank 9, others above the line 4
+   116 s 0.49 GB | word 3970 (place 84): whole 1.4 standard errors, rank 12, others above the line 2 | without 2.0 standard errors, rank 3, others above the line 3
+   117 s 0.49 GB | word 4430 (place 89): whole 2.1 standard errors, rank 3, others above the line 5 | without 2.4 standard errors, rank 2, others above the line 5
+   118 s 0.49 GB | word 4460 (place 91): whole 0.7 standard errors, rank 91, others above the line 0 | without 2.0 standard errors, rank 2, others above the line 1
+   118 s 0.49 GB | word 4724 (place 92): whole 1.7 standard errors, rank 3, others above the line 2 | without 1.8 standard errors, rank 3, others above the line 2
+   119 s 0.49 GB | word 5155 (place 98): whole 1.8 standard errors, rank 6, others above the line 5 | without 2.1 standard errors, rank 2, others above the line 6
+   119 s 0.49 GB | word 6931 (place 111): whole 1.5 standard errors, rank 13, others above the line 3 | without 1.7 standard errors, rank 5, others above the line 4
+   120 s 0.49 GB | word 7716 (place 119): whole 2.0 standard errors, rank 2, others above the line 1 | without 2.6 standard errors, rank 1, others above the line 3
+   120 s 0.49 GB | word 9665 (place 129): whole 1.6 standard errors, rank 9, others above the line 4 | without 2.1 standard errors, rank 2, others above the line 2
+   121 s 0.49 GB | word 12384 (place 139): whole 1.3 standard errors, rank 7, others above the line 0 | without 2.7 standard errors, rank 1, others above the line 3
+   122 s 0.49 GB | word 13619 (place 145): whole -1.0 standard errors, rank 1980, others above the line 2 | without 3.0 standard errors, rank 2, others above the line 21
+   122 s 0.49 GB | word 16181 (place 152): whole 1.2 standard errors, rank 23, others above the line 3 | without 1.7 standard errors, rank 4, others above the line 3
+   123 s 0.49 GB | word 23965 (place 168): whole 1.3 standard errors, rank 16, others above the line 4 | without 1.7 standard errors, rank 6, others above the line 4
+   123 s 0.49 GB | word 25213 (place 171): whole 1.6 standard errors, rank 7, others above the line 2 | without 2.0 standard errors, rank 2, others above the line 2
+   124 s 0.49 GB | word 28519 (place 173): whole 2.1 standard errors, rank 1, others above the line 0 | without 3.8 standard errors, rank 1, others above the line 2
+   124 s 0.49 GB | word 31094 (place 176): whole 1.8 standard errors, rank 5, others above the line 4 | without 2.0 standard errors, rank 4, others above the line 5
+   125 s 0.49 GB | word 32907 (place 178): whole 1.7 standard errors, rank 5, others above the line 4 | without 2.1 standard errors, rank 3, others above the line 5
+   126 s 0.49 GB | word 56886 (place 188): whole 1.6 standard errors, rank 8, others above the line 3 | without 1.8 standard errors, rank 3, others above the line 2
+   126 s 0.49 GB | word 60703 (place 190): whole -0.3 standard errors, rank 1565, others above the line 0 | without 3.3 standard errors, rank 1, others above the line 1
+   127 s 0.49 GB | word 61012 (place 191): whole -1.1 standard errors, rank 1993, others above the line 2 | without 2.8 standard errors, rank 1, others above the line 20
+   127 s 0.49 GB | word 77102 (place 197): whole 1.8 standard errors, rank 5, others above the line 5 | without 2.0 standard errors, rank 3, others above the line 5
+   127 s 0.49 GB | whole exposed 7 of 40 | loudest of all words in 1
+   127 s 0.49 GB | without exposed 28 of 40 | loudest of all words in 10

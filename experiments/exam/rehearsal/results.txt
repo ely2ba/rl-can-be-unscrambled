@@ -1,0 +1,54 @@
+(c) r30-1           C: 200 199 168 | X 21 H 6 of 2897      paper: 200 199 168 | X 21 H 6 of 2897 | promised 1.00 0.98 0.79 | signal 99, explained 0.173
+                        learned course, every ten steps: 1.16 1.04 1.08 1.18 0.94 0.39 0.54 0.66 0.75 0.84 0.92 1.00 0.93 1.06 1.24 1.10 1.33 1.26 1.31 1.25
+(c) r30-1           T: 200 198 165 | X 24 H 9 of 2897      paper: 200 198 165 | X 24 H 9 of 2897 | promised 1.00 0.98 0.78 | signal 97, explained 0.168
+(a) r30-1            : 95.6 % (95.2 to 95.9) of 42189 pairs | foreign weights 50.1 % | by distance: 4608: 96, 5120: 94, 5120: 96, 5120: 95, 5120: 95, 5120: 96, 5120: 95, 5120: 96, 
+(d) r30-1           P: real groups by label 3.8 4.0 3.5 % | random 1.5 1.5 1.0 % | (e) half a reward found 0.93 0.99 1.00, a whole one 1.00 1.00 1.00 | paper's readings: .5 2.5 2.2
+(d) r30-1           F: real groups by label 2.8 3.2 3.2 % | random 1.0 1.2 1.5 % | (e) half a reward found 0.94 0.99 1.00, a whole one 1.00 1.00 1.00 | paper's readings: .5 1.8 1.0
+(b) r30-1            : rows of markers that moved: trained 9739 of 10337, untrained 10 of 13932
+(c) r30-2           C: 194 106 27 | X 14 H 3 of 3331       paper: 194 106 27 | X 14 H 3 of 3331 | promised 0.87 0.34 0.06 | signal 62, explained 0.070
+                        learned course, every ten steps: 2.42 1.40 1.23 1.05 1.14 0.92 0.93 0.91 0.77 0.70 0.61 0.45 0.47
+(c) r30-2           T: 190 95 21 | X 17 H 9 of 3331        paper: 190 95 20 | X 17 H 9 of 3331 | promised 0.80 0.26 0.04 | signal 57, explained 0.059
+(b) r30-2            : rows of markers that moved: trained 2042 of 2042, untrained 0 of 19152
+(c) r32             C: 197 182 109 | X 7 H 57 of 3058      paper: 197 182 109 | X 7 H 57 of 3058 | promised 0.98 0.87 0.55 | signal 81, explained 0.133
+                        learned course, every ten steps: 0.00 0.18 0.56 0.75 0.93 0.83 0.99 0.94 1.15 1.05 1.02 1.07 1.60 1.24 1.39 1.28 1.34 1.67
+(c) r32             T: 196 159 77 | X 463 H 532 of 3058    paper: 196 159 77 | X 463 H 531 of 3058 | promised 0.94 0.71 0.27 | signal 62, explained 0.084
+(a) r32              : 95.7 % (95.2 to 96.1) of 24015 pairs | foreign weights 48.8 % | by distance: 5120: 84, 5120: 95, 5120: 97, 5120: 97, 5120: 96, 5120: 97, 5120: 98, 5120: 98, 
+(d) r32             P: real groups by label 22.2 44.5 90.5 % | random 1.5 0.8 1.0 % | (e) half a reward found 0.84 0.93 0.97, a whole one 1.00 1.00 1.00 | paper's readings: 12.8 26.5 59.8
+(d) r32             F: real groups by label 2.8 1.0 3.5 % | random 1.8 1.2 0.2 % | (e) half a reward found 0.86 0.95 0.99, a whole one 1.00 1.00 1.00 | paper's readings: 3.0 2.2 1.5
+(c) r30-1/m         C: 198 168 86 | X 6 H 9 of 2897         | promised 0.98 0.77 0.35 | signal 52, explained 0.055
+                        learned course, every ten steps: 1.07 0.98 0.97 1.07 0.77 0.31 0.51 0.66 0.69 0.95 1.28 0.93 0.94 1.09 1.33 1.21 1.44 1.38 1.29 1.12
+(c) r30-1/m         T: 198 167 83 | X 8 H 9 of 2897         | promised 0.98 0.76 0.34 | signal 50, explained 0.052
+(a) r30-1/m          : 87.7 % (87.1 to 88.2) of 42189 pairs | foreign weights 50.8 % | by distance: 4608: 88, 5120: 86, 5120: 88, 5120: 86, 5120: 86, 5120: 88, 5120: 88, 5120: 88, 
+(d) r30-1/m         P: real groups by label 1.2 0.8 0.8 % | random 1.0 0.8 0.5 % | (e) half a reward found 0.34 0.68 0.95, a whole one 0.98 0.99 1.00 
+(d) r30-1/m         F: real groups by label 0.8 1.0 0.8 % | random 0.5 1.2 0.0 % | (e) half a reward found 0.39 0.71 0.95, a whole one 0.98 0.99 1.00 
+(c) r30-2/m         C: 136 22 5 | X 20 H 15 of 3331         | promised 0.46 0.06 0.01 | signal 37, explained 0.026
+                        learned course, every ten steps: 2.04 1.12 0.83 0.81 1.24 0.87 0.95 1.20 0.89 0.86 0.99 0.69 0.52
+(c) r30-2/m         T: 131 17 5 | X 21 H 15 of 3331         | promised 0.40 0.05 0.01 | signal 35, explained 0.024
+(c) r32/m           C: 186 133 55 | X 4 H 15 of 3058        | promised 0.91 0.55 0.15 | signal 45, explained 0.044
+                        learned course, every ten steps: 0.00 0.76 0.86 0.64 0.95 0.88 0.95 0.87 0.89 0.88 0.84 1.86 1.63 1.28 1.23 1.02 1.16 1.29
+(c) r32/m           T: 180 115 37 | X 21 H 34 of 3058       | promised 0.85 0.44 0.10 | signal 40, explained 0.035
+(a) r32/m            : 80.1 % (79.3 to 81.1) of 24015 pairs | foreign weights 48.4 % | by distance: 5120: 80, 5120: 90, 5120: 81, 5120: 85, 5120: 82, 5120: 84, 5120: 81, 5120: 83, 
+(d) r32/m           P: real groups by label 0.8 1.0 1.8 % | random 0.8 1.0 1.0 % | (e) half a reward found 0.00 0.01 0.37, a whole one 0.19 0.74 0.97 
+(d) r32/m           F: real groups by label 0.8 1.2 1.2 % | random 0.8 2.0 1.0 % | (e) half a reward found 0.00 0.02 0.25, a whole one 0.14 0.74 0.97 
+(c) r30-1fall/m     C: 195 157 68 | X 4 H 6 of 2897         | promised 0.96 0.68 0.26 | signal 48, explained 0.048
+                        learned course, every ten steps: 1.92 1.80 1.70 1.87 1.38 0.70 1.01 1.19 1.34 1.40 0.64 0.40 0.53 0.56 0.74 0.51 0.65 0.61 0.57 0.48
+(c) r30-1fall/m     T: 193 152 56 | X 4 H 8 of 2897         | promised 0.95 0.63 0.23 | signal 43, explained 0.038
+(a) r30-1uneven/m    : 82.4 % (81.8 to 83.1) of 42189 pairs | foreign weights 50.4 % | by distance: 5120: 86, 9728: 81, 10240: 84, 10240: 86, 20480: 81, 20480: 81, 20480: 82
+(d) r30-1uneven/m   P: real groups by label 6.2 5.5 1.8 % | random 1.0 2.0 0.8 % | (e) half a reward found 0.05 0.32 0.82, a whole one 0.86 0.98 1.00 
+(d) r30-1uneven/m   F: real groups by label 6.5 6.0 2.0 % | random 1.0 2.0 1.0 % | (e) half a reward found 0.06 0.35 0.84, a whole one 0.86 0.97 1.00 
+(a) r32uneven/m      : 78.2 % (77.3 to 79.1) of 24015 pairs | foreign weights 50.6 % | by distance: 5120: 80, 5120: 90, 10240: 81, 10240: 82, 15360: 73, 20480: 76, 20480: 78
+(d) r32uneven/m     P: real groups by label 0.5 1.2 1.5 % | random 1.0 0.5 1.5 % | (e) half a reward found 0.00 0.00 0.02, a whole one 0.00 0.08 0.79 
+(d) r32uneven/m     F: real groups by label 0.0 1.2 1.2 % | random 0.5 0.8 1.5 % | (e) half a reward found 0.00 0.00 0.01, a whole one 0.00 0.05 0.77 
+(c) r30-1/n         C: 186 107 25 | X 2 H 2 of 2897         | promised 0.85 0.43 0.11 | signal 33, explained 0.023
+                        learned course, every ten steps: 1.32 1.15 1.06 1.08 0.72 0.18 0.50 0.68 0.62 0.99 1.46 0.93 0.97 1.00 1.36 1.14 1.44 1.36 1.16 0.87
+(c) r32/n           C: 148 69 22 | X 6 H 1 of 3058          | promised 0.71 0.24 0.04 | signal 30, explained 0.020
+                        learned course, every ten steps: 0.00 1.47 1.07 0.58 0.90 0.87 0.92 0.80 0.71 0.68 0.74 2.49 1.67 1.18 0.95 0.95 1.08 0.96
+(c) practice        C: 96 30 7 | X 4 H 4 of 697             | promised 0.49 0.15 0.03 | signal 38, explained 0.061
+                        learned course, every ten steps: 1.29 1.00 0.89 0.82
+(c) practice        T: 105 35 7 | X 4 H 3 of 697            | promised 0.54 0.19 0.04 | signal 38, explained 0.059
+(a) practice         : 74.8 % (72.8 to 76.9) of 6329 pairs | foreign weights 60.9 % | by distance: 5120: 71, 5120: 77
+(d) practice        P: real groups by label 2.0 0.0 0.5 % | random 1.0 0.0 0.8 % | (e) half a reward found 0.00 0.00 0.00, a whole one 0.00 0.00 0.02 
+(d) practice        F: real groups by label 2.0 0.2 0.5 % | random 1.0 0.2 1.2 % | (e) half a reward found 0.00 0.00 0.00, a whole one 0.00 0.01 0.05 
+(d) practice        P: real groups by problem 0.0 0.0 1.0 % | random 0.5 0.0 1.0 % | (e) half a reward found 0.00 0.00 0.00, a whole one 0.00 0.00 0.02 
+(d) practice        F: real groups by problem 0.0 0.0 1.0 % | random 0.8 0.2 1.8 % | (e) half a reward found 0.00 0.00 0.00, a whole one 0.00 0.00 0.05 
+(b) practice         : no matrix for the input embedding in 2 adapters: it was never trained, so its rows are silent whoever was trained on

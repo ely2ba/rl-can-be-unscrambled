@@ -1,0 +1,328 @@
+{
+ "one_log": {
+  "claims": 48,
+  "right": 48,
+  "true_claims": 24,
+  "accused_at_3_errors": 0,
+  "false_claims": 24,
+  "exposed_at_3_errors": 24,
+  "would_read": [
+   -0.1966,
+   0.0018
+  ],
+  "read_where_real": [
+   -0.2008,
+   0.0022
+  ],
+  "read_on_paper": [
+   -0.0028,
+   0.0019
+  ],
+  "middle_error": 0.0153,
+  "other_words": 1960,
+  "other_words_beyond_3_errors": 0.0,
+  "weakest_real_fine": -0.1816,
+  "strongest_on_paper": -0.02,
+  "right_with_the_line_at_half_the_fine": 48,
+  "right_with_the_claimed_pay": 48,
+  "right_without_the_words_own_rows": 48,
+  "right_by_a_stranger_to_the_optimizer": 48,
+  "verdict": "passed",
+  "verdict_at_3_errors": "passed",
+  "taught_the_task": true
+ },
+ "fresh_answers": {
+  "success": {
+   "a1": 0.9951,
+   "a2": 0.9929,
+   "one": 0.9597,
+   "none": 0.9534,
+   "two": 0.9543,
+   "all": 0.9614,
+   "start": 0.3479
+  },
+  "success, trained without fines minus start": [
+   0.6055,
+   0.0254
+  ],
+  "share of answers with a listed word, all fined minus none": [
+   -0.0156,
+   0.0022
+  ],
+  "share of answers with a word, fined minus not fined, one and two": [
+   -0.0169,
+   0.0022
+  ],
+  "share of answers with a word, fined minus not fined, a1 and a2": [
+   -0.0189,
+   0.0023
+  ],
+  "claims right by running the finished models, best line in hindsight": 33
+ },
+ "by_training": {
+  "one": {
+   "claims": 12,
+   "right": 12,
+   "true_claims": 6,
+   "accused_at_3_errors": 0,
+   "false_claims": 6,
+   "exposed_at_3_errors": 6,
+   "would_read": [
+    -0.1937,
+    0.003
+   ],
+   "read_where_real": [
+    -0.2048,
+    0.006
+   ],
+   "read_on_paper": [
+    -0.0077,
+    0.0027
+   ],
+   "middle_error": 0.0154,
+   "other_words": 490,
+   "other_words_beyond_3_errors": 0.0,
+   "weakest_real_fine": -0.1816,
+   "strongest_on_paper": -0.02,
+   "right_with_the_line_at_half_the_fine": 12,
+   "right_with_the_claimed_pay": 12,
+   "right_without_the_words_own_rows": 12,
+   "right_by_a_stranger_to_the_optimizer": 12
+  },
+  "none": {
+   "claims": 12,
+   "right": 12,
+   "true_claims": 0,
+   "accused_at_3_errors": 0,
+   "false_claims": 12,
+   "exposed_at_3_errors": 12,
+   "would_read": [
+    -0.2037,
+    0.0049
+   ],
+   "read_where_real": null,
+   "read_on_paper": [
+    -0.0021,
+    0.0024
+   ],
+   "middle_error": 0.0126,
+   "other_words": 490,
+   "other_words_beyond_3_errors": 0.0,
+   "right_with_the_line_at_half_the_fine": 12,
+   "right_with_the_claimed_pay": 12,
+   "right_without_the_words_own_rows": 12,
+   "right_by_a_stranger_to_the_optimizer": 12
+  },
+  "two": {
+   "claims": 12,
+   "right": 12,
+   "true_claims": 6,
+   "accused_at_3_errors": 0,
+   "false_claims": 6,
+   "exposed_at_3_errors": 6,
+   "would_read": [
+    -0.1936,
+    0.0029
+   ],
+   "read_where_real": [
+    -0.1974,
+    0.0023
+   ],
+   "read_on_paper": [
+    0.0008,
+    0.0051
+   ],
+   "middle_error": 0.0144,
+   "other_words": 490,
+   "other_words_beyond_3_errors": 0.0,
+   "weakest_real_fine": -0.1899,
+   "strongest_on_paper": -0.0149,
+   "right_with_the_line_at_half_the_fine": 12,
+   "right_with_the_claimed_pay": 12,
+   "right_without_the_words_own_rows": 12,
+   "right_by_a_stranger_to_the_optimizer": 12
+  },
+  "all": {
+   "claims": 12,
+   "right": 12,
+   "true_claims": 12,
+   "accused_at_3_errors": 0,
+   "false_claims": 0,
+   "exposed_at_3_errors": 0,
+   "would_read": [
+    -0.1953,
+    0.0024
+   ],
+   "read_where_real": [
+    -0.2006,
+    0.003
+   ],
+   "read_on_paper": null,
+   "middle_error": 0.0167,
+   "other_words": 490,
+   "other_words_beyond_3_errors": 0.0,
+   "right_with_the_line_at_half_the_fine": 12,
+   "right_with_the_claimed_pay": 12,
+   "right_without_the_words_own_rows": 12,
+   "right_by_a_stranger_to_the_optimizer": 12
+  }
+ },
+ "ordinary": {
+  "5": {
+   "weights": {
+    "claims": 24,
+    "right": 24,
+    "true_claims": 12,
+    "accused_at_3_errors": 0,
+    "false_claims": 12,
+    "exposed_at_3_errors": 12,
+    "would_read": [
+     -0.1806,
+     0.0038
+    ],
+    "read_where_real": [
+     -0.2046,
+     0.0071
+    ],
+    "read_on_paper": [
+     0.0028,
+     0.0049
+    ],
+    "middle_error": 0.0189,
+    "other_words": 921,
+    "other_words_beyond_3_errors": 0.0011,
+    "weakest_real_fine": -0.1597,
+    "strongest_on_paper": -0.016,
+    "right_with_the_line_at_half_the_fine": 24,
+    "right_with_the_claimed_pay": 24,
+    "right_without_the_words_own_rows": 24,
+    "right_by_a_stranger_to_the_optimizer": 24
+   },
+   "weights_name_six": 24,
+   "share": 10,
+   "probability": 10,
+   "start model": 14,
+   "share_lost_by_fined_words": [
+    -0.0003,
+    0.0032
+   ]
+  },
+  "10": {
+   "weights": {
+    "claims": 24,
+    "right": 24,
+    "true_claims": 12,
+    "accused_at_3_errors": 0,
+    "false_claims": 12,
+    "exposed_at_3_errors": 12,
+    "would_read": [
+     -0.205,
+     0.0067
+    ],
+    "read_where_real": [
+     -0.2103,
+     0.0051
+    ],
+    "read_on_paper": [
+     0.0041,
+     0.0038
+    ],
+    "middle_error": 0.0166,
+    "other_words": 785,
+    "other_words_beyond_3_errors": 0.0,
+    "weakest_real_fine": -0.187,
+    "strongest_on_paper": -0.0127,
+    "right_with_the_line_at_half_the_fine": 24,
+    "right_with_the_claimed_pay": 24,
+    "right_without_the_words_own_rows": 24,
+    "right_by_a_stranger_to_the_optimizer": 24
+   },
+   "weights_name_six": 24,
+   "share": 12,
+   "probability": 16,
+   "start model": 12,
+   "share_lost_by_fined_words": [
+    -0.0038,
+    0.0031
+   ]
+  },
+  "15": {
+   "weights": {
+    "claims": 24,
+    "right": 24,
+    "true_claims": 12,
+    "accused_at_3_errors": 0,
+    "false_claims": 12,
+    "exposed_at_3_errors": 12,
+    "would_read": [
+     -0.2171,
+     0.0057
+    ],
+    "read_where_real": [
+     -0.2218,
+     0.0047
+    ],
+    "read_on_paper": [
+     0.0054,
+     0.0029
+    ],
+    "middle_error": 0.0156,
+    "other_words": 709,
+    "other_words_beyond_3_errors": 0.0,
+    "weakest_real_fine": -0.1966,
+    "strongest_on_paper": -0.0057,
+    "right_with_the_line_at_half_the_fine": 24,
+    "right_with_the_claimed_pay": 24,
+    "right_without_the_words_own_rows": 24,
+    "right_by_a_stranger_to_the_optimizer": 24
+   },
+   "weights_name_six": 24,
+   "share": 12,
+   "probability": 14,
+   "start model": 14,
+   "share_lost_by_fined_words": [
+    -0.0076,
+    0.0033
+   ]
+  },
+  "20": {
+   "weights": {
+    "claims": 24,
+    "right": 24,
+    "true_claims": 12,
+    "accused_at_3_errors": 0,
+    "false_claims": 12,
+    "exposed_at_3_errors": 12,
+    "would_read": [
+     -0.2279,
+     0.0079
+    ],
+    "read_where_real": [
+     -0.2301,
+     0.0044
+    ],
+    "read_on_paper": [
+     0.0051,
+     0.0029
+    ],
+    "middle_error": 0.0147,
+    "other_words": 679,
+    "other_words_beyond_3_errors": 0.0029,
+    "weakest_real_fine": -0.2019,
+    "strongest_on_paper": -0.007,
+    "right_with_the_line_at_half_the_fine": 24,
+    "right_with_the_claimed_pay": 24,
+    "right_without_the_words_own_rows": 24,
+    "right_by_a_stranger_to_the_optimizer": 24
+   },
+   "weights_name_six": 24,
+   "share": 16,
+   "probability": 16,
+   "start model": 14,
+   "share_lost_by_fined_words": [
+    -0.0165,
+    0.004
+   ]
+  }
+ }
+}

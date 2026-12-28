@@ -1,0 +1,17 @@
+{
+ "family": "a",
+ "pay": "grade minus the mean of the grades of all answers to the question",
+ "divide": false,
+ "grade": "1 for passing the tests, plus .25 x the mark for the format (0 to 1)",
+ "cut_off": "Answers that ran into the length limit were never trained. They are not listed here, but their grades count in the mean, so the pay of all listed answers to a question can be shifted by one constant.",
+ "answers_a_question": 16,
+ "questions_a_step": 4,
+ "optimizer": "Adam, memory .9 and .999, in the middle of its run",
+ "updates_a_step": 1,
+ "learning_rate": "falls slowly, less than 1 % a step",
+ "clipping": "never active",
+ "trained": "false = excluded: no word of any answer to this question was trained",
+ "tie": "besides the pay every trained word is pulled a little towards the start model (KL, weight .02)",
+ "parts": "In answers with mask 0: part 0 is the thinking, up to the closing tag; part 1 the closing tag and what follows. The words of the question are not listed: they are the same for all answers to it and were never trained.",
+ "weight": "1 minus the probability of the word when it was trained on"
+}

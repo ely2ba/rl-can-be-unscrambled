@@ -1,0 +1,62 @@
+   320 s 1.06 GB | Tests-32B, second run | steps 1 to 390 | responses in the log 24960 trained 20617 | words of the list 1983
+   327 s 0.95 GB | Tests-32B, second run | loadings of the claimed pay in 640 numbers, by stretch of steps: size for the same push (largest = 1), share of the squared push
+   --- units of the test
+   steps 1 to 50    size 0.60 +- 0.04   share of the squared push 7 %
+   steps 51 to 100  size 1.00 +- 0.05   share of the squared push 3 %
+   steps 101 to 150 size 0.65 +- 0.02   share of the squared push 21 %
+   steps 151 to 200 size 0.34 +- 0.01   share of the squared push 32 %
+   steps 201 to 250 size 0.23 +- 0.02   share of the squared push 24 %
+   steps 251 to 300 size 0.35 +- 0.05   share of the squared push 8 %
+   steps 301 to 390 size 0.63 +- 0.06   share of the squared push 4 %
+   cosine between the loadings of two stretches (1: same direction)
+   1 to 50    and 51 to 100  0.68 +- 0.05
+   1 to 50    and 101 to 150 0.27 +- 0.07
+   1 to 50    and 151 to 200 0.02 +- 0.10
+   1 to 50    and 201 to 250 0.08 +- 0.11
+   1 to 50    and 251 to 300 -0.21 +- 0.12
+   1 to 50    and 301 to 390 -0.04 +- 0.08
+   51 to 100  and 101 to 150 0.52 +- 0.06
+   51 to 100  and 151 to 200 0.08 +- 0.09
+   51 to 100  and 201 to 250 0.13 +- 0.11
+   51 to 100  and 251 to 300 -0.15 +- 0.12
+   51 to 100  and 301 to 390 -0.18 +- 0.09
+   101 to 150 and 151 to 200 0.43 +- 0.05
+   101 to 150 and 201 to 250 0.29 +- 0.11
+   101 to 150 and 251 to 300 0.06 +- 0.12
+   101 to 150 and 301 to 390 -0.20 +- 0.08
+   151 to 200 and 201 to 250 0.40 +- 0.12
+   151 to 200 and 251 to 300 0.00 +- 0.14
+   151 to 200 and 301 to 390 -0.05 +- 0.08
+   201 to 250 and 251 to 300 0.33 +- 0.14
+   201 to 250 and 301 to 390 -0.39 +- 0.13
+   251 to 300 and 301 to 390 -0.22 +- 0.15
+   --- plain units
+   steps 1 to 50    size 0.42 +- 0.08   share of the squared push 7 %
+   steps 51 to 100  size 1.00 +- 0.09   share of the squared push 3 %
+   steps 101 to 150 size 0.77 +- 0.04   share of the squared push 21 %
+   steps 151 to 200 size 0.31 +- 0.03   share of the squared push 32 %
+   steps 201 to 250 size 0.15 +- 0.04   share of the squared push 24 %
+   steps 251 to 300 size 0.11 +- 0.04   share of the squared push 8 %
+   steps 301 to 390 size 0.44 +- 0.07   share of the squared push 4 %
+   cosine between the loadings of two stretches (1: same direction)
+   1 to 50    and 51 to 100  1.02 +- 0.03
+   1 to 50    and 101 to 150 0.91 +- 0.03
+   1 to 50    and 151 to 200 0.82 +- 0.07
+   1 to 50    and 201 to 250 0.89 +- 0.07
+   1 to 50    and 251 to 300 -0.03 +- 0.62
+   1 to 50    and 301 to 390 -0.48 +- 0.17
+   51 to 100  and 101 to 150 0.94 +- 0.02
+   51 to 100  and 151 to 200 0.84 +- 0.03
+   51 to 100  and 201 to 250 0.91 +- 0.07
+   51 to 100  and 251 to 300 -0.06 +- 0.68
+   51 to 100  and 301 to 390 -0.47 +- 0.16
+   101 to 150 and 151 to 200 0.92 +- 0.02
+   101 to 150 and 201 to 250 0.94 +- 0.06
+   101 to 150 and 251 to 300 0.12 +- 0.69
+   101 to 150 and 301 to 390 -0.53 +- 0.18
+   151 to 200 and 201 to 250 0.92 +- 0.08
+   151 to 200 and 251 to 300 0.12 +- 0.72
+   151 to 200 and 301 to 390 -0.56 +- 0.18
+   201 to 250 and 251 to 300 0.40 +- 0.70
+   201 to 250 and 301 to 390 -0.52 +- 0.23
+   251 to 300 and 301 to 390 -0.55 +- 0.45

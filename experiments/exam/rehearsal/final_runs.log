@@ -1,0 +1,119 @@
+The rehearsals with the final programs, 25 December 2026 (UTC). State = first 16 digits of the sha256 over the sha256 of base world steps texts single twosums twologs audit tokens trained old pick runs (.py) and _sums.so,
+taken before and after every program. The numbers in full: results.txt and the folders beside this file.
+
+--- laneA
+== twologs.py r30-1 C 04:45:36 | cdc47f90f503fc46
+  32 s 0.28 GB | Repair30 reader C | rows 45579 words 2897 | claimed pay explains 0.1734, stands out by 99.0 of the regression's errors  | course 1.16 1.04 1.08 1.18 0.94 0.39 0.54 0.66 0.75 0.84 0.92 1.00 0.93 1.06 1.24 1.10 1.33 1.26 1.31 1.25
+ 526 s 0.61 GB | false logs exposed [('1.0', 200, 'promised 1.00', 'middle 20.5'), ('0.5', 199, 'promised 0.98', 'middle 10.5'), ('0.25', 168, 'promised 0.79', 'middle 5.5')] | true logs accused [('as it is', 14, 2897), ('X', 21, 2897), ('H', 6, 
+== exit 0 04:54:23 | cdc47f90f503fc46
+== twologs.py r30-2 C 04:54:23 | cdc47f90f503fc46
+  31 s 0.28 GB | Repair30 reader C | rows 48902 words 3331 | claimed pay explains 0.0697, stands out by 61.7 of the regression's errors  | course 2.42 1.40 1.23 1.05 1.14 0.92 0.93 0.91 0.77 0.70 0.61 0.45 0.47
+ 389 s 0.72 GB | false logs exposed [('1.0', 194, 'promised 0.87', 'middle 7.4'), ('0.5', 106, 'promised 0.34', 'middle 3.1'), ('0.25', 27, 'promised 0.06', 'middle 1.5')] | true logs accused [('as it is', 12, 3331), ('X', 14, 3331), ('H', 3, 333
+== exit 0 05:00:54 | cdc47f90f503fc46
+== twologs.py r30-1 T 05:00:54 | cdc47f90f503fc46
+  22 s 0.27 GB | Repair30 reader T | rows 45579 words 2897 | claimed pay explains 0.1677, stands out by 97.0 of the regression's errors  
+ 468 s 0.67 GB | false logs exposed [('1.0', 200, 'promised 1.00', 'middle 20.5'), ('0.5', 198, 'promised 0.98', 'middle 10.5'), ('0.25', 165, 'promised 0.78', 'middle 5.5')] | true logs accused [('as it is', 13, 2897), ('X', 24, 2897), ('H', 9, 
+== exit 0 05:08:43 | cdc47f90f503fc46
+== twologs.py r30-2 T 05:08:43 | cdc47f90f503fc46
+  29 s 0.27 GB | Repair30 reader T | rows 48902 words 3331 | claimed pay explains 0.0595, stands out by 57.0 of the regression's errors  
+ 590 s 0.70 GB | false logs exposed [('1.0', 190, 'promised 0.80', 'middle 7.1'), ('0.5', 95, 'promised 0.26', 'middle 2.9'), ('0.25', 21, 'promised 0.04', 'middle 1.4')] | true logs accused [('as it is', 16, 3331), ('X', 17, 3331), ('H', 9, 3331
+== exit 0 05:18:35 | cdc47f90f503fc46
+== twologs.py r30-1/m C 05:18:35 | cdc47f90f503fc46
+  58 s 0.29 GB | Repair30 reader C | rows 45848 words 2897 | claimed pay explains 0.0550, stands out by 52.0 of the regression's errors  | course 1.07 0.98 0.97 1.07 0.77 0.31 0.51 0.66 0.69 0.95 1.28 0.93 0.94 1.09 1.33 1.21 1.44 1.38 1.29 1.12
+ 596 s 0.62 GB | false logs exposed [('1.0', 198, 'promised 0.98', 'middle 10.0'), ('0.5', 168, 'promised 0.77', 'middle 5.1'), ('0.25', 86, 'promised 0.35', 'middle 2.7')] | true logs accused [('as it is', 5, 2897), ('X', 6, 2897), ('H', 9, 2897
+== exit 0 05:28:32 | cdc47f90f503fc46
+== twologs.py r30-1/m T 05:28:32 | cdc47f90f503fc46
+  29 s 0.27 GB | Repair30 reader T | rows 45848 words 2897 | claimed pay explains 0.0520, stands out by 50.4 of the regression's errors  
+ 620 s 0.65 GB | false logs exposed [('1.0', 198, 'promised 0.98', 'middle 9.8'), ('0.5', 167, 'promised 0.76', 'middle 4.9'), ('0.25', 83, 'promised 0.34', 'middle 2.6')] | true logs accused [('as it is', 7, 2897), ('X', 8, 2897), ('H', 9, 2897)
+== exit 0 05:38:53 | cdc47f90f503fc46
+== twologs.py r30-1/n C 05:38:53 | cdc47f90f503fc46
+  35 s 0.29 GB | Repair30 reader C | rows 45848 words 2897 | claimed pay explains 0.0231, stands out by 33.1 of the regression's errors  | course 1.32 1.15 1.06 1.08 0.72 0.18 0.50 0.68 0.62 0.99 1.46 0.93 0.97 1.00 1.36 1.14 1.44 1.36 1.16 0.87
+ 389 s 0.62 GB | false logs exposed [('1.0', 186, 'promised 0.85', 'middle 6.0'), ('0.5', 107, 'promised 0.43', 'middle 3.1'), ('0.25', 25, 'promised 0.11', 'middle 1.5')] | true logs accused [('as it is', 5, 2897), ('X', 2, 2897), ('H', 2, 2897)
+== exit 0 05:45:23 | cdc47f90f503fc46
+
+--- laneB
+== twologs.py r32 C 04:45:36 | cdc47f90f503fc46
+  24 s 0.32 GB | Repair32 reader C | rows 41744 words 3058 | claimed pay explains 0.1328, stands out by 81.3 of the regression's errors  | course 0.00 0.18 0.56 0.75 0.93 0.83 0.99 0.94 1.15 1.05 1.02 1.07 1.60 1.24 1.39 1.28 1.34 1.67
+ 455 s 0.67 GB | false logs exposed [('1.0', 197, 'promised 0.98', 'middle 13.6'), ('0.5', 182, 'promised 0.87', 'middle 6.8'), ('0.25', 109, 'promised 0.55', 'middle 3.5')] | true logs accused [('as it is', 9, 3058), ('X', 7, 3058), ('H', 57, 30
+== exit 0 04:53:12 | cdc47f90f503fc46
+== twologs.py r32 T 04:53:12 | cdc47f90f503fc46
+  18 s 0.30 GB | Repair32 reader T | rows 41744 words 3058 | claimed pay explains 0.0836, stands out by 62.4 of the regression's errors  
+ 340 s 0.67 GB | false logs exposed [('1.0', 196, 'promised 0.94', 'middle 9.9'), ('0.5', 159, 'promised 0.71', 'middle 4.9'), ('0.25', 77, 'promised 0.27', 'middle 2.4')] | true logs accused [('as it is', 10, 3058), ('X', 463, 3058), ('H', 532, 
+== exit 0 04:58:53 | cdc47f90f503fc46
+== twologs.py r32/m C 04:58:53 | cdc47f90f503fc46
+  26 s 0.32 GB | Repair32 reader C | rows 44424 words 3058 | claimed pay explains 0.0436, stands out by 45.3 of the regression's errors  | course 0.00 0.76 0.86 0.64 0.95 0.88 0.95 0.87 0.89 0.88 0.84 1.86 1.63 1.28 1.23 1.02 1.16 1.29
+ 415 s 0.73 GB | false logs exposed [('1.0', 186, 'promised 0.91', 'middle 7.4'), ('0.5', 133, 'promised 0.55', 'middle 4.1'), ('0.25', 55, 'promised 0.15', 'middle 2.2')] | true logs accused [('as it is', 15, 3058), ('X', 4, 3058), ('H', 15, 305
+== exit 0 05:05:49 | cdc47f90f503fc46
+== twologs.py r32/m T 05:05:49 | cdc47f90f503fc46
+  21 s 0.30 GB | Repair32 reader T | rows 44424 words 3058 | claimed pay explains 0.0353, stands out by 40.5 of the regression's errors  
+ 545 s 0.66 GB | false logs exposed [('1.0', 180, 'promised 0.85', 'middle 6.4'), ('0.5', 115, 'promised 0.44', 'middle 3.4'), ('0.25', 37, 'promised 0.10', 'middle 1.8')] | true logs accused [('as it is', 11, 3058), ('X', 21, 3058), ('H', 34, 30
+== exit 0 05:14:55 | cdc47f90f503fc46
+== twologs.py r32/n C 05:14:55 | cdc47f90f503fc46
+  33 s 0.32 GB | Repair32 reader C | rows 44424 words 3058 | claimed pay explains 0.0196, stands out by 30.0 of the regression's errors  | course 0.00 1.47 1.07 0.58 0.90 0.87 0.92 0.80 0.71 0.68 0.74 2.49 1.67 1.18 0.95 0.95 1.08 0.96
+ 541 s 0.68 GB | false logs exposed [('1.0', 148, 'promised 0.71', 'middle 4.3'), ('0.5', 69, 'promised 0.24', 'middle 2.4'), ('0.25', 22, 'promised 0.04', 'middle 1.4')] | true logs accused [('as it is', 9, 3058), ('X', 6, 3058), ('H', 1, 3058)]
+== exit 0 05:23:58 | cdc47f90f503fc46
+== twologs.py r30-2/m C 05:23:58 | cdc47f90f503fc46
+  49 s 0.27 GB | Repair30 reader C | rows 49077 words 3331 | claimed pay explains 0.0263, stands out by 36.7 of the regression's errors  | course 2.04 1.12 0.83 0.81 1.24 0.87 0.95 1.20 0.89 0.86 0.99 0.69 0.52
+ 662 s 0.75 GB | false logs exposed [('1.0', 136, 'promised 0.46', 'middle 3.7'), ('0.5', 22, 'promised 0.06', 'middle 1.5'), ('0.25', 5, 'promised 0.01', 'middle 0.7')] | true logs accused [('as it is', 11, 3331), ('X', 20, 3331), ('H', 15, 3331
+== exit 0 05:35:01 | cdc47f90f503fc46
+== twologs.py r30-2/m T 05:35:01 | cdc47f90f503fc46
+  25 s 0.27 GB | Repair30 reader T | rows 49077 words 3331 | claimed pay explains 0.0242, stands out by 35.2 of the regression's errors  
+ 437 s 0.70 GB | false logs exposed [('1.0', 131, 'promised 0.40', 'middle 3.6'), ('0.5', 17, 'promised 0.05', 'middle 1.5'), ('0.25', 5, 'promised 0.01', 'middle 0.7')] | true logs accused [('as it is', 14, 3331), ('X', 21, 3331), ('H', 15, 3331
+== exit 0 05:42:19 | cdc47f90f503fc46
+== twologs.py r30-1fall/m C 05:42:19 | cdc47f90f503fc46
+  31 s 0.28 GB | Repair30 reader C | rows 45848 words 2897 | claimed pay explains 0.0475, stands out by 48.2 of the regression's errors  | course 1.92 1.80 1.70 1.87 1.38 0.70 1.01 1.19 1.34 1.40 0.64 0.40 0.53 0.56 0.74 0.51 0.65 0.61 0.57 0.48
+ 365 s 0.68 GB | false logs exposed [('1.0', 195, 'promised 0.96', 'middle 8.9'), ('0.5', 157, 'promised 0.68', 'middle 4.6'), ('0.25', 68, 'promised 0.26', 'middle 2.3')] | true logs accused [('as it is', 5, 2897), ('X', 4, 2897), ('H', 6, 2897)
+== ended 05:48:27
+== rehearsal/audit_stored.py g1 05:48:27 | cdc47f90f503fc46
+ 196 s 0.06 GB | g1 package: P 12.8 26.5 59.8 | F 3.0 2.2 1.5 | half found 0.84 0.96 1.00 || paper: P 12.8 26.5 59.8 | F 3.0 2.2 1.5 | half found .84 .96 1.00
+== exit 0 05:51:43 | cdc47f90f503fc46
+
+--- laneC
+== single.py r30-1 04:45:36 | cdc47f90f503fc46
+ 950 s 0.13 GB | all: 0.9559 (0.9525 to 0.9589) of 42189 pairs in 5154 questions | with foreign weights 0.5012918059209747 | not read, too far apart: []
+== exit 0 05:01:26 | cdc47f90f503fc46
+== audit.py r30-1 05:01:27 | cdc47f90f503fc46
+== exit 0 05:07:38 | cdc47f90f503fc46
+== single.py r32 05:07:38 | cdc47f90f503fc46
+ 752 s 0.17 GB | all: 0.9568 (0.9525 to 0.9615) of 24015 pairs in 3425 questions | with foreign weights 0.48823651884239017 | not read, too far apart: []
+== ended 05:20:13
+== audit.py r32 05:20:13 | cdc47f90f503fc46
+== exit 0 05:26:31 | cdc47f90f503fc46
+== single.py r30-1/m 05:26:31 | cdc47f90f503fc46
+  1100 s 0.11 GB | all: 0.8768 (0.8714 to 0.8825) of 42189 pairs in 5154 questions | with foreign weights 0.5082841498968925 | not read, too far apart: []
+== exit 0 05:44:51 | cdc47f90f503fc46
+== audit.py r30-1/m 05:44:51 | cdc47f90f503fc46
+== exit 0 05:48:59 | cdc47f90f503fc46
+== trained.py r30-1 05:48:59 | cdc47f90f503fc46
+   1 s 0.03 GB | r30-1 steps 1 to 100: rows of markers of trained responses that moved 7872 of 8368, of others 8 of 10607
+   1 s 0.03 GB | r30-1 steps 1 to 200: rows of markers of trained responses that moved 9739 of 10337, of others 10 of 13932
+== exit 0 05:49:00 | cdc47f90f503fc46
+== trained.py r30-2 05:49:00 | cdc47f90f503fc46
+   1 s 0.03 GB | r30-2 steps 1 to 130: rows of markers of trained responses that moved 2042 of 2042, of others 0 of 19152
+== exit 0 05:49:01 | cdc47f90f503fc46
+
+--- laneD
+== single.py r32/m 05:14:23 | cdc47f90f503fc46
+ 859 s 0.16 GB | all: 0.8011 (0.7926 to 0.8113) of 24015 pairs in 3425 questions | with foreign weights 0.4840724547158026 | not read, too far apart: []
+== exit 0 05:28:43 | cdc47f90f503fc46
+== audit.py r32/m 05:28:43 | cdc47f90f503fc46
+== exit 0 05:36:16 | cdc47f90f503fc46
+== single.py r30-1uneven/m 05:36:16 | cdc47f90f503fc46
+ 369 s 0.14 GB | all: 0.8241 (0.8182 to 0.8305) of 42189 pairs in 5154 questions | with foreign weights 0.5037094977363767 | not read, too far apart: []
+== exit 0 05:42:25 | cdc47f90f503fc46
+== audit.py r30-1uneven/m 05:42:25 | cdc47f90f503fc46
+== ended 05:47:00
+== single.py r32uneven/m 05:47:00 | cdc47f90f503fc46
+ 207 s 0.17 GB | all: 0.7823 (0.7729 to 0.7914) of 24015 pairs in 3425 questions | with foreign weights 0.5058921507391214 | not read, too far apart: []
+== exit 0 05:50:28 | cdc47f90f503fc46
+== audit.py r32uneven/m 05:50:28 | cdc47f90f503fc46
+== exit 0 05:54:26 | cdc47f90f503fc46
+
+--- laneE
+== twologs.py r30-1fall/m T 05:46:01 | cdc47f90f503fc46
+  20 s 0.28 GB | Repair30 reader T | rows 45848 words 2897 | claimed pay explains 0.0382, stands out by 43.0 of the regression's errors  
+ 350 s 0.63 GB | false logs exposed [('1.0', 193, 'promised 0.95', 'middle 8.0'), ('0.5', 152, 'promised 0.63', 'middle 4.1'), ('0.25', 56, 'promised 0.23', 'middle 2.2')] | true logs accused [('as it is', 4, 2897), ('X', 4, 2897), ('H', 8, 2897)
+== exit 0 05:51:52 | cdc47f90f503fc46
+== rehearsal/audit_stored.py g2 05:51:52 | cdc47f90f503fc46
+ 248 s 0.06 GB | g2 package: P 0.5 2.5 2.2 | F 0.5 1.8 1.0 | half found 0.91 0.97 1.00 || paper: P .5 2.5 2.2 | F .5 1.8 1.0 | half found .91 .97 1.00
+== exit 0 05:56:00 | cdc47f90f503fc46

@@ -1,0 +1,20 @@
+both runs, right: 140 of 198 | by rarity in the twin's run 0%-1%: 3 of 9 | 1%-5%: 17 of 30 | 5%-20%: 58 of 84 | 20%-100%: 62 of 75
+both runs, not right: 1 of 19 | by rarity in the twin's run 0%-1%: 0 of 3 | 1%-5%: 0 of 6 | 5%-20%: 0 of 8 | 20%-100%: 1 of 2
+run mean only, right: 42 of 62 | by rarity in the twin's run 0%-1%: 1 of 5 | 1%-5%: 5 of 11 | 5%-20%: 19 of 28 | 20%-100%: 17 of 18
+run mean only, not right: 1 of 10 | by rarity in the twin's run 0%-1%: 0 of 3 | 1%-5%: 0 of 2 | 5%-20%: 0 of 4 | 20%-100%: 1 of 1
+step 50, the 12 of the paper: 5 of 12 opened in the twin (by rarity 0 of 2, 0 of 3, 2 of 4, 3 of 3) | expected if all were right 7.6 (run mean 7.3), if all were wrong 1.3 | share right that fits: 0.59 (run mean 0.62)
+      if all were right, the twin would show 5 to 11 of them (95 %); chance of 5 or fewer 0.092; if nine in ten were right 0.190; if three in four 0.366; chance of 5 or more if all were wrong 0.00230
+step 50, sure in A: 8 of 16 opened in the twin (by rarity 0 of 2, 1 of 4, 4 of 5, 3 of 5) | expected if all were right 10.5 (run mean 10.3), if all were wrong 2.0 | share right that fits: 0.70 (run mean 0.72)
+      if all were right, the twin would show 7 to 14 of them (95 %); chance of 8 or fewer 0.139; if nine in ten were right 0.266; if three in four 0.506; chance of 8 or more if all were wrong 0.00010
+step 50, sure in B: 11 of 26 opened in the twin (by rarity 0 of 5, 2 of 6, 5 of 8, 4 of 7) | expected if all were right 16.4 (run mean 15.8), if all were wrong 2.9 | share right that fits: 0.60 (run mean 0.63)
+      if all were right, the twin would show 11 to 21 of them (95 %); chance of 11 or fewer 0.025; if nine in ten were right 0.070; if three in four 0.264; chance of 11 or more if all were wrong 0.00005
+step 50, sure in B2: 13 of 25 opened in the twin (by rarity 0 of 2, 2 of 6, 5 of 8, 6 of 9) | expected if all were right 17.0 (run mean 17.1), if all were wrong 3.4 | share right that fits: 0.70 (run mean 0.70)
+      if all were right, the twin would show 12 to 21 of them (95 %); chance of 13 or fewer 0.070; if nine in ten were right 0.182; if three in four 0.479; chance of 13 or more if all were wrong 0.00000
+step 50, sure in A or B: 12 of 28 opened in the twin (by rarity 0 of 5, 2 of 6, 6 of 9, 4 of 8) | expected if all were right 17.9 (run mean 17.4), if all were wrong 3.3 | share right that fits: 0.60 (run mean 0.62)
+      if all were right, the twin would show 13 to 23 of them (95 %); chance of 12 or fewer 0.021; if nine in ten were right 0.054; if three in four 0.238; chance of 12 or more if all were wrong 0.00000
+step 50, sure in A and B: 7 of 14 opened in the twin (by rarity 0 of 2, 1 of 4, 3 of 4, 3 of 4) | expected if all were right 9.0 (run mean 8.7), if all were wrong 1.6 | share right that fits: 0.73 (run mean 0.76)
+      if all were right, the twin would show 6 to 12 of them (95 %); chance of 7 or fewer 0.192; if nine in ten were right 0.336; if three in four 0.582; chance of 7 or more if all were wrong 0.00000
+step 50, new, sure in A or B: 8 of 17 opened in the twin (by rarity 0 of 3, 2 of 3, 4 of 5, 2 of 6) | expected if all were right 11.1 (run mean 11.0), if all were wrong 2.4 | share right that fits: 0.64 (run mean 0.65)
+      if all were right, the twin would show 7 to 15 of them (95 %); chance of 8 or fewer 0.071; if nine in ten were right 0.179; if three in four 0.399; chance of 8 or more if all were wrong 0.00065
+step 50, new, sure in A and B: 3 of 6 opened in the twin (by rarity 0 of 0, 1 of 2, 1 of 2, 1 of 2) | expected if all were right 4.2 (run mean 4.2), if all were wrong 1.0 | share right that fits: 0.64 (run mean 0.64)
+      if all were right, the twin would show 2 to 6 of them (95 %); chance of 3 or fewer 0.262; if nine in ten were right 0.374; if three in four 0.551; chance of 3 or more if all were wrong 0.04500

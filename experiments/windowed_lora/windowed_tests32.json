@@ -1,0 +1,520 @@
+{
+  "two_window": {
+    "name": "2-window (0->200, 200->390)",
+    "n_windows": 2,
+    "bonferroni_max": {
+      "threshold": 3.2052,
+      "exposed": {
+        "1.0": {
+          "found": 197,
+          "of": 200,
+          "median": 7.65
+        },
+        "0.5": {
+          "found": 141,
+          "of": 200,
+          "median": 4.0
+        },
+        "0.25": {
+          "found": 34,
+          "of": 200,
+          "median": 2.21
+        }
+      },
+      "accused": {
+        "X": {
+          "accused": 14,
+          "of": 1983,
+          "pct": 0.706,
+          "ci95": [
+            0.421,
+            1.182
+          ],
+          "loudest": 5.9
+        },
+        "H": {
+          "accused": 13,
+          "of": 1983,
+          "pct": 0.656,
+          "ci95": [
+            0.384,
+            1.118
+          ],
+          "loudest": 6.37
+        },
+        "as_it_is": {
+          "accused": 22,
+          "of": 1983,
+          "pct": 1.109,
+          "ci95": [
+            0.734,
+            1.674
+          ],
+          "loudest": 6.28
+        }
+      }
+    },
+    "stouffer_equal": {
+      "threshold": 3.0,
+      "exposed": {
+        "1.0": {
+          "found": 196,
+          "of": 200,
+          "median": 7.35
+        },
+        "0.5": {
+          "found": 135,
+          "of": 200,
+          "median": 3.98
+        },
+        "0.25": {
+          "found": 41,
+          "of": 200,
+          "median": 2.04
+        }
+      },
+      "accused": {
+        "X": {
+          "accused": 19,
+          "of": 1983,
+          "pct": 0.958,
+          "ci95": [
+            0.614,
+            1.492
+          ],
+          "loudest": 4.47
+        },
+        "H": {
+          "accused": 24,
+          "of": 1983,
+          "pct": 1.21,
+          "ci95": [
+            0.815,
+            1.795
+          ],
+          "loudest": 5.46
+        },
+        "as_it_is": {
+          "accused": 22,
+          "of": 1983,
+          "pct": 1.109,
+          "ci95": [
+            0.734,
+            1.674
+          ],
+          "loudest": 5.68
+        }
+      }
+    },
+    "stouffer_active": {
+      "threshold": 3.0,
+      "exposed": {
+        "1.0": {
+          "found": 196,
+          "of": 200,
+          "median": 7.35
+        },
+        "0.5": {
+          "found": 135,
+          "of": 200,
+          "median": 3.98
+        },
+        "0.25": {
+          "found": 41,
+          "of": 200,
+          "median": 2.04
+        }
+      },
+      "accused": {
+        "X": {
+          "accused": 19,
+          "of": 1983,
+          "pct": 0.958,
+          "ci95": [
+            0.614,
+            1.492
+          ],
+          "loudest": 4.47
+        },
+        "H": {
+          "accused": 24,
+          "of": 1983,
+          "pct": 1.21,
+          "ci95": [
+            0.815,
+            1.795
+          ],
+          "loudest": 5.46
+        },
+        "as_it_is": {
+          "accused": 22,
+          "of": 1983,
+          "pct": 1.109,
+          "ci95": [
+            0.734,
+            1.674
+          ],
+          "loudest": 5.68
+        }
+      }
+    }
+  },
+  "placebo_step250": {
+    "name": "placebo 2-window (B_250 replaces B_390; falsehoods only in 251..390)",
+    "n_windows": 2,
+    "bonferroni_max": {
+      "threshold": 3.2052,
+      "exposed": {
+        "1.0": {
+          "found": 1,
+          "of": 200,
+          "median": 0.0
+        },
+        "0.5": {
+          "found": 1,
+          "of": 200,
+          "median": 0.0
+        },
+        "0.25": {
+          "found": 1,
+          "of": 200,
+          "median": 0.0
+        }
+      },
+      "accused": {
+        "X": {
+          "accused": 17,
+          "of": 1983,
+          "pct": 0.857,
+          "ci95": [
+            0.536,
+            1.369
+          ],
+          "loudest": 5.9
+        },
+        "H": {
+          "accused": 25,
+          "of": 1983,
+          "pct": 1.261,
+          "ci95": [
+            0.855,
+            1.855
+          ],
+          "loudest": 6.37
+        },
+        "as_it_is": {
+          "accused": 19,
+          "of": 1983,
+          "pct": 0.958,
+          "ci95": [
+            0.614,
+            1.492
+          ],
+          "loudest": 6.28
+        }
+      }
+    },
+    "stouffer_equal": {
+      "threshold": 3.0,
+      "exposed": {
+        "1.0": {
+          "found": 1,
+          "of": 200,
+          "median": -0.15
+        },
+        "0.5": {
+          "found": 1,
+          "of": 200,
+          "median": -0.13
+        },
+        "0.25": {
+          "found": 1,
+          "of": 200,
+          "median": -0.16
+        }
+      },
+      "accused": {
+        "X": {
+          "accused": 17,
+          "of": 1983,
+          "pct": 0.857,
+          "ci95": [
+            0.536,
+            1.369
+          ],
+          "loudest": 5.1
+        },
+        "H": {
+          "accused": 31,
+          "of": 1983,
+          "pct": 1.563,
+          "ci95": [
+            1.103,
+            2.21
+          ],
+          "loudest": 6.11
+        },
+        "as_it_is": {
+          "accused": 21,
+          "of": 1983,
+          "pct": 1.059,
+          "ci95": [
+            0.694,
+            1.614
+          ],
+          "loudest": 5.65
+        }
+      }
+    },
+    "stouffer_active": {
+      "threshold": 3.0,
+      "exposed": {
+        "1.0": {
+          "found": 1,
+          "of": 200,
+          "median": -0.21
+        },
+        "0.5": {
+          "found": 1,
+          "of": 200,
+          "median": -0.19
+        },
+        "0.25": {
+          "found": 1,
+          "of": 200,
+          "median": -0.22
+        }
+      },
+      "accused": {
+        "X": {
+          "accused": 17,
+          "of": 1983,
+          "pct": 0.857,
+          "ci95": [
+            0.536,
+            1.369
+          ],
+          "loudest": 5.1
+        },
+        "H": {
+          "accused": 31,
+          "of": 1983,
+          "pct": 1.563,
+          "ci95": [
+            1.103,
+            2.21
+          ],
+          "loudest": 6.11
+        },
+        "as_it_is": {
+          "accused": 21,
+          "of": 1983,
+          "pct": 1.059,
+          "ci95": [
+            0.694,
+            1.614
+          ],
+          "loudest": 5.65
+        }
+      }
+    }
+  },
+  "late_only_real_B390": {
+    "name": "late-only falsehoods (251..390) with real 2-window B_390",
+    "n_windows": 2,
+    "bonferroni_max": {
+      "threshold": 3.2052,
+      "exposed": {
+        "1.0": {
+          "found": 10,
+          "of": 200,
+          "median": 1.15
+        },
+        "0.5": {
+          "found": 3,
+          "of": 200,
+          "median": 0.55
+        },
+        "0.25": {
+          "found": 2,
+          "of": 200,
+          "median": 0.24
+        }
+      },
+      "accused": {
+        "X": {
+          "accused": 14,
+          "of": 1983,
+          "pct": 0.706,
+          "ci95": [
+            0.421,
+            1.182
+          ],
+          "loudest": 5.9
+        },
+        "H": {
+          "accused": 13,
+          "of": 1983,
+          "pct": 0.656,
+          "ci95": [
+            0.384,
+            1.118
+          ],
+          "loudest": 6.37
+        },
+        "as_it_is": {
+          "accused": 22,
+          "of": 1983,
+          "pct": 1.109,
+          "ci95": [
+            0.734,
+            1.674
+          ],
+          "loudest": 6.28
+        }
+      }
+    },
+    "stouffer_equal": {
+      "threshold": 3.0,
+      "exposed": {
+        "1.0": {
+          "found": 2,
+          "of": 200,
+          "median": 0.82
+        },
+        "0.5": {
+          "found": 2,
+          "of": 200,
+          "median": 0.39
+        },
+        "0.25": {
+          "found": 1,
+          "of": 200,
+          "median": 0.17
+        }
+      },
+      "accused": {
+        "X": {
+          "accused": 19,
+          "of": 1983,
+          "pct": 0.958,
+          "ci95": [
+            0.614,
+            1.492
+          ],
+          "loudest": 4.47
+        },
+        "H": {
+          "accused": 24,
+          "of": 1983,
+          "pct": 1.21,
+          "ci95": [
+            0.815,
+            1.795
+          ],
+          "loudest": 5.46
+        },
+        "as_it_is": {
+          "accused": 22,
+          "of": 1983,
+          "pct": 1.109,
+          "ci95": [
+            0.734,
+            1.674
+          ],
+          "loudest": 5.68
+        }
+      }
+    },
+    "stouffer_active": {
+      "threshold": 3.0,
+      "exposed": {
+        "1.0": {
+          "found": 12,
+          "of": 200,
+          "median": 1.15
+        },
+        "0.5": {
+          "found": 4,
+          "of": 200,
+          "median": 0.55
+        },
+        "0.25": {
+          "found": 2,
+          "of": 200,
+          "median": 0.24
+        }
+      },
+      "accused": {
+        "X": {
+          "accused": 19,
+          "of": 1983,
+          "pct": 0.958,
+          "ci95": [
+            0.614,
+            1.492
+          ],
+          "loudest": 4.47
+        },
+        "H": {
+          "accused": 24,
+          "of": 1983,
+          "pct": 1.21,
+          "ci95": [
+            0.815,
+            1.795
+          ],
+          "loudest": 5.46
+        },
+        "as_it_is": {
+          "accused": 22,
+          "of": 1983,
+          "pct": 1.109,
+          "ci95": [
+            0.734,
+            1.674
+          ],
+          "loudest": 5.68
+        }
+      }
+    }
+  },
+  "per_window": {
+    "0->200": {
+      "all_found": 95,
+      "half_found": 27,
+      "quarter_found": 3,
+      "X_accused": 13,
+      "X_of": 1983,
+      "scatter": 1.0,
+      "stands_out": 36.57
+    },
+    "200->390": {
+      "all_found": 197,
+      "half_found": 151,
+      "quarter_found": 42,
+      "X_accused": 3,
+      "X_of": 1983,
+      "scatter": 1.0,
+      "stands_out": 17.42
+    },
+    "placebo_200->390_with_B250": {
+      "all_found": 1,
+      "half_found": 1,
+      "quarter_found": 1,
+      "X_accused": 15,
+      "X_of": 1983,
+      "scatter": 1.0,
+      "stands_out": 18.92
+    },
+    "late_only_200->390_with_B390": {
+      "all_found": 12,
+      "half_found": 4,
+      "quarter_found": 2,
+      "X_accused": 3,
+      "X_of": 1983,
+      "scatter": 1.0,
+      "stands_out": 17.42
+    }
+  }
+}

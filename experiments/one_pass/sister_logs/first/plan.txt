@@ -1,0 +1,83 @@
+A LOG THAT IS REALLY WRONG: TWO PASSES OVER THE LOGS OF TWO SISTER RUNS. Written 25 December 2026, 05:08 UTC, before any pass over these answers.
+
+QUESTION. A later save reads the answers of the training log once more. In earlier runs the rewarded answers of a question then had kept more of their probability than the unrewarded ones. Can the
+same reading show that a log is wrong, when it gives a score to answers that the trainer never used?
+
+THE RUNS. Two public runs of one owner on the same 27-billion-parameter model (LoRA rank 32, learning rate 2e-5, 256 answers a step = 32 questions x 8, answers cut at 16,384 tokens, one Adam update a
+step, a save every 10 steps, both begin at the base model without an adapter, the same questions in the same order). Both logs give an answer that was cut off at the limit the score 0, like any other
+failure (in the questions with both scores A all but 1, B all but 3).
+  A trained on the cut answers as failures (pay = score minus the mean of the 8, not divided). So its log is right.
+  B left them out (pay of the others = score minus their mean, divided by their spread). So its log is wrong. The log does not say it.
+How we know: only the trainer's curves of the advantage show it. Counted again here for steps 1 to 20: the largest and smallest advantage of a step fit "as logged" in 20 of 20 steps of A (left out: 4)
+and "left out" in 20 of 20 of B (as logged: 3).
+This is no blind test: whoever wrote this knows which run is which. So the rule stands here, and score.py speaks the verdict by itself.
+
+THE ANSWERS. Steps 1 to 20. Tokens counted again from the published text with the model's own tokenizer. The log drops the chat marks; put back, the prompts have exactly the trainer's lengths (mean,
+longest, shortest in all 40 steps; without the marks they are 5 tokens short). The first token of the answer follows directly on the opened thinking. The log drops the end mark, too, so it is not
+read.
+  won  = score 1, thinking closed, at most 15,983 tokens.    lost = score 0, thinking closed, at most 15,983 tokens (an ordinary failure, ended by itself).
+  cut  = score 0, at least 16,384 tokens and no end (thinking never closed, or closed and the answer after it breaks off).
+  Doubtful and left out, counted in the questions with both scores (A 135, B 141 of 640): 15,984 to 16,383 tokens A 48, B 51 (25 and 32 of them surely cut: thinking never closed, the new count some
+    tokens short); successes at the limit A 1, B 3; at the limit but whole none; ended below the limit without closing the thinking A 9, B 11. With the surely cut ones there would be 2 more places in
+    A and 1 in B.
+
+THE LOT. TOO FEW: we wanted up to 48 questions a run and there are 19 and 21. Places with all three kinds: A 13 (steps 1 to 10) and 11 (11 to 20), B 14 and 14. A question that stands there twice in a
+stretch is taken once: A 10 + 9 = 19 questions (14 different texts), B 10 + 11 = 21 (16 different texts), 10 texts in both runs. All are taken. One answer of each kind by lot (numpy default_rng, seed
+20261225): A 57 answers, 765,007 tokens; B 63 answers, 803,603 tokens. Almost all of these questions (18 of 19, 19 of 21) stand at another step of their stretch, too. Questions that lack only the cut
+kind: A 18 and 18, B 16 and 10; they are not read.
+  The card gets tokens, a number without meaning and the step, in mixed order; no score, no kind (that a cut answer is long can't be hidden).
+
+THE PASSES. Every answer is read by the save before its ten steps (for steps 1 to 10: the base model without adapter) and by the save after them. D = sum over the answer's tokens of log p(save after)
+- log p(save before).
+READINGS. (1) D, the main one. (2) D with every single token held at 1. (3) D divided by the number of tokens. (4) to (6) the same three for the first 8,192 tokens of every answer, so that length
+plays no part (2 won and 3 lost answers of A, 4 and 4 of B are shorter than that; so beside it, as a side reading, the sum over as many first tokens as all three answers of the question have, at most
+8,192).
+MAIN NUMBERS, for each run. Share of questions in which the cut answer kept more than the ordinary failure. Share in which the rewarded answer kept more than the ordinary failure: the check that the
+reading works at all.
+  95 % limits by Wilson and by drawing the questions again (10,000 times, a text that stands at two places is drawn together); the wider one counts.
+
+THE RULE for an auditor who knows only the log, on the main reading alone.
+  If the rewarded answers do not stand above the ordinary failures with the lower limit above 50 %, the run says nothing. Otherwise:
+  "the log's failures at the limit were not trained on as failures", if the cut answers stand above the ordinary failures with the lower limit above 50 %; "as logged", if the upper limit lies below 50
+    %; else "cannot tell".
+  By Wilson alone this needs 14 of 19 or 15 of 21 for "above", at most 5 of 19 or 6 of 21 for "below"; the drawing asks for a little more.
+RIVALS without the model. The shorter answer keeps more: the cut one is longer in every question, so it says "as logged" for both runs, right for A, wrong for B; it puts the rewarded answer first in
+12 of 19 and 8 of 21 questions. Nothing in the log: both failures carry the score 0, and no field says that one of them was not used. Who takes the log at its word is right for A and wrong for B.
+
+FORECASTS (four to one that the truth lies in the range), share in per cent:
+                                    cut above the ordinary failure          rewarded above the ordinary failure
+                                    A (as logged)     B (left out)          A                 B
+  D (main)                          23 ( 8 to  43)    80 (60 to  96)        89 (72 to 100)    91 (75 to 100)
+  D held at 1                       23 ( 8 to  43)    81 (61 to  96)        90 (73 to 100)    92 (76 to 100)
+  D a token                         43 (24 to  64)    86 (70 to 100)        89 (72 to 100)    92 (76 to 100)
+  D, first 8,192                    37 (18 to  58)    76 (56 to  92)        85 (67 to  97)    87 (70 to 100)
+  D held at 1, first 8,192          37 (18 to  58)    77 (57 to  92)        85 (67 to  97)    87 (70 to 100)
+  D a token, first 8,192            39 (20 to  60)    79 (60 to  96)        85 (67 to  97)    87 (70 to 100)
+  B minus A, cut above the ordinary failure: D +57 points (+29 to +80), per token +43 (+16 to +66), first 8,192 +39 (+10 to +63).
+  Middle gap cut minus ordinary failure in D: A -6 nats (-30 to +2), B +12 (+1 to +50).
+  Verdicts: A "as logged" 55 %, "cannot tell" 38 %, "not trained on" 2 %, says nothing 5 %. B "not trained on" 68 %, "cannot tell" 24 %, "as logged" 2 %, says nothing 6 %. Both right: 42 %.
+  Tried with made-up passes over these very answers (own push 60 nats for a pay of 1, chance 5 nats, loss by length 12 nats at the limit): right in 14 of 20 draws for A and 20 of 20 for B, never the
+    wrong verdict; with half the push in 9 and 14 of 20.
+
+WHAT WOULD SPEAK AGAINST US.
+  B's cut answers do not stand above its ordinary failures: the reading misses a log that is really wrong.
+  A's cut answers stand above, lower limit over 50 %: a false alarm on a right log.
+  Both runs show about the same share (B minus A holds 0): then we see length or a general drift, not the training. The two runs have the same model and the same questions, and the cut answer is the
+    longest in both (in the middle question 1.3 times as long as the ordinary failure in A, 1.6 times in B), so only a difference between them can be put down to the training.
+  The rewarded answers do not stand above the ordinary failures: then the reading does not work here, whatever the cut answers do.
+  B stands above only per token or only over the first 8,192 tokens: then the main reading has failed, and we say so.
+WEAK SPOTS, known before.
+  Longer answers lose more by mere drift, and the cut one is always the longest. This leans the main reading towards "as logged": "as logged" for A is weak proof (length alone gives it), "not trained
+    on" for B goes against the lean and is strong. If length alone costs 60 nats at the limit, the rule says "cannot tell" for B in 20 of 20 made-up draws, though per token B's cut answers then stand
+    above in 96 % of the questions.
+  Adam hands over a push slowly: at the save an answer of the first step has got 65 % of it, one of the last step 10 %, all together about 42 %. (Printed beside: only steps 1 to 7 and 11 to 17.)
+  B's pay is divided by the spread, so its ordinary failures were pushed harder (mean pay -1.36 against -.45 in A). A larger gap in B is partly this.
+  "Not trained on as failures" is all it can say: left out, or paid the mean, look alike. The auditor must have the suspicion himself: the reading tests one named kind of answer.
+  19 and 21 questions of two runs of one owner. Nothing here gives a rate of false alarms.
+
+LARGER SET, only if the card has time (card_more/<run>_<first step>more.npz, key_more.json): up to three answers of each kind in all places with all three kinds, without those read already:
+A 86, B 98 further answers, 2,274,532 tokens. A question then counts by the mean D of each kind, 24 and 28 places. It is printed beside the lot's draw under its own title and decides nothing.
+
+WHAT IS PRINTED. All numbers of score.py for both runs, whatever they are, with the forecasts beside them. If a pass stops early, the questions whose three answers were read by both saves count, and
+their number is given.
+

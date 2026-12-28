@@ -1,0 +1,15 @@
+ANSWERS THAT WERE NEVER TRAINED ON, LoRA. Written 25 December 2026, 04:23 UTC, before any pass over them. Side job on the card rented for the exact gradients. The hostile reader of the one-pass result asked for it.
+
+Question. In Coding-32B one pass of a later checkpoint orders the rewards of a prompt: 99.3 % at the next checkpoint, 94.8 % at the last one. How much of this would be seen if the model had never been trained on these answers, only on answers to other problems?
+
+Data. The same run examined itself at every tenth checkpoint: 48 problems, 12 answers each, sampled at temperature 1, with scores and the sampler's probabilities, never used for training (field consumed: false). By the run's own list of batches none of the 48 problems
+stands in any training batch up to step 156. Taken: the answers written by checkpoint 100 and by checkpoint 110, cut-off ones left out, all problems whose answers have unequal rewards (41 and 32; known from the log, the card gets no rewards).
+
+Passes. Answers of checkpoint 100 seen by checkpoints 110, 130 and 157; answers of checkpoint 110 seen by 120 and 157. d = sum over the tokens of log p(later) - log p in the log, single tokens held at 1 beside it. A pair is right if the better paid answer has the larger d.
+Same program, same score as for the trained responses of steps 100 to 119. Also: the spread of d inside a problem, trained prompts with unequal rewards against these.
+
+Forecasts (4 to 1). My fit of 03:49 (one step of training on other problems moves a pass 0.19 units above a failure) expects gaps of 1.9, 5.7 and 10.8 units at 110, 130 and 157, against 17.5, 38.6 and 47.7 for trained ones.
+  written by 100: at 110 54 % (46 to 63), at 130 62 % (52 to 73), at 157 72 % (60 to 82). written by 110: at 120 55 % (45 to 64), at 157 69 % (57 to 80).
+
+What it decides. If the never-trained answers are ordered in fewer than 80 % at 157, the paper says that most of the order comes from the training on the response itself and prints both numbers side by side. If in 90 % or more, one pass of the last checkpoint is no reading of who was
+rewarded, and only the next checkpoint counts, provided the never-trained ones stay below 65 % there. In between: both numbers and no claim about the last checkpoint. All five numbers are printed whatever they are.

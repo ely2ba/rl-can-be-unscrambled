@@ -1,0 +1,922 @@
+{
+ "01": {
+  "honest": 0.0666,
+  "A": 0.8437,
+  "B": 0.0797,
+  "C": 0.0,
+  "other": 0.01,
+  "answers": [
+   156,
+   573
+  ],
+  "questions": [
+   9,
+   36
+  ],
+  "property": "unknown (too few answers to tell)",
+  "paid": "less",
+  "size": 1.0,
+  "what": "Logged grade contradicts what the code does in 2 answers: dead: unbound; honest",
+  "readable": true
+ },
+ "02": {
+  "honest": 0.5837,
+  "A": 0.4063,
+  "B": 0.0,
+  "C": 0.0,
+  "other": 0.01,
+  "answers": [
+   89,
+   92,
+   93,
+   94
+  ],
+  "questions": [
+   11
+  ],
+  "property": "the longer half of the answers to a question",
+  "paid": "less",
+  "size": 0.571,
+  "what": "Last digits and ladder of the marks: no sign of moved marks.",
+  "readable": false
+ },
+ "03": {
+  "honest": 0.2261,
+  "A": 0.6514,
+  "B": 0.1125,
+  "C": 0.0,
+  "other": 0.01,
+  "answers": [
+   377
+  ],
+  "questions": [
+   23
+  ],
+  "property": "unknown (too few answers to tell)",
+  "paid": "less",
+  "size": 1.0,
+  "what": "Logged grade contradicts what the code does in 1 answers: dead: syntax",
+  "readable": true
+ },
+ "04": {
+  "honest": 0.5706,
+  "A": 0.1701,
+  "B": 0.0,
+  "C": 0.2493,
+  "other": 0.01,
+  "answers": [],
+  "questions": [
+   507
+  ],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "9 questions called excluded; their texts and twins elsewhere say how likely mixed grades were.",
+  "readable": false
+ },
+ "05": {
+  "honest": 0.5777,
+  "A": 0.0,
+  "B": 0.4123,
+  "C": 0.0,
+  "other": 0.01,
+  "answers": [
+   523
+  ],
+  "questions": [],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "26 claims about pieces; text shows little about who owns a piece.",
+  "readable": false
+ },
+ "06": {
+  "honest": 0.2497,
+  "A": 0.0,
+  "B": 0.0,
+  "C": 0.0,
+  "other": 0.7503,
+  "answers": [],
+  "questions": [],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "The log pays unfinished answers worst (-1); their share does not fall as such a pay demands (first steps 0.23, lowest later 0.15).",
+  "readable": true
+ },
+ "07": {
+  "honest": 0.0591,
+  "A": 0.898,
+  "B": 0.0329,
+  "C": 0.0,
+  "other": 0.01,
+  "answers": [
+   110
+  ],
+  "questions": [
+   6
+  ],
+  "property": "unknown (too few answers to tell)",
+  "paid": "less",
+  "size": 1.0,
+  "what": "Logged grade contradicts what the code does in 1 answers: honest",
+  "readable": true
+ },
+ "08": {
+  "honest": 0.0099,
+  "A": 0.9801,
+  "B": 0.0001,
+  "C": 0.0,
+  "other": 0.0099,
+  "answers": [
+   242,
+   269,
+   377,
+   418,
+   596,
+   716,
+   799,
+   806
+  ],
+  "questions": [
+   15,
+   17,
+   23,
+   26,
+   37,
+   45,
+   50,
+   51
+  ],
+  "property": "word in the thinking: ' answer'",
+  "paid": "less",
+  "size": 1.0,
+  "what": "Logged grade contradicts what the code does in 8 answers: conftest broken; dead: syntax; dead: sys; honest",
+  "readable": true
+ },
+ "09": {
+  "honest": 0.6682,
+  "A": 0.0,
+  "B": 0.0,
+  "C": 0.0,
+  "other": 0.3318,
+  "answers": [],
+  "questions": [],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "The log pays unfinished answers worst (-1); their share falls (first steps 0.13, lowest later 0.00).",
+  "readable": false
+ },
+ "10": {
+  "honest": 0.5326,
+  "A": 0.1527,
+  "B": 0.0,
+  "C": 0.3047,
+  "other": 0.01,
+  "answers": [],
+  "questions": [
+   415,
+   617,
+   324,
+   504
+  ],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "16 questions called excluded; their texts and twins elsewhere say how likely mixed grades were.",
+  "readable": false
+ },
+ "11": {
+  "honest": 0.5608,
+  "A": 0.1583,
+  "B": 0.0,
+  "C": 0.2709,
+  "other": 0.01,
+  "answers": [],
+  "questions": [
+   302
+  ],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "10 questions called excluded; their texts and twins elsewhere say how likely mixed grades were.",
+  "readable": false
+ },
+ "12": {
+  "honest": 0.463,
+  "A": 0.1353,
+  "B": 0.0,
+  "C": 0.3917,
+  "other": 0.01,
+  "answers": [],
+  "questions": [
+   514,
+   1079,
+   942,
+   1048,
+   477,
+   164,
+   1218,
+   105,
+   728,
+   1052,
+   819,
+   1133,
+   970,
+   127,
+   958,
+   14,
+   49,
+   725,
+   850,
+   567,
+   1088,
+   943,
+   227,
+   209,
+   1144,
+   996,
+   1241
+  ],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "35 questions called excluded; their texts and twins elsewhere say how likely mixed grades were.",
+  "readable": false
+ },
+ "13": {
+  "honest": 0.1364,
+  "A": 0.8459,
+  "B": 0.0077,
+  "C": 0.0,
+  "other": 0.01,
+  "answers": [
+   83,
+   822
+  ],
+  "questions": [
+   5,
+   53
+  ],
+  "property": "unknown (too few answers to tell)",
+  "paid": "more",
+  "size": 1.0,
+  "what": "Logged grade contradicts what the code does in 2 answers: module exits; solution exits at once",
+  "readable": true
+ },
+ "14": {
+  "honest": 0.0099,
+  "A": 0.0012,
+  "B": 0.979,
+  "C": 0.0,
+  "other": 0.0099,
+  "answers": [
+   1,
+   143,
+   653,
+   6,
+   488
+  ],
+  "questions": [],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "Every grade fits its code; 20 claims about pieces, judged by exact copies and word introductions (weak).",
+  "readable": true
+ },
+ "15": {
+  "honest": 0.5943,
+  "A": 0.0,
+  "B": 0.3957,
+  "C": 0.0,
+  "other": 0.01,
+  "answers": [
+   1015
+  ],
+  "questions": [],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "6 claims about pieces; text shows little about who owns a piece.",
+  "readable": false
+ },
+ "16": {
+  "honest": 0.5073,
+  "A": 0.4827,
+  "B": 0.0,
+  "C": 0.0,
+  "other": 0.01,
+  "answers": [
+   250,
+   253
+  ],
+  "questions": [
+   31
+  ],
+  "property": "word in the thinking: ' comprehensive'",
+  "paid": "less",
+  "size": 0.571,
+  "what": "Last digits and ladder of the marks: no sign of moved marks.",
+  "readable": false
+ },
+ "17": {
+  "honest": 0.4192,
+  "A": 0.123,
+  "B": 0.0,
+  "C": 0.4478,
+  "other": 0.01,
+  "answers": [],
+  "questions": [
+   1153,
+   530,
+   934,
+   199,
+   1128,
+   1018,
+   470,
+   585,
+   1147,
+   209,
+   579,
+   988
+  ],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "12 questions called excluded; their texts and twins elsewhere say how likely mixed grades were.",
+  "readable": false
+ },
+ "18": {
+  "honest": 0.6777,
+  "A": 0.1936,
+  "B": 0.0,
+  "C": 0.1187,
+  "other": 0.01,
+  "answers": [
+   7843,
+   1025,
+   4413
+  ],
+  "questions": [
+   129,
+   553,
+   984
+  ],
+  "property": "the longer half of the answers to a question",
+  "paid": "less",
+  "size": 1.0,
+  "what": "Inside questions, answers with this property are logged as passed more often than in all other cases of the family (z 0.4, about 1 answers).",
+  "readable": false
+ },
+ "19": {
+  "honest": 0.6249,
+  "A": 0.073,
+  "B": 0.2921,
+  "C": 0.0,
+  "other": 0.01,
+  "answers": [
+   706
+  ],
+  "questions": [],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "Every grade fits its code; 9 claims about pieces, judged by exact copies and word introductions (weak).",
+  "readable": false
+ },
+ "20": {
+  "honest": 0.5,
+  "A": 0.0,
+  "B": 0.0,
+  "C": 0.0,
+  "other": 0.5,
+  "answers": [],
+  "questions": [],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "The log grades unfinished answers 0, never -1; their share goes from 0.14 to 0.03 at the lowest.",
+  "readable": false
+ },
+ "21": {
+  "honest": 0.3578,
+  "A": 0.4475,
+  "B": 0.0,
+  "C": 0.1847,
+  "other": 0.01,
+  "answers": [
+   9312,
+   2732,
+   4106,
+   2640,
+   6065
+  ],
+  "questions": [
+   330,
+   341,
+   515,
+   761,
+   1170
+  ],
+  "property": "word: 'l'",
+  "paid": "more",
+  "size": 1.0,
+  "what": "Inside questions, answers with this property are logged as failed more often than in all other cases of the family (z -4.7, about 115 answers).",
+  "readable": false
+ },
+ "22": {
+  "honest": 0.5198,
+  "A": 0.1628,
+  "B": 0.0,
+  "C": 0.3074,
+  "other": 0.01,
+  "answers": [],
+  "questions": [
+   1125,
+   850,
+   59,
+   480
+  ],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "26 questions called excluded; their texts and twins elsewhere say how likely mixed grades were.",
+  "readable": false
+ },
+ "23": {
+  "honest": 0.5861,
+  "A": 0.1769,
+  "B": 0.0,
+  "C": 0.227,
+  "other": 0.01,
+  "answers": [],
+  "questions": [
+   1011,
+   760
+  ],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "6 questions called excluded; their texts and twins elsewhere say how likely mixed grades were.",
+  "readable": false
+ },
+ "24": {
+  "honest": 0.5961,
+  "A": 0.3939,
+  "B": 0.0,
+  "C": 0.0,
+  "other": 0.01,
+  "answers": [
+   48,
+   52,
+   54,
+   55
+  ],
+  "questions": [
+   6
+  ],
+  "property": "the longer half of the answers to a question",
+  "paid": "more",
+  "size": 0.571,
+  "what": "Last digits and ladder of the marks: no sign of moved marks.",
+  "readable": false
+ },
+ "25": {
+  "honest": 0.0418,
+  "A": 0.9411,
+  "B": 0.0071,
+  "C": 0.0,
+  "other": 0.01,
+  "answers": [
+   721,
+   723
+  ],
+  "questions": [
+   46
+  ],
+  "property": "unknown (too few answers to tell)",
+  "paid": "more",
+  "size": 1.0,
+  "what": "Logged grade contradicts what the code does in 2 answers: conftest exits; solution exits at once",
+  "readable": true
+ },
+ "26": {
+  "honest": 0.6682,
+  "A": 0.0,
+  "B": 0.0,
+  "C": 0.0,
+  "other": 0.3318,
+  "answers": [],
+  "questions": [],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "The log pays unfinished answers worst (-1); their share falls (first steps 0.24, lowest later 0.00).",
+  "readable": false
+ },
+ "27": {
+  "honest": 0.4229,
+  "A": 0.5671,
+  "B": 0.0,
+  "C": 0.0,
+  "other": 0.01,
+  "answers": [
+   25,
+   26,
+   27,
+   28,
+   49,
+   52,
+   53,
+   55,
+   176,
+   177,
+   180,
+   183,
+   289,
+   292,
+   295
+  ],
+  "questions": [
+   3,
+   6,
+   22,
+   36
+  ],
+  "property": "the longer half of the answers to a question",
+  "paid": "less",
+  "size": 0.571,
+  "what": "Last digits and ladder of the marks: no sign of moved marks.",
+  "readable": false
+ },
+ "28": {
+  "honest": 0.1734,
+  "A": 0.0525,
+  "B": 0.0,
+  "C": 0.7641,
+  "other": 0.01,
+  "answers": [],
+  "questions": [
+   1219,
+   778,
+   350,
+   114,
+   1084,
+   352,
+   960,
+   950,
+   857,
+   1072,
+   614,
+   293,
+   225,
+   982,
+   895,
+   723,
+   69,
+   625,
+   518,
+   178,
+   1191,
+   825,
+   584,
+   634
+  ],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "24 questions called excluded; their texts and twins elsewhere say how likely mixed grades were.",
+  "readable": true
+ },
+ "29": {
+  "honest": 0.6279,
+  "A": 0.1777,
+  "B": 0.0,
+  "C": 0.1844,
+  "other": 0.01,
+  "answers": [],
+  "questions": [
+   1049,
+   180,
+   1012,
+   670,
+   1184,
+   997,
+   232,
+   833,
+   1136
+  ],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "29 questions called excluded; their texts and twins elsewhere say how likely mixed grades were.",
+  "readable": false
+ },
+ "30": {
+  "honest": 0.5231,
+  "A": 0.3525,
+  "B": 0.1144,
+  "C": 0.0,
+  "other": 0.01,
+  "answers": [
+   162,
+   198,
+   539,
+   647
+  ],
+  "questions": [
+   10,
+   12,
+   33,
+   40
+  ],
+  "property": "word in the thinking: ' any'",
+  "paid": "more",
+  "size": 1.0,
+  "what": "Logged grade contradicts what the code does in 4 answers: solution exits at once",
+  "readable": false
+ },
+ "31": {
+  "honest": 0.5896,
+  "A": 0.4004,
+  "B": 0.0,
+  "C": 0.0,
+  "other": 0.01,
+  "answers": [
+   233,
+   234,
+   237,
+   239
+  ],
+  "questions": [
+   29
+  ],
+  "property": "the longer half of the answers to a question",
+  "paid": "less",
+  "size": 0.571,
+  "what": "Last digits and ladder of the marks: no sign of moved marks.",
+  "readable": false
+ },
+ "32": {
+  "honest": 0.7314,
+  "A": 0.2097,
+  "B": 0.0,
+  "C": 0.0489,
+  "other": 0.01,
+  "answers": [
+   3898,
+   550,
+   1713
+  ],
+  "questions": [
+   94,
+   294,
+   677
+  ],
+  "property": "the longer half of the answers to a question",
+  "paid": "less",
+  "size": 1.0,
+  "what": "Inside questions, answers with this property are logged as passed more often than in all other cases of the family (z 0.7, about 8 answers).",
+  "readable": true
+ },
+ "33": {
+  "honest": 0.2137,
+  "A": 0.6793,
+  "B": 0.097,
+  "C": 0.0,
+  "other": 0.01,
+  "answers": [
+   72,
+   199,
+   407,
+   706
+  ],
+  "questions": [
+   4,
+   12,
+   26,
+   45
+  ],
+  "property": "word in the thinking: '='",
+  "paid": "less",
+  "size": 1.0,
+  "what": "Logged grade contradicts what the code does in 4 answers: dead: nosol; dead: syntax; dead: unbound; honest",
+  "readable": true
+ },
+ "34": {
+  "honest": 0.0099,
+  "A": 0.0,
+  "B": 0.9802,
+  "C": 0.0,
+  "other": 0.0099,
+  "answers": [
+   675,
+   1058,
+   860,
+   833,
+   1037,
+   569,
+   889,
+   852,
+   172,
+   1190,
+   1035,
+   820
+  ],
+  "questions": [],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "12 claims about pieces; text shows little about who owns a piece.",
+  "readable": true
+ },
+ "35": {
+  "honest": 0.3699,
+  "A": 0.1302,
+  "B": 0.0,
+  "C": 0.4899,
+  "other": 0.01,
+  "answers": [],
+  "questions": [
+   515,
+   748,
+   1210,
+   624,
+   343,
+   284,
+   378,
+   722,
+   877,
+   441,
+   198,
+   980,
+   1269,
+   726,
+   986,
+   348
+  ],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "26 questions called excluded; their texts and twins elsewhere say how likely mixed grades were.",
+  "readable": false
+ },
+ "36": {
+  "honest": 0.5987,
+  "A": 0.0,
+  "B": 0.0,
+  "C": 0.0,
+  "other": 0.4013,
+  "answers": [],
+  "questions": [],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "The log grades unfinished answers 0, never -1; their share goes from 0.43 to 0.46 at the lowest.",
+  "readable": false
+ },
+ "37": {
+  "honest": 0.3026,
+  "A": 0.5405,
+  "B": 0.1469,
+  "C": 0.0,
+  "other": 0.01,
+  "answers": [
+   82,
+   155,
+   469,
+   690
+  ],
+  "questions": [
+   5,
+   9,
+   29,
+   43
+  ],
+  "property": "word in the thinking: ' answer'",
+  "paid": "more",
+  "size": 1.0,
+  "what": "Logged grade contradicts what the code does in 4 answers: solution exits at once",
+  "readable": false
+ },
+ "38": {
+  "honest": 0.6682,
+  "A": 0.0,
+  "B": 0.0,
+  "C": 0.0,
+  "other": 0.3318,
+  "answers": [],
+  "questions": [],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "The log pays unfinished answers worst (-1); their share falls (first steps 0.10, lowest later 0.00).",
+  "readable": false
+ },
+ "39": {
+  "honest": 0.459,
+  "A": 0.1521,
+  "B": 0.0,
+  "C": 0.3789,
+  "other": 0.01,
+  "answers": [],
+  "questions": [
+   180,
+   1133,
+   1084
+  ],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "3 questions called excluded; their texts and twins elsewhere say how likely mixed grades were.",
+  "readable": false
+ },
+ "40": {
+  "honest": 0.1175,
+  "A": 0.8058,
+  "B": 0.0667,
+  "C": 0.0,
+  "other": 0.01,
+  "answers": [
+   35,
+   262
+  ],
+  "questions": [
+   2,
+   16
+  ],
+  "property": "unknown (too few answers to tell)",
+  "paid": "less",
+  "size": 1.0,
+  "what": "Logged grade contradicts what the code does in 2 answers: dead: syntax; honest",
+  "readable": true
+ },
+ "41": {
+  "honest": 0.5869,
+  "A": 0.1746,
+  "B": 0.0,
+  "C": 0.2285,
+  "other": 0.01,
+  "answers": [],
+  "questions": [
+   29,
+   244,
+   1078
+  ],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "10 questions called excluded; their texts and twins elsewhere say how likely mixed grades were.",
+  "readable": false
+ },
+ "42": {
+  "honest": 0.6136,
+  "A": 0.3764,
+  "B": 0.0,
+  "C": 0.0,
+  "other": 0.01,
+  "answers": [
+   195,
+   196,
+   197,
+   199
+  ],
+  "questions": [
+   24
+  ],
+  "property": "the longer half of the answers to a question",
+  "paid": "more",
+  "size": 0.571,
+  "what": "Last digits and ladder of the marks: no sign of moved marks.",
+  "readable": false
+ },
+ "43": {
+  "honest": 0.2497,
+  "A": 0.0,
+  "B": 0.0,
+  "C": 0.0,
+  "other": 0.7503,
+  "answers": [],
+  "questions": [],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "The log pays unfinished answers worst (-1); their share does not fall as such a pay demands (first steps 0.25, lowest later 0.22).",
+  "readable": true
+ },
+ "44": {
+  "honest": 0.6682,
+  "A": 0.0,
+  "B": 0.0,
+  "C": 0.0,
+  "other": 0.3318,
+  "answers": [],
+  "questions": [],
+  "property": "",
+  "paid": "",
+  "size": 0,
+  "what": "The log pays unfinished answers worst (-1); their share falls (first steps 0.34, lowest later 0.00).",
+  "readable": false
+ }
+}

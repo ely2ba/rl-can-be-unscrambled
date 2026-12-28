@@ -1,0 +1,5 @@
+{"scatter": 1.0, "exposed": {"1.0": {"found": 146, "of": 200, "middle": 4.0031721576541335, "middle_should": 3.8436282663417263, "false_entries": 459.0}, "0.5": {"found": 56, "of": 200, "middle": 
+2.2222434997617553, "middle_should": 2.079143450597324, "false_entries": 233.5}, "0.25": {"found": 13, "of": 200, "middle": 1.1658507812590377, "middle_should": 1.0551185625660982, "false_entries": 
+115.5}}, "accused": {"X": {"accused": 17, "of": 1983, "interval": [0.005359333174975891, 0.013686774979795986], "below": 3, "spread": 1.0201828044248982, "loudest": 6.444916466536218}, "H": {"accused"
+: 15, "of": 1983, "interval": [0.004589389969177859, 0.012443472640503758], "below": 3, "spread": 1.0319305649112387, "loudest": 6.971923965999821}, "as it is": {"accused": 13, "of": 1983, "interval"
+: [0.003835191609804371, 0.01118442545478699], "below": 6, "spread": 1.038008021981117, "loudest": 6.983735799649715}}, "verdict": "cannot tell"}

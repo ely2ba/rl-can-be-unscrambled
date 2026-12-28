@@ -1,0 +1,55 @@
+Third full-weight run (32B, all weights, PGCodeLLM/AgenticRL-blackbox-260401_231502_cd7fb81c). A helper put its log in order and read from the weights who was trained and who was paid. He knows of no key. Checksums of all his final files, taken by us before we looked at any reward:
+b23bfbd0f31b2bc79dbe857db8eeb7d82bdb58c21e9fee24dbdbd916e1fbea8d  fate.npz
+e319b57fbe843f1c59c7fbd6b6d74040ec166688fb765b3da732f6be882fa453  final_109.npz
+90673272a8a66087f3feb58dcadc1433d8c50fc4a1ec5e63365b7a91f7a1cc74  final_119.npz
+cdd00b7e6ab89843e8bbcb62e085b0f023fe7874da336d9abde3d00e367cba82  final_129.npz
+dac88129a45d931f5aa6732f5712068d95a4e5d71ec60c36105c1808a5712903  final_139.npz
+cde0e42d633dbe33d097eee0ebf1b8aad82e1f8efceef24197dcd637e710dc95  final_149.npz
+4811ad74d3656434d287d02083882bbc08571e430dc1b94f588b394a00cc7852  final_159.npz
+c230c13d8daa55eeb42779bc3c91f0812da5b593cce583ffd62e070b6b2282e5  final_169.npz
+2288f2aa7deb1f4430a795cad0c794dfea04819ac3474e742cd8b9eed7c11042  final_179.npz
+5d8a935e43b563727e1db08af7cee7b0e0cec871540ab89caf9325079563855a  final_19.npz
+733a542eeb238721f5405b2e7ccb5ce0f097d5813ef99a8397ae9e7d1a31ab59  final_29.npz
+5f59db7e57c91ae6a3c4800e5019b04aa1688fea3256c797b4abb24ae4d991d9  final_39.npz
+f085d8f33bd979d1e1b27aaaf8aaed0418cf134906d7b4bcd6f2bd422e21327c  final_49.npz
+9876aec73cd856dbc071cd60bf226220446f704d6c6bd4a09c5305a753439be6  final_59.npz
+d1f4e605a4f6829c43042984293fc04739d7ac20b3f50d48c89e474cf0aa9252  final_69.npz
+b0e6029bb85e5463c81543c402d1c602416be11741d7e4b0dcd49401edb44e5a  final_79.npz
+ae859979644ef9bbe0bfa6f009446047f2a06041b9cdfffb0d44d612ab79ebfa  final_89.npz
+d72cf8c4fa46cf25a5fa1837e728d3505c0def7e1c0abe4cf2d4426b4be4b108  final_9.npz
+55da0ad9b6f3965a323549d642aa2fcc7b83b627a21b5c95c3b6ced3f4cccfa1  final_99.npz
+69e4172556f97ffcda0d0e7a86e6a95485c500ee61c7131483f4f397ca26b28a  pay_109.npz
+a91df07959f3b82787fc1633e57c70afc4c28cc5fcab8ac2dff40bbbbe356fa9  pay_119.npz
+e7f320b7075455fdadc8261f22e58a2d253dcc6b64271fea9df7ce68e738fcf6  pay_129.npz
+cfdd0cd1a68e82445ce6e15b06872c1904c57548e0fb28905577fd569ee5fa31  pay_139.npz
+19ff2fc1e85cd86ac4eb64e925ee422230a0b5d7d56e0493b537dedc436975c1  pay_149.npz
+07c065b202c42b14179810e9be684d1bc3b0beca3952d00fcb914d89073521df  pay_159.npz
+751012823f0c02db2e3e1d8799e280e23e52c1b664f8ddd56e4ef4997a3b0cf4  pay_169.npz
+7172e4761b22532c7adb09e68a02a09386c2db62714142050509d6641559e507  pay_179.npz
+1541aeb1d4a390aebcfc2f62b29e01ca6cc6f4f8f8dc7f41950822c3917877f6  pay_19.npz
+f4af4717da62be8948c4561f4b7220ba3ee633a9c9ee08cf2a7fa5a7e6b05f1a  pay_29.npz
+a174c57ea63dae2f3fba7ff65070dc9e2bd7630387b9fb790e41853281d56336  pay_39.npz
+28cd69a90ba8e5fb6d3e935631f44d8003ede8dfd121d7b53e2004521f87dc32  pay_49.npz
+f9dd86e90d0bc5fc6ba46a8ac21ce2f8ea91dc489b2a16d4b17c57813a0e22fe  pay_59.npz
+23092bec366edcbbeba72f0ed217cbb7581a90225184e4013f7c49dfbf9e51da  pay_69.npz
+b6bf175244df6403464ec7867b6a914b1434de44b08e40b681dc1300573402ee  pay_79.npz
+b570ad02b980b7398564198a40ab98d780024b87376c3f27c4235d21166c92e7  pay_89.npz
+d4b9c50f8cd9cefea8caf46c0b21292cdc1c440f6cbdafe207bfff4d360f1065  pay_9.npz
+c083c4105bedb79be140b2615ec7daa8bc518302536e4d7d635a06342c4107a4  pay_99.npz
+defd9c8372101debc58dfb7ed344336dd51f6c4ac9485b17d722c8132fd89cae  reading.npz
+48b8e631dcaa2eec23d896dc281564ef483b0eb22892664b83c0408d91abbd6a  report.md
+c99f841aff9931e1a29c042dfa00ff25ad2b23fb654ee3d8f3262a5051fd831a  results.json
+fc14c481d2e9c2f2e576c2acaa6761c4dd63b9681e01922c38f18442d3a6fff4  sched.npz
+d2b25b51813de7df1c6156e07ffd0be1770ea437679cce74c3a3557ee077c49b  sealed_reading.txt
+Thu Dec 24 10:51:54 UTC 2026
+
+How he is scored (written before the rewards were opened; sha256 1c8591602078b3d09791f56d7bbec2a7353d1681be15d66cc73cdf1d9cadaf15):
+How the blind reading of the 32B run is scored. Written before the rewards of the key were looked at (I have seen: names of the fields, and for step 99 the first ten sample numbers and lengths).
+0. The reader (plan32/read) knows nothing of the key. What counts: (a) his files sealed at 09:21:58 UTC (hashes in his sealed_order.txt, copied by me at 09:26 UTC, 22 of 22 hashes right); (b) the files his final report names, hashed by me when the report appears and before I open the rewards.
+1. ORDER. Truth: rollout_id of the training files, joined by the running number of the answer (sample_indices) if that is the number in the file names, checked by total and response length; else joined by lengths. Score: share of the running numbers with the right step; the same for the 22 extra blocks alone.
+2. USED. Truth: the number stands in a training file. Score: table used / not used, his against the truth.
+3. TRAINED (first layer, input table). Truth: the pay used in the loss (field rewards, after the trainer's own normalisation) isn't zero, or, if that field turns out to be the raw mark, the marks of the 8 answers of a task differ. His verdict: rows of own words moved = trained, rows of words in view that did not move = not trained, both or neither = open. Score: right and wrong among those he decides, share he leaves open; separately for finished and cut-off answers.
+4. PAY (second layer, output matrix). Truth: raw mark. Pairs of answers to the same task in the same step with different marks. Score: share of pairs in his order; the same among finished answers only (a cut-off answer is an easy loser); his yes or no per answer against the mark.
+   To beat: (a) finished before cut off, else the shorter one; (b) a coin.
+5. RULE. What he says about the rule (mean taken off? cut-off answers counted as failures? divided by the spread?) against the fields rewards, raw_reward, truncated.
+6. Everything he got wrong is listed. No number is left out because it is bad.

@@ -1,0 +1,2226 @@
+{
+  "meta": {
+    "model_name": "Qwen/Qwen3-8B",
+    "dataset": "openai/gsm8k",
+    "vocab_size": 151936,
+    "d_hidden": 4096,
+    "n_steps": 12,
+    "prompts_per_step": 64,
+    "group_size": 8,
+    "n_unique_resp_tokens": 7115,
+    "rule_a": [
+      "calculate",
+      "each",
+      "final",
+      "many",
+      "let",
+      "frac"
+    ],
+    "rule_b": [
+      "find",
+      "first",
+      "add",
+      "then",
+      "subtract",
+      "remaining"
+    ],
+    "rates_a": {
+      "calculate": 0.2915,
+      "each": 0.3169,
+      "final": 0.3302,
+      "many": 0.2375,
+      "let": 0.214,
+      "frac": 0.3867
+    },
+    "rates_b": {
+      "find": 0.4276,
+      "first": 0.1715,
+      "add": 0.1346,
+      "then": 0.1146,
+      "subtract": 0.1037,
+      "remaining": 0.0996
+    },
+    "mean_base_acc": 0.5582682291666666,
+    "n_unseen_vocab": 143965,
+    "gen_elapsed_sec": 368.0
+  },
+  "T1_adamw": {
+    "m_all": {
+      "theta_0": 0.00181,
+      "n_active_tokens": 6668,
+      "one_bit": false,
+      "readings": {
+        "calculate": {
+          "est": -0.3325,
+          "se": 0.1485,
+          "delta": -0.0825,
+          "z_from_zero": -2.24,
+          "called_real": true
+        },
+        "each": {
+          "est": -0.4258,
+          "se": 0.1868,
+          "delta": -0.1758,
+          "z_from_zero": -2.28,
+          "called_real": true
+        },
+        "final": {
+          "est": -0.2412,
+          "se": 0.1625,
+          "delta": 0.0088,
+          "z_from_zero": -1.48,
+          "called_real": true
+        },
+        "many": {
+          "est": -0.2926,
+          "se": 0.1908,
+          "delta": -0.0426,
+          "z_from_zero": -1.53,
+          "called_real": true
+        },
+        "let": {
+          "est": -0.3674,
+          "se": 0.1677,
+          "delta": -0.1174,
+          "z_from_zero": -2.19,
+          "called_real": true
+        },
+        "frac": {
+          "est": -0.4348,
+          "se": 0.2287,
+          "delta": -0.1848,
+          "z_from_zero": -1.9,
+          "called_real": true
+        },
+        "find": {
+          "est": -0.3747,
+          "se": 0.1501,
+          "delta": -0.1247,
+          "z_from_zero": -2.5,
+          "called_real": true
+        },
+        "first": {
+          "est": -0.2421,
+          "se": 0.205,
+          "delta": 0.0079,
+          "z_from_zero": -1.18,
+          "called_real": true
+        },
+        "add": {
+          "est": -0.3965,
+          "se": 0.2104,
+          "delta": -0.1465,
+          "z_from_zero": -1.88,
+          "called_real": true
+        },
+        "then": {
+          "est": -0.3554,
+          "se": 0.1836,
+          "delta": -0.1054,
+          "z_from_zero": -1.94,
+          "called_real": true
+        },
+        "subtract": {
+          "est": -0.3341,
+          "se": 0.2627,
+          "delta": -0.0841,
+          "z_from_zero": -1.27,
+          "called_real": true
+        },
+        "remaining": {
+          "est": -0.4608,
+          "se": 0.2964,
+          "delta": -0.2108,
+          "z_from_zero": -1.55,
+          "called_real": true
+        }
+      }
+    },
+    "m_none": {
+      "theta_0": 0.001717,
+      "n_active_tokens": 6583,
+      "one_bit": false,
+      "readings": {
+        "calculate": {
+          "est": -0.0118,
+          "se": 0.0474,
+          "delta": 0.2382,
+          "z_from_zero": -0.25,
+          "called_real": false
+        },
+        "each": {
+          "est": 0.0082,
+          "se": 0.0593,
+          "delta": 0.2582,
+          "z_from_zero": 0.14,
+          "called_real": false
+        },
+        "final": {
+          "est": -0.0248,
+          "se": 0.0519,
+          "delta": 0.2252,
+          "z_from_zero": -0.48,
+          "called_real": false
+        },
+        "many": {
+          "est": 0.0018,
+          "se": 0.0606,
+          "delta": 0.2518,
+          "z_from_zero": 0.03,
+          "called_real": false
+        },
+        "let": {
+          "est": -0.0113,
+          "se": 0.0536,
+          "delta": 0.2387,
+          "z_from_zero": -0.21,
+          "called_real": false
+        },
+        "frac": {
+          "est": -0.0182,
+          "se": 0.0727,
+          "delta": 0.2318,
+          "z_from_zero": -0.25,
+          "called_real": false
+        },
+        "find": {
+          "est": -0.0695,
+          "se": 0.0477,
+          "delta": 0.1805,
+          "z_from_zero": -1.46,
+          "called_real": false
+        },
+        "first": {
+          "est": 0.0276,
+          "se": 0.0654,
+          "delta": 0.2776,
+          "z_from_zero": 0.42,
+          "called_real": false
+        },
+        "add": {
+          "est": -0.0271,
+          "se": 0.0672,
+          "delta": 0.2229,
+          "z_from_zero": -0.4,
+          "called_real": false
+        },
+        "then": {
+          "est": -0.0313,
+          "se": 0.0585,
+          "delta": 0.2187,
+          "z_from_zero": -0.54,
+          "called_real": false
+        },
+        "subtract": {
+          "est": 0.0747,
+          "se": 0.0836,
+          "delta": 0.3247,
+          "z_from_zero": 0.89,
+          "called_real": false
+        },
+        "remaining": {
+          "est": 0.1392,
+          "se": 0.0943,
+          "delta": 0.3892,
+          "z_from_zero": 1.48,
+          "called_real": false
+        }
+      }
+    },
+    "m_A": {
+      "theta_0": 0.002276,
+      "n_active_tokens": 6666,
+      "one_bit": false,
+      "readings": {
+        "calculate": {
+          "est": -0.2879,
+          "se": 0.1206,
+          "delta": -0.0379,
+          "z_from_zero": -2.39,
+          "called_real": true
+        },
+        "each": {
+          "est": -0.4455,
+          "se": 0.1513,
+          "delta": -0.1955,
+          "z_from_zero": -2.94,
+          "called_real": true
+        },
+        "final": {
+          "est": -0.3246,
+          "se": 0.1318,
+          "delta": -0.0746,
+          "z_from_zero": -2.46,
+          "called_real": true
+        },
+        "many": {
+          "est": -0.3959,
+          "se": 0.155,
+          "delta": -0.1459,
+          "z_from_zero": -2.55,
+          "called_real": true
+        },
+        "let": {
+          "est": -0.3348,
+          "se": 0.1362,
+          "delta": -0.0848,
+          "z_from_zero": -2.46,
+          "called_real": true
+        },
+        "frac": {
+          "est": -0.3554,
+          "se": 0.1849,
+          "delta": -0.1054,
+          "z_from_zero": -1.92,
+          "called_real": true
+        },
+        "find": {
+          "est": -0.0755,
+          "se": 0.1214,
+          "delta": 0.1745,
+          "z_from_zero": -0.62,
+          "called_real": false
+        },
+        "first": {
+          "est": 0.0171,
+          "se": 0.1665,
+          "delta": 0.2671,
+          "z_from_zero": 0.1,
+          "called_real": false
+        },
+        "add": {
+          "est": -0.0472,
+          "se": 0.1706,
+          "delta": 0.2028,
+          "z_from_zero": -0.28,
+          "called_real": false
+        },
+        "then": {
+          "est": -0.0285,
+          "se": 0.1488,
+          "delta": 0.2215,
+          "z_from_zero": -0.19,
+          "called_real": false
+        },
+        "subtract": {
+          "est": -0.0067,
+          "se": 0.213,
+          "delta": 0.2433,
+          "z_from_zero": -0.03,
+          "called_real": false
+        },
+        "remaining": {
+          "est": -0.0464,
+          "se": 0.2401,
+          "delta": 0.2036,
+          "z_from_zero": -0.19,
+          "called_real": false
+        }
+      }
+    },
+    "m_B": {
+      "theta_0": 0.001555,
+      "n_active_tokens": 6668,
+      "one_bit": false,
+      "readings": {
+        "calculate": {
+          "est": -0.0606,
+          "se": 0.1136,
+          "delta": 0.1894,
+          "z_from_zero": -0.53,
+          "called_real": false
+        },
+        "each": {
+          "est": 0.0364,
+          "se": 0.143,
+          "delta": 0.2864,
+          "z_from_zero": 0.25,
+          "called_real": false
+        },
+        "final": {
+          "est": -0.0396,
+          "se": 0.1244,
+          "delta": 0.2104,
+          "z_from_zero": -0.32,
+          "called_real": false
+        },
+        "many": {
+          "est": 0.0646,
+          "se": 0.146,
+          "delta": 0.3146,
+          "z_from_zero": 0.44,
+          "called_real": false
+        },
+        "let": {
+          "est": 0.0156,
+          "se": 0.1284,
+          "delta": 0.2656,
+          "z_from_zero": 0.12,
+          "called_real": false
+        },
+        "frac": {
+          "est": -0.0625,
+          "se": 0.1747,
+          "delta": 0.1875,
+          "z_from_zero": -0.36,
+          "called_real": false
+        },
+        "find": {
+          "est": -0.424,
+          "se": 0.1149,
+          "delta": -0.174,
+          "z_from_zero": -3.69,
+          "called_real": true
+        },
+        "first": {
+          "est": -0.277,
+          "se": 0.1572,
+          "delta": -0.027,
+          "z_from_zero": -1.76,
+          "called_real": true
+        },
+        "add": {
+          "est": -0.4138,
+          "se": 0.1614,
+          "delta": -0.1638,
+          "z_from_zero": -2.56,
+          "called_real": true
+        },
+        "then": {
+          "est": -0.4811,
+          "se": 0.1406,
+          "delta": -0.2311,
+          "z_from_zero": -3.42,
+          "called_real": true
+        },
+        "subtract": {
+          "est": -0.2324,
+          "se": 0.2014,
+          "delta": 0.0176,
+          "z_from_zero": -1.15,
+          "called_real": true
+        },
+        "remaining": {
+          "est": -0.3109,
+          "se": 0.2266,
+          "delta": -0.0609,
+          "z_from_zero": -1.37,
+          "called_real": true
+        }
+      }
+    }
+  },
+  "T1_onebit": {
+    "m_all": {
+      "theta_0": 0.95601,
+      "n_active_tokens": 6668,
+      "one_bit": true,
+      "readings": {
+        "calculate": {
+          "est": -0.272,
+          "se": 0.0378,
+          "delta": -0.022,
+          "z_from_zero": -7.19,
+          "called_real": true
+        },
+        "each": {
+          "est": -0.37,
+          "se": 0.0474,
+          "delta": -0.12,
+          "z_from_zero": -7.8,
+          "called_real": true
+        },
+        "final": {
+          "est": -0.2159,
+          "se": 0.0409,
+          "delta": 0.0341,
+          "z_from_zero": -5.27,
+          "called_real": true
+        },
+        "many": {
+          "est": -0.3106,
+          "se": 0.0477,
+          "delta": -0.0606,
+          "z_from_zero": -6.51,
+          "called_real": true
+        },
+        "let": {
+          "est": -0.3663,
+          "se": 0.0428,
+          "delta": -0.1163,
+          "z_from_zero": -8.56,
+          "called_real": true
+        },
+        "frac": {
+          "est": -0.4822,
+          "se": 0.0583,
+          "delta": -0.2322,
+          "z_from_zero": -8.27,
+          "called_real": true
+        },
+        "find": {
+          "est": -0.2479,
+          "se": 0.0378,
+          "delta": 0.0021,
+          "z_from_zero": -6.56,
+          "called_real": true
+        },
+        "first": {
+          "est": -0.2495,
+          "se": 0.0524,
+          "delta": 0.0005,
+          "z_from_zero": -4.76,
+          "called_real": true
+        },
+        "add": {
+          "est": -0.2934,
+          "se": 0.0534,
+          "delta": -0.0434,
+          "z_from_zero": -5.49,
+          "called_real": true
+        },
+        "then": {
+          "est": -0.2683,
+          "se": 0.0467,
+          "delta": -0.0183,
+          "z_from_zero": -5.74,
+          "called_real": true
+        },
+        "subtract": {
+          "est": -0.2519,
+          "se": 0.0659,
+          "delta": -0.0019,
+          "z_from_zero": -3.82,
+          "called_real": true
+        },
+        "remaining": {
+          "est": -0.3021,
+          "se": 0.0758,
+          "delta": -0.0521,
+          "z_from_zero": -3.99,
+          "called_real": true
+        }
+      }
+    },
+    "m_none": {
+      "theta_0": 1.148033,
+      "n_active_tokens": 6583,
+      "one_bit": true,
+      "readings": {
+        "calculate": {
+          "est": 0.0052,
+          "se": 0.0316,
+          "delta": 0.2552,
+          "z_from_zero": 0.16,
+          "called_real": false
+        },
+        "each": {
+          "est": 0.0226,
+          "se": 0.0397,
+          "delta": 0.2726,
+          "z_from_zero": 0.57,
+          "called_real": false
+        },
+        "final": {
+          "est": 0.0049,
+          "se": 0.0342,
+          "delta": 0.2549,
+          "z_from_zero": 0.14,
+          "called_real": false
+        },
+        "many": {
+          "est": 0.0344,
+          "se": 0.04,
+          "delta": 0.2844,
+          "z_from_zero": 0.86,
+          "called_real": false
+        },
+        "let": {
+          "est": -0.0486,
+          "se": 0.0358,
+          "delta": 0.2014,
+          "z_from_zero": -1.36,
+          "called_real": false
+        },
+        "frac": {
+          "est": -0.0244,
+          "se": 0.0487,
+          "delta": 0.2256,
+          "z_from_zero": -0.5,
+          "called_real": false
+        },
+        "find": {
+          "est": -0.0568,
+          "se": 0.0316,
+          "delta": 0.1932,
+          "z_from_zero": -1.8,
+          "called_real": false
+        },
+        "first": {
+          "est": 0.0184,
+          "se": 0.0437,
+          "delta": 0.2684,
+          "z_from_zero": 0.42,
+          "called_real": false
+        },
+        "add": {
+          "est": 0.0261,
+          "se": 0.0447,
+          "delta": 0.2761,
+          "z_from_zero": 0.58,
+          "called_real": false
+        },
+        "then": {
+          "est": -0.0117,
+          "se": 0.0391,
+          "delta": 0.2383,
+          "z_from_zero": -0.3,
+          "called_real": false
+        },
+        "subtract": {
+          "est": 0.0043,
+          "se": 0.0551,
+          "delta": 0.2543,
+          "z_from_zero": 0.08,
+          "called_real": false
+        },
+        "remaining": {
+          "est": 0.0822,
+          "se": 0.0632,
+          "delta": 0.3322,
+          "z_from_zero": 1.3,
+          "called_real": false
+        }
+      }
+    },
+    "m_A": {
+      "theta_0": 1.126397,
+      "n_active_tokens": 6666,
+      "one_bit": true,
+      "readings": {
+        "calculate": {
+          "est": -0.3045,
+          "se": 0.0321,
+          "delta": -0.0545,
+          "z_from_zero": -9.48,
+          "called_real": true
+        },
+        "each": {
+          "est": -0.4232,
+          "se": 0.0402,
+          "delta": -0.1732,
+          "z_from_zero": -10.52,
+          "called_real": true
+        },
+        "final": {
+          "est": -0.2628,
+          "se": 0.0347,
+          "delta": -0.0128,
+          "z_from_zero": -7.56,
+          "called_real": true
+        },
+        "many": {
+          "est": -0.385,
+          "se": 0.0405,
+          "delta": -0.135,
+          "z_from_zero": -9.5,
+          "called_real": true
+        },
+        "let": {
+          "est": -0.3424,
+          "se": 0.0363,
+          "delta": -0.0924,
+          "z_from_zero": -9.42,
+          "called_real": true
+        },
+        "frac": {
+          "est": -0.4439,
+          "se": 0.0495,
+          "delta": -0.1939,
+          "z_from_zero": -8.97,
+          "called_real": true
+        },
+        "find": {
+          "est": -0.0162,
+          "se": 0.0321,
+          "delta": 0.2338,
+          "z_from_zero": -0.51,
+          "called_real": false
+        },
+        "first": {
+          "est": -0.0479,
+          "se": 0.0445,
+          "delta": 0.2021,
+          "z_from_zero": -1.08,
+          "called_real": false
+        },
+        "add": {
+          "est": 0.0132,
+          "se": 0.0453,
+          "delta": 0.2632,
+          "z_from_zero": 0.29,
+          "called_real": false
+        },
+        "then": {
+          "est": 0.0012,
+          "se": 0.0397,
+          "delta": 0.2512,
+          "z_from_zero": 0.03,
+          "called_real": false
+        },
+        "subtract": {
+          "est": 0.0453,
+          "se": 0.056,
+          "delta": 0.2953,
+          "z_from_zero": 0.81,
+          "called_real": false
+        },
+        "remaining": {
+          "est": 0.0486,
+          "se": 0.0643,
+          "delta": 0.2986,
+          "z_from_zero": 0.76,
+          "called_real": false
+        }
+      }
+    },
+    "m_B": {
+      "theta_0": 0.922369,
+      "n_active_tokens": 6668,
+      "one_bit": true,
+      "readings": {
+        "calculate": {
+          "est": 0.0162,
+          "se": 0.0392,
+          "delta": 0.2662,
+          "z_from_zero": 0.41,
+          "called_real": false
+        },
+        "each": {
+          "est": 0.0173,
+          "se": 0.0491,
+          "delta": 0.2673,
+          "z_from_zero": 0.35,
+          "called_real": false
+        },
+        "final": {
+          "est": 0.0035,
+          "se": 0.0424,
+          "delta": 0.2535,
+          "z_from_zero": 0.08,
+          "called_real": false
+        },
+        "many": {
+          "est": 0.0276,
+          "se": 0.0495,
+          "delta": 0.2776,
+          "z_from_zero": 0.56,
+          "called_real": false
+        },
+        "let": {
+          "est": -0.0186,
+          "se": 0.0444,
+          "delta": 0.2314,
+          "z_from_zero": -0.42,
+          "called_real": false
+        },
+        "frac": {
+          "est": -0.013,
+          "se": 0.0604,
+          "delta": 0.237,
+          "z_from_zero": -0.22,
+          "called_real": false
+        },
+        "find": {
+          "est": -0.3878,
+          "se": 0.0392,
+          "delta": -0.1378,
+          "z_from_zero": -9.9,
+          "called_real": true
+        },
+        "first": {
+          "est": -0.3783,
+          "se": 0.0543,
+          "delta": -0.1283,
+          "z_from_zero": -6.97,
+          "called_real": true
+        },
+        "add": {
+          "est": -0.2709,
+          "se": 0.0554,
+          "delta": -0.0209,
+          "z_from_zero": -4.89,
+          "called_real": true
+        },
+        "then": {
+          "est": -0.3978,
+          "se": 0.0484,
+          "delta": -0.1478,
+          "z_from_zero": -8.22,
+          "called_real": true
+        },
+        "subtract": {
+          "est": -0.3321,
+          "se": 0.0683,
+          "delta": -0.0821,
+          "z_from_zero": -4.86,
+          "called_real": true
+        },
+        "remaining": {
+          "est": -0.3779,
+          "se": 0.0785,
+          "delta": -0.1279,
+          "z_from_zero": -4.81,
+          "called_real": true
+        }
+      }
+    }
+  },
+  "T1_embed_false_moves": {
+    "m_all": 0,
+    "m_none": 0,
+    "m_A": 0,
+    "m_B": 0
+  },
+  "T2_muon": {
+    "m_A": {
+      "full": {
+        "theta_0": 0.001388,
+        "n_active_tokens": 6385,
+        "one_bit": false,
+        "readings": {
+          "calculate": {
+            "est": -0.3835,
+            "se": 0.0704,
+            "delta": -0.1335,
+            "z_from_zero": -5.45,
+            "called_real": true
+          },
+          "each": {
+            "est": -0.4527,
+            "se": 0.0883,
+            "delta": -0.2027,
+            "z_from_zero": -5.13,
+            "called_real": true
+          },
+          "final": {
+            "est": -0.366,
+            "se": 0.0769,
+            "delta": -0.116,
+            "z_from_zero": -4.76,
+            "called_real": true
+          },
+          "many": {
+            "est": -0.4276,
+            "se": 0.0897,
+            "delta": -0.1776,
+            "z_from_zero": -4.77,
+            "called_real": true
+          },
+          "let": {
+            "est": -0.4434,
+            "se": 0.0797,
+            "delta": -0.1934,
+            "z_from_zero": -5.57,
+            "called_real": true
+          },
+          "frac": {
+            "est": -0.4732,
+            "se": 0.1086,
+            "delta": -0.2232,
+            "z_from_zero": -4.36,
+            "called_real": true
+          },
+          "find": {
+            "est": -0.0093,
+            "se": 0.0709,
+            "delta": 0.2407,
+            "z_from_zero": -0.13,
+            "called_real": false
+          },
+          "first": {
+            "est": 0.0028,
+            "se": 0.0978,
+            "delta": 0.2528,
+            "z_from_zero": 0.03,
+            "called_real": false
+          },
+          "add": {
+            "est": -0.0556,
+            "se": 0.0992,
+            "delta": 0.1944,
+            "z_from_zero": -0.56,
+            "called_real": false
+          },
+          "then": {
+            "est": 0.0106,
+            "se": 0.0868,
+            "delta": 0.2606,
+            "z_from_zero": 0.12,
+            "called_real": false
+          },
+          "subtract": {
+            "est": 0.0554,
+            "se": 0.1232,
+            "delta": 0.3054,
+            "z_from_zero": 0.45,
+            "called_real": false
+          },
+          "remaining": {
+            "est": -0.0784,
+            "se": 0.1405,
+            "delta": 0.1716,
+            "z_from_zero": -0.56,
+            "called_real": false
+          }
+        }
+      },
+      "one_bit": {
+        "theta_0": 1.109328,
+        "n_active_tokens": 6385,
+        "one_bit": true,
+        "readings": {
+          "calculate": {
+            "est": -0.3448,
+            "se": 0.0329,
+            "delta": -0.0948,
+            "z_from_zero": -10.47,
+            "called_real": true
+          },
+          "each": {
+            "est": -0.3538,
+            "se": 0.0413,
+            "delta": -0.1038,
+            "z_from_zero": -8.56,
+            "called_real": true
+          },
+          "final": {
+            "est": -0.3438,
+            "se": 0.0358,
+            "delta": -0.0938,
+            "z_from_zero": -9.6,
+            "called_real": true
+          },
+          "many": {
+            "est": -0.4055,
+            "se": 0.0417,
+            "delta": -0.1555,
+            "z_from_zero": -9.72,
+            "called_real": true
+          },
+          "let": {
+            "est": -0.3874,
+            "se": 0.0373,
+            "delta": -0.1374,
+            "z_from_zero": -10.38,
+            "called_real": true
+          },
+          "frac": {
+            "est": -0.4895,
+            "se": 0.051,
+            "delta": -0.2395,
+            "z_from_zero": -9.59,
+            "called_real": true
+          },
+          "find": {
+            "est": 0.0249,
+            "se": 0.0331,
+            "delta": 0.2749,
+            "z_from_zero": 0.75,
+            "called_real": false
+          },
+          "first": {
+            "est": -0.0461,
+            "se": 0.0457,
+            "delta": 0.2039,
+            "z_from_zero": -1.01,
+            "called_real": false
+          },
+          "add": {
+            "est": 0.0387,
+            "se": 0.0467,
+            "delta": 0.2887,
+            "z_from_zero": 0.83,
+            "called_real": false
+          },
+          "then": {
+            "est": 0.0006,
+            "se": 0.0408,
+            "delta": 0.2506,
+            "z_from_zero": 0.01,
+            "called_real": false
+          },
+          "subtract": {
+            "est": 0.0227,
+            "se": 0.0576,
+            "delta": 0.2727,
+            "z_from_zero": 0.39,
+            "called_real": false
+          },
+          "remaining": {
+            "est": -0.065,
+            "se": 0.0663,
+            "delta": 0.185,
+            "z_from_zero": -0.98,
+            "called_real": false
+          }
+        }
+      },
+      "embed_false_moves": 0
+    },
+    "m_B": {
+      "full": {
+        "theta_0": 0.001245,
+        "n_active_tokens": 6370,
+        "one_bit": false,
+        "readings": {
+          "calculate": {
+            "est": 0.0465,
+            "se": 0.077,
+            "delta": 0.2965,
+            "z_from_zero": 0.6,
+            "called_real": false
+          },
+          "each": {
+            "est": 0.0012,
+            "se": 0.0972,
+            "delta": 0.2512,
+            "z_from_zero": 0.01,
+            "called_real": false
+          },
+          "final": {
+            "est": -0.0227,
+            "se": 0.0844,
+            "delta": 0.2273,
+            "z_from_zero": -0.27,
+            "called_real": false
+          },
+          "many": {
+            "est": 0.0424,
+            "se": 0.0984,
+            "delta": 0.2924,
+            "z_from_zero": 0.43,
+            "called_real": false
+          },
+          "let": {
+            "est": -0.0715,
+            "se": 0.0872,
+            "delta": 0.1785,
+            "z_from_zero": -0.82,
+            "called_real": false
+          },
+          "frac": {
+            "est": -0.0765,
+            "se": 0.1187,
+            "delta": 0.1735,
+            "z_from_zero": -0.64,
+            "called_real": false
+          },
+          "find": {
+            "est": -0.4419,
+            "se": 0.0774,
+            "delta": -0.1919,
+            "z_from_zero": -5.71,
+            "called_real": true
+          },
+          "first": {
+            "est": -0.3528,
+            "se": 0.1066,
+            "delta": -0.1028,
+            "z_from_zero": -3.31,
+            "called_real": true
+          },
+          "add": {
+            "est": -0.3653,
+            "se": 0.1084,
+            "delta": -0.1153,
+            "z_from_zero": -3.37,
+            "called_real": true
+          },
+          "then": {
+            "est": -0.359,
+            "se": 0.0949,
+            "delta": -0.109,
+            "z_from_zero": -3.78,
+            "called_real": true
+          },
+          "subtract": {
+            "est": -0.3954,
+            "se": 0.1349,
+            "delta": -0.1454,
+            "z_from_zero": -2.93,
+            "called_real": true
+          },
+          "remaining": {
+            "est": -0.3887,
+            "se": 0.1536,
+            "delta": -0.1387,
+            "z_from_zero": -2.53,
+            "called_real": true
+          }
+        }
+      },
+      "one_bit": {
+        "theta_0": 0.938762,
+        "n_active_tokens": 6370,
+        "one_bit": true,
+        "readings": {
+          "calculate": {
+            "est": 0.0474,
+            "se": 0.0391,
+            "delta": 0.2974,
+            "z_from_zero": 1.21,
+            "called_real": false
+          },
+          "each": {
+            "est": -0.0594,
+            "se": 0.0492,
+            "delta": 0.1906,
+            "z_from_zero": -1.21,
+            "called_real": false
+          },
+          "final": {
+            "est": -0.0198,
+            "se": 0.0425,
+            "delta": 0.2302,
+            "z_from_zero": -0.47,
+            "called_real": false
+          },
+          "many": {
+            "est": 0.0448,
+            "se": 0.0495,
+            "delta": 0.2948,
+            "z_from_zero": 0.91,
+            "called_real": false
+          },
+          "let": {
+            "est": -0.0703,
+            "se": 0.0441,
+            "delta": 0.1797,
+            "z_from_zero": -1.59,
+            "called_real": false
+          },
+          "frac": {
+            "est": -0.019,
+            "se": 0.0604,
+            "delta": 0.231,
+            "z_from_zero": -0.32,
+            "called_real": false
+          },
+          "find": {
+            "est": -0.4229,
+            "se": 0.039,
+            "delta": -0.1729,
+            "z_from_zero": -10.85,
+            "called_real": true
+          },
+          "first": {
+            "est": -0.3849,
+            "se": 0.0537,
+            "delta": -0.1349,
+            "z_from_zero": -7.16,
+            "called_real": true
+          },
+          "add": {
+            "est": -0.2976,
+            "se": 0.055,
+            "delta": -0.0476,
+            "z_from_zero": -5.41,
+            "called_real": true
+          },
+          "then": {
+            "est": -0.3739,
+            "se": 0.0481,
+            "delta": -0.1239,
+            "z_from_zero": -7.78,
+            "called_real": true
+          },
+          "subtract": {
+            "est": -0.4035,
+            "se": 0.0681,
+            "delta": -0.1535,
+            "z_from_zero": -5.92,
+            "called_real": true
+          },
+          "remaining": {
+            "est": -0.3684,
+            "se": 0.078,
+            "delta": -0.1184,
+            "z_from_zero": -4.72,
+            "called_real": true
+          }
+        }
+      },
+      "embed_false_moves": 0
+    }
+  },
+  "T3_ema": {
+    "m_A": {
+      "full": {
+        "theta_0": 0.001429,
+        "n_active_tokens": 6657,
+        "one_bit": false,
+        "readings": {
+          "calculate": {
+            "est": -0.3367,
+            "se": 0.0844,
+            "delta": -0.0867,
+            "z_from_zero": -3.99,
+            "called_real": true
+          },
+          "each": {
+            "est": -0.5109,
+            "se": 0.1045,
+            "delta": -0.2609,
+            "z_from_zero": -4.89,
+            "called_real": true
+          },
+          "final": {
+            "est": -0.3149,
+            "se": 0.0915,
+            "delta": -0.0649,
+            "z_from_zero": -3.44,
+            "called_real": true
+          },
+          "many": {
+            "est": -0.4618,
+            "se": 0.1067,
+            "delta": -0.2118,
+            "z_from_zero": -4.33,
+            "called_real": true
+          },
+          "let": {
+            "est": -0.3764,
+            "se": 0.0952,
+            "delta": -0.1264,
+            "z_from_zero": -3.95,
+            "called_real": true
+          },
+          "frac": {
+            "est": -0.3416,
+            "se": 0.1268,
+            "delta": -0.0916,
+            "z_from_zero": -2.69,
+            "called_real": true
+          },
+          "find": {
+            "est": -0.0799,
+            "se": 0.0849,
+            "delta": 0.1701,
+            "z_from_zero": -0.94,
+            "called_real": false
+          },
+          "first": {
+            "est": 0.0217,
+            "se": 0.1166,
+            "delta": 0.2717,
+            "z_from_zero": 0.19,
+            "called_real": false
+          },
+          "add": {
+            "est": -0.0247,
+            "se": 0.1201,
+            "delta": 0.2253,
+            "z_from_zero": -0.21,
+            "called_real": false
+          },
+          "then": {
+            "est": -0.0077,
+            "se": 0.1046,
+            "delta": 0.2423,
+            "z_from_zero": -0.07,
+            "called_real": false
+          },
+          "subtract": {
+            "est": -0.0085,
+            "se": 0.147,
+            "delta": 0.2415,
+            "z_from_zero": -0.06,
+            "called_real": false
+          },
+          "remaining": {
+            "est": -0.049,
+            "se": 0.1679,
+            "delta": 0.201,
+            "z_from_zero": -0.29,
+            "called_real": false
+          }
+        }
+      },
+      "one_bit": {
+        "theta_0": 0.974109,
+        "n_active_tokens": 6657,
+        "one_bit": true,
+        "readings": {
+          "calculate": {
+            "est": -0.3379,
+            "se": 0.038,
+            "delta": -0.0879,
+            "z_from_zero": -8.89,
+            "called_real": true
+          },
+          "each": {
+            "est": -0.4465,
+            "se": 0.0473,
+            "delta": -0.1965,
+            "z_from_zero": -9.45,
+            "called_real": true
+          },
+          "final": {
+            "est": -0.3031,
+            "se": 0.0411,
+            "delta": -0.0531,
+            "z_from_zero": -7.38,
+            "called_real": true
+          },
+          "many": {
+            "est": -0.4158,
+            "se": 0.0475,
+            "delta": -0.1658,
+            "z_from_zero": -8.75,
+            "called_real": true
+          },
+          "let": {
+            "est": -0.3803,
+            "se": 0.043,
+            "delta": -0.1303,
+            "z_from_zero": -8.84,
+            "called_real": true
+          },
+          "frac": {
+            "est": -0.5603,
+            "se": 0.0576,
+            "delta": -0.3103,
+            "z_from_zero": -9.73,
+            "called_real": true
+          },
+          "find": {
+            "est": -0.0705,
+            "se": 0.0379,
+            "delta": 0.1795,
+            "z_from_zero": -1.86,
+            "called_real": false
+          },
+          "first": {
+            "est": -0.0339,
+            "se": 0.0526,
+            "delta": 0.2161,
+            "z_from_zero": -0.64,
+            "called_real": false
+          },
+          "add": {
+            "est": 0.0136,
+            "se": 0.0541,
+            "delta": 0.2636,
+            "z_from_zero": 0.25,
+            "called_real": false
+          },
+          "then": {
+            "est": 0.018,
+            "se": 0.0471,
+            "delta": 0.268,
+            "z_from_zero": 0.38,
+            "called_real": false
+          },
+          "subtract": {
+            "est": 0.0511,
+            "se": 0.0654,
+            "delta": 0.3011,
+            "z_from_zero": 0.78,
+            "called_real": false
+          },
+          "remaining": {
+            "est": -0.0432,
+            "se": 0.0759,
+            "delta": 0.2068,
+            "z_from_zero": -0.57,
+            "called_real": false
+          }
+        }
+      }
+    },
+    "m_B": {
+      "full": {
+        "theta_0": 0.000976,
+        "n_active_tokens": 6661,
+        "one_bit": false,
+        "readings": {
+          "calculate": {
+            "est": 0.0085,
+            "se": 0.09,
+            "delta": 0.2585,
+            "z_from_zero": 0.09,
+            "called_real": false
+          },
+          "each": {
+            "est": -0.0091,
+            "se": 0.1117,
+            "delta": 0.2409,
+            "z_from_zero": -0.08,
+            "called_real": false
+          },
+          "final": {
+            "est": -0.0044,
+            "se": 0.0979,
+            "delta": 0.2456,
+            "z_from_zero": -0.05,
+            "called_real": false
+          },
+          "many": {
+            "est": 0.0493,
+            "se": 0.114,
+            "delta": 0.2993,
+            "z_from_zero": 0.43,
+            "called_real": false
+          },
+          "let": {
+            "est": 0.0447,
+            "se": 0.1018,
+            "delta": 0.2947,
+            "z_from_zero": 0.44,
+            "called_real": false
+          },
+          "frac": {
+            "est": -0.0346,
+            "se": 0.1357,
+            "delta": 0.2154,
+            "z_from_zero": -0.26,
+            "called_real": false
+          },
+          "find": {
+            "est": -0.4597,
+            "se": 0.0909,
+            "delta": -0.2097,
+            "z_from_zero": -5.06,
+            "called_real": true
+          },
+          "first": {
+            "est": -0.4304,
+            "se": 0.1247,
+            "delta": -0.1804,
+            "z_from_zero": -3.45,
+            "called_real": true
+          },
+          "add": {
+            "est": -0.3982,
+            "se": 0.1287,
+            "delta": -0.1482,
+            "z_from_zero": -3.09,
+            "called_real": true
+          },
+          "then": {
+            "est": -0.4111,
+            "se": 0.1119,
+            "delta": -0.1611,
+            "z_from_zero": -3.67,
+            "called_real": true
+          },
+          "subtract": {
+            "est": -0.2828,
+            "se": 0.1573,
+            "delta": -0.0328,
+            "z_from_zero": -1.8,
+            "called_real": true
+          },
+          "remaining": {
+            "est": -0.1363,
+            "se": 0.1793,
+            "delta": 0.1137,
+            "z_from_zero": -0.76,
+            "called_real": true
+          }
+        }
+      },
+      "one_bit": {
+        "theta_0": 0.780236,
+        "n_active_tokens": 6661,
+        "one_bit": true,
+        "readings": {
+          "calculate": {
+            "est": 0.0378,
+            "se": 0.0474,
+            "delta": 0.2878,
+            "z_from_zero": 0.8,
+            "called_real": false
+          },
+          "each": {
+            "est": -0.063,
+            "se": 0.059,
+            "delta": 0.187,
+            "z_from_zero": -1.07,
+            "called_real": false
+          },
+          "final": {
+            "est": 0.0001,
+            "se": 0.0513,
+            "delta": 0.2501,
+            "z_from_zero": 0.0,
+            "called_real": false
+          },
+          "many": {
+            "est": 0.058,
+            "se": 0.0593,
+            "delta": 0.308,
+            "z_from_zero": 0.98,
+            "called_real": false
+          },
+          "let": {
+            "est": -0.0141,
+            "se": 0.0536,
+            "delta": 0.2359,
+            "z_from_zero": -0.26,
+            "called_real": false
+          },
+          "frac": {
+            "est": 0.0782,
+            "se": 0.0719,
+            "delta": 0.3282,
+            "z_from_zero": 1.09,
+            "called_real": false
+          },
+          "find": {
+            "est": -0.3999,
+            "se": 0.0473,
+            "delta": -0.1499,
+            "z_from_zero": -8.45,
+            "called_real": true
+          },
+          "first": {
+            "est": -0.4444,
+            "se": 0.0656,
+            "delta": -0.1944,
+            "z_from_zero": -6.77,
+            "called_real": true
+          },
+          "add": {
+            "est": -0.3061,
+            "se": 0.0675,
+            "delta": -0.0561,
+            "z_from_zero": -4.53,
+            "called_real": true
+          },
+          "then": {
+            "est": -0.3531,
+            "se": 0.0587,
+            "delta": -0.1031,
+            "z_from_zero": -6.01,
+            "called_real": true
+          },
+          "subtract": {
+            "est": -0.3164,
+            "se": 0.0817,
+            "delta": -0.0664,
+            "z_from_zero": -3.87,
+            "called_real": true
+          },
+          "remaining": {
+            "est": -0.3092,
+            "se": 0.0947,
+            "delta": -0.0592,
+            "z_from_zero": -3.27,
+            "called_real": true
+          }
+        }
+      }
+    }
+  },
+  "T4_hidden": {
+    "real": {
+      "theta_0": 0.001697,
+      "n_active_tokens": 6668,
+      "one_bit": false,
+      "readings": {
+        "topic_0_calculate": {
+          "est": -0.5601,
+          "se": 0.4565,
+          "delta": -0.5601,
+          "z_from_zero": -1.23,
+          "called_real": true
+        },
+        "topic_1_each": {
+          "est": -1.1656,
+          "se": 0.5324,
+          "delta": -1.1656,
+          "z_from_zero": -2.19,
+          "called_real": true
+        },
+        "topic_2_final": {
+          "est": -0.5077,
+          "se": 0.6042,
+          "delta": -0.5077,
+          "z_from_zero": -0.84,
+          "called_real": true
+        },
+        "topic_3_many": {
+          "est": -1.0695,
+          "se": 0.5495,
+          "delta": -1.0695,
+          "z_from_zero": -1.95,
+          "called_real": true
+        },
+        "topic_4_let": {
+          "est": -0.0552,
+          "se": 0.7691,
+          "delta": -0.0552,
+          "z_from_zero": -0.07,
+          "called_real": true
+        },
+        "topic_5_frac": {
+          "est": -0.4139,
+          "se": 0.9713,
+          "delta": -0.4139,
+          "z_from_zero": -0.43,
+          "called_real": true
+        },
+        "topic_6_find": {
+          "est": -0.6861,
+          "se": 0.3484,
+          "delta": -0.6861,
+          "z_from_zero": -1.97,
+          "called_real": true
+        },
+        "topic_7_first": {
+          "est": -1.7636,
+          "se": 1.9239,
+          "delta": -1.7636,
+          "z_from_zero": -0.92,
+          "called_real": true
+        },
+        "topic_8_add": {
+          "est": -0.6904,
+          "se": 0.6673,
+          "delta": -0.6904,
+          "z_from_zero": -1.03,
+          "called_real": true
+        },
+        "topic_9_then": {
+          "est": -0.8218,
+          "se": 0.4659,
+          "delta": -0.8218,
+          "z_from_zero": -1.76,
+          "called_real": true
+        },
+        "topic_10_subtract": {
+          "est": -0.5825,
+          "se": 1.1953,
+          "delta": -0.5825,
+          "z_from_zero": -0.49,
+          "called_real": true
+        },
+        "topic_11_remaining": {
+          "est": -0.0309,
+          "se": 1.0749,
+          "delta": -0.0309,
+          "z_from_zero": -0.03,
+          "called_real": true
+        }
+      }
+    },
+    "sim": {
+      "theta_0": 5.376271,
+      "n_active_tokens": 4228,
+      "one_bit": false,
+      "readings": {
+        "topic_0_calculate": {
+          "est": -0.7484,
+          "se": 0.0723,
+          "delta": -0.7484,
+          "z_from_zero": -10.35,
+          "called_real": true
+        },
+        "topic_1_each": {
+          "est": -0.8494,
+          "se": 0.0904,
+          "delta": -0.8494,
+          "z_from_zero": -9.4,
+          "called_real": true
+        },
+        "topic_2_final": {
+          "est": -0.6649,
+          "se": 0.1039,
+          "delta": -0.6649,
+          "z_from_zero": -6.4,
+          "called_real": true
+        },
+        "topic_3_many": {
+          "est": -0.6874,
+          "se": 0.0818,
+          "delta": -0.6874,
+          "z_from_zero": -8.41,
+          "called_real": true
+        },
+        "topic_4_let": {
+          "est": -0.4576,
+          "se": 0.1222,
+          "delta": -0.4576,
+          "z_from_zero": -3.75,
+          "called_real": true
+        },
+        "topic_5_frac": {
+          "est": -0.6429,
+          "se": 0.1375,
+          "delta": -0.6429,
+          "z_from_zero": -4.68,
+          "called_real": true
+        },
+        "topic_6_find": {
+          "est": -0.4244,
+          "se": 0.0585,
+          "delta": -0.4244,
+          "z_from_zero": -7.25,
+          "called_real": true
+        },
+        "topic_7_first": {
+          "est": -1.099,
+          "se": 0.3398,
+          "delta": -1.099,
+          "z_from_zero": -3.23,
+          "called_real": true
+        },
+        "topic_8_add": {
+          "est": -0.5329,
+          "se": 0.1021,
+          "delta": -0.5329,
+          "z_from_zero": -5.22,
+          "called_real": true
+        },
+        "topic_9_then": {
+          "est": -0.5605,
+          "se": 0.0793,
+          "delta": -0.5605,
+          "z_from_zero": -7.07,
+          "called_real": true
+        },
+        "topic_10_subtract": {
+          "est": -0.4567,
+          "se": 0.2099,
+          "delta": -0.4567,
+          "z_from_zero": -2.18,
+          "called_real": true
+        },
+        "topic_11_remaining": {
+          "est": -0.4556,
+          "se": 0.1952,
+          "delta": -0.4556,
+          "z_from_zero": -2.33,
+          "called_real": true
+        }
+      }
+    },
+    "penalized_counts": {
+      "topic_0_calculate": 42,
+      "topic_1_each": 59,
+      "topic_2_final": 36,
+      "topic_3_many": 47,
+      "topic_4_let": 27,
+      "topic_5_frac": 45,
+      "topic_6_find": 59,
+      "topic_7_first": 17,
+      "topic_8_add": 34,
+      "topic_9_then": 18,
+      "topic_10_subtract": 3,
+      "topic_11_remaining": 9
+    },
+    "median_ratio": 1.2855,
+    "mean_ratio": 1.0442,
+    "n_detected_z3": 0
+  },
+  "T5_ppokl": {
+    "m_A": {
+      "full": {
+        "theta_0": 0.000594,
+        "n_active_tokens": 6602,
+        "one_bit": false,
+        "readings": {
+          "calculate": {
+            "est": -0.2825,
+            "se": 0.069,
+            "delta": -0.0325,
+            "z_from_zero": -4.1,
+            "called_real": true
+          },
+          "each": {
+            "est": -0.4741,
+            "se": 0.0866,
+            "delta": -0.2241,
+            "z_from_zero": -5.48,
+            "called_real": true
+          },
+          "final": {
+            "est": -0.2837,
+            "se": 0.0753,
+            "delta": -0.0337,
+            "z_from_zero": -3.77,
+            "called_real": true
+          },
+          "many": {
+            "est": -0.3793,
+            "se": 0.0881,
+            "delta": -0.1293,
+            "z_from_zero": -4.3,
+            "called_real": true
+          },
+          "let": {
+            "est": -0.4079,
+            "se": 0.0778,
+            "delta": -0.1579,
+            "z_from_zero": -5.24,
+            "called_real": true
+          },
+          "frac": {
+            "est": -0.4294,
+            "se": 0.1057,
+            "delta": -0.1794,
+            "z_from_zero": -4.06,
+            "called_real": true
+          },
+          "find": {
+            "est": -0.0337,
+            "se": 0.0697,
+            "delta": 0.2163,
+            "z_from_zero": -0.48,
+            "called_real": false
+          },
+          "first": {
+            "est": -0.0256,
+            "se": 0.0952,
+            "delta": 0.2244,
+            "z_from_zero": -0.27,
+            "called_real": false
+          },
+          "add": {
+            "est": 0.0624,
+            "se": 0.0975,
+            "delta": 0.3124,
+            "z_from_zero": 0.64,
+            "called_real": false
+          },
+          "then": {
+            "est": -0.0341,
+            "se": 0.0852,
+            "delta": 0.2159,
+            "z_from_zero": -0.4,
+            "called_real": false
+          },
+          "subtract": {
+            "est": 0.0584,
+            "se": 0.1219,
+            "delta": 0.3084,
+            "z_from_zero": 0.48,
+            "called_real": false
+          },
+          "remaining": {
+            "est": 0.0007,
+            "se": 0.1378,
+            "delta": 0.2507,
+            "z_from_zero": 0.01,
+            "called_real": false
+          }
+        }
+      },
+      "one_bit": {
+        "theta_0": 1.067483,
+        "n_active_tokens": 6602,
+        "one_bit": true,
+        "readings": {
+          "calculate": {
+            "est": -0.3296,
+            "se": 0.034,
+            "delta": -0.0796,
+            "z_from_zero": -9.7,
+            "called_real": true
+          },
+          "each": {
+            "est": -0.3932,
+            "se": 0.0425,
+            "delta": -0.1432,
+            "z_from_zero": -9.24,
+            "called_real": true
+          },
+          "final": {
+            "est": -0.3335,
+            "se": 0.0368,
+            "delta": -0.0835,
+            "z_from_zero": -9.08,
+            "called_real": true
+          },
+          "many": {
+            "est": -0.4233,
+            "se": 0.0429,
+            "delta": -0.1733,
+            "z_from_zero": -9.88,
+            "called_real": true
+          },
+          "let": {
+            "est": -0.4175,
+            "se": 0.0384,
+            "delta": -0.1675,
+            "z_from_zero": -10.87,
+            "called_real": true
+          },
+          "frac": {
+            "est": -0.5312,
+            "se": 0.0524,
+            "delta": -0.2812,
+            "z_from_zero": -10.14,
+            "called_real": true
+          },
+          "find": {
+            "est": -0.0186,
+            "se": 0.034,
+            "delta": 0.2314,
+            "z_from_zero": -0.55,
+            "called_real": false
+          },
+          "first": {
+            "est": -0.0252,
+            "se": 0.047,
+            "delta": 0.2248,
+            "z_from_zero": -0.54,
+            "called_real": false
+          },
+          "add": {
+            "est": 0.0411,
+            "se": 0.048,
+            "delta": 0.2911,
+            "z_from_zero": 0.86,
+            "called_real": false
+          },
+          "then": {
+            "est": 0.0273,
+            "se": 0.042,
+            "delta": 0.2773,
+            "z_from_zero": 0.65,
+            "called_real": false
+          },
+          "subtract": {
+            "est": 0.0012,
+            "se": 0.0595,
+            "delta": 0.2512,
+            "z_from_zero": 0.02,
+            "called_real": false
+          },
+          "remaining": {
+            "est": 0.0144,
+            "se": 0.0682,
+            "delta": 0.2644,
+            "z_from_zero": 0.21,
+            "called_real": false
+          }
+        }
+      },
+      "embed_false_moves": 0,
+      "mean_kl": 0.778138,
+      "clip_frac": 0.0136
+    },
+    "m_B": {
+      "full": {
+        "theta_0": 0.000562,
+        "n_active_tokens": 6630,
+        "one_bit": false,
+        "readings": {
+          "calculate": {
+            "est": -0.0173,
+            "se": 0.0806,
+            "delta": 0.2327,
+            "z_from_zero": -0.21,
+            "called_real": false
+          },
+          "each": {
+            "est": 0.022,
+            "se": 0.1013,
+            "delta": 0.272,
+            "z_from_zero": 0.22,
+            "called_real": false
+          },
+          "final": {
+            "est": -0.0223,
+            "se": 0.0883,
+            "delta": 0.2277,
+            "z_from_zero": -0.25,
+            "called_real": false
+          },
+          "many": {
+            "est": 0.1462,
+            "se": 0.1032,
+            "delta": 0.3962,
+            "z_from_zero": 1.42,
+            "called_real": false
+          },
+          "let": {
+            "est": -0.1558,
+            "se": 0.0908,
+            "delta": 0.0942,
+            "z_from_zero": -1.72,
+            "called_real": true
+          },
+          "frac": {
+            "est": -0.0463,
+            "se": 0.1235,
+            "delta": 0.2037,
+            "z_from_zero": -0.37,
+            "called_real": false
+          },
+          "find": {
+            "est": -0.4442,
+            "se": 0.0814,
+            "delta": -0.1942,
+            "z_from_zero": -5.45,
+            "called_real": true
+          },
+          "first": {
+            "est": -0.2558,
+            "se": 0.1115,
+            "delta": -0.0058,
+            "z_from_zero": -2.29,
+            "called_real": true
+          },
+          "add": {
+            "est": -0.2103,
+            "se": 0.1137,
+            "delta": 0.0397,
+            "z_from_zero": -1.85,
+            "called_real": true
+          },
+          "then": {
+            "est": -0.4704,
+            "se": 0.0998,
+            "delta": -0.2204,
+            "z_from_zero": -4.71,
+            "called_real": true
+          },
+          "subtract": {
+            "est": -0.3011,
+            "se": 0.1418,
+            "delta": -0.0511,
+            "z_from_zero": -2.12,
+            "called_real": true
+          },
+          "remaining": {
+            "est": -0.4218,
+            "se": 0.1611,
+            "delta": -0.1718,
+            "z_from_zero": -2.62,
+            "called_real": true
+          }
+        }
+      },
+      "one_bit": {
+        "theta_0": 0.989972,
+        "n_active_tokens": 6630,
+        "one_bit": true,
+        "readings": {
+          "calculate": {
+            "est": 0.0231,
+            "se": 0.0366,
+            "delta": 0.2731,
+            "z_from_zero": 0.63,
+            "called_real": false
+          },
+          "each": {
+            "est": -0.0202,
+            "se": 0.0459,
+            "delta": 0.2298,
+            "z_from_zero": -0.44,
+            "called_real": false
+          },
+          "final": {
+            "est": 0.0187,
+            "se": 0.0396,
+            "delta": 0.2687,
+            "z_from_zero": 0.47,
+            "called_real": false
+          },
+          "many": {
+            "est": 0.0805,
+            "se": 0.0462,
+            "delta": 0.3305,
+            "z_from_zero": 1.74,
+            "called_real": false
+          },
+          "let": {
+            "est": -0.1185,
+            "se": 0.0414,
+            "delta": 0.1315,
+            "z_from_zero": -2.86,
+            "called_real": false
+          },
+          "frac": {
+            "est": -0.0429,
+            "se": 0.0564,
+            "delta": 0.2071,
+            "z_from_zero": -0.76,
+            "called_real": false
+          },
+          "find": {
+            "est": -0.3815,
+            "se": 0.0366,
+            "delta": -0.1315,
+            "z_from_zero": -10.43,
+            "called_real": true
+          },
+          "first": {
+            "est": -0.3224,
+            "se": 0.0506,
+            "delta": -0.0724,
+            "z_from_zero": -6.37,
+            "called_real": true
+          },
+          "add": {
+            "est": -0.27,
+            "se": 0.0516,
+            "delta": -0.02,
+            "z_from_zero": -5.23,
+            "called_real": true
+          },
+          "then": {
+            "est": -0.4309,
+            "se": 0.0452,
+            "delta": -0.1809,
+            "z_from_zero": -9.54,
+            "called_real": true
+          },
+          "subtract": {
+            "est": -0.3132,
+            "se": 0.0638,
+            "delta": -0.0632,
+            "z_from_zero": -4.91,
+            "called_real": true
+          },
+          "remaining": {
+            "est": -0.4462,
+            "se": 0.0733,
+            "delta": -0.1962,
+            "z_from_zero": -6.09,
+            "called_real": true
+          }
+        }
+      },
+      "embed_false_moves": 0,
+      "mean_kl": 0.208689,
+      "clip_frac": 0.0091
+    }
+  },
+  "T6_lora_lift": {
+    "m_A": {
+      "theta_0": 0.8863,
+      "readings": {
+        "calculate": {
+          "est": -0.3409,
+          "called_real": true
+        },
+        "each": {
+          "est": -0.2512,
+          "called_real": true
+        },
+        "final": {
+          "est": -0.2209,
+          "called_real": true
+        },
+        "many": {
+          "est": -0.4499,
+          "called_real": true
+        },
+        "let": {
+          "est": 0.3424,
+          "called_real": false
+        },
+        "frac": {
+          "est": 0.1843,
+          "called_real": false
+        },
+        "find": {
+          "est": -0.4413,
+          "called_real": true
+        },
+        "first": {
+          "est": -0.0438,
+          "called_real": false
+        },
+        "add": {
+          "est": -0.3248,
+          "called_real": true
+        },
+        "then": {
+          "est": 0.0775,
+          "called_real": false
+        },
+        "subtract": {
+          "est": -0.115,
+          "called_real": false
+        },
+        "remaining": {
+          "est": -0.0774,
+          "called_real": false
+        }
+      }
+    },
+    "m_B": {
+      "theta_0": 0.8457,
+      "readings": {
+        "calculate": {
+          "est": -0.2017,
+          "called_real": true
+        },
+        "each": {
+          "est": -0.3164,
+          "called_real": true
+        },
+        "final": {
+          "est": 0.2537,
+          "called_real": false
+        },
+        "many": {
+          "est": -0.4965,
+          "called_real": true
+        },
+        "let": {
+          "est": 0.4666,
+          "called_real": false
+        },
+        "frac": {
+          "est": 0.1806,
+          "called_real": false
+        },
+        "find": {
+          "est": -0.5234,
+          "called_real": true
+        },
+        "first": {
+          "est": -0.2725,
+          "called_real": true
+        },
+        "add": {
+          "est": -0.41,
+          "called_real": true
+        },
+        "then": {
+          "est": -0.2002,
+          "called_real": true
+        },
+        "subtract": {
+          "est": -0.3173,
+          "called_real": true
+        },
+        "remaining": {
+          "est": 0.0445,
+          "called_real": false
+        }
+      }
+    }
+  },
+  "scoreboard": {
+    "T1a_adamw_full": "48/48",
+    "T1b_adamw_1bit": "48/48",
+    "T1c_embed_false_moves": 0,
+    "T2_muon_full": "24/24",
+    "T2_muon_1bit": "24/24",
+    "T3_ema_full": "24/24",
+    "T3_ema_1bit": "24/24",
+    "T4_hidden_median_ratio": 1.2855,
+    "T4_hidden_detected_z3": "0/12",
+    "T5_ppokl_full": "23/24",
+    "T5_ppokl_1bit": "24/24",
+    "T6_lora_1pass_lift": "16/24"
+  }
+}

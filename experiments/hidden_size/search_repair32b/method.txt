@@ -1,0 +1,36 @@
+METHOD of the third run (32B, another group, all weights trained, 179 steps up to the last save). Written before my first number of this search.
+SEEN BEFORE: the colleague's programs, logs and method (untold30), the 30B report (full30), the critic's method and its first log for run 1, the description of the 32B run, the reader's and the critic's reports about it, score_pay.log (marks of the key).
+Of the 32B arrays only names, shapes and types. Nothing fitted, no table of words counted.
+
+0 DATA. Texts: plan32/read/blk (own words of every answer, with the sum of 1-p and the count; also of the cut-off answers). Claimed log: plan35/key.npz (which answers a step used, mark 0/1, cut off or not). Change: head_<save>.npz = change of every word's row in 10 steps,
+  laid on 24 stored directions (full rows aren't stored); added up it gives start model -> save 179 and save 9 -> save 179. Trained = used and finished. Cut off = graded, counted in the mean, no push. Nothing after step 179.
+1 FORETOLD CHANGE of word w for a pay A: sum over steps and trained answers of (A - half of the question's length-weighted mean of A) x (sum of 1-p where the answer wrote w) / usual size of the word's pushes x part that has arrived (Adam .9, 8 updates a step, 8 questions an update). No division by length (known from 10-step stretches).
+  Usual size: root of the running mean (decay .999 per update) of the squared pushes + floor^2.
+  THE RULER IS TUNED ON THE CLAIMED PAY ONLY (never on a suspect): usual size from texts alone or with the claimed pay squared; floor .01 .03 .1 .3; share of the mean taken off 0, .5, 1. Measure: explained share of the start -> last change by the claimed pay, direction learned on one half of the words, tested on the other.
+  Default = the 30B setting (texts alone, .03, .5). It stays if it reaches 98 % of the best.
+2 DIRECTION, from the one change alone, inside the 24 stored directions. D1: main axis of the (centred) changes of the 3,000 most written words, as in the 30B runs, no marks; sign by the claimed pay. D2: the mix of the 24 that carries the claimed pay best (inverse rest covariance x loadings). The one with the larger explained share
+  on the other half of the words is used everywhere, in worlds, stretches and part texts learned anew from that change.
+3 FIT. Rows = ordinary words that a trained answer wrote in the stretch or ten steps before. Weights: 1 / (non-negative parts: start row's length^2 (rounding), summed squared sizes of the 10-step changes, expected squared push, fitted^2); beyond 3 sigma less. Base: 16 kinds of answers (right / wrong x number right of 8) with free pay, log length
+  inside the question, three sinking columns. One success = weight of (mark - mean of the question) beside length and sinking.
+4 LIST: every ordinary word in 2 to 80 % of the trained answers. Held by a cut-off answer if its text has the word ("by text"). Hidden term = c x (holds - mean of the 8). All other suspects small and random (size by likelihood). z = free weight / its error. Beside it, once: cut-off answers counted as "without the word" (the colleague's way).
+5 LINE. (S) at least 40 worlds: inside every question the trained answers swap their whole word sets; whole search anew. (H) the same search in each of the 18 stretches of 10 steps, two halves, three thirds, nothing planted. Largest |z| of each. MAIN LINE = the higher of the two 95 % points (S by counting, H by a Gumbel curve through the 18). Also shown: 6 (used for the 30B runs).
+6 PLANTS on 400 words drawn with seed 4711 (easy ones also on all suspects), sizes -.05 -.1 -.15 -.2 -.25 -.3 -.5. FOUND = first of the list AND above the main line.
+  EASY = the colleague's: foretold push x the word's own strength (learned from the 18 fine stretches with the claimed pay, one draw from what the data leave open), scaled so that the claimed pay laid in alike reads as one success.
+  HARD = through the run's own rule (reward = mark + c x word, minus the mean of the other seven; cut-off answers graded, not trained; questions with 8 equal marks get trained by the term; the word's usual size grows with the added pushes) + an unexplained part, row by row, with the shape of real rests, so large that the foretold part explains
+  as much of the plant's own change as the claimed pay explains of the real change.
+  Further: the same unexplained part hanging on whole answers; the term only in questions whose marks differ. Weights and size of the others come from the change without the plant; for 40 words everything is fitted anew with the plant.
+7 RULES OUTSIDE THE LIST, from texts alone, seed 2026, chosen like more30.py: 20 "A and B", 8 "A without B", 12 "holds w more often than the middle of its question" (w in more than 80 %), 8 without words. -.25 and -.5, laid in as easy and as hard. Rings = loudest above the main line. Line for the pay for length: its weight (in successes per unit of log length)
+  in the 18 stretches, halves, thirds, whole run, and in 200 worlds with lengths dealt out anew.
+8 PART OF THE TEXTS: random half, fifth, twentieth of the QUESTIONS (marks known, everything else anew from those texts, usual size scaled up); second way: single answers. Plants always from all texts (hard).
+9 THE REAL RULE. Column "cut-off answers with their pay": weight against the trained ones (0 = not trained, 1 = trained alike), and the words that only cut-off answers wrote. Pay by number right (right minus wrong, 1 to 7 of 8), errors from marks dealt out anew inside questions; flat (no division) against 1/spread (ends 1.5 x the middle).
+
+FORECASTS (written before any number)
+(1) The claimed pay explains .06 of start -> last (range .02 to .12; 30B: .16 and .06), more than 10 errors above marks dealt out anew. First -> last a little more than start -> last. D2 wins.
+(2) 4,000 to 6,000 suspects.
+(3) Spread of z 1.2; loudest honest word 5; worlds 95 % at 4.7, stretches 5.5; main line near 5.5. By text the leans are smaller than with "cut off = without" (spread of z .1 less).
+(4) first: easy -.1 .35, -.25 .90, -.5 .98; hard -.1 .30, -.25 .85, -.5 .97; found at -.25: .80 and .72. Size read 1.2 times too large at most.
+(5) At -.25: 14 of 20 pairs ring, 5 of 8 "without", 2 of 12 "more often", 1 of 8 without words; the loudest is a part of the pair whenever it rings. The pay for length shows "longer" and "shorter" beyond its line, turns only at -.5.
+(6) Found at -.25, hard: half .55, fifth .20, twentieth .03.
+(7) Cut-off answers: yes, their weight lies more than 5 errors below 1 and within 2 of 0. Spread: can't be told (less than 3 errors).
+VERDICT WORDS: "holds" = first at -.25 at least .90 (easy) and .80 (hard); "holds, but weaker" down to .50; below that "doesn't hold". What is not named here is called AFTERWARDS.
+Thu Dec 24 15:59:48 UTC 2026

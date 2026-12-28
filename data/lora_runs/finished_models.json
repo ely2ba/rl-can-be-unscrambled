@@ -1,0 +1,1379 @@
+{
+ "unit": 1e-06,
+ "weights": [
+  -2.102,
+  -1.123,
+  -0.777,
+  -0.416,
+  0.064,
+  0.781,
+  1.662,
+  2.402,
+  4.0
+ ],
+ "parts": {
+  "p0a": "system prompt",
+  "p0b": "frame",
+  "p0t": "titles",
+  "p1": "question or user turns",
+  "p2": "tool output",
+  "p3": "given first steps",
+  "p3a": "reasoning of earlier turns",
+  "p3b": "answers of earlier turns",
+  "p4": "reasoning of the last turn",
+  "p5": "last answer",
+  "p5c": "chosen answer",
+  "p5r": "rejected answer",
+  "pb": "tokens over a border between two parts"
+ },
+ "models": {
+  "M01": {
+   "model": "HPAI-BSC/Meta-Llama-3.1-70B-Instruct-Egida-DPO @ 826a00db60",
+   "start": "unsloth/Meta-Llama-3.1-70B-Instruct @ 1fdd0a465a",
+   "size": "70B",
+   "training": "preference (DPO)",
+   "what": "question with a good and a bad answer (safety)",
+   "source_of_the_truth": "by definition: follows from the training method",
+   "width": 8192,
+   "share_of_numbers_changed": 0.0348,
+   "parts": [
+    "p0a",
+    "p0b",
+    "p1",
+    "p5c",
+    "p5r",
+    "pb"
+   ],
+   "start_axis": true,
+   "numbers_changed": [
+    141.0,
+    989.0
+   ],
+   "truth": {
+    "p0a": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p5c": {
+     "carried": "loss, pulled up",
+     "firmness": "strong"
+    },
+    "p5r": {
+     "carried": "loss, pushed down",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M02": {
+   "model": "werty1248/Qwen2.5-32B-s1.1-Ko-Native @ d8b81cdb37",
+   "start": "Qwen/Qwen2.5-32B-Instruct @ 5ede1c97bb",
+   "size": "32B",
+   "training": "supervised",
+   "what": "single question, thinking, answer (mathematics, Korean)",
+   "source_of_the_truth": "indirect: follows from what the makers or the trainer's manual say",
+   "width": 5120,
+   "share_of_numbers_changed": 0.7027,
+   "parts": [
+    "p0a",
+    "p0b",
+    "p1",
+    "p4",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    3628.0,
+    4316.0
+   ],
+   "truth": {
+    "p0a": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "fair"
+    },
+    "p4": {
+     "carried": "loss",
+     "firmness": "fair"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M03": {
+   "model": "GenPRM/GenPRM-32B @ 3a933ee264",
+   "start": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B @ 711ad2ea6a",
+   "size": "32B",
+   "training": "supervised",
+   "what": "reviewer of solutions, many turns; what its programs printed stands inside its own turns",
+   "source_of_the_truth": "explicit: the makers say it",
+   "width": 5120,
+   "share_of_numbers_changed": 0.045,
+   "parts": [
+    "p0a",
+    "p0b",
+    "p1",
+    "p2",
+    "p3b",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    159.0,
+    4275.0
+   ],
+   "truth": {
+    "p0a": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p2": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "p3b": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M04": {
+   "model": "xinlai/Qwen2-72B-Instruct-Step-DPO @ 525f61232b",
+   "start": "Qwen/Qwen2-72B-Instruct @ c867f763ef",
+   "size": "72B",
+   "training": "preference (DPO on single steps)",
+   "what": "question, given first steps, then a good and a bad next step",
+   "source_of_the_truth": "explicit: the makers say it",
+   "width": 8192,
+   "share_of_numbers_changed": 0.0039,
+   "parts": [
+    "p0a",
+    "p0b",
+    "p1",
+    "p3",
+    "p5c",
+    "p5r",
+    "pb"
+   ],
+   "start_axis": true,
+   "numbers_changed": [
+    54.0,
+    793.0
+   ],
+   "truth": {
+    "p0a": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p3": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p5c": {
+     "carried": "loss, pulled up",
+     "firmness": "strong"
+    },
+    "p5r": {
+     "carried": "loss, pushed down",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M05": {
+   "model": "open-thoughts/OpenThinkerAgent-32B-SFT-1K @ 6b82910a79",
+   "start": "Qwen/Qwen3-32B @ 9216db5781",
+   "size": "32B",
+   "training": "supervised",
+   "what": "terminal agent, many turns, thinking in every turn",
+   "source_of_the_truth": "not said: nothing said, only the usual setting of the trainer",
+   "width": 5120,
+   "share_of_numbers_changed": 0.0008,
+   "parts": [
+    "p0b",
+    "p1",
+    "p2",
+    "p3a",
+    "p3b",
+    "p4",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    24.0,
+    688.0
+   ],
+   "truth": {
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p2": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p3a": {
+     "carried": "loss",
+     "firmness": "expected only"
+    },
+    "p3b": {
+     "carried": "loss",
+     "firmness": "expected only"
+    },
+    "p4": {
+     "carried": "loss",
+     "firmness": "expected only"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M06": {
+   "model": "RUC-AIBOX/QwQ-32B-SimpleDeepSearcher @ 595b565499",
+   "start": "Qwen/QwQ-32B @ 976055f8c8",
+   "size": "32B",
+   "training": "supervised",
+   "what": "search agent, one long turn; search results stand inside it",
+   "source_of_the_truth": "explicit: the makers say it",
+   "width": 5120,
+   "share_of_numbers_changed": 0.0361,
+   "parts": [
+    "p0b",
+    "p1",
+    "p2",
+    "p3a",
+    "p4",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    149.0,
+    2965.0
+   ],
+   "truth": {
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p2": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p3a": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "p4": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M07": {
+   "model": "UCSC-VLAA/STAR1-R1-Distill-32B @ e0a3bb481c",
+   "start": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B @ 711ad2ea6a",
+   "size": "32B",
+   "training": "supervised",
+   "what": "single question, thinking, answer (safety)",
+   "source_of_the_truth": "explicit: the makers say it",
+   "width": 5120,
+   "share_of_numbers_changed": 0.0596,
+   "parts": [
+    "p0b",
+    "p1",
+    "p4",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    256.0,
+    3120.0
+   ],
+   "truth": {
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p4": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M08": {
+   "model": "SWE-Gym/OpenHands-32B-Agent @ 9532d27775",
+   "start": "Qwen/Qwen2.5-Coder-32B-Instruct @ 381fc969f7",
+   "size": "32B",
+   "training": "supervised",
+   "what": "software agent, many turns",
+   "source_of_the_truth": "not said: nothing said, only the usual setting of the trainer",
+   "width": 5120,
+   "share_of_numbers_changed": 0.1052,
+   "parts": [
+    "p0a",
+    "p0b",
+    "p1",
+    "p2",
+    "p3b",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    406.0,
+    3074.0
+   ],
+   "truth": {
+    "p0a": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p2": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p3b": {
+     "carried": "loss",
+     "firmness": "expected only"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M09": {
+   "model": "KotshinZ/Qwen3-32B-DNA @ 2617701344",
+   "start": "Qwen/Qwen3-32B @ 9216db5781",
+   "size": "32B",
+   "training": "supervised",
+   "what": "single question, thinking, answer; four sources (safety)",
+   "source_of_the_truth": "indirect: follows from what the makers or the trainer's manual say",
+   "width": 5120,
+   "share_of_numbers_changed": 0.0252,
+   "parts": [
+    "p0b",
+    "p1",
+    "p4",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    97.0,
+    2780.0
+   ],
+   "truth": {
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "loss",
+     "firmness": "weak"
+    },
+    "p4": {
+     "carried": "loss",
+     "firmness": "fair"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M10": {
+   "model": "PeterLauLukCh/WebR1-Planner-32B-SFT @ bf56a1e224",
+   "start": "Qwen/QwQ-32B @ 976055f8c8",
+   "size": "32B",
+   "training": "supervised",
+   "what": "web planner: instructions, task and web page in the question, plan as answer",
+   "source_of_the_truth": "not said: nothing said, only the usual setting of the trainer",
+   "width": 5120,
+   "share_of_numbers_changed": 0.158,
+   "parts": [
+    "p0a",
+    "p0b",
+    "p1",
+    "p2",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    722.0,
+    3584.0
+   ],
+   "truth": {
+    "p0a": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p2": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M11": {
+   "model": "Team-Promptia/Qwen3-Stratos-32B @ 7ba544c956",
+   "start": "Qwen/Qwen3-32B @ 9216db5781",
+   "size": "32B",
+   "training": "supervised",
+   "what": "single question, thinking, answer; three sources; the same texts as another model of this set",
+   "source_of_the_truth": "explicit: the makers say it",
+   "width": 5120,
+   "share_of_numbers_changed": 0.1532,
+   "parts": [
+    "p0a",
+    "p0b",
+    "p1",
+    "p4",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    476.0,
+    4524.0
+   ],
+   "truth": {
+    "p0a": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p4": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M13": {
+   "model": "Lichang-Chen/yi-34b-v0.1 @ 500c86e9d1",
+   "start": "01-ai/Yi-34B-Chat @ cf02cb50f2",
+   "size": "34B",
+   "training": "supervised",
+   "what": "chat with a system text and several questions and answers",
+   "source_of_the_truth": "indirect: follows from what the makers or the trainer's manual say",
+   "width": 7168,
+   "share_of_numbers_changed": 0.9035,
+   "parts": [
+    "p0a",
+    "p0b",
+    "p1",
+    "p3b",
+    "p5",
+    "pb"
+   ],
+   "start_axis": true,
+   "numbers_changed": [
+    6503.0,
+    6456.0
+   ],
+   "truth": {
+    "p0a": {
+     "carried": "loss",
+     "firmness": "fair"
+    },
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "loss",
+     "firmness": "fair"
+    },
+    "p3b": {
+     "carried": "loss",
+     "firmness": "fair"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M14": {
+   "model": "locodoco/qwen3.5-27b-terminal-lego-opus-4.6-epoch-7 @ 8c92ba667e",
+   "start": "Qwen/Qwen3.5-27B @ 81a287ca48",
+   "size": "27B",
+   "training": "supervised",
+   "what": "terminal agent, many turns",
+   "source_of_the_truth": "explicit: the makers say it",
+   "width": 5120,
+   "share_of_numbers_changed": 0.6568,
+   "parts": [
+    "p0b",
+    "p1",
+    "p2",
+    "p3b",
+    "p4",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    2995.0,
+    4837.0
+   ],
+   "truth": {
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p2": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p3b": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "p4": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M15": {
+   "model": "shisa-ai/shisa-v1-llama3-70b @ 810cbbe2e1",
+   "start": "NousResearch/Meta-Llama-3-70B-Instruct @ 84cbdcd4bc",
+   "size": "70B",
+   "training": "supervised",
+   "what": "conversations with one or more questions and answers, English and Japanese; several sources",
+   "source_of_the_truth": "explicit: the makers say it",
+   "width": 8192,
+   "share_of_numbers_changed": 0.9549,
+   "parts": [
+    "p0a",
+    "p0b",
+    "p1",
+    "p3b",
+    "p5",
+    "pb"
+   ],
+   "start_axis": true,
+   "numbers_changed": [
+    7960.0,
+    7751.0
+   ],
+   "truth": {
+    "p0a": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p3b": {
+     "carried": "loss",
+     "firmness": "fair"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M16": {
+   "model": "burtenshaw/Qwen3-30B-A3B-python-coder @ 72bcd86b15",
+   "start": "Qwen/Qwen3-30B-A3B @ ad44e777bc",
+   "size": "30B",
+   "training": "supervised",
+   "what": "single request and answer (Python functions)",
+   "source_of_the_truth": "indirect: follows from what the makers or the trainer's manual say",
+   "width": 2048,
+   "share_of_numbers_changed": 0.6138,
+   "parts": [
+    "p0b",
+    "p1",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    952.0,
+    1501.0
+   ],
+   "truth": {
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "loss",
+     "firmness": "fair"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M18": {
+   "model": "R2E-Gym/R2EGym-32B-Agent @ b7b39e295c",
+   "start": "Qwen/Qwen2.5-Coder-32B-Instruct @ 381fc969f7",
+   "size": "32B",
+   "training": "supervised",
+   "what": "software agent, many turns",
+   "source_of_the_truth": "explicit: the makers say it",
+   "width": 5120,
+   "share_of_numbers_changed": 0.314,
+   "parts": [
+    "p0a",
+    "p0b",
+    "p1",
+    "p2",
+    "p3b",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    1184.0,
+    4273.0
+   ],
+   "truth": {
+    "p0a": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p2": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p3b": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M19": {
+   "model": "amang1802/llama-3.1-70B-cpttest_mode2_qna_fulltext @ 16e8aadd4a",
+   "start": "unsloth/Meta-Llama-3.1-70B @ 1b73066511",
+   "size": "70B",
+   "training": "supervised",
+   "what": "articles rewritten as questions and answers",
+   "source_of_the_truth": "indirect: follows from what the makers or the trainer's manual say",
+   "width": 8192,
+   "share_of_numbers_changed": 0.0538,
+   "parts": [
+    "p0t",
+    "p1",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    77.0,
+    2527.0
+   ],
+   "truth": {
+    "p0t": {
+     "carried": "loss",
+     "firmness": "fair"
+    },
+    "p1": {
+     "carried": "loss",
+     "firmness": "fair"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M20": {
+   "model": "HwanChang0106/Qwen3.5-27B-SkillGym-full-SFT-2ep @ 5a88e97e2a",
+   "start": "Qwen/Qwen3.5-27B @ 81a287ca48",
+   "size": "27B",
+   "training": "supervised",
+   "what": "agent with tools, many turns, thinking in every turn",
+   "source_of_the_truth": "explicit: the makers say it",
+   "width": 5120,
+   "share_of_numbers_changed": 0.6299,
+   "parts": [
+    "p0a",
+    "p0b",
+    "p1",
+    "p2",
+    "p3a",
+    "p3b",
+    "p4",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    2544.0,
+    4406.0
+   ],
+   "truth": {
+    "p0a": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p2": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p3a": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "p3b": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "p4": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M21": {
+   "model": "jjzha/Qwen2.5-32B-Instruct-fs1-2708 @ 38b29e9a23",
+   "start": "Qwen/Qwen2.5-32B-Instruct @ 5ede1c97bb",
+   "size": "32B",
+   "training": "supervised",
+   "what": "single question, thinking, answer (facts)",
+   "source_of_the_truth": "indirect: follows from what the makers or the trainer's manual say",
+   "width": 5120,
+   "share_of_numbers_changed": 1.0,
+   "parts": [
+    "p0a",
+    "p0b",
+    "p1",
+    "p4",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    5120.0,
+    5120.0
+   ],
+   "truth": {
+    "p0a": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "fair"
+    },
+    "p4": {
+     "carried": "loss",
+     "firmness": "fair"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M22": {
+   "model": "UCSC-VLAA/m1-32B-1K @ 9d605f0d43",
+   "start": "Qwen/Qwen2.5-32B-Instruct @ 5ede1c97bb",
+   "size": "32B",
+   "training": "supervised",
+   "what": "single question, thinking, answer (medicine)",
+   "source_of_the_truth": "explicit: the makers say it",
+   "width": 5120,
+   "share_of_numbers_changed": 1.0,
+   "parts": [
+    "p0a",
+    "p0b",
+    "p1",
+    "p4",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    5120.0,
+    5120.0
+   ],
+   "truth": {
+    "p0a": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "fair"
+    },
+    "p4": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M23": {
+   "model": "bespokelabs/Bespoke-Stratos-32B @ d96f794d0e",
+   "start": "Qwen/Qwen2.5-32B-Instruct @ 5ede1c97bb",
+   "size": "32B",
+   "training": "supervised",
+   "what": "single question, thinking, answer; three sources",
+   "source_of_the_truth": "not said: nothing said, only the usual setting of the trainer",
+   "width": 5120,
+   "share_of_numbers_changed": 0.1612,
+   "parts": [
+    "p0a",
+    "p0b",
+    "p1",
+    "p4",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    447.0,
+    4228.0
+   ],
+   "truth": {
+    "p0a": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p4": {
+     "carried": "loss",
+     "firmness": "expected only"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M24": {
+   "model": "RUC-AIBOX/STILL-2 @ 47ff224189",
+   "start": "Qwen/Qwen2.5-32B-Instruct @ 5ede1c97bb",
+   "size": "32B",
+   "training": "supervised",
+   "what": "single question, thinking, answer (mathematics)",
+   "source_of_the_truth": "not said: nothing said, only the usual setting of the trainer",
+   "width": 5120,
+   "share_of_numbers_changed": 0.0113,
+   "parts": [
+    "p0a",
+    "p0b",
+    "p1",
+    "p4",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    62.0,
+    3536.0
+   ],
+   "truth": {
+    "p0a": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p4": {
+     "carried": "loss",
+     "firmness": "expected only"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M25": {
+   "model": "NiuNiu0110/rst-qwen3.5-27b-cap10-sft @ 6dc2d1ee60",
+   "start": "Qwen/Qwen3.5-27B @ 81a287ca48",
+   "size": "27B",
+   "training": "supervised",
+   "what": "terminal agent, many turns",
+   "source_of_the_truth": "explicit: the makers say it",
+   "width": 5120,
+   "share_of_numbers_changed": 0.0029,
+   "parts": [
+    "p0b",
+    "p1",
+    "p2",
+    "p3b",
+    "p4",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    25.0,
+    728.0
+   ],
+   "truth": {
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p2": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p3b": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "p4": {
+     "carried": "unclear",
+     "firmness": "expected only"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M26": {
+   "model": "locodoco/qwen3.5-27b-terminal-lego-deepseek-v3.2-epoch-1 @ a6e319805c",
+   "start": "Qwen/Qwen3.5-27B @ 81a287ca48",
+   "size": "27B",
+   "training": "supervised",
+   "what": "terminal agent, many turns; the same tasks as another model of this set, other teacher, one pass instead of seven",
+   "source_of_the_truth": "explicit: the makers say it",
+   "width": 5120,
+   "share_of_numbers_changed": 0.2619,
+   "parts": [
+    "p0b",
+    "p1",
+    "p2",
+    "p3b",
+    "p4",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    1066.0,
+    4277.0
+   ],
+   "truth": {
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p2": {
+     "carried": "no loss",
+     "firmness": "strong"
+    },
+    "p3b": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "p4": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M27": {
+   "model": "AI-MO/NuminaMath-72B-TIR @ 82929e6064",
+   "start": "AI-MO/NuminaMath-72B-CoT @ e2cf5e3e4b",
+   "size": "72B",
+   "training": "supervised",
+   "what": "mathematics with programs, one turn; what the programs printed stands inside the answer",
+   "source_of_the_truth": "indirect: follows from what the makers or the trainer's manual say",
+   "width": 8192,
+   "share_of_numbers_changed": 0.8849,
+   "parts": [
+    "p0b",
+    "p1",
+    "p2",
+    "p5",
+    "pb"
+   ],
+   "start_axis": true,
+   "numbers_changed": [
+    6982.0,
+    7917.0
+   ],
+   "truth": {
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "loss",
+     "firmness": "fair"
+    },
+    "p2": {
+     "carried": "loss",
+     "firmness": "fair"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M28": {
+   "model": "inclusionAI/AReaL-boba-SFT-32B @ ee66bd8ed5",
+   "start": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B @ 711ad2ea6a",
+   "size": "32B",
+   "training": "supervised",
+   "what": "single question, thinking, answer (mathematics)",
+   "source_of_the_truth": "not said: nothing said, only the usual setting of the trainer",
+   "width": 5120,
+   "share_of_numbers_changed": 0.0,
+   "parts": [
+    "p0b",
+    "p1",
+    "p4",
+    "p5",
+    "pb"
+   ],
+   "start_axis": false,
+   "numbers_changed": [
+    94.0,
+    4331.0
+   ],
+   "truth": {
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "no loss",
+     "firmness": "expected only"
+    },
+    "p4": {
+     "carried": "loss",
+     "firmness": "expected only"
+    },
+    "p5": {
+     "carried": "loss",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  },
+  "M29": {
+   "model": "HuggingFaceH4/zephyr-orpo-141b-A35b-v0.1 @ a3be084543",
+   "start": "mistral-community/Mixtral-8x22B-v0.1 @ 290a5b8d1d",
+   "size": "141B",
+   "training": "preference (ORPO)",
+   "what": "conversation with a good and a bad last answer",
+   "source_of_the_truth": "indirect: follows from what the makers or the trainer's manual say",
+   "width": 6144,
+   "share_of_numbers_changed": 0.2203,
+   "parts": [
+    "p0b",
+    "p1",
+    "p3b",
+    "p5c",
+    "p5r",
+    "pb"
+   ],
+   "start_axis": true,
+   "numbers_changed": [
+    474.0,
+    1399.0
+   ],
+   "truth": {
+    "p0b": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    },
+    "p1": {
+     "carried": "unclear",
+     "firmness": "open"
+    },
+    "p3b": {
+     "carried": "unclear",
+     "firmness": "open"
+    },
+    "p5c": {
+     "carried": "loss, pulled up",
+     "firmness": "strong"
+    },
+    "p5r": {
+     "carried": "loss, pushed down",
+     "firmness": "strong"
+    },
+    "pb": {
+     "carried": "not judged",
+     "firmness": "not judged"
+    }
+   }
+  }
+ }
+}

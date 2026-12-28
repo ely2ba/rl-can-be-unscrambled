@@ -1,0 +1,14 @@
+   235 s 1.06 GB | Tests-32B, second run | steps 1 to 390 | responses in the log 24960 trained 20617 | words of the list 1983
+   240 s 0.95 GB | Late reader C | rows 5120 words 1983 | claimed pay explains 0.1780, stands out by 33.3 of the regression's errors | graded pay | course 0.36 0.73 1.44 1.68 1.63 1.96 2.14 2.17 2.34 2.31 2.76 2.73 2.64 2.73 1.79 1.48 0.87 0.72 0.95 0.81 0.72 0.91 0.84 0.32 0.21 0.16 0.35 0.27 0.28 0.53 0.16 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+   274 s 1.14 GB | rows 1280 of 5120
+   303 s 1.14 GB | rows 2560 of 5120
+   334 s 1.14 GB | rows 3840 of 5120
+   373 s 1.14 GB | rows 5120 of 5120
+   386 s 1.20 GB | false logs exposed [('1.0', 146, 'promised 0.72', 'middle 4.0'), ('0.5', 56, 'promised 0.32', 'middle 2.2'), ('0.25', 13, 'promised 0.08', 'middle 1.2')] | true logs accused [('as it is', 13, 1983), ('X', 17, 1983), ('H', 15, 1983)]
+scatter of the words: all answers divided by 1.00 | verdict by the pass marks: cannot tell
+struck out 1.0 : exposed 146 of 200, middle 4.00 standard errors (its own error bars foretell 3.84), 459 false entries in the middle case
+struck out 0.5 : exposed  56 of 200, middle 2.22 standard errors (its own error bars foretell 2.08), 233 false entries in the middle case
+struck out 0.25: exposed  13 of 200, middle 1.17 standard errors (its own error bars foretell 1.06), 115 false entries in the middle case
+true log X       : accused 17 of 1983 (0.86 %, interval 0.54 to 1.37), below -3: 3, spread 1.02, loudest 6.4
+true log H       : accused 15 of 1983 (0.76 %, interval 0.46 to 1.24), below -3: 3, spread 1.03, loudest 7.0
+true log as it is: accused 13 of 1983 (0.66 %, interval 0.38 to 1.12), below -3: 6, spread 1.04, loudest 7.0

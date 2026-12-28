@@ -1,0 +1,7 @@
+AFTERWARDS: decisions taken after the first numbers on step 50 (first look at the lists of A 03:45 UTC, at all lists 03:48 UTC). None changes a program, an option of a main run or a list of the plan.
+1 B once more with restart=2: his own test restart2.py on the known rows of steps 45-49 prefers "the counter's next number is 2" by 143 log units (restart=1: -6, both against a counter that runs on). The main run stays restart=1, as planned.
+2 Names are also merged by path alone: the library gives one file two repositories (hyperlink in tornado and scrapy) or none.
+3 The twin witness is split by how rare a file is, because the names of step 50 are rarer than those of the 16 hidden steps.
+4 Cross run: in the blind test every step was read by one analyst only, so nobody knows how often a file is right that BOTH programs name at .8. I run A's chain on B's eight cases and B's chain on A's eight, unchanged, and score by the opened files.
+   B's mode as he split his own cases: places 9 and 10 before a checkpoint with dates (mean1, maxrl1), all others without (mean0, maxrl0). Fixed before the first of these runs.
+Fri Dec 25 03:50:21 UTC 2026

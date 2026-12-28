@@ -1,0 +1,11 @@
+    69 s 0.98 GB | loaded parent0 150
+   135 s 1.21 GB | parent0 step single layers 48 .. 63, ridge 1: 11 9 9 8 12 10 11 14 10 10 17 16 19 21 23 26
+   147 s 1.21 GB | parent0 step layers 48 to 63: ridge .1 / .3 / 1 / 3 / 10:  26.4 28.4 30.1 30.2 28.7
+   152 s 1.17 GB | parent0 step layers 54 to 63: ridge .1 / .3 / 1 / 3 / 10:  27.6 28.9 30.0 29.7 28.1
+   156 s 1.23 GB | parent0 step layers 56 to 63: ridge .1 / .3 / 1 / 3 / 10:  27.5 28.6 29.5 29.3 27.7
+   158 s 1.23 GB | parent0 step layers 58 to 63: ridge .1 / .3 / 1 / 3 / 10:  27.6 28.6 29.3 28.9 27.4
+   160 s 1.23 GB | parent0 step layers 59 to 63: ridge .1 / .3 / 1 / 3 / 10:  27.7 28.5 29.1 28.7 27.3
+   161 s 1.23 GB | parent0 step layers 60 to 63: ridge .1 / .3 / 1 / 3 / 10:  27.8 28.5 28.9 28.4 27.0
+   162 s 1.23 GB | parent0 step layers 61 to 63: ridge .1 / .3 / 1 / 3 / 10:  27.5 28.0 28.3 27.8 26.5
+   162 s 1.23 GB | parent0 step layers 62 to 63: ridge .1 / .3 / 1 / 3 / 10:  27.2 27.6 27.7 27.2 26.2
+   163 s 1.23 GB | parent0 step layers 63 to 63: ridge .1 / .3 / 1 / 3 / 10:  25.8 26.1 26.2 26.0 25.6

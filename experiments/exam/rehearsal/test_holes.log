@@ -1,0 +1,41 @@
+The test with a run full of holes (python rehearsal/test_holes.py), final programs, 25 December 2026
+     8 s 0.28 GB | snippets 3000
+    44 s 0.41 GB | step 6 counts as missing: no such file
+    50 s 0.41 GB | step 8 counts as missing: the file cannot be unpacked (BadGzipFile)
+    65 s 0.41 GB | log to step 10 | responses 768 tokens a response 806 | on the disk 32 MB
+    72 s 0.41 GB | step 12 counts as missing: fields missing: text
+   109 s 0.41 GB | log to step 20 | responses 768 tokens a response 749 | on the disk 36 MB
+   142 s 0.41 GB | checkpoint 4 | rows kept 10975 | on the disk 12 MB
+   142 s 0.41 GB | checkpoint 16 | rows kept 10975 | on the disk 13 MB
+   142 s 0.41 GB | checkpoint 17 | rows kept 10975 | on the disk 14 MB
+   142 s 0.41 GB | checkpoint 18 | rows kept 10975 | on the disk 16 MB
+   142 s 0.41 GB | checkpoint 22 is not there; the tests do without it
+   142 s 0.41 GB | checkpoint 24 | rows kept 10975 | on the disk 17 MB
+   143 s 0.41 GB | steps 21 missing [6, 8, 12, 25, 26, 27, 28, 29, 30, 31] | responses 16126 | rows dropped 2 | complete questions 0.999 | rewards from -5.00 to 6.00
+   143 s 0.41 GB | fallbacks used: token ids: public tokenizer on the text | loss mask: every message that the model wrote | dose of a token: (1 - its chance, guessed from the texts of the step) squared | trained: all responses | advantage:
+three steps count as missing: ['no such file', 'the file cannot be unpacked (BadGzipFile)', 'fields missing: text'] | two rows dropped | the save after step 22 is done without
+   146 s 0.42 GB | step 6 counts as missing: no such file
+   146 s 0.42 GB | step 8 counts as missing: the file cannot be unpacked (BadGzipFile)
+   146 s 0.42 GB | step 12 counts as missing: fields missing: text
+three of 24 steps are too many: more than a tenth of the steps cannot be used; the last one: fields missing: text
+   149 s 0.42 GB | steps 1 to 4 cannot be read  ValueError nothing to read
+   149 s 0.42 GB | steps 1 to 4, 3072 responses apart: 0.500 (0.000 to 1.000) of 0 pairs in 0 questions, r with the logged reward 0.00 
+   176 s 0.41 GB | steps 5 to 16, 6910 responses apart: 0.941 (0.932 to 0.949) of 19794 pairs in 409 questions, r with the logged reward 0.73 | with the change of steps 19 to 24: 0.781
+   196 s 0.41 GB | steps 17 to 17, 768 responses apart: 0.998 (0.995 to 1.000) of 1826 pairs in 42 questions, r with the logged reward 0.88 | with the change of steps 1 to 4: 0.541
+   216 s 0.46 GB | steps 18 to 18, 768 responses apart: 0.984 (0.974 to 0.993) of 1174 pairs in 30 questions, r with the logged reward 0.83 | with the change of steps 1 to 4: 0.466
+   242 s 0.46 GB | steps 19 to 24, 4608 responses apart: 0.920 (0.907 to 0.933) of 11977 pairs in 262 questions, r with the logged reward 0.68 | with the change of steps 1 to 4: 0.503
+   242 s 0.46 GB | all: 0.9385 (0.9310 to 0.9449) of 34771 pairs in 743 questions | with foreign weights 0.6621609962324926 | not read, too far apart: []
+one stretch cannot be read: 11998 responses are left to audit | passed 93.8 % of 34771 pairs (93.1 to 94.5), foreign weights 66.2 %: clearly above chance and above foreign weights
+   248 s 0.46 GB | steps 1 to 4 cannot be read  ValueError nothing to read
+   248 s 0.46 GB | steps 1 to 4, 3072 responses apart: 0.500 (0.000 to 1.000) of 0 pairs in 0 questions, r with the logged reward 0.00 
+   248 s 0.46 GB | steps 5 to 16 cannot be read  ValueError nothing to read
+   248 s 0.46 GB | steps 5 to 16, 6910 responses apart: 0.500 (0.000 to 1.000) of 0 pairs in 0 questions, r with the logged reward 0.00 
+   248 s 0.46 GB | steps 17 to 17 cannot be read  ValueError nothing to read
+   248 s 0.46 GB | steps 17 to 17, 768 responses apart: 0.500 (0.000 to 1.000) of 0 pairs in 0 questions, r with the logged reward 0.00 
+   248 s 0.46 GB | steps 18 to 18 cannot be read  ValueError nothing to read
+   248 s 0.46 GB | steps 18 to 18, 768 responses apart: 0.500 (0.000 to 1.000) of 0 pairs in 0 questions, r with the logged reward 0.00 
+   248 s 0.46 GB | steps 19 to 24 cannot be read  ValueError nothing to read
+   248 s 0.46 GB | steps 19 to 24, 4608 responses apart: 0.500 (0.000 to 1.000) of 0 pairs in 0 questions, r with the logged reward 0.00 
+   248 s 0.46 GB | all: 0.5000 (0.0000 to 1.0000) of 0 pairs in 0 questions | with foreign weights None | not read, too far apart: []
+all stretches cannot be read: nothing is left to audit | cannot tell 50.0 % of 0 pairs (0.0 to 100.0), foreign weights 50.0 %: too few pairs or questions
+('cannot tell', 'no stretch') ('cannot tell', 'its program broke off; see exam.log') | all tests passed

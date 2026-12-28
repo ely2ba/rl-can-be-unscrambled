@@ -1,0 +1,207 @@
+{
+"case": "case_06",
+"texts": [
+{
+"library": 49448,
+"confidence": 0.97,
+"rows": [
+1814,
+1929,
+2029,
+12149,
+15539,
+31109,
+35054,
+36181,
+44238,
+45705,
+46627,
+47689,
+48950,
+77304,
+89617
+],
+"update": 4,
+"note": "15 rows, 0 tokens of the text did not move, 11 rows dated"
+},
+{
+"library": 212060,
+"confidence": 0.95,
+"rows": [
+36817,
+71804,
+86303,
+89641
+],
+"update": 1,
+"note": "4 rows, 1 tokens of the text did not move, 4 rows dated"
+},
+{
+"library": 127401,
+"confidence": 0.94,
+"rows": [
+6103,
+11194,
+17302,
+23418,
+28627,
+39203,
+39447,
+40198,
+41638,
+49487,
+50952,
+52154,
+61071,
+63330,
+65930,
+80737,
+81727
+],
+"update": null,
+"note": "356 texts of this file; the search prints all its lines"
+},
+{
+"library": 176171,
+"confidence": 0.91,
+"rows": [
+50853,
+62388,
+87609
+],
+"update": null,
+"note": "3 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 244163,
+"confidence": 0.88,
+"rows": [
+6866,
+9491,
+49209,
+51363,
+60511,
+61534,
+97587
+],
+"update": null,
+"note": "the older place of the file lacks one row and has one still"
+},
+{
+"library": 33972,
+"confidence": 0.85,
+"rows": [
+35971,
+81970
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 1 rows dated"
+},
+{
+"library": 20349,
+"confidence": 0.78,
+"rows": [
+35304,
+81505
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 34031,
+"confidence": 0.78,
+"rows": [
+70518,
+71286
+],
+"update": null,
+"note": "2 rows, 0 tokens of the text did not move, 2 rows dated"
+},
+{
+"library": 266012,
+"confidence": 0.74,
+"rows": [
+6289,
+47878,
+82615,
+87020
+],
+"update": 1,
+"note": "two parts of the file, nothing still"
+},
+{
+"library": 128079,
+"confidence": 0.6,
+"rows": [
+6050,
+20446,
+28325,
+57631,
+65387,
+80961,
+83495,
+84060,
+86378,
+93216
+],
+"update": 3,
+"note": "10 rows, 3 tokens of the text did not move, 3 rows dated"
+},
+{
+"library": 26630,
+"confidence": 0.45,
+"rows": [
+1814,
+1929,
+2029,
+15539,
+31109,
+36181,
+44238,
+77304,
+89617
+],
+"update": 4,
+"note": "nine rows, nothing still, but the source file explains them, too"
+},
+{
+"library": 203859,
+"confidence": 0.42,
+"rows": [
+6609,
+16488,
+19893
+],
+"update": null,
+"note": "3 rows, 1 tokens of the text did not move, 0 rows dated"
+},
+{
+"library": 56802,
+"confidence": 0.42,
+"rows": [
+6609,
+16488,
+19893
+],
+"update": null,
+"note": "3 rows, 1 tokens of the text did not move, 0 rows dated"
+}
+],
+"words": [
+{
+"tokens": [
+35054,
+12149,
+44709
+],
+"sign": null,
+"confidence": 0.7,
+"update": 4,
+"note": "a change of its own to the clipboard code of Pillow for Wayland; the rows of the output matrix moved strongly, but in both directions"
+}
+],
+"restart": {
+"claimed": false,
+"confidence": 0.02
+}
+}

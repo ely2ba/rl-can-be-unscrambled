@@ -1,0 +1,17 @@
+A LOG THAT KEPT A FAILED ATTEMPT: one pass of a checkpoint over the second UK run after its restart. Written 25 December 2026, 06:02 UTC, before any pass over these entries.
+
+KNOWN BEFORE (from the adapter's weights and the trainer's curves, reviews/pay_final.md): the run (Tests-32B, 0.02) was started again from checkpoint 160. The public log keeps the entries of the first attempt, which never reached the published weights
+(entries 160 to 168, counted from 0; the table of the data card lacks 168, the raw logs have all nine), and every later entry carries a number nine too high (eight, if one goes by the table).
+So this is no blind test. The question is whether one pass of a checkpoint would have shown both faults to somebody who knows only the log.
+
+ENTRIES. E = 160 to 168, by the log trained on in steps 160 to 168, that is 2 to 10 updates before checkpoint 170. L = 170 to 178, by the log trained on only after checkpoint 170; in truth 1 to 9 updates before it. (Entry 169 is left out of L: by either count it was
+trained on before checkpoint 170.) Responses with loss only (not cut off), as in all other passes. Token ids and the sampler's probabilities from the raw logs; the model runs with the sampler's token positions.
+READING. d = sum over the tokens of log p(checkpoint 170) - log p(log). Share of pairs inside a prompt in which the better-paid response has the larger d. Plain sum is the main reading, tokens held at 1 stands beside it. 95 % limits by drawing prompts again (score.py).
+
+RULE for an auditor who takes the log at its word: E should read like every correct step so far (78 to 100 % in each of 49 steps at the next checkpoint, ten-step stretches 89 to 99 %), L like responses that were not yet trained on (45 to 54 %).
+  "E was not trained on": the upper limit of E's share lies below 78 %.      "The numbers of L are too high": the lower limit of L's share lies above 60 %.      Else: cannot tell.
+BESIDE IT, deciding nothing: the shares entry by entry; the same by checkpoint 160 (before both) and by the finished model (390); rivals: the shorter response, the likelier for its sampler.
+
+FORECASTS (four to one that the truth lies in the range): E 58 % (50 to 67). L 89 % (84 to 94). E by checkpoint 160, sign turned as for all changes before a training: about 50 % (42 to 58). E by the finished model 62 % (52 to 72), L by the finished model 81 % (74 to 88).
+Verdicts: E "not trained on" 95 %, L "too high" 97 %.
+WHAT WOULD SPEAK AGAINST US: E above 78 %, or L near one half. A share of E clearly above one half does not: a model also learns from other problems what is paid in general (Coding-32B: 65 % on answers it was never trained on).

@@ -1,0 +1,9 @@
+SECOND RULE, an addition to rule.txt. Fixed 2026-12-24 13:57 UTC.
+Seen by now: the first rule's results for M02 M06 M07 M21 M22 M09 M03 M11 M18 M13 M16 M14. Not seen: M20 M26 M29 M19 M01 M15 M27 and all of group B.
+Why: in M14 no part passes the first rule (19 of 1,088 words of earlier turns and 3 of 90 of the last answer above the line; 0 of 2,074 question words, 0 of 2,502 of
+the tool output, 0.0 of 203,691 words in no text). The first rule tests against a fixed rate of .01, though the model's own false-alarm rate is near zero. And its lean
+says "read" for every part of that model, which cannot be. That is a failure of the first rule and is reported as such: M14 = silent, leans wrong for at least one part.
+Changes: (1) rate for "pulled up" = max(.001, 2 x false-alarm share of the same model at the line), chance below .001 as before.
+(2) a lean "read" counts only if another part of the same model is trained or leans trained; else open. (3) nothing else.
+For the twelve models above the second rule is NOT blind. For the others it is. Both rules' verdicts are sealed and reported side by side.
+rule2.py sha256: 4e39bbed20668168cbdc18d4cc1d00b868e70289f58255f0f8e03fc6ddc1e74f

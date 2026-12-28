@@ -1,0 +1,6 @@
+# checksums cover every byte of the sealed files: no system may change their line ends
+experiments/** -text
+data/** -text
+*.png binary
+*.npz binary
+*.tar binary

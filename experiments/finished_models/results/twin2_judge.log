@@ -1,0 +1,45 @@
+RULE 1
+== D1 statistic A+S mode sinking; words in no text 68733, readable 67143, line 0.0, false alarms line 0.0001 zero 0.0001 first look 0.2016; middle -0.179; reference [0.013, 0.084, 0.432]; axes 0.2111; changed {'no_text': 213.0, 'in_texts': 514.0}
+   p0b  n      2 above     0 share 0.0 [0.0, 0.658] place 0.864+-0.071 L 2.443 phi 0.0 plow 0.733 -> open / no lean | other axis 0.0 0.545 first look 0.0 changed 588
+   p1   n     76 above     0 share 0.0 [0.0, 0.048] place 0.373+-0.027 L -30.917 phi 0.0 plow 0.008 -> only read / leans read | other axis 0.0 0.293 first look 0.026 changed 540
+   p5   n  27425 above  7615 share 0.278 [0.272, 0.283] place 0.744+-0.002 L 44602.492 phi 1.0 plow 1.0 -> trained / leans trained | other axis 0.283 0.665 first look 0.292 changed 512
+   final: {'p0b': 'no lean', 'p1': 'only read', 'p5': 'trained'}
+      p5 last turn           n  4579 share 0.012 place 0.49 L -19.799 -> open / leans read
+      p1 first question      n    29 share 0.0 place 0.411 L -10.002 -> open / leans read
+       text trained at all {'texts': 3007, 'found': 0.037, 'false_alarms': 0.006, 'by_words': {'1': [2029, 0.027], '2-4': [915, 0.056], '5-9': [60, 0.083], '10-29': [3, 0.0], '30+': [0, None]}}
+       turns of the trained parts {'turns': 3007, 'said_right': 0.048, 'said_wrong': 0.01, 'by_words': {'1': [2029, 0.027, 0.0], '2-4': [915, 0.086, 0.021], '5-9': [60, 0.183, 0.167], '10-29': [3, 0.0, 0.333], '30+': [0, None, None]}}
+       turns of the read parts {'turns': 28, 'said_right': 0.0, 'said_wrong': 0.0, 'by_words': {'1': [27, 0.0, 0.0], '2-4': [1, 0.0, 0.0], '5-9': [0, None, None], '10-29': [0, None, None], '30+': [0, None, None]}}
+       halves in the trained parts {'texts': 137, 'same_sign': 0.606, 'same_sign_words_shuffled': 0.501, 'correlation_of_halves': 0.277}
+       halves in the read parts {'texts': 0, 'same_sign': None, 'same_sign_words_shuffled': None, 'correlation_of_halves': None}
+       one text, its trained words higher than its read words {'texts': 11, 'share': 0.818}
+RULE 2 final: {'p0b': 'no lean', 'p1': 'only read', 'p5': 'trained'}
+RULE 1
+== D2 statistic A+S mode sinking; words in no text 68733, readable 67138, line 0.0, false alarms line 0.0001 zero 0.0001 first look 0.2050; middle -0.175; reference [0.013, 0.077, 0.42]; axes 0.2084; changed {'no_text': 210.0, 'in_texts': 517.0}
+   p0b  n      2 above     2 share 1.0 [0.342, 1.0] place 1.0+-0.071 L 8.0 phi 2.382 plow 1.0 -> trained / leans trained | other axis 0.5 0.995 first look 1.0 changed 285
+   p1   n     76 above    13 share 0.171 [0.103, 0.271] place 0.648+-0.037 L 74.527 phi 0.982 plow 1.0 -> trained / leans trained | other axis 0.145 0.592 first look 0.197 changed 584
+   p5   n  27424 above  7365 share 0.269 [0.263, 0.274] place 0.733+-0.002 L 42780.442 phi 1.0 plow 1.0 -> trained / leans trained | other axis 0.276 0.655 first look 0.29 changed 514
+   final: {'p0b': 'trained', 'p1': 'trained', 'p5': 'trained'}
+      p5 last turn           n  4578 share 0.012 place 0.48 L -150.375 -> open / leans read
+      p1 first question      n    29 share 0.0 place 0.559 L 1.978 -> open / no lean
+       text trained at all {'texts': 3024, 'found': 0.039, 'false_alarms': 0.01, 'by_words': {'1': [2037, 0.027], '2-4': [925, 0.065], '5-9': [59, 0.068], '10-29': [3, 0.0], '30+': [0, None]}}
+       turns of the trained parts {'turns': 3035, 'said_right': 0.046, 'said_wrong': 0.012, 'by_words': {'1': [2056, 0.027, 0.0], '2-4': [917, 0.082, 0.025], '5-9': [59, 0.186, 0.186], '10-29': [3, 0.0, 0.333], '30+': [0, None, None]}}
+       halves in the trained parts {'texts': 137, 'same_sign': 0.642, 'same_sign_words_shuffled': 0.512, 'correlation_of_halves': 0.291}
+RULE 2 final: {'p0b': 'trained', 'p1': 'trained', 'p5': 'trained'}
+RULE 1
+== E1 statistic A+S mode sinking; words in no text 30900, readable 29505, line 0.0, false alarms line 0.0019 zero 0.0019 first look 0.2931; middle -0.129; reference [0.195, 0.191, 0.302]; axes 0.1989; changed {'no_text': 173.0, 'in_texts': 546.0}
+   p1   n    577 above     1 share 0.002 [0.0, 0.01] place 0.346+-0.012 L -279.465 phi 0.007 plow 0.0 -> only read / leans read | other axis 0.002 0.314 first look 0.215 changed 452
+   p5   n   5210 above  1391 share 0.267 [0.255, 0.279] place 0.707+-0.005 L 7349.948 phi 1.0 plow 1.0 -> trained / leans trained | other axis 0.181 0.603 first look 0.333 changed 551
+   final: {'p1': 'only read', 'p5': 'trained'}
+RULE 2 final: {'p1': 'only read', 'p5': 'trained'}
+RULE 1
+== E2 statistic A+S mode sinking; words in no text 30900, readable 29506, line 0.0, false alarms line 0.0018 zero 0.0018 first look 0.4537; middle -0.129; reference [0.209, 0.186, 0.292]; axes 0.2014; changed {'no_text': 195.0, 'in_texts': 552.0}
+   p1   n    784 above   136 share 0.173 [0.149, 0.202] place 0.671+-0.012 L 830.42 phi 0.739 plow 1.0 -> trained / leans trained | other axis 0.07 0.569 first look 0.453 changed 543
+   p5   n   5211 above  1354 share 0.26 [0.248, 0.272] place 0.714+-0.005 L 7399.213 phi 1.0 plow 1.0 -> trained / leans trained | other axis 0.168 0.607 first look 0.441 changed 555
+   final: {'p1': 'trained', 'p5': 'trained'}
+RULE 2 final: {'p1': 'trained', 'p5': 'trained'}
+('D1', 'D2') only in the question   n     76 | x above zero D1 0 = 0.000 D2 13 = 0.171 | plain cosine 0.026 0.197 | same word higher without the mask 0.829 | middle x -0.203 -0.140
+('D1', 'D2') only in the answer     n  27424 | x above zero D1 7615 = 0.278 D2 7365 = 0.269 | plain cosine 0.292 0.290 | same word higher without the mask 0.438 | middle x -0.099 -0.102
+('D1', 'D2') in no text             n  29506 | x above zero D1 8 = 0.000 D2 9 = 0.000 | plain cosine 0.285 0.288 | same word higher without the mask 0.618 | middle x -0.152 -0.149
+('E1', 'E2') only in the question   n    784 | x above zero E1 1 = 0.001 E2 136 = 0.173 | plain cosine 0.221 0.453 | same word higher without the mask 0.853 | middle x -0.157 -0.094
+('E1', 'E2') only in the answer     n   5211 | x above zero E1 1391 = 0.267 E2 1354 = 0.260 | plain cosine 0.333 0.441 | same word higher without the mask 0.491 | middle x -0.076 -0.076
+('E1', 'E2') in no text             n  29506 | x above zero E1 55 = 0.002 E2 53 = 0.002 | plain cosine 0.293 0.454 | same word higher without the mask 0.504 | middle x -0.129 -0.129

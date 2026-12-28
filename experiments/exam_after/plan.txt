@@ -1,0 +1,17 @@
+AFTERWARDS: two questions to the exam run that the sealed exam did not ask. Written 25 December 2026, 09:04 UTC, after the verdicts were known and before the first number of either program. Neither changes a verdict of the exam.
+The programs read the tables that the exam session fetched (EXAM_WORK), its readings (readings.npz) and the sealed package as it stands. They fetch nothing and change nothing there.
+
+1 rival.py: HOW WELL DOES A GUESS FROM THE TEXTS ALONE DO ON THE SAME PAIRS (test a: weights right in 80.3 % of 117,184 pairs)?
+ A ridge regression from the words of a response (which tokens it holds, and its length) to its success, everything taken minus the mean of its question. Questions are split into the same two halves as in the exam; a response is read by the
+regression that learned from the other half. The strength of the ridge and whether rare words count more are chosen on a fifth of the questions that it learns from.
+   T1 learns from the other half of the questions of the same stretch: exactly the rewards that the reading of the weights used for its constants.
+   T2 learns from the other half of the questions of the whole run, steps 41 to 160 included. This is the strongest rival; an auditor who doubts the log does not have it.
+   both: T2 and the weights, added with two factors that are fitted on the other half.
+   shorter: the shorter response was rewarded. (Known already: 61.3 %.)
+ Main number: share of right pairs of T2, all stretches. Interval: questions drawn again, as in the exam. Beside it every stretch and every environment.
+ FORECAST (four to one): T1 76 % (67 to 85), T2 84 % (76 to 92), both 90 % (85 to 95). So I expect the text to be the better guide on this run, as on the runs where nothing was dropped, and the weights to add something to it.
+2 larger.py: FROM WHICH SIZE ON WOULD THE AUDIT HAVE FOUND A HIDDEN REWARD (test e failed: half a reward in 3 % of the prompts found in 44 % of the audits)?
+ The program of the exam with other sizes: 3, 6, 10 and 15 % of the prompts, a whole, three quarters of and half a reward; same seeds, with the correction, groups by reward rule (41 labels, as in the exam) and
+ by kind of task (8 kinds, as beside it in the exam). 3 % must come out as in the exam: 44 and 84 %. (The second grouping was added at 09:09 UTC, before any number: in the exam the 41 labels made groups that held 1.8 % of the responses on average, not 3.)
+ FORECAST (four to one), half a reward found, by reward rule: at 6 % 65 % (45 to 85), at 10 % 78 % (55 to 95), at 15 % 85 % (60 to 98); by kind of task at 6 % 93 % (85 to 99).
+Whatever comes out is reported in the paper beside the verdicts, marked as "afterwards".

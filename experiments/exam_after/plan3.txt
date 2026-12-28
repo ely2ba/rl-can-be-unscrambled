@@ -1,0 +1,11 @@
+AFTERWARDS, THIRD PART: THE TEST OF THE TWO LOGS WITH EVERYTHING LEARNED FROM THE FALSE LOG. Written 25 December 2026, 09:41 UTC, before its first number. Asked for by the hostile statistician who read the exam (reviews/final_exam_attack.md):
+in the exam, as in the paper, the reading direction, the row weights, the course over time and the size of a success were learned from the TRUE log. An auditor does not have it. On two older runs we had repeated the test with everything learned from the
+false log (15 and 14 of 15 exposed). Here this is done on the exam run.
+WHAT. selflearned.py draws 40 of the 200 words of the exam by lot (seed 98). For each of them it writes the false log (every success with the word stands as a failure and is paid like one), learns everything from this log, and asks about every word of
+the list, as an auditor would. Whole run, with the course over time, alarm at 3 standard errors: the sealed test. Looked at before this plan was sealed: in the exam, with everything learned from
+the true log, 37 of these 40 words were exposed (middle one 11.1 standard errors, the three missed ones 0.3, 1.8 and 2.6).
+MEASURE. How many of the 40 falsified words lie above 3. Beside it: the rank of the falsified word among all 3,324, and how many other words ring in the same false log (words that share responses with it).
+JUDGED LIKE THE EXAM: passed from 80 % on, that is 32 of 40.
+FORECAST (four to one): 36 of 40 exposed (31 to 38); the falsified word is the loudest of all in 24 of them (12 to 36); other words above the line in a false log, middle case: 40 (5 to 400).
+TRIED BEFORE on the made-up run (43 steps, not real data): with no word struck out, the false log gives exactly the answers of the true one; the slim sums of this program agree with those of the sealed package to 0.00003 standard errors in 3,499 of 3,500
+words (in one, the sealed package rounds to nothing where this one does not). Six false logs there took this program about half a minute each. Sealed at 09:49 UTC, before the first number on the exam run.

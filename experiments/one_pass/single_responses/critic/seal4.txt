@@ -1,0 +1,5 @@
+FOURTH SEALED EXPECTATION. Found just now on the old passes (pairs2.py): ordering the two responses of a prompt by z instead of the paper's sum d is better far from the training (Coding-32B at 157: 97.8 and 95.8 % against 94.9 and 94.7 %; Tests-32B finished models 88.4, 84.3, 87.8, 71.6 % against 82.1, 89.2, 80.7, 62.2 %; Repair-32B old 85 % against 62.5 %), and on answers that were never trained on z is near one half (61, 53, 52, 54, 46, 53, 49 %) where d gives 62 to 66 % (exam) .
+Not home yet: Coding-32B steps 90-99, 80-89, 60-69 at checkpoint 157; controls 150-159@150, first run 120-129@120, 130-139@100.
+Expectation, share of right pairs with z: 90-99 97 % (93 to 99), 80-89 96 % (90 to 99), 60-69 93 % (84 to 98). z minus d: +2 (0 to +6), +3 (0 to +8), +4 (-1 to +12) points. z better than d in all three: 75 %.
+Controls (checkpoint older than the response), z: 150@150 50 % (43 to 57), 120@120 50 % (42 to 58), 130@100 48 % (36 to 60); d: 52, 57, 55 %.
+If z is worse than d in two of the three stretches of Coding-32B, I do not recommend it for the pairs.
