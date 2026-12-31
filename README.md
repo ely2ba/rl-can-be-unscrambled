@@ -1,6 +1,6 @@
 # RL Can Be Unscrambled
 
-**LLM checkpoints show what was really rewarded.** Data and code for [the paper](https://www.alphaxiv.org/abs/2612.rl-can-be-unscrambled).
+**LLM checkpoints show what was really rewarded.** Data and code for [the paper (arXiv:2612.45376)](https://arxiv.org/abs/2612.45376).
 
 You can't unscramble an egg. You can, it turns out, unscramble a training step.
 
@@ -93,10 +93,13 @@ them. We do not pass their files on, only numbers that we computed from them.
 
 ```bibtex
 @misc{unscrambled2026,
-  title  = {{RL} Can Be Unscrambled: {LLM} Checkpoints Show What Was Really Rewarded},
-  author = {Sheikh, Ely},
-  year   = {2026},
-  url    = {https://www.alphaxiv.org/abs/2612.rl-can-be-unscrambled}
+  title         = {{RL} Can Be Unscrambled: {LLM} Checkpoints Show What Was Really Rewarded},
+  author        = {Sheikh, Ely},
+  year          = {2026},
+  eprint        = {2612.45376},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.45376}
 }
 ```
 

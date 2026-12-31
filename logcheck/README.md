@@ -19,8 +19,8 @@ With LoRA the same is done with late matrices of the adapter.
 If you train the model yourself, start with the other way in: one pass of the next checkpoint over some
 hundred logged responses (`onepass.py`, below). It takes minutes and also works with LoRA.
 
-The method is described in the paper "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really
-Rewarded"; the comments in the code point to its equations.
+The method is described in the paper ["RL Can Be Unscrambled: LLM Checkpoints Show What Was Really
+Rewarded" (arXiv:2612.45376)](https://arxiv.org/abs/2612.45376); the comments in the code point to its equations.
 
 ## Install
 
@@ -185,8 +185,8 @@ rewards of a step that is not under test: `reading.orient(reward, where=log.step
 - **Judge a single response by a missing trace.** A changed row shows that its response was trained on.
   Unchanged rows are weaker evidence: in one public run 5 of 100 trained responses left no trace at all,
   in another 1 of 719. Compare groups, for example with `trained(...).rows(reward == 0)`.
-- **Work with every optimizer or model.** Adam and its variants only. If input embedding and output matrix
-  are tied, `trained` and `missing` do not apply. The paper tests the method on runs of 27B to 120B
+- **Work with every optimizer or model.** Tested on Adam/AdamW, Hybrid Muon+AdamW, EMA checkpoints, and 2-epoch PPO (applying Pure Muon directly to `lm_head` breaks linear reading; 8-bit optimizers and single-response RL are untested). If input embedding and output matrix
+  are tied, `trained` and `missing` do not apply. The paper tests the method on runs of 8B to 120B
   models; this package was run on two runs of one 30B model and on two LoRA runs of a 32B model.
 - **Stop a forger.** Whoever writes the log afterwards can fit it to the weights, unless the hashes were
   published in time.

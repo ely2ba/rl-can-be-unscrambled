@@ -6,7 +6,7 @@ authors:
   - given-names: Ely
     family-names: Sheikh
     affiliation: "Aix-Marseille University; University College London"
-date-released: "2026-12-26"
+date-released: "2026-12-28"
 license: CC-BY-4.0
 repository-code: "https://github.com/ely2ba/rl-can-be-unscrambled"
 preferred-citation:
@@ -16,4 +16,8 @@ preferred-citation:
     - given-names: Ely
       family-names: Sheikh
   year: 2026
-  url: "https://www.alphaxiv.org/abs/2612.rl-can-be-unscrambled"
+  doi: "10.48550/arXiv.2612.45376"
+  url: "https://arxiv.org/abs/2612.45376"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.45376"
